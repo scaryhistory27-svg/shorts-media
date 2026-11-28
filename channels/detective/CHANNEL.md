@@ -1,3 +1,24 @@
+# Channel 4 — FORMAT v3 "IT'S HAPPENING TO YOU" (owner 2026-11-28: "not 'what if' — like: imagine you're falling from the 10th floor, you've been buried alive — you get the idea")
+Every Short puts the VIEWER inside an extreme situation in SECOND PERSON, present tense, second by second — survival POV thriller with real science:
+"You've just been buried alive." / "You're falling from the 10th floor." / "You wake up in a sinking car." / "You're lost at sea. Day 1."
+- Structure (12–15 lines, 40–55 s): line 1 = the situation as a punch ("You've been buried alive.") → a COUNTDOWN / clock of what your body and the world do
+  ("0:10 — your heart hits 150. 1:00 — the air is getting thin…") → the mistake most people make → the ONE move that saves you (real, safe, verified)
+  → twist / payoff → last line loops or asks ("Would you have stayed calm?").
+- Look stays: pseudo-3D toolkit (lib.js), the viewer's avatar = Benny (recurring, so it's "you"), X-ray cutaway for the body (heart rate, lungs, adrenaline),
+  on-screen countdown clock + STATUS meters (OXYGEN 61 %, HEART 148 BPM, SPEED 52 MPH). Darker, tenser palette than v2; heartbeat SFX allowed from line 3.
+- Topic bank (rotate; never repeat a topic of any channel): buried alive · falling from a 10th-floor balcony (railing breaks — accident, NEVER intentional) ·
+  car sinking into a lake · trapped in a walk-in freezer · lost at sea · caught in a rip current · avalanche · locked in a hot car · lightning storm on a mountain ·
+  stuck in a stalled subway tunnel · elevator free-fall · trapped in a cave as water rises · house fire at night · quicksand · bear encounter · desert without water ·
+  falling through ice · plane emergency landing · stranded in a blizzard in your car · swarm of bees.
+- SAFETY (YouTube + YPP): no gore, no blood, no injury close-ups; NEVER present self-harm or jumping as intentional or as an option — falls are accidents only;
+  always teach the correct safe action; survival tone, not horror; description ends "For curiosity and safety awareness only."; no medical advice beyond basic,
+  verified safety tips (sources list in episode.json).
+- Titles: second-person, present tense + emoji + #shorts — "You've Been Buried Alive 😨 #shorts", "You're Falling From The 10th Floor 😳 #shorts",
+  "Your Car Is Sinking. You Have 60 Seconds 🚗 #shorts". Description: 1 tense line + #survival #imagine #pov #science #shorts. First comment: "Would YOU have survived? 👇".
+- Header: "IT'S HAPPENING TO YOU · #NN", stamp = the clock of the situation ("BURIED · 00:00:10"). End card: "YOU SURVIVED." / "WOULD YOU?" + "+ SUBSCRIBE TO SURVIVE THE NEXT ONE".
+- v2 videos (gum 445722882, elevator 445732667) stay published as planned; from ep006 every video is v3.
+
+---
 # Channel 4 — FORMAT v2 (owner 2026-11-28: "analyse what takes off in YouTube recommendations now and switch the 3rd channel to it")
 **3D-style "WHAT HAPPENS IF…" / "HOW TO SURVIVE…" / "WHAT HAPPENS INSIDE YOUR BODY WHEN…" Shorts** (Metricool 8396167, YouTube UC9QAuI2j7SqxkXktw2v9hRw, @CaseClosedIn60 until the owner renames it).
 Why (research 2026-11-28, sources in docs/RESEARCH_NOTES.md): 3D-animated faceless explainers are the fastest-growing faceless Shorts format of 2026
