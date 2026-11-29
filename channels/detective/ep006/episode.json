@@ -1,0 +1,212 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 6,
+ "title": "IT'S HAPPENING TO YOU · #03",
+ "stamp": "BURIED · 00:00",
+ "endTitle": "YOU SURVIVED.",
+ "endSub": "Would YOU have kept your hand up?",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've just been buried alive.",
+   "hl": {
+    "buried": "r",
+    "alive.": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35
+  },
+  {
+   "scene": "ski",
+   "text": "A second ago you were skiing. Now the whole mountain is moving.",
+   "hl": {
+    "skiing.": "y",
+    "moving.": "r"
+   },
+   "speed": 1.12
+  },
+  {
+   "scene": "swim",
+   "text": "Swim! Fight to stay on top of the snow.",
+   "hl": {
+    "Swim!": "y",
+    "top": "y"
+   },
+   "speed": 1.1,
+   "sfx": [
+    {
+     "word": "Swim!",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "swim",
+   "text": "Most people freeze up. That's the mistake.",
+   "hl": {
+    "freeze": "r",
+    "mistake.": "r"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "hand",
+   "text": "As it slows, punch one hand up toward the sky.",
+   "hl": {
+    "hand": "y",
+    "sky.": "y"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "pocket",
+   "text": "With the other, cup a pocket of air in front of your face.",
+   "hl": {
+    "pocket": "y",
+    "air": "y"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "set",
+   "text": "Then, silence. The snow sets like concrete.",
+   "hl": {
+    "silence.": "y",
+    "concrete.": "r"
+   },
+   "speed": 1.0,
+   "stamp": "BURIED · 01:00",
+   "sfx": [
+    {
+     "word": "concrete.",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "stuck",
+   "text": "You can't move your arms. You can't dig.",
+   "hl": {
+    "can't": "r",
+    "dig.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "BURIED · 02:00"
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart hits 160. Every panicked breath burns your air.",
+   "hl": {
+    "160.": "r",
+    "burns": "r"
+   },
+   "say": "Your heart hits one sixty. Every panicked breath burns your air.",
+   "speed": 1.08,
+   "stamp": "BURIED · 03:00",
+   "sfx": [
+    {
+     "word": "160.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "calm",
+   "text": "So slow down. Tiny breaths. Save your oxygen.",
+   "hl": {
+    "slow": "y",
+    "oxygen.": "y"
+   },
+   "speed": 0.98,
+   "stamp": "BURIED · 05:00"
+  },
+  {
+   "scene": "myth",
+   "text": "Forget the spit trick. Nobody digs out of this alone.",
+   "hl": {
+    "spit": "y",
+    "alone.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "BURIED · 07:00"
+  },
+  {
+   "scene": "beacon",
+   "text": "Your hope is your friends' beacon. Ninety-three percent survive if they're found within fifteen minutes.",
+   "hl": {
+    "beacon.": "y",
+    "fifteen": "y",
+    "minutes.": "y"
+   },
+   "speed": 1.12,
+   "stamp": "BURIED · 09:00"
+  },
+  {
+   "scene": "dig",
+   "text": "At minute twelve, a shovel hits the snow above you.",
+   "hl": {
+    "twelve,": "y",
+    "shovel": "y"
+   },
+   "speed": 1.06,
+   "stamp": "BURIED · 12:00",
+   "sfx": [
+    {
+     "word": "shovel",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have kept your hand up?",
+   "hl": {
+    "hand": "y",
+    "up?": "y"
+   },
+   "speed": 1.0,
+   "stamp": "BURIED · 12:00"
+  }
+ ],
+ "youtube": {
+  "title": "You've Been Buried Alive In An Avalanche 😨 #shorts",
+  "description": "A second ago you were skiing. Now you're under the snow, the clock is running, and you can't move. ❄️ One move in the first seconds decides everything.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #avalanche #shorts",
+  "tags": [
+   "buried alive",
+   "avalanche survival",
+   "you've been buried alive",
+   "survival pov",
+   "how to survive an avalanche",
+   "avalanche beacon",
+   "survival science",
+   "benny"
+  ],
+  "first_comment": "Would YOU have survived? ❄️👇 Next situation tomorrow."
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "BURIED",
+   "ALIVE."
+  ],
+  "sub": "15 MINUTES LEFT"
+ },
+ "sources": [
+  "Utah Avalanche Center FAQ: 93% of completely buried victims survive if dug out within 15 min; you can't dig yourself out — debris sets like concrete; spit trick doesn't help",
+  "Bruce Tremper (NPR 2016): 'golden 15 minutes'; make an air space in front of your face; fight/swim to stay on top",
+  "Mental Floss / Art of Manliness: thrust a hand up, create an air pocket as the slide slows; beacon + partners for rescue"
+ ]
+}

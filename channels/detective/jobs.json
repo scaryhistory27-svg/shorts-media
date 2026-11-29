@@ -172,8 +172,8 @@
    "series": "case-closed",
    "episode": 4,
    "title": "What Happens If You Swallow Your Gum? 😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -206,14 +206,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T19:01:47Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T19:01:19Z",
-   "updated": "2026-11-28T19:01:47Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445722882,
-   "publish_time": "2026-11-28T17:30"
+   "publish_time": "2026-11-28T17:30",
+   "youtube_id": "xFdFR4zT1ao",
+   "youtube_url": "https://www.youtube.com/shorts/xFdFR4zT1ao"
   },
   "2026-11-28T20:30-case-closed-ep5": {
    "id": "2026-11-28T20:30-case-closed-ep5",
@@ -221,8 +227,8 @@
    "series": "case-closed",
    "episode": 5,
    "title": "How To Survive A Falling Elevator 🛗😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -255,14 +261,90 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T19:14:02Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T19:13:41Z",
-   "updated": "2026-11-28T19:14:02Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445732667,
-   "publish_time": "2026-11-28T20:30"
+   "publish_time": "2026-11-28T20:30",
+   "youtube_id": "dIc69OLstjU",
+   "youtube_url": "https://www.youtube.com/shorts/dIc69OLstjU"
+  },
+  "2026-11-29T17:30-case-closed-ep6": {
+   "id": "2026-11-29T17:30-case-closed-ep6",
+   "slot": "2026-11-29T17:30",
+   "series": "case-closed",
+   "episode": 6,
+   "title": "You've Been Buried Alive In An Avalanche 😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T18:55:50Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T18:55:51Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T18:55:50Z",
+   "updated": "2026-11-29T18:55:51Z"
+  },
+  "2026-11-29T20:30-case-closed-ep7": {
+   "id": "2026-11-29T20:30-case-closed-ep7",
+   "slot": "2026-11-29T20:30",
+   "series": "case-closed",
+   "episode": 7,
+   "title": "You're Falling Through The Ice Right Now 🧊😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T18:55:51Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T18:55:51Z",
+   "updated": "2026-11-29T18:55:51Z"
   }
  }
 }

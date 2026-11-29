@@ -1225,8 +1225,8 @@
    "series": "strange-minute",
    "episode": 23,
    "title": "What If The Space Station Fell Out Of The Sky? 🛰️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1259,14 +1259,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T19:05:30Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T19:05:04Z",
-   "updated": "2026-11-28T19:05:30Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445725970,
-   "publish_time": "2026-11-28T17:00"
+   "publish_time": "2026-11-28T17:00",
+   "youtube_id": "hSAFbJ_Xwdc",
+   "youtube_url": "https://www.youtube.com/shorts/hSAFbJ_Xwdc"
   },
   "2026-11-28T20:00-strange-minute-ep24": {
    "id": "2026-11-28T20:00-strange-minute-ep24",
@@ -1274,8 +1280,8 @@
    "series": "strange-minute",
    "episode": 24,
    "title": "Scientists Just Found Betelgeuse's Secret Twin ⭐😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1308,14 +1314,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T19:05:30Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T19:05:04Z",
-   "updated": "2026-11-28T19:05:30Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445726029,
-   "publish_time": "2026-11-28T20:00"
+   "publish_time": "2026-11-28T20:00",
+   "youtube_id": "QRiEOVBCii0",
+   "youtube_url": "https://www.youtube.com/shorts/QRiEOVBCii0"
   }
  }
 }

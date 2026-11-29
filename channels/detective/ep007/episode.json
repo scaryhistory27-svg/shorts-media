@@ -1,0 +1,192 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 7,
+ "title": "IT'S HAPPENING TO YOU · #04",
+ "stamp": "LAKE · 0:00",
+ "endTitle": "YOU MADE IT OUT.",
+ "endSub": "Would you have rolled?",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're falling through the ice. Right now.",
+   "hl": {
+    "falling": "r",
+    "ice.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "crack",
+   "text": "One step too far on a frozen lake. Crack.",
+   "hl": {
+    "frozen": "y",
+    "Crack.": "r"
+   },
+   "speed": 1.08,
+   "sfx": [
+    {
+     "word": "Crack.",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "shock",
+   "text": "The water is near freezing. Your body gasps on its own.",
+   "hl": {
+    "freezing.": "y",
+    "gasps": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "shock",
+   "text": "That first gasp is the real killer. So cover your mouth and nose.",
+   "hl": {
+    "killer.": "r",
+    "cover": "y"
+   },
+   "speed": 1.1,
+   "stamp": "LAKE · 0:10",
+   "sfx": [
+    {
+     "word": "gasp",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "rule",
+   "text": "Remember one, ten, one.",
+   "hl": {
+    "one,": "y",
+    "ten,": "y",
+    "one.": "y"
+   },
+   "say": "Remember: one, ten, one.",
+   "speed": 0.98,
+   "stamp": "LAKE · 0:20"
+  },
+  {
+   "scene": "rule",
+   "text": "One minute to control your breathing. Don't fight it. Just breathe.",
+   "hl": {
+    "One": "y",
+    "breathing.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "LAKE · 1:00"
+  },
+  {
+   "scene": "ten",
+   "text": "Then about ten minutes before your arms and legs stop working.",
+   "hl": {
+    "ten": "r",
+    "stop": "r"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 2:00"
+  },
+  {
+   "scene": "turn",
+   "text": "Turn back the way you came. That ice already held you.",
+   "hl": {
+    "Turn": "y",
+    "held": "y"
+   },
+   "speed": 1.06,
+   "stamp": "LAKE · 2:30"
+  },
+  {
+   "scene": "kick",
+   "text": "Arms on the edge. Kick your legs up behind you, like you're swimming.",
+   "hl": {
+    "Kick": "y",
+    "swimming.": "y"
+   },
+   "speed": 1.1,
+   "stamp": "LAKE · 3:00"
+  },
+  {
+   "scene": "roll",
+   "text": "On the ice? Don't stand up. Roll away from the hole.",
+   "hl": {
+    "Don't": "r",
+    "Roll": "y"
+   },
+   "speed": 1.06,
+   "stamp": "LAKE · 4:00"
+  },
+  {
+   "scene": "hour",
+   "text": "The last one? About an hour before the cold makes you pass out.",
+   "hl": {
+    "hour": "y",
+    "pass": "r"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 4:30"
+  },
+  {
+   "scene": "safe",
+   "text": "But you got out in four minutes. You're shaking. You're alive.",
+   "hl": {
+    "four": "y",
+    "alive.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "LAKE · 4:30"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have rolled, or stood up?",
+   "hl": {
+    "rolled,": "y",
+    "stood": "r"
+   },
+   "speed": 1.0
+  }
+ ],
+ "youtube": {
+  "title": "You're Falling Through The Ice Right Now 🧊😨 #shorts",
+  "description": "One step too far on a frozen lake. The clock starts at the first gasp. 🧊 Remember 1-10-1.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #ice #shorts",
+  "tags": [
+   "fall through ice",
+   "1-10-1 rule",
+   "ice survival",
+   "cold water shock",
+   "survival pov",
+   "you're falling through the ice",
+   "winter safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have survived? 🧊👇 Did you know the 1-10-1 rule before this?"
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "THE ICE",
+   "BROKE."
+  ],
+  "sub": "YOU HAVE 10 MINUTES"
+ },
+ "sources": [
+  "1-10-1 principle (Cold Water Boot Camp / Canadian Safe Boating Council csbc.ca): 1 min cold shock — control breathing, ~10 min meaningful movement, ~1 h before unconsciousness from hypothermia",
+  "CBC / Lifesaving Society: don't stand up — roll or crawl away from the hole; most deaths are drowning from cold shock, not hypothermia",
+  "Minnesota DNR / AccuWeather experts: turn toward the direction you came from (that ice held you), kick to get horizontal and pull onto the ice; cover mouth/nose to avoid gasping water"
+ ]
+}

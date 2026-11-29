@@ -1,0 +1,161 @@
+{
+ "series": "FearFiles: The Monitor",
+ "episode": 1,
+ "title": "FEARFILES: THE MONITOR",
+ "stamp": "NOV 29 · 2:47 AM",
+ "endTitle": "IT'S BEHIND YOU.",
+ "endSub": "Who was breathing?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I heard breathing on my baby monitor.",
+   "hl": {
+    "breathing": "r",
+    "monitor.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "shelf",
+   "text": "I don't have a baby. It came with the house.",
+   "hl": {
+    "don't": "r",
+    "house.": "y"
+   }
+  },
+  {
+   "scene": "screen",
+   "text": "Tonight, the little screen lit up on its own.",
+   "hl": {
+    "lit": "y",
+    "own.": "r"
+   },
+   "sfx": [
+    {
+     "word": "own.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "screen",
+   "text": "Slow breathing. Right up against the microphone.",
+   "hl": {
+    "Slow": "y",
+    "microphone.": "r"
+   }
+  },
+  {
+   "scene": "stairs",
+   "text": "The camera half is upstairs, in the old nursery.",
+   "hl": {
+    "upstairs,": "y",
+    "nursery.": "y"
+   }
+  },
+  {
+   "scene": "stairs",
+   "text": "That room has been locked since we moved in.",
+   "hl": {
+    "locked": "r"
+   },
+   "sfx": [
+    {
+     "word": "locked",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "door",
+   "text": "I went up with a flashlight. The door was open.",
+   "hl": {
+    "flashlight.": "y",
+    "open.": "r"
+   }
+  },
+  {
+   "scene": "crib",
+   "text": "The camera was pointed at an empty crib.",
+   "hl": {
+    "empty": "y",
+    "crib.": "y"
+   }
+  },
+  {
+   "scene": "crib",
+   "text": "But the blanket inside was rising and falling.",
+   "hl": {
+    "rising": "r",
+    "falling.": "r"
+   },
+   "sfx": [
+    {
+     "word": "falling.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "run",
+   "text": "I ran downstairs and grabbed the monitor.",
+   "hl": {
+    "ran": "y",
+    "grabbed": "y"
+   }
+  },
+  {
+   "scene": "self",
+   "text": "Now it shows my living room. And me, holding it.",
+   "hl": {
+    "me,": "r",
+    "holding": "r"
+   }
+  },
+  {
+   "scene": "self",
+   "text": "The breathing is coming from behind me.",
+   "hl": {
+    "breathing": "r",
+    "behind": "r"
+   },
+   "sfx": [
+    {
+     "word": "me.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "I Heard Breathing On My Baby Monitor. I Don't Have A Baby 😨 #shorts",
+  "description": "It came with the house. Tonight the screen lit up on its own — slow breathing, right against the mic. 👶 The nursery upstairs has been locked since we moved in. 👀\n#horrorstory #scary #creepy #babymonitor #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "baby monitor",
+   "haunted house",
+   "breathing",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would YOU have gone upstairs? 🔦👇"
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "THE CRIB",
+   "IS BREATHING"
+  ],
+  "sub": "NO BABY"
+ }
+}

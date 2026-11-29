@@ -1423,8 +1423,8 @@
    "series": "fearfiles-photo",
    "episode": 1,
    "title": "Don't Count The People In Your Thanksgiving Photo 📸😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1457,14 +1457,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T18:53:50Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T18:53:29Z",
-   "updated": "2026-11-28T18:53:50Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445716416,
-   "publish_time": "2026-11-28T16:00"
+   "publish_time": "2026-11-28T16:00",
+   "youtube_id": "aOk2mxIRPGA",
+   "youtube_url": "https://www.youtube.com/shorts/aOk2mxIRPGA"
   },
   "2026-11-28T19:30-fearfiles-advent-ep1": {
    "id": "2026-11-28T19:30-fearfiles-advent-ep1",
@@ -1472,8 +1478,8 @@
    "series": "fearfiles-advent",
    "episode": 1,
    "title": "Never Open An Advent Calendar Early 🎁😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1506,14 +1512,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-28T19:01:47Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-11-29T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-28T19:01:19Z",
-   "updated": "2026-11-28T19:01:47Z",
+   "updated": "2026-11-29T18:42:08Z",
    "metricool_id": 445722752,
-   "publish_time": "2026-11-28T19:30"
+   "publish_time": "2026-11-28T19:30",
+   "youtube_id": "kGcxVfZYjAg",
+   "youtube_url": "https://www.youtube.com/shorts/kGcxVfZYjAg"
   }
  }
 }

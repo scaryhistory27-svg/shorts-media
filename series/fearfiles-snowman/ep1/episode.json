@@ -1,0 +1,25 @@
+{
+ "series": "FearFiles: The Snowman", "episode": 1, "title": "FEARFILES: THE SNOWMAN", "stamp": "NOV 29 · 3:12 AM", "endTitle": "CHECK YOUR YARD.", "endSub": "Which way is yours facing?", "music_level": 0.12,
+ "cta": {"text": "DON'T LOOK OUTSIDE. SUBSCRIBE INSTEAD.", "hl": "SUBSCRIBE"},
+ "lines": [
+  {"scene": "hook", "text": "My snowman moved closer to the house again.", "hl": {"snowman": "y", "closer": "r", "again.": "r"}, "speed": 1.2, "gap": 0.35},
+  {"scene": "build", "text": "I built him Saturday, by the back fence.", "hl": {"fence.": "y"}},
+  {"scene": "yard", "text": "Sunday morning, he was in the middle of the yard.", "hl": {"middle": "y"}},
+  {"scene": "porch", "text": "Monday, right by the porch. Facing my window.", "hl": {"porch.": "y", "window.": "r"}},
+  {"scene": "prints", "text": "No footprints in the snow. Not one.", "hl": {"No": "r", "footprints": "y"}},
+  {"scene": "cam", "text": "So last night, I set up a camera.", "hl": {"camera.": "y"}},
+  {"scene": "white", "text": "At 3:12, the screen went white for a second.", "say": "At three twelve, the screen went white for a second.", "hl": {"3:12,": "y", "white": "r"}, "sfx": [{"word": "white", "type": "whoosh"}]},
+  {"scene": "gone", "text": "When it came back, the snowman was gone.", "hl": {"gone.": "r"}, "sfx": [{"word": "gone.", "type": "sting"}]},
+  {"scene": "hall", "text": "Then I heard something in the hallway. Dripping.", "hl": {"hallway.": "y", "Dripping.": "r"}},
+  {"scene": "puddle", "text": "There's a puddle outside my bedroom door.", "hl": {"puddle": "y", "bedroom": "r"}},
+  {"scene": "coal", "text": "And two pieces of coal, looking up at me.", "hl": {"coal,": "y", "me.": "r"}, "sfx": [{"word": "me.", "type": "sting"}]},
+  {"scene": "hook", "text": "Check your yard. Which way is yours facing?", "hl": {"yard.": "y", "facing?": "r"}}
+ ],
+ "youtube": {
+  "title": "My Snowman Moved Closer To The House Again ⛄😨 #shorts",
+  "description": "Saturday by the fence. Sunday in the middle of the yard. Monday by the porch — facing my window. No footprints. ⛄ So I set up a camera. 👀\n#horrorstory #scary #creepy #snowman #fearfiles #shorts",
+  "tags": ["horror story", "scary", "creepy", "snowman", "winter horror", "scary snowman", "scary story", "fearfiles"],
+  "first_comment": "A new nightmare every day 🕯 Did you see where he was looking in the first frame? ⛄👀👇"
+ },
+ "cover": {"seg": 3, "frac": 0.6, "top": "FEARFILES", "lines": ["HE MOVED", "AGAIN."], "sub": "NO FOOTPRINTS"}
+}
