@@ -282,7 +282,7 @@
    "series": "case-closed",
    "episode": 6,
    "title": "You've Been Buried Alive In An Avalanche 😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -304,12 +304,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T18:56:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T18:56:05Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T18:56:23Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T18:55:50Z",
-   "updated": "2026-11-29T18:55:51Z"
+   "updated": "2026-11-29T18:56:23Z",
+   "metricool_id": 446707353,
+   "publish_time": "2026-11-29T17:30"
   },
   "2026-11-29T20:30-case-closed-ep7": {
    "id": "2026-11-29T20:30-case-closed-ep7",
@@ -317,7 +331,7 @@
    "series": "case-closed",
    "episode": 7,
    "title": "You're Falling Through The Ice Right Now 🧊😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -339,12 +353,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T18:55:51Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T18:56:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T18:56:05Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T18:56:23Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T18:55:51Z",
-   "updated": "2026-11-29T18:55:51Z"
+   "updated": "2026-11-29T18:56:23Z",
+   "metricool_id": 446707409,
+   "publish_time": "2026-11-29T20:30"
   }
  }
 }
