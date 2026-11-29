@@ -1,3 +1,8 @@
+## 2026-11-29 ~11:10 LA — Sunday autopilot run
+- Recovery: all Nov 28 posts published (horror aOk2mxIRPGA, kGcxVfZYjAg; SM hSAFbJ_Xwdc, QRiEOVBCii0; ch4 xFdFR4zT1ao, dIc69OLstjU). Windsor returned no rows for the last 3 days (lag).
+- Made: horror Snowman 17:00, Baby Monitor 21:00; SM Europa 16:30, Mars blue sunset 19:00; ch4 v3 'It's Happening To You' #03 avalanche 17:30, #04 ice 20:30; TikTok tt061–066 (Nov 30 polls).
+- Next: Monday Nov 30 = weekly report/xlsx + FearFiles long-video decision + hour-test extension.
+
 ## 2026-11-28 ~11:10 LA — Saturday autopilot run
 - Recovery: all Nov 27 posts published (horror bfkoV0L89zo, 0fNiIjztqWo; SM k7_yppObdsg, CBKwioCRtg4; detective J1ys9doTdU4, kLmeNkbVomE; TikTok tt049+).
 - Windsor (lag 1–2 d): SM Oceans Fresh climbed to 1043 / 60 %, black hole 204 at 86 %; horror #8/#9 62–90 (weak); long comps 3–18.

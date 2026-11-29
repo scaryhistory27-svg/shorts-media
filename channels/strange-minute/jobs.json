@@ -1335,7 +1335,7 @@
    "series": "strange-minute",
    "episode": 25,
    "title": "This Tiny Moon Hides More Water Than Earth 🌊🪐 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1357,12 +1357,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T19:04:58Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T19:04:58Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T19:05:24Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T19:04:49Z",
-   "updated": "2026-11-29T19:04:49Z"
+   "updated": "2026-11-29T19:05:24Z",
+   "metricool_id": 446716758,
+   "publish_time": "2026-11-29T16:30"
   },
   "2026-11-29T19:00-strange-minute-ep26": {
    "id": "2026-11-29T19:00-strange-minute-ep26",
@@ -1370,7 +1384,7 @@
    "series": "strange-minute",
    "episode": 26,
    "title": "You've Never Seen A Sunset Like This (It's On Mars) 🌅😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1392,12 +1406,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T19:04:58Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T19:04:59Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T19:05:24Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T19:04:49Z",
-   "updated": "2026-11-29T19:04:49Z"
+   "updated": "2026-11-29T19:05:24Z",
+   "metricool_id": 446716797,
+   "publish_time": "2026-11-29T19:00"
   }
  }
 }

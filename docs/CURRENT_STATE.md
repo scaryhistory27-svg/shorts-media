@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-11-28 ~11:10 LA (Saturday autopilot run)_
+_Updated: 2026-11-29 ~11:10 LA (Sunday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -7,9 +7,9 @@ _Updated: 2026-11-28 ~11:10 LA (Saturday autopilot run)_
 - **TITLES HOOK-FIRST** (numbered prefixes flopped). **LIMIT SAVER:** skip long videos of ch.1–2 if the weekly limit burns fast.
 - **Long videos flop:** FearFiles comp 23 views, SM space comp 3 views (Windsor) → SM long comp #2 SKIPPED on Fri Nov 27 (Shorts priority + limit saver). Re-decide Monday.
 - **Cadence:** Shorts 2/day/channel, EVENING-ONLY 16:00–21:30 LA. TikTok 6/day.
-- **Horror** (8091052): Nov 27 Lights bfkoV0L89zo, Wallet 0fNiIjztqWo published. Nov 28: The Photo 16:00 (445716416), Advent Calendar 19:30 (445722752).
-- **Strange Minute** (8179515): Nov 27 Voyager k7_yppObdsg, Venus CBKwioCRtg4 published. Nov 28: #23 ISS falling 17:00 (445725970), #24 Betelgeuse twin 20:00 (445726029).
-- **Channel 4 (8396167) → FORMAT v3 "IT'S HAPPENING TO YOU" (owner 2026-11-28 evening): 2nd-person survival POV ("You've been buried alive."), countdown, Benny = you, from ep006.** v2 gum + elevator already scheduled stay. Old cases 001–003 stay (002 J1ys9doTdU4, 003 kLmeNkbVomE). v2 #01 gum 17:30 (445722882), #02 elevator 20:30 (445732667). Owner should rename channel (suggested "Benny Finds Out").
-- **TikTok**: tt055–tt060 scheduled Nov 29 (445724667…445725013). Next empty Nov 30 00:30.
+- **Horror** (8091052): Nov 28 Photo aOk2mxIRPGA, Advent kGcxVfZYjAg published. Nov 29: Snowman 17:00 (446714216), Baby Monitor 21:00 (446714281).
+- **Strange Minute** (8179515): Nov 28 ISS hSAFbJ_Xwdc, Betelgeuse QRiEOVBCii0 published. Nov 29: #25 Europa 16:30 (446716758), #26 Mars blue sunset 19:00 (446716797).
+- **Channel 4 (8396167) → FORMAT v3 "IT'S HAPPENING TO YOU" (owner 2026-11-28 evening): 2nd-person survival POV ("You've been buried alive."), countdown, Benny = you, from ep006.** v2 gum xFdFR4zT1ao, elevator dIc69OLstjU published; v3 #03 avalanche 17:30 (446707353), #04 ice 20:30 (446707409) Nov 29. Old cases 001–003 stay (002 J1ys9doTdU4, 003 kLmeNkbVomE). v2 #01 gum 17:30 (445722882), #02 elevator 20:30 (445732667). Owner should rename channel (suggested "Benny Finds Out").
+- **TikTok**: tt061–tt066 scheduled Nov 30 (446715438…446715778). Next empty Dec 1 00:30.
 - vidIQ 3 credits until Dec 17; Windsor read-only → owner replies to comments manually.
 - Next: Mon Nov 30 comp002 decision + weekly report/xlsx + hour-test results.
