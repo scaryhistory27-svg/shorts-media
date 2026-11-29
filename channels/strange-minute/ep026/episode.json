@@ -1,0 +1,155 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 26,
+ "title": "STRANGE MINUTE #26",
+ "stamp": "MARS · SOL 1",
+ "endTitle": "BLUE ON MARS.",
+ "endSub": "Would you watch it?",
+ "cta": {
+  "text": "LOOK UP MORE OFTEN. SUBSCRIBE.",
+  "hl": "LOOK UP"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never seen a sunset like this one.",
+   "hl": {
+    "never": "y",
+    "sunset": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "mars",
+   "text": "Because it's on Mars. And it's blue.",
+   "hl": {
+    "Mars.": "r",
+    "blue.": "y"
+   }
+  },
+  {
+   "scene": "day",
+   "text": "During the day, the Martian sky is a dusty butterscotch color.",
+   "hl": {
+    "butterscotch": "y"
+   }
+  },
+  {
+   "scene": "dust",
+   "text": "But tiny dust grains scatter blue light toward the Sun.",
+   "hl": {
+    "dust": "y",
+    "blue": "y"
+   }
+  },
+  {
+   "scene": "glow",
+   "text": "So at sunset, a cold blue glow wraps around the Sun.",
+   "hl": {
+    "cold": "y",
+    "blue": "y",
+    "glow": "y"
+   }
+  },
+  {
+   "scene": "small",
+   "text": "And the Sun looks smaller. Only about two-thirds the size we see.",
+   "hl": {
+    "smaller.": "y",
+    "two-thirds": "r"
+   }
+  },
+  {
+   "scene": "sol",
+   "text": "A Mars day lasts 24 hours and 39 minutes, so sunsets come a little later every day.",
+   "hl": {
+    "24": "y",
+    "39": "y"
+   },
+   "say": "A Mars day lasts twenty-four hours and thirty-nine minutes, so sunsets come a little later every day."
+  },
+  {
+   "scene": "phobos",
+   "text": "Then, after dark, a moon rises in the west.",
+   "hl": {
+    "west.": "r"
+   },
+   "sfx": [
+    {
+     "word": "west.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "phobos",
+   "text": "That's Phobos. It orbits so fast, it crosses the sky twice a day.",
+   "hl": {
+    "Phobos.": "y",
+    "twice": "y"
+   }
+  },
+  {
+   "scene": "doomed",
+   "text": "And it's slowly spiraling in. One day, it'll break apart into a ring.",
+   "hl": {
+    "spiraling": "r",
+    "ring.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you fly to Mars just to see this sunset?",
+   "hl": {
+    "Mars": "y",
+    "sunset?": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "You've Never Seen A Sunset Like This (It's On Mars) 🌅😳 #shorts",
+  "description": "The Martian sky is butterscotch by day — and its sunsets glow BLUE. 🌅 Plus a moon that rises in the west. Would you go? 👇\n#space #mars #sunset #nasa #science #shorts",
+  "tags": [
+   "mars sunset",
+   "blue sunset",
+   "mars facts",
+   "phobos",
+   "curiosity rover",
+   "space facts",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌅 Blue Mars sunset or orange Earth sunset — which is prettier? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "BLUE",
+   "SUNSETS?"
+  ],
+  "sub": "ON MARS"
+ },
+ "sources": [
+  "NASA/JPL (Curiosity, 2015): Martian sunsets appear blue because fine dust scatters blue light forward near the Sun; daytime sky butterscotch",
+  "Mars is ~1.52 AU from the Sun → Sun appears ~2/3 the angular size seen from Earth",
+  "Mars sol = 24 h 39 min 35 s",
+  "Phobos orbits in ~7 h 39 min, rises in the west and sets in the east about twice per sol; tidal decay — expected to break up into a ring in ~30–50 million years"
+ ]
+}

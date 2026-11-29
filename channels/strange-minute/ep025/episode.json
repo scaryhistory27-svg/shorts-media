@@ -1,0 +1,156 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 25,
+ "title": "STRANGE MINUTE #25",
+ "stamp": "JUPITER · EUROPA",
+ "endTitle": "ARRIVING 2030.",
+ "endSub": "What lives down there?",
+ "cta": {
+  "text": "SMALL MOON. HUGE SECRET. SUBSCRIBE.",
+  "hl": "HUGE SECRET."
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny moon hides more water than Earth.",
+   "hl": {
+    "tiny": "y",
+    "water": "y",
+    "Earth.": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "small",
+   "text": "Europa is smaller than our own Moon, and it circles Jupiter.",
+   "hl": {
+    "smaller": "y",
+    "Jupiter.": "y"
+   }
+  },
+  {
+   "scene": "ice",
+   "text": "Its surface is a shell of ice, cracked like a broken eggshell.",
+   "hl": {
+    "ice,": "y",
+    "cracked": "r"
+   }
+  },
+  {
+   "scene": "ocean",
+   "text": "But under that ice is a salty ocean, maybe 60 to 90 miles deep.",
+   "hl": {
+    "salty": "y",
+    "ocean,": "y"
+   },
+   "say": "But under that ice is a salty ocean, maybe sixty to ninety miles deep."
+  },
+  {
+   "scene": "twice",
+   "text": "That's more than twice the water in all of Earth's oceans combined.",
+   "hl": {
+    "twice": "r",
+    "oceans": "y"
+   }
+  },
+  {
+   "scene": "squeeze",
+   "text": "Jupiter's gravity squeezes Europa like a stress ball, keeping that water from freezing.",
+   "hl": {
+    "squeezes": "y",
+    "freezing.": "y"
+   }
+  },
+  {
+   "scene": "plumes",
+   "text": "Scientists think it may even shoot geysers of water into space.",
+   "hl": {
+    "geysers": "y",
+    "space.": "y"
+   },
+   "sfx": [
+    {
+     "word": "geysers",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "life",
+   "text": "Water, energy, chemistry. The three things life needs.",
+   "hl": {
+    "Water,": "y",
+    "life": "r"
+   }
+  },
+  {
+   "scene": "clipper",
+   "text": "That's why NASA sent Europa Clipper. It reaches Jupiter in 2030.",
+   "hl": {
+    "Clipper.": "y",
+    "2030.": "y"
+   },
+   "say": "That's why NASA sent Europa Clipper. It reaches Jupiter in twenty thirty."
+  },
+  {
+   "scene": "scan",
+   "text": "It'll fly past Europa dozens of times and scan right through the ice.",
+   "hl": {
+    "dozens": "y",
+    "through": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So what do you think is swimming down there?",
+   "hl": {
+    "swimming": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "This Tiny Moon Hides More Water Than Earth 🌊🪐 #shorts",
+  "description": "Europa is smaller than our Moon — but under its ice is more than twice the water of all Earth's oceans. 🌊 NASA's Europa Clipper arrives in 2030. What's down there? 👇\n#space #europa #nasa #ocean #science #shorts",
+  "tags": [
+   "europa",
+   "europa clipper",
+   "jupiter moon",
+   "ocean moon",
+   "alien life",
+   "space facts",
+   "nasa",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🪐 Fish, microbes or nothing at all — what's under Europa's ice? 👇"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "2× EARTH'S",
+   "WATER"
+  ],
+  "sub": "EUROPA"
+ },
+ "sources": [
+  "NASA Europa FAQ: ocean 40–100 mi (60–150 km) deep, more than twice the water of all Earth's oceans; Europa slightly smaller than Earth's Moon",
+  "NASA: Europa Clipper launched Oct 2024, Jupiter orbit insertion April 2030, ~49 Europa flybys, ice-penetrating radar (REASON)",
+  "NASA/Hubble: possible water plumes; tidal flexing from Jupiter heats the interior"
+ ]
+}

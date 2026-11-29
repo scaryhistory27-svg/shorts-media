@@ -1526,6 +1526,76 @@
    "publish_time": "2026-11-28T19:30",
    "youtube_id": "kGcxVfZYjAg",
    "youtube_url": "https://www.youtube.com/shorts/kGcxVfZYjAg"
+  },
+  "2026-11-29T17:00-fearfiles-snowman-ep1": {
+   "id": "2026-11-29T17:00-fearfiles-snowman-ep1",
+   "slot": "2026-11-29T17:00",
+   "series": "fearfiles-snowman",
+   "episode": 1,
+   "title": "My Snowman Moved Closer To The House Again ⛄😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T19:02:03Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T19:02:03Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T19:02:03Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T19:02:03Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T19:02:03Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T19:02:03Z",
+   "updated": "2026-11-29T19:02:03Z"
+  },
+  "2026-11-29T21:00-fearfiles-monitor-ep1": {
+   "id": "2026-11-29T21:00-fearfiles-monitor-ep1",
+   "slot": "2026-11-29T21:00",
+   "series": "fearfiles-monitor",
+   "episode": 1,
+   "title": "I Heard Breathing On My Baby Monitor. I Don't Have A Baby 😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T19:02:04Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T19:02:04Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T19:02:04Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T19:02:04Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T19:02:04Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T19:02:04Z",
+   "updated": "2026-11-29T19:02:04Z"
   }
  }
 }
