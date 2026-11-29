@@ -1328,6 +1328,76 @@
    "publish_time": "2026-11-28T20:00",
    "youtube_id": "QRiEOVBCii0",
    "youtube_url": "https://www.youtube.com/shorts/QRiEOVBCii0"
+  },
+  "2026-11-29T16:30-strange-minute-ep25": {
+   "id": "2026-11-29T16:30-strange-minute-ep25",
+   "slot": "2026-11-29T16:30",
+   "series": "strange-minute",
+   "episode": 25,
+   "title": "This Tiny Moon Hides More Water Than Earth 🌊🪐 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T19:04:49Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T19:04:49Z",
+   "updated": "2026-11-29T19:04:49Z"
+  },
+  "2026-11-29T19:00-strange-minute-ep26": {
+   "id": "2026-11-29T19:00-strange-minute-ep26",
+   "slot": "2026-11-29T19:00",
+   "series": "strange-minute",
+   "episode": 26,
+   "title": "You've Never Seen A Sunset Like This (It's On Mars) 🌅😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-29T19:04:49Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-29T19:04:49Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-29T19:04:49Z",
+   "updated": "2026-11-29T19:04:49Z"
   }
  }
 }
