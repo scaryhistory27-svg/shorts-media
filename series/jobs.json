@@ -1533,7 +1533,7 @@
    "series": "fearfiles-snowman",
    "episode": 1,
    "title": "My Snowman Moved Closer To The House Again ⛄😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1555,12 +1555,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T19:02:03Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T19:02:14Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T19:02:14Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T19:02:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T19:02:03Z",
-   "updated": "2026-11-29T19:02:03Z"
+   "updated": "2026-11-29T19:02:32Z",
+   "metricool_id": 446714216,
+   "publish_time": "2026-11-29T17:00"
   },
   "2026-11-29T21:00-fearfiles-monitor-ep1": {
    "id": "2026-11-29T21:00-fearfiles-monitor-ep1",
@@ -1568,7 +1582,7 @@
    "series": "fearfiles-monitor",
    "episode": 1,
    "title": "I Heard Breathing On My Baby Monitor. I Don't Have A Baby 😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1590,12 +1604,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-29T19:02:04Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-29T19:02:14Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-29T19:02:14Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-29T19:02:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-29T19:02:04Z",
-   "updated": "2026-11-29T19:02:04Z"
+   "updated": "2026-11-29T19:02:32Z",
+   "metricool_id": 446714281,
+   "publish_time": "2026-11-29T21:00"
   }
  }
 }
