@@ -70,3 +70,5 @@ tt046 horse statue mystery 12:00 (443534953) · tt047 Jason's boat theory 16:00 
   tt052 Mario nod (unconfirmed) 12:00 (444764734) · tt053 Scarface nod (fan view) 16:00 (444764809) · tt054 week-one playtime question 19:30 (444764902). --subs 16 (last verified count).
 - 2026-11-29 (scheduled Nov 28): tt055 pink garage 00:30 (445724667) · tt056 egg cutscene 04:30 (445724730) · tt057 movie-hitman nod (unconfirmed) 08:00 (445724813) ·
   tt058 no-spoilers twist 12:00 (445724878) · tt059 first $1M poll 16:00 (445724941) · tt060 Jason vs Lucia driver 19:30 (445725013). --subs 16.
+- 2026-11-30 (scheduled Nov 29): tt061 hardest mission 00:30 (446715438) · tt062 5-star escape 04:30 (446715514) · tt063 map rating 08:00 (446715576) ·
+  tt064 best friend 12:00 (446715643) · tt065 best car 16:00 (446715709) · tt066 night vs sunrise 19:30 (446715778). Engagement polls (no news found that wasn't covered). --subs 16.
