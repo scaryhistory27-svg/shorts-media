@@ -72,3 +72,4 @@ tt046 horse statue mystery 12:00 (443534953) · tt047 Jason's boat theory 16:00 
   tt058 no-spoilers twist 12:00 (445724878) · tt059 first $1M poll 16:00 (445724941) · tt060 Jason vs Lucia driver 19:30 (445725013). --subs 16.
 - 2026-11-30 (scheduled Nov 29): tt061 hardest mission 00:30 (446715438) · tt062 5-star escape 04:30 (446715514) · tt063 map rating 08:00 (446715576) ·
   tt064 best friend 12:00 (446715643) · tt065 best car 16:00 (446715709) · tt066 night vs sunrise 19:30 (446715778). Engagement polls (no news found that wasn't covered). --subs 16.
+- 2026-11-30 run: Dec 1 posts tt067–tt072 (engagement questions) at 00:30/04:30/08:00/12:00/16:00/19:30 LA — ids 448274329, 448274437, 448274633, 448274747, 448274845, 448274995 (--subs 21).
