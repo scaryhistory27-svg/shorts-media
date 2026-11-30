@@ -1,0 +1,166 @@
+{
+ "series": "FearFiles: The Carolers",
+ "episode": 1,
+ "title": "FEARFILES: THE CAROLERS",
+ "stamp": "DEC 1 · 12:20 AM",
+ "endTitle": "DON'T SING BACK.",
+ "endSub": "Whose voice was it?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never sing back to carolers after midnight.",
+   "hl": {
+    "Never": "r",
+    "carolers": "y",
+    "midnight.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "door",
+   "text": "It was 12:20. Someone was singing outside my house.",
+   "hl": {
+    "12:20.": "y",
+    "singing": "y"
+   },
+   "say": "It was twelve twenty. Someone was singing outside my house."
+  },
+  {
+   "scene": "group",
+   "text": "Carolers. Five of them. In old-fashioned coats.",
+   "hl": {
+    "Five": "y",
+    "old-fashioned": "y"
+   }
+  },
+  {
+   "scene": "group",
+   "text": "They sang the same line, over and over.",
+   "hl": {
+    "same": "r",
+    "over.": "r"
+   }
+  },
+  {
+   "scene": "name",
+   "text": "Then I heard the words. They were singing my name.",
+   "hl": {
+    "my": "r",
+    "name.": "r"
+   },
+   "sfx": [
+    {
+     "word": "name.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "window",
+   "text": "I opened the window and sang along. Just to be polite.",
+   "hl": {
+    "sang": "y",
+    "polite.": "y"
+   },
+   "sfx": [
+    {
+     "word": "window",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "smile",
+   "text": "They stopped. All five smiled at the same time.",
+   "hl": {
+    "stopped.": "y",
+    "smiled": "r"
+   }
+  },
+  {
+   "scene": "smile",
+   "text": "The oldest one said: Now it's your turn to join us.",
+   "hl": {
+    "your": "r",
+    "turn": "r",
+    "us.": "r"
+   }
+  },
+  {
+   "scene": "lock",
+   "text": "I slammed the window and locked the door.",
+   "hl": {
+    "slammed": "y",
+    "locked": "y"
+   },
+   "sfx": [
+    {
+     "word": "locked",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "prints",
+   "text": "This morning, there were six sets of footprints leading away.",
+   "hl": {
+    "six": "r",
+    "footprints": "y"
+   }
+  },
+  {
+   "scene": "coat",
+   "text": "And my winter coat is gone from the hook.",
+   "hl": {
+    "coat": "r",
+    "gone": "r"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "Tonight they're singing again. In my voice.",
+   "hl": {
+    "again.": "y",
+    "my": "r",
+    "voice.": "r"
+   },
+   "sfx": [
+    {
+     "word": "voice.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Never Sing Back To Carolers After Midnight 🎶😨 #shorts",
+  "description": "Five carolers in old coats, singing the same line at 12:20 AM. Then I realized the words were my name. 🎶 Count the footprints. 👀\n#horrorstory #scary #creepy #christmashorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "carolers",
+   "christmas horror",
+   "december horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 How many carolers were there in the very first frame? 🎶👀👇"
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "THEY SANG",
+   "MY NAME."
+  ],
+  "sub": "AFTER MIDNIGHT"
+ }
+}

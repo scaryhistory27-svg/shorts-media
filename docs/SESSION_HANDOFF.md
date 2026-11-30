@@ -1,3 +1,15 @@
+## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 29 jobs
+  done/scheduled: 2026-11-28T19:30-fearfiles-advent-ep1  stage=published  title=Never Open An Advent Calendar Early 🎁😨 #shorts  url=https://www.youtube.com/shorts/kGcxVfZYjAg
+  done/scheduled: 2026-11-29T17:00-fearfiles-snowman-ep1  stage=published  title=My Snowman Moved Closer To The House Again ⛄😨 #shorts  url=https://www.youtube.com/shorts/c8yrkbKhN-o
+  done/scheduled: 2026-11-29T21:00-fearfiles-monitor-ep1  stage=published  title=I Heard Breathing On My Baby Monitor. I Don't Have A Baby 😨 #shorts  url=https://www.youtube.com/shorts/blMrMhuHH1g
+  no unfinished jobs
+nothing to resume
+HEAD: 8c2197d TikTok tt067-tt072 (temp)
+```
+
 ## 2026-11-30 ~10:50 LA — Monday autopilot run IN PROGRESS (plan, in case of compaction)
 - Recovery done: Nov 29 all published (Snowman c8yrkbKhN-o, Monitor blMrMhuHH1g, Europa xf24U1vz1QA, Mars uWK9cvopH8s, Avalanche 10S0Kvrqkjk, Ice zasqREiZm_U).
 - Slots: horror 16:30 + 19:00; SM 18:00 + 20:30; ch4 17:30 + 20:30 (LA). Windsor get_data timing out → use Metricool analytics.

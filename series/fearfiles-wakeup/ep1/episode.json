@@ -1,0 +1,169 @@
+{
+ "series": "FearFiles: The Wake-Up Call",
+ "episode": 1,
+ "title": "FEARFILES: ROOM 414",
+ "stamp": "ROOM 414 · 4:14 AM",
+ "endTitle": "IT'S TIME.",
+ "endSub": "Who answered the phone?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Don't answer a wake-up call you didn't order.",
+   "hl": {
+    "Don't": "r",
+    "wake-up": "y",
+    "didn't": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "ring",
+   "text": "Room 414. 4:14 AM. The hotel phone rang.",
+   "hl": {
+    "414.": "y",
+    "4:14": "r"
+   },
+   "say": "Room four fourteen. Four fourteen A.M. The hotel phone rang."
+  },
+  {
+   "scene": "voice",
+   "text": "A calm voice said: Good morning. It's time.",
+   "hl": {
+    "calm": "y",
+    "time.": "r"
+   },
+   "sfx": [
+    {
+     "word": "time.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "voice",
+   "text": "I said I never asked for a wake-up call.",
+   "hl": {
+    "never": "y"
+   }
+  },
+  {
+   "scene": "tomorrow",
+   "text": "The voice said: You asked tomorrow.",
+   "hl": {
+    "tomorrow.": "r"
+   },
+   "sfx": [
+    {
+     "word": "tomorrow.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "dead",
+   "text": "Then the line went dead.",
+   "hl": {
+    "dead.": "r"
+   }
+  },
+  {
+   "scene": "desk",
+   "text": "I called the front desk. It just kept ringing.",
+   "hl": {
+    "front": "y",
+    "ringing.": "r"
+   }
+  },
+  {
+   "scene": "hall",
+   "text": "In the hallway, every door was open. Every room, empty.",
+   "hl": {
+    "open.": "y",
+    "empty.": "r"
+   },
+   "sfx": [
+    {
+     "word": "open.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "hall",
+   "text": "Except one. Room 414. Mine. And now it was closed.",
+   "hl": {
+    "414.": "y",
+    "closed.": "r"
+   },
+   "say": "Except one. Room four fourteen. Mine. And now it was closed."
+  },
+  {
+   "scene": "inside",
+   "text": "I could hear the phone ringing inside.",
+   "hl": {
+    "ringing": "y",
+    "inside.": "r"
+   },
+   "sfx": [
+    {
+     "word": "inside.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "inside",
+   "text": "Then someone in my room picked it up.",
+   "hl": {
+    "someone": "r",
+    "picked": "r"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "And said, in my voice: Good morning. It's time.",
+   "hl": {
+    "my": "r",
+    "voice:": "r",
+    "time.": "r"
+   },
+   "sfx": [
+    {
+     "word": "time.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Don't Answer A Wake-Up Call You Didn't Order ☎️😨 #shorts",
+  "description": "Room 414, 4:14 AM. 'Good morning. It's time.' I never ordered a wake-up call. The voice said I asked tomorrow. ☎️ Then someone in my room answered. 👀\n#horrorstory #scary #creepy #hotelhorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "hotel horror",
+   "wake up call",
+   "room 414",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Who picked up the phone in room 414? ☎️👇"
+ },
+ "cover": {
+  "seg": 10,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "DON'T",
+   "ANSWER."
+  ],
+  "sub": "ROOM 414 · 4:14 AM"
+ }
+}
