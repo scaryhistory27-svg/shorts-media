@@ -1445,7 +1445,7 @@
    "series": "strange-minute",
    "episode": 27,
    "title": "Here's What Happens When Earth Hits A Rock Comet ☄️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1467,12 +1467,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-30T19:06:08Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-30T19:06:12Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-30T19:06:12Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-30T19:06:27Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:06:08Z",
-   "updated": "2026-11-30T19:06:08Z"
+   "updated": "2026-11-30T19:06:27Z",
+   "metricool_id": 448283962,
+   "publish_time": "2026-11-30T18:00"
   }
  }
 }
