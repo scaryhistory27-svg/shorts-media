@@ -1,0 +1,190 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 9,
+ "title": "IT'S HAPPENING TO YOU · #06",
+ "stamp": "BEACH · 0:00",
+ "endTitle": "YOU MADE IT BACK.",
+ "endSub": "Would you have fought it?",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're being pulled out to sea. Right now.",
+   "hl": {
+    "pulled": "r",
+    "sea.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "calm",
+   "text": "The water looked calm. That flat, dark gap between the waves.",
+   "hl": {
+    "calm.": "y",
+    "gap": "r"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "rip",
+   "text": "That's a rip current. And it's dragging you away from shore.",
+   "hl": {
+    "rip": "r",
+    "current.": "r"
+   },
+   "speed": 1.08,
+   "stamp": "BEACH · 0:10"
+  },
+  {
+   "scene": "fast",
+   "text": "It moves up to eight feet per second. Faster than an Olympic swimmer.",
+   "hl": {
+    "eight": "y",
+    "Olympic": "y"
+   },
+   "say": "It moves up to eight feet per second. Faster than an Olympic swimmer.",
+   "speed": 1.1,
+   "stamp": "BEACH · 0:20"
+  },
+  {
+   "scene": "fight",
+   "text": "Your instinct says: swim straight back. Hard.",
+   "hl": {
+    "straight": "r",
+    "back.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "BEACH · 0:30"
+  },
+  {
+   "scene": "tired",
+   "text": "That's the mistake. You burn out in seconds, and you're still moving out.",
+   "hl": {
+    "mistake.": "r",
+    "burn": "y"
+   },
+   "speed": 1.1,
+   "stamp": "BEACH · 0:45",
+   "sfx": [
+    {
+     "word": "mistake.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "float",
+   "text": "Instead: flip on your back and float. Breathe.",
+   "hl": {
+    "float.": "y",
+    "Breathe.": "y"
+   },
+   "speed": 1.0,
+   "stamp": "BEACH · 1:00"
+  },
+  {
+   "scene": "wave",
+   "text": "Wave and yell, so someone on the beach sees you.",
+   "hl": {
+    "Wave": "y",
+    "yell,": "y"
+   },
+   "speed": 1.04,
+   "stamp": "BEACH · 1:20"
+  },
+  {
+   "scene": "parallel",
+   "text": "Then swim parallel to the beach, not toward it.",
+   "hl": {
+    "parallel": "y",
+    "not": "r"
+   },
+   "speed": 1.04,
+   "stamp": "BEACH · 1:40"
+  },
+  {
+   "scene": "out",
+   "text": "Most rips are narrow. A few strokes sideways, and the pull is gone.",
+   "hl": {
+    "narrow.": "y",
+    "gone.": "y"
+   },
+   "speed": 1.08,
+   "stamp": "BEACH · 2:10"
+  },
+  {
+   "scene": "back",
+   "text": "Now the waves carry you back in.",
+   "hl": {
+    "back": "y"
+   },
+   "speed": 1.0,
+   "stamp": "BEACH · 3:00",
+   "sfx": [
+    {
+     "word": "in.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "text": "Rip currents cause most lifeguard rescues on surf beaches.",
+   "hl": {
+    "most": "r",
+    "rescues": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have fought it, or floated?",
+   "hl": {
+    "fought": "r",
+    "floated?": "y"
+   },
+   "speed": 1.0
+  }
+ ],
+ "youtube": {
+  "title": "You're Being Pulled Out To Sea Right Now 🌊😨 #shorts",
+  "description": "The water looked calm. Then the shore started moving away. 🌊 Your instinct will tell you to fight it. Don't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #ripcurrent #shorts",
+  "tags": [
+   "rip current",
+   "pulled out to sea",
+   "rip current survival",
+   "float to live",
+   "beach safety",
+   "survival pov",
+   "swim parallel to shore",
+   "benny"
+  ],
+  "first_comment": "Would YOU have survived? 🌊👇 Did you know to swim sideways?"
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "FIGHT IT."
+  ],
+  "sub": "RIP CURRENT"
+ },
+ "sources": [
+  "NOAA/NWS rip current safety: rips can move up to 8 ft/s (faster than an Olympic swimmer); don't fight the current; swim parallel to shore or float/tread, wave and yell for help",
+  "USLA: rip currents account for over 80% of rescues performed by surf beach lifeguards",
+  "NOAA 'Float to live': flip, float, follow"
+ ]
+}

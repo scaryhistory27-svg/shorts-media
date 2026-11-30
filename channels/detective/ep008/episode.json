@@ -1,0 +1,197 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 8,
+ "title": "IT'S HAPPENING TO YOU · #05",
+ "stamp": "LAKE · 0:00",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Would you have opened the door?",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car is sinking. You have sixty seconds.",
+   "hl": {
+    "sinking.": "r",
+    "sixty": "y",
+    "seconds.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "skid",
+   "text": "Black ice. The car slides off the bridge. Splash.",
+   "hl": {
+    "ice.": "y",
+    "Splash.": "r"
+   },
+   "speed": 1.1,
+   "sfx": [
+    {
+     "word": "Splash.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "float",
+   "text": "For about a minute, it floats. That minute is everything.",
+   "hl": {
+    "minute": "y",
+    "everything.": "r"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 0:05"
+  },
+  {
+   "scene": "phone",
+   "text": "Most people grab their phone to call for help. Mistake.",
+   "hl": {
+    "phone": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1,
+   "stamp": "LAKE · 0:10"
+  },
+  {
+   "scene": "door",
+   "text": "The door won't open. The water is pushing it shut.",
+   "hl": {
+    "won't": "r",
+    "pushing": "y"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 0:15",
+   "sfx": [
+    {
+     "word": "shut.",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "belt",
+   "text": "So: seatbelt off.",
+   "hl": {
+    "seatbelt": "y",
+    "off.": "y"
+   },
+   "speed": 1.0,
+   "stamp": "LAKE · 0:20"
+  },
+  {
+   "scene": "window",
+   "text": "Window open, right now, while the power still works.",
+   "hl": {
+    "Window": "y",
+    "open,": "y",
+    "now,": "r"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 0:25"
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is pounding. Water's at your knees.",
+   "hl": {
+    "pounding.": "r",
+    "knees.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "LAKE · 0:35",
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "out",
+   "text": "Out. Through the window. Kids first if they're with you.",
+   "hl": {
+    "Out.": "y",
+    "window.": "y",
+    "Kids": "r"
+   },
+   "speed": 1.08,
+   "stamp": "LAKE · 0:45"
+  },
+  {
+   "scene": "roof",
+   "text": "Climb onto the roof, and swim for shore.",
+   "hl": {
+    "roof,": "y",
+    "shore.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "LAKE · 0:55"
+  },
+  {
+   "scene": "sink",
+   "text": "Behind you, the car goes under.",
+   "hl": {
+    "under.": "r"
+   },
+   "speed": 1.0,
+   "stamp": "LAKE · 1:05"
+  },
+  {
+   "scene": "rule",
+   "text": "Seatbelt. Window. Out. That's the whole rule.",
+   "hl": {
+    "Seatbelt.": "y",
+    "Window.": "y",
+    "Out.": "y"
+   },
+   "speed": 1.0
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have tried the door first?",
+   "hl": {
+    "door": "r",
+    "first?": "y"
+   },
+   "speed": 1.0
+  }
+ ],
+ "youtube": {
+  "title": "Your Car Is Sinking. You Have 60 Seconds 🚗😨 #shorts",
+  "description": "Black ice, a bridge, a lake. For about a minute the car floats — and what you do in that minute decides everything. 🚗 Seatbelt. Window. Out.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #carsafety #shorts",
+  "tags": [
+   "sinking car",
+   "car in water",
+   "60 seconds",
+   "seatbelt window out",
+   "survival pov",
+   "car safety",
+   "how to escape a sinking car",
+   "benny"
+  ],
+  "first_comment": "Would YOU have survived? 🚗👇 Share this rule with someone who drives."
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.5,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "60",
+   "SECONDS."
+  ],
+  "sub": "YOUR CAR IS SINKING"
+ },
+ "sources": [
+  "Prof. Gordon Giesbrecht (Univ. of Manitoba, 150+ submersion tests): ~60 s of floating; seatbelts off, window open, children out, then out; doors held shut by water pressure; window can be opened in 10–15 s (NPR 2024, KUOW, Kids and Car Safety)"
+ ]
+}
