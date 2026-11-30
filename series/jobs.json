@@ -1692,7 +1692,7 @@
    "series": "fearfiles-wakeup",
    "episode": 1,
    "title": "Don't Answer A Wake-Up Call You Didn't Order ☎️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1714,12 +1714,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-30T19:05:16Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-30T19:05:21Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-30T19:05:21Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-30T19:05:40Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:05:16Z",
-   "updated": "2026-11-30T19:05:16Z"
+   "updated": "2026-11-30T19:05:40Z",
+   "metricool_id": 448283034,
+   "publish_time": "2026-11-30T19:00"
   }
  }
 }
