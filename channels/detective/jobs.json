@@ -434,6 +434,41 @@
    "updated": "2026-11-30T18:59:46Z",
    "metricool_id": 448273921,
    "publish_time": "2026-11-30T20:30"
+  },
+  "2026-11-30T17:30-case-closed-ep8": {
+   "id": "2026-11-30T17:30-case-closed-ep8",
+   "slot": "2026-11-30T17:30",
+   "series": "case-closed",
+   "episode": 8,
+   "title": "Your Car Is Sinking. You Have 60 Seconds 🚗😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-11-30T19:04:35Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-11-30T19:04:35Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-11-30T19:04:35Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-11-30T19:04:35Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-11-30T19:04:35Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-11-30T19:04:35Z",
+   "updated": "2026-11-30T19:04:35Z"
   }
  }
 }
