@@ -441,7 +441,7 @@
    "series": "case-closed",
    "episode": 8,
    "title": "Your Car Is Sinking. You Have 60 Seconds 🚗😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -463,12 +463,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-11-30T19:04:35Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-11-30T19:04:49Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-11-30T19:04:49Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-11-30T19:05:06Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:04:35Z",
-   "updated": "2026-11-30T19:04:35Z"
+   "updated": "2026-11-30T19:05:06Z",
+   "metricool_id": 448282290,
+   "publish_time": "2026-11-30T17:30"
   }
  }
 }
