@@ -1,0 +1,156 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 28,
+ "title": "STRANGE MINUTE #28",
+ "stamp": "SOLAR MAX · 2026",
+ "endTitle": "STORM WARNING.",
+ "endSub": "Would you go outside to watch?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE. EVERY DAY.",
+  "hl": "STRANGE MINUTE."
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if a giant solar flare hit Earth tonight?",
+   "hl": {
+    "solar": "y",
+    "flare": "r",
+    "tonight?": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "1859",
+   "text": "It already happened once. September 1859.",
+   "hl": {
+    "once.": "y",
+    "1859.": "r"
+   },
+   "say": "It already happened once. September eighteen fifty-nine."
+  },
+  {
+   "scene": "flash",
+   "text": "An astronomer named Carrington saw a blinding flash on the Sun.",
+   "hl": {
+    "Carrington": "y",
+    "blinding": "r"
+   }
+  },
+  {
+   "scene": "cme",
+   "text": "Hours later, a billion-ton cloud of solar plasma slammed into Earth.",
+   "hl": {
+    "billion-ton": "r",
+    "slammed": "y"
+   },
+   "sfx": [
+    {
+     "word": "slammed",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "aurora",
+   "text": "Northern lights appeared as far south as the Caribbean.",
+   "hl": {
+    "Northern": "y",
+    "Caribbean.": "r"
+   }
+  },
+  {
+   "scene": "telegraph",
+   "text": "Telegraph wires sparked. Some operators sent messages with the batteries unplugged.",
+   "hl": {
+    "sparked.": "r",
+    "unplugged.": "y"
+   }
+  },
+  {
+   "scene": "today",
+   "text": "Today, that storm would hit satellites, GPS and power grids.",
+   "hl": {
+    "satellites,": "y",
+    "grids.": "r"
+   }
+  },
+  {
+   "scene": "cost",
+   "text": "One insurance study put the damage at up to 2.6 trillion dollars in the US alone.",
+   "hl": {
+    "2.6": "r",
+    "trillion": "r"
+   },
+   "say": "One insurance study put the damage at up to two point six trillion dollars in the U.S. alone."
+  },
+  {
+   "scene": "warn",
+   "text": "The good news? Satellites watching the Sun give us hours of warning.",
+   "hl": {
+    "warning.": "y",
+    "hours": "y"
+   }
+  },
+  {
+   "scene": "max",
+   "text": "And the Sun is near the most active part of its cycle right now.",
+   "hl": {
+    "active": "r",
+    "now.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So if the next one comes, would you go outside to see the lights?",
+   "hl": {
+    "lights?": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What If A Giant Solar Flare Hit Earth Tonight? ☀️😳 #shorts",
+  "description": "It happened in 1859: northern lights over the Caribbean and sparking telegraph wires. ☀️ Today it would hit satellites, GPS and power grids. Ready? 👇\n#space #sun #solarflare #carringtonevent #science #shorts",
+  "tags": [
+   "solar flare",
+   "carrington event",
+   "solar storm",
+   "what if",
+   "northern lights",
+   "space weather",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☀️ No internet for a week — could YOU survive it? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THE SUN",
+   "STRIKES"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "sources": [
+  "NASA/NOAA: Carrington Event Sept 1–2, 1859 — Richard Carrington observed a white-light flare; CME reached Earth in ~17.6 h; auroras seen as far south as the Caribbean; telegraph systems sparked and some operated on auroral currents with batteries disconnected",
+  "Lloyd's/AER 2013: a Carrington-level storm could cost the US $0.6–2.6 trillion",
+  "NOAA SWPC: Solar Cycle 25 near/after maximum; spacecraft (SOHO, DSCOVR) give hours to ~1 day of CME warning"
+ ]
+}

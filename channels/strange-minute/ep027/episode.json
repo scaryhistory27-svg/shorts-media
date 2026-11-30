@@ -1,0 +1,159 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 27,
+ "title": "STRANGE MINUTE #27",
+ "stamp": "DEC 13–14 · GEMINIDS",
+ "endTitle": "LOOK UP DEC 13.",
+ "endSub": "Will you make a wish?",
+ "cta": {
+  "text": "SET AN ALARM. THEN SUBSCRIBE.",
+  "hl": "SET AN ALARM."
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens when Earth hits a comet's trail.",
+   "hl": {
+    "Earth": "y",
+    "comet's": "y",
+    "trail.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "phaethon",
+   "text": "Meet 3200 Phaethon. Half asteroid, half comet.",
+   "hl": {
+    "Phaethon.": "y",
+    "Half": "y"
+   },
+   "say": "Meet thirty-two hundred Phaethon. Half asteroid, half comet."
+  },
+  {
+   "scene": "sun",
+   "text": "It dives so close to the Sun that its surface cracks and crumbles.",
+   "hl": {
+    "close": "y",
+    "crumbles.": "r"
+   }
+  },
+  {
+   "scene": "trail",
+   "text": "That dust spreads out into a long trail around its orbit.",
+   "hl": {
+    "dust": "y",
+    "trail": "y"
+   }
+  },
+  {
+   "scene": "cross",
+   "text": "Every December, Earth plows straight through it.",
+   "hl": {
+    "December,": "y",
+    "through": "y"
+   },
+   "sfx": [
+    {
+     "word": "through",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "speed",
+   "text": "The grains hit our air at about 22 miles per second.",
+   "hl": {
+    "22": "r",
+    "second.": "y"
+   },
+   "say": "The grains hit our air at about twenty-two miles per second."
+  },
+  {
+   "scene": "burn",
+   "text": "They burn up 50 miles above your head.",
+   "hl": {
+    "50": "y",
+    "burn": "r"
+   },
+   "say": "They burn up fifty miles above your head."
+  },
+  {
+   "scene": "rate",
+   "text": "That's the Geminids. Up to 120 meteors an hour under dark skies.",
+   "hl": {
+    "Geminids.": "y",
+    "120": "r"
+   },
+   "say": "That's the Geminids. Up to a hundred and twenty meteors an hour under dark skies."
+  },
+  {
+   "scene": "colors",
+   "text": "Some even glow green, yellow or blue.",
+   "hl": {
+    "green,": "y",
+    "blue.": "y"
+   }
+  },
+  {
+   "scene": "when",
+   "text": "Best night: December 13th into the 14th. Look up after 10 PM.",
+   "hl": {
+    "13th": "y",
+    "10": "y"
+   },
+   "say": "Best night: December thirteenth into the fourteenth. Look up after ten P.M."
+  },
+  {
+   "scene": "ask",
+   "text": "So, how many will you count?",
+   "hl": {
+    "count?": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Here's What Happens When Earth Hits A Rock Comet ☄️😳 #shorts",
+  "description": "Every December, Earth plows through dust from 3200 Phaethon — and the sky lights up with the Geminids. ☄️ Up to 120 meteors an hour, Dec 13–14. 👇\n#space #geminids #meteorshower #astronomy #science #shorts",
+  "tags": [
+   "geminids",
+   "meteor shower",
+   "geminids 2026",
+   "3200 phaethon",
+   "shooting stars",
+   "night sky",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☄️ What will you wish for on Dec 13? 👇"
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "120",
+   "AN HOUR"
+  ],
+  "sub": "DEC 13–14"
+ },
+ "sources": [
+  "NASA/AMS: Geminids peak Dec 13–14, up to ~120 meteors/hour under ideal dark skies; parent body 3200 Phaethon (rock comet / asteroid with comet-like activity)",
+  "Geminids enter at ~35 km/s (~22 mi/s), burn ~80 km (~50 mi) up; some show yellow/green/blue colours",
+  "NASA: Phaethon's perihelion ~0.14 AU — heating causes cracking and dust release"
+ ]
+}
