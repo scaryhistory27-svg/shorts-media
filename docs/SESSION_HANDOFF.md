@@ -1,5 +1,14 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
+## 2026-11-30 ~11:05 LA — Monday run IN PROGRESS (resume here after compaction)
+Done: ch4 ep009 rip current scheduled 20:30 (448273921, job ...-ep9 scheduled). TikTok Dec 1 tt067–072 scheduled (448274329…448274995). Temp media removed.
+Running/To do (all 2026-11-30 LA):
+1. ch4 ep008 car sinking — RE-RENDER running (fixed clipped "LOCKED BY WATER"→"JAMMED ×", cover seg 5). Then QA sheet + cover, publish 17:30 (job slot 2026-11-30T17:30, series case-closed ep 8; JOBS_FILE=channels/detective/jobs.json).
+2. horror series/fearfiles-carolers/ep1 (16:30) + series/fearfiles-wakeup/ep1 (19:00) full renders running → QA (ebur128/astats/silence/sheet/cover) → jobs (series/jobs.json) → publish blog 8091052.
+3. SM channels/strange-minute/ep027 Geminids (18:00) + ep028 solar flare (20:30): render after the above (max 2–3 renders at once) → QA → publish blog 8179515 (JOBS_FILE=channels/strange-minute/jobs.json LOG_FILE=channels/strange-minute/log.json).
+4. NEVER `git add -f channels/...` (pulls build/raw.mp4 → push 408). Only add episode.json/scenes.js/jobs.json + `git add -f videos/<file>`. Use commit-pinned raw URLs.
+5. Weekly Monday: xlsx report (Metricool data), long videos = recommend OFF (owner not answered yet), memory update, SendUserFile 6 videos+covers, Russian report.
+
 ```
 jobs file: series/jobs.json — 29 jobs
   done/scheduled: 2026-11-28T19:30-fearfiles-advent-ep1  stage=published  title=Never Open An Advent Calendar Early 🎁😨 #shorts  url=https://www.youtube.com/shorts/kGcxVfZYjAg
