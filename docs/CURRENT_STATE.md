@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-11-29 ~11:10 LA (Sunday autopilot run)_
+_Updated: 2026-11-30 ~11:10 LA (Monday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -13,3 +13,7 @@ _Updated: 2026-11-29 ~11:10 LA (Sunday autopilot run)_
 - **TikTok**: tt061–tt066 scheduled Nov 30 (446715438…446715778). Next empty Dec 1 00:30.
 - vidIQ 3 credits until Dec 17; Windsor read-only → owner replies to comments manually.
 - Next: Mon Nov 30 comp002 decision + weekly report/xlsx + hour-test results.
+
+- **Nov 30 scheduled (all LA):** horror Carolers 16:30 (448282380), Wake-up Call 19:00 (448283034); SM #27 Geminids 18:00 (448283962), #28 solar flare 20:30 (448285194); ch4 #05 car sinking 17:30 (448282290), #06 rip current 20:30 (448273921). TikTok Dec 1 tt067–072 scheduled.
+- **Pending owner answer:** cut horror to 1/day + turn long videos OFF (proposed Nov 29). Until answered: 2/day stays; long videos skipped (3–23 views). Weekly xlsx for Nov 30 NOT made (context/limit) — do it next run if useful.
+- NEVER `git add -f channels/...` (pulls build/raw.mp4, push 408).
