@@ -1,3 +1,12 @@
+## 2026-11-30 ~10:50 LA — Monday autopilot run IN PROGRESS (plan, in case of compaction)
+- Recovery done: Nov 29 all published (Snowman c8yrkbKhN-o, Monitor blMrMhuHH1g, Europa xf24U1vz1QA, Mars uWK9cvopH8s, Avalanche 10S0Kvrqkjk, Ice zasqREiZm_U).
+- Slots: horror 16:30 + 19:00; SM 18:00 + 20:30; ch4 17:30 + 20:30 (LA). Windsor get_data timing out → use Metricool analytics.
+- Planned topics: horror (1) "Never sing back to carolers after midnight." (2) hotel wake-up call you didn't order ("Don't answer…");
+  SM (1) "Here's what happens…" Geminids/Phaethon Dec 13–14 (2) "What if a solar flare hit Earth tonight?" Carrington 1859;
+  ch4 (1) "Your car is sinking. You have 60 seconds." (unbuckle-window-out) (2) "You're caught in a rip current." (swim parallel / float).
+- Weekly (Monday): xlsx + short report; long videos: recommend OFF (3–23 views) — owner was asked (reply pending) whether to cut horror to 1/day.
+- TikTok Dec 1: 6 posts tt067+.
+
 ## 2026-11-29 ~11:10 LA — Sunday autopilot run
 - Recovery: all Nov 28 posts published (horror aOk2mxIRPGA, kGcxVfZYjAg; SM hSAFbJ_Xwdc, QRiEOVBCii0; ch4 xFdFR4zT1ao, dIc69OLstjU). Windsor returned no rows for the last 3 days (lag).
 - Made: horror Snowman 17:00, Baby Monitor 21:00; SM Europa 16:30, Mars blue sunset 19:00; ch4 v3 'It's Happening To You' #03 avalanche 17:30, #04 ice 20:30; TikTok tt061–066 (Nov 30 polls).
