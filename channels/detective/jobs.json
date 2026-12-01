@@ -502,7 +502,7 @@
    "series": "case-closed",
    "episode": 11,
    "title": "You're Stuck In Your Car In A Blizzard. Night Is Coming 🥶🚗 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -524,12 +524,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-01T18:54:33Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-01T18:54:39Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-01T18:54:39Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-01T18:54:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-01T18:54:32Z",
-   "updated": "2026-12-01T18:54:33Z"
+   "updated": "2026-12-01T18:54:52Z",
+   "metricool_id": 449903006,
+   "publish_time": "2026-12-01T20:30"
   }
  }
 }
