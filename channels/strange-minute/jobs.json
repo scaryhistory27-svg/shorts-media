@@ -1548,6 +1548,76 @@
    "publish_time": "2026-11-30T20:30",
    "youtube_id": "KHitoADHKzY",
    "youtube_url": "https://www.youtube.com/shorts/KHitoADHKzY"
+  },
+  "2026-12-01T16:00-strange-minute-ep29": {
+   "id": "2026-12-01T16:00-strange-minute-ep29",
+   "slot": "2026-12-01T16:00",
+   "series": "strange-minute",
+   "episode": 29,
+   "title": "NASA Is Slingshotting A Probe Off Earth This Week 🛰️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-01T19:35:13Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-01T19:35:13Z",
+   "updated": "2026-12-01T19:35:13Z"
+  },
+  "2026-12-01T18:30-strange-minute-ep30": {
+   "id": "2026-12-01T18:30-strange-minute-ep30",
+   "slot": "2026-12-01T18:30",
+   "series": "strange-minute",
+   "episode": 30,
+   "title": "What If Earth Stood Perfectly Straight? 🌍😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-01T19:35:13Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-01T19:35:14Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-01T19:35:14Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-01T19:35:14Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-01T19:35:13Z",
+   "updated": "2026-12-01T19:35:14Z"
   }
  }
 }
