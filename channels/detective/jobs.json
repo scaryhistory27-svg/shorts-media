@@ -544,6 +544,41 @@
    "updated": "2026-12-01T18:54:52Z",
    "metricool_id": 449903006,
    "publish_time": "2026-12-01T20:30"
+  },
+  "2026-12-01T17:30-case-closed-ep10": {
+   "id": "2026-12-01T17:30-case-closed-ep10",
+   "slot": "2026-12-01T17:30",
+   "series": "case-closed",
+   "episode": 10,
+   "title": "Your House Is Filling With A Gas You Can't Smell 😨🏠 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-01T19:31:55Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-01T19:31:55Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-01T19:31:55Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-01T19:31:55Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-01T19:31:55Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-01T19:31:55Z",
+   "updated": "2026-12-01T19:31:55Z"
   }
  }
 }
