@@ -1,0 +1,197 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 11,
+ "title": "IT'S HAPPENING TO YOU · #08",
+ "stamp": "HIGHWAY · 6:40 PM",
+ "endTitle": "YOU MADE IT.",
+ "endSub": "Would you have walked for help?",
+ "youtube": {
+  "title": "You're Stuck In Your Car In A Blizzard. Night Is Coming 🥶🚗 #shorts",
+  "description": "A whiteout, a buried car, ten below outside. 🥶 Your instinct says walk for help. Here's why that's the deadliest move.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #blizzard #winter #shorts",
+  "tags": [
+   "stranded in a blizzard",
+   "snowstorm survival",
+   "car stuck in snow",
+   "winter driving",
+   "whiteout",
+   "survival pov",
+   "winter safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have walked for help? 🥶👇 What's in your winter car kit?"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.55,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NIGHT IS",
+   "COMING."
+  ],
+  "sub": "STUCK IN A BLIZZARD"
+ },
+ "sources": [
+  "Ready.gov Winter Weather / NWS 'Winter Storm Safety': if stranded stay in the vehicle; clear snow from the exhaust pipe; run the engine and heater about 10 minutes every hour with a window slightly open; tie a bright cloth to the antenna; move arms and legs to keep blood circulating; in whiteouts people get lost leaving the car"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine you're snowed in. Night is coming.",
+   "hl": {
+    "snowed": "r",
+    "in.": "r",
+    "Night": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.3
+  },
+  {
+   "scene": "road",
+   "text": "A whiteout. The road is gone. You're stuck.",
+   "hl": {
+    "whiteout.": "y",
+    "gone.": "r",
+    "stuck.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "cold",
+   "text": "Outside, it's ten below zero.",
+   "hl": {
+    "ten": "y",
+    "below": "y",
+    "zero.": "r"
+   },
+   "speed": 1.0,
+   "stamp": "HIGHWAY · 6:52 PM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people get out and walk for help. Mistake.",
+   "hl": {
+    "walk": "y",
+    "help.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1,
+   "stamp": "HIGHWAY · 7:05 PM"
+  },
+  {
+   "scene": "lost",
+   "text": "In a whiteout, people get lost a few steps from the car.",
+   "hl": {
+    "lost": "r",
+    "steps": "y"
+   },
+   "speed": 1.1,
+   "stamp": "HIGHWAY · 7:05 PM"
+  },
+  {
+   "scene": "stay",
+   "text": "So: stay with the car. It's your shelter.",
+   "hl": {
+    "stay": "y",
+    "shelter.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "HIGHWAY · 7:10 PM"
+  },
+  {
+   "scene": "pipe",
+   "text": "First, dig the snow away from the exhaust pipe.",
+   "hl": {
+    "exhaust": "y",
+    "pipe.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "HIGHWAY · 7:15 PM"
+  },
+  {
+   "scene": "why",
+   "text": "A blocked pipe fills the car with carbon monoxide.",
+   "hl": {
+    "blocked": "r",
+    "carbon": "r",
+    "monoxide.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "HIGHWAY · 7:15 PM",
+   "sfx": [
+    {
+     "word": "blocked",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "engine",
+   "text": "Run the engine ten minutes an hour, window cracked.",
+   "hl": {
+    "ten": "y",
+    "minutes": "y",
+    "cracked.": "y"
+   },
+   "speed": 1.08,
+   "stamp": "HIGHWAY · 8:00 PM"
+  },
+  {
+   "scene": "flag",
+   "text": "Tie something bright to the antenna.",
+   "hl": {
+    "bright": "r",
+    "antenna.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "HIGHWAY · 9:30 PM"
+  },
+  {
+   "scene": "move",
+   "text": "Keep moving your arms and legs. Your heart is beating fast.",
+   "hl": {
+    "moving": "y",
+    "legs.": "y",
+    "heart": "r"
+   },
+   "speed": 1.1,
+   "stamp": "HIGHWAY · 1:20 AM",
+   "sfx": [
+    {
+     "word": "heart",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "dawn",
+   "text": "At dawn, a snowplow spots the red cloth.",
+   "hl": {
+    "dawn,": "y",
+    "red": "r",
+    "cloth.": "r"
+   },
+   "speed": 1.04,
+   "stamp": "HIGHWAY · 6:45 AM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have walked for help?",
+   "hl": {
+    "walked": "r",
+    "help?": "y"
+   },
+   "speed": 1.0
+  }
+ ]
+}

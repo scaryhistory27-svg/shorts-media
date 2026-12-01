@@ -1,0 +1,208 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 10,
+ "title": "IT'S HAPPENING TO YOU · #07",
+ "stamp": "HOME · 3:07 AM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Check your alarm tonight.",
+ "youtube": {
+  "title": "Your House Is Filling With A Gas You Can't Smell 😨🏠 #shorts",
+  "description": "3 AM. A headache, a dizzy feeling — and a gas with no smell and no color. 🏠 Most people go back to bed. Don't.\nFor curiosity and safety awareness only. Not medical advice.\n#survival #pov #imagine #carbonmonoxide #science #shorts",
+  "tags": [
+   "carbon monoxide",
+   "co poisoning",
+   "silent killer",
+   "co alarm",
+   "winter safety",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have gone back to bed? 🏠👇 Check your CO alarm tonight."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.5,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "YOU CAN'T",
+   "SMELL IT."
+  ],
+  "sub": "3:07 AM"
+ },
+ "sources": [
+  "CDC: CO is odorless and colorless; symptoms headache, dizziness, weakness, nausea, confusion ('flu-like'); people asleep can die before symptoms; more than 400 Americans die each year from unintentional CO poisoning; get to fresh air and call 911; install CO detectors",
+  "Hemoglobin binds CO roughly 200–250 times more strongly than oxygen (StatPearls / NCBI, Carbon Monoxide Toxicity)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your house is filling with a gas you can't smell.",
+   "hl": {
+    "gas": "r",
+    "smell.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "heater",
+   "text": "It's winter. The furnace runs all night.",
+   "hl": {
+    "winter.": "y",
+    "furnace": "r"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "head",
+   "text": "You wake up with a headache. You feel dizzy.",
+   "hl": {
+    "headache.": "r",
+    "dizzy.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 3:07 AM"
+  },
+  {
+   "scene": "co",
+   "text": "That's carbon monoxide. No smell. No color.",
+   "hl": {
+    "carbon": "r",
+    "monoxide.": "r",
+    "smell.": "y",
+    "color.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "HOME · 3:08 AM"
+  },
+  {
+   "scene": "blood",
+   "text": "It grabs your blood two hundred times harder than oxygen.",
+   "hl": {
+    "blood": "r",
+    "hundred": "y",
+    "oxygen.": "y"
+   },
+   "speed": 1.1,
+   "say": "It grabs your blood two hundred times harder than oxygen.",
+   "stamp": "HOME · 3:08 AM",
+   "sfx": [
+    {
+     "word": "blood",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people think it's the flu, and go back to bed. Mistake.",
+   "hl": {
+    "flu,": "y",
+    "bed.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.12,
+   "stamp": "HOME · 3:09 AM"
+  },
+  {
+   "scene": "sleep",
+   "text": "Asleep, you may never feel it coming.",
+   "hl": {
+    "Asleep,": "y",
+    "never": "r"
+   },
+   "speed": 1.04,
+   "stamp": "HOME · 3:09 AM"
+  },
+  {
+   "scene": "out",
+   "text": "So: get out. Now. Everyone, pets too.",
+   "hl": {
+    "out.": "y",
+    "Now.": "r",
+    "pets": "y"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 3:10 AM",
+   "sfx": [
+    {
+     "word": "Now.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "outside",
+   "text": "Fresh air first. Then call 911 from outside.",
+   "hl": {
+    "Fresh": "y",
+    "air": "y",
+    "911": "r",
+    "outside.": "y"
+   },
+   "speed": 1.06,
+   "say": "Fresh air first. Then call nine one one from outside.",
+   "stamp": "HOME · 3:11 AM"
+  },
+  {
+   "scene": "dont",
+   "text": "Don't run back in to open the windows.",
+   "hl": {
+    "Don't": "r",
+    "windows.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 3:11 AM"
+  },
+  {
+   "scene": "alarm",
+   "text": "A cheap CO alarm would have screamed hours ago.",
+   "hl": {
+    "CO": "y",
+    "alarm": "y",
+    "screamed": "r"
+   },
+   "speed": 1.06,
+   "say": "A cheap C O alarm would have screamed hours ago.",
+   "sfx": [
+    {
+     "word": "screamed",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "text": "It kills over four hundred Americans every year.",
+   "hl": {
+    "four": "r",
+    "hundred": "r",
+    "year.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "ask",
+   "text": "Do you have a CO alarm at home?",
+   "hl": {
+    "CO": "y",
+    "alarm": "y",
+    "home?": "r"
+   },
+   "speed": 1.0,
+   "say": "Do you have a C O alarm at home?"
+  }
+ ]
+}

@@ -392,8 +392,8 @@
    "series": "case-closed",
    "episode": 9,
    "title": "You're Being Pulled Out To Sea Right Now 🌊😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -426,14 +426,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-30T18:59:46Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-01T18:42:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T18:56:52Z",
-   "updated": "2026-11-30T18:59:46Z",
+   "updated": "2026-12-01T18:42:30Z",
    "metricool_id": 448273921,
-   "publish_time": "2026-11-30T20:30"
+   "publish_time": "2026-11-30T20:30",
+   "youtube_id": "DFn__-AQUfc",
+   "youtube_url": "https://www.youtube.com/shorts/DFn__-AQUfc"
   },
   "2026-11-30T17:30-case-closed-ep8": {
    "id": "2026-11-30T17:30-case-closed-ep8",
@@ -441,8 +447,8 @@
    "series": "case-closed",
    "episode": 8,
    "title": "Your Car Is Sinking. You Have 60 Seconds 🚗😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -475,14 +481,55 @@
     {
      "stage": "scheduled",
      "at": "2026-11-30T19:05:06Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-01T18:42:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:04:35Z",
-   "updated": "2026-11-30T19:05:06Z",
+   "updated": "2026-12-01T18:42:30Z",
    "metricool_id": 448282290,
-   "publish_time": "2026-11-30T17:30"
+   "publish_time": "2026-11-30T17:30",
+   "youtube_id": "A78PaoRJcYk",
+   "youtube_url": "https://www.youtube.com/shorts/A78PaoRJcYk"
+  },
+  "2026-12-01T20:30-case-closed-ep11": {
+   "id": "2026-12-01T20:30-case-closed-ep11",
+   "slot": "2026-12-01T20:30",
+   "series": "case-closed",
+   "episode": 11,
+   "title": "You're Stuck In Your Car In A Blizzard. Night Is Coming 🥶🚗 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-01T18:54:32Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-01T18:54:33Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-01T18:54:33Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-01T18:54:33Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-01T18:54:33Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-01T18:54:32Z",
+   "updated": "2026-12-01T18:54:33Z"
   }
  }
 }

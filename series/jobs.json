@@ -1643,8 +1643,8 @@
    "series": "fearfiles-carolers",
    "episode": 1,
    "title": "Never Sing Back To Carolers After Midnight 🎶😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1677,14 +1677,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-30T19:05:06Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-01T18:42:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:04:35Z",
-   "updated": "2026-11-30T19:05:06Z",
+   "updated": "2026-12-01T18:42:30Z",
    "metricool_id": 448282380,
-   "publish_time": "2026-11-30T16:30"
+   "publish_time": "2026-11-30T16:30",
+   "youtube_id": "dw5FK2pIeu8",
+   "youtube_url": "https://www.youtube.com/shorts/dw5FK2pIeu8"
   },
   "2026-11-30T19:00-fearfiles-wakeup-ep1": {
    "id": "2026-11-30T19:00-fearfiles-wakeup-ep1",
@@ -1692,8 +1698,8 @@
    "series": "fearfiles-wakeup",
    "episode": 1,
    "title": "Don't Answer A Wake-Up Call You Didn't Order ☎️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1726,14 +1732,20 @@
     {
      "stage": "scheduled",
      "at": "2026-11-30T19:05:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-01T18:42:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-11-30T19:05:16Z",
-   "updated": "2026-11-30T19:05:40Z",
+   "updated": "2026-12-01T18:42:30Z",
    "metricool_id": 448283034,
-   "publish_time": "2026-11-30T19:00"
+   "publish_time": "2026-11-30T19:00",
+   "youtube_id": "5O2YiZspt6M",
+   "youtube_url": "https://www.youtube.com/shorts/5O2YiZspt6M"
   }
  }
 }
