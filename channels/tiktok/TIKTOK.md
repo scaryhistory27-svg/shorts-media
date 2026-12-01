@@ -1,3 +1,5 @@
+# ⛔ STOPPED 2026-12-01 (owner: "delete the TikTok account, it wastes our limits") — archive only, make NO posts.
+
 # TikTok "Road to PS5" (@roadtops5.gta6) — promotes Strange Minute (owner 2026-11-20)
 
 - Connected in Metricool brand **8179515** (Strange Minute), provider `tiktok`. Owner made it a Business account.

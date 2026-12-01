@@ -6,7 +6,7 @@ _Updated: 2026-11-30 ~11:10 LA (Monday autopilot run)_
 - **VARIETY GATE:** check_variety.py must PASS — now compares each channel with ITSELF (detective pool fixed 2026-11-27). Rotate hook first words.
 - **TITLES HOOK-FIRST** (numbered prefixes flopped). **LIMIT SAVER:** skip long videos of ch.1–2 if the weekly limit burns fast.
 - **Long videos flop:** FearFiles comp 23 views, SM space comp 3 views (Windsor) → SM long comp #2 SKIPPED on Fri Nov 27 (Shorts priority + limit saver). Re-decide Monday.
-- **Cadence:** Shorts 2/day/channel, EVENING-ONLY 16:00–21:30 LA. TikTok 6/day.
+- **Cadence:** Shorts 2/day/channel, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01).
 - **Horror** (8091052): Nov 28 Photo aOk2mxIRPGA, Advent kGcxVfZYjAg published. Nov 29: Snowman 17:00 (446714216), Baby Monitor 21:00 (446714281).
 - **Strange Minute** (8179515): Nov 28 ISS hSAFbJ_Xwdc, Betelgeuse QRiEOVBCii0 published. Nov 29: #25 Europa 16:30 (446716758), #26 Mars blue sunset 19:00 (446716797).
 - **Channel 4 (8396167) → FORMAT v3 "IT'S HAPPENING TO YOU" (owner 2026-11-28 evening): 2nd-person survival POV ("You've been buried alive."), countdown, Benny = you, from ep006.** v2 gum xFdFR4zT1ao, elevator dIc69OLstjU published; v3 #03 avalanche 17:30 (446707353), #04 ice 20:30 (446707409) Nov 29. Old cases 001–003 stay (002 J1ys9doTdU4, 003 kLmeNkbVomE). v2 #01 gum 17:30 (445722882), #02 elevator 20:30 (445732667). Owner should rename channel (suggested "Benny Finds Out").
@@ -17,3 +17,5 @@ _Updated: 2026-11-30 ~11:10 LA (Monday autopilot run)_
 - **Nov 30 scheduled (all LA):** horror Carolers 16:30 (448282380), Wake-up Call 19:00 (448283034); SM #27 Geminids 18:00 (448283962), #28 solar flare 20:30 (448285194); ch4 #05 car sinking 17:30 (448282290), #06 rip current 20:30 (448273921). TikTok Dec 1 tt067–072 scheduled.
 - **Pending owner answer:** cut horror to 1/day + turn long videos OFF (proposed Nov 29). Until answered: 2/day stays; long videos skipped (3–23 views). Weekly xlsx for Nov 30 NOT made (context/limit) — do it next run if useful.
 - NEVER `git add -f channels/...` (pulls build/raw.mp4, push 408).
+
+- **TikTok STOPPED 2026-12-01 (owner):** no more TikTok posts. Dec 1 pending tt070–tt072 set to draft (uuids -7195363026073008041, 7616238802551324822, -4954680189369038876). Owner deletes the account himself.
