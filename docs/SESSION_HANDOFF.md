@@ -1,5 +1,7 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
+## 2026-12-01 ~11:40 LA — Tuesday run DONE: 6 Shorts scheduled (see CURRENT_STATE). TikTok stopped by owner (3 pending posts → drafts, trigger prompt updated). Long videos skipped (3–18 views). vidIQ 3 credits → no comment replies until Dec 17.
+
 ## 2026-11-30 ~11:10 LA — Monday run DONE (all 6 Shorts + TikTok Dec 1 scheduled; see CURRENT_STATE)
 Done: ch4 ep009 rip current scheduled 20:30 (448273921, job ...-ep9 scheduled). TikTok Dec 1 tt067–072 scheduled (448274329…448274995). Temp media removed.
 Running/To do (all 2026-11-30 LA):

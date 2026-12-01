@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-11-30 ~11:10 LA (Monday autopilot run)_
+_Updated: 2026-12-01 ~11:40 LA (Tuesday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -19,3 +19,5 @@ _Updated: 2026-11-30 ~11:10 LA (Monday autopilot run)_
 - NEVER `git add -f channels/...` (pulls build/raw.mp4, push 408).
 
 - **TikTok STOPPED 2026-12-01 (owner):** no more TikTok posts. Dec 1 pending tt070–tt072 set to draft (uuids -7195363026073008041, 7616238802551324822, -4954680189369038876). Owner deletes the account himself.
+- **Dec 1 scheduled (LA):** horror Gift 18:00 (449917420), Snow Globe 21:00 (449917495); SM #29 Europa Clipper flyby 16:00 (449961186), #30 Earth tilt 18:30 (449961271); ch4 #07 carbon monoxide 17:30 (449956424), #08 blizzard 20:30 (449903006). Nov 30 videos all published (ids in jobs files).
+- Render note: render.js log only prints every 300 frames — a "frame 0" log for 10+ min is NOT a hang if raw.mp4 grows. 3 parallel renders OK.
