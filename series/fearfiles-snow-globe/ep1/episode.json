@@ -26,12 +26,12 @@
   "first_comment": "A new nightmare every day 🕯 Would you smash it or keep it? ❄️👇 Did you spot the Watcher? 👁"
  },
  "cover": {
-  "seg": 8,
-  "frac": 0.6,
+  "seg": 11,
+  "frac": 0.75,
   "top": "FEARFILES",
   "lines": [
-   "THE DOOR",
-   "WAS OPEN."
+   "SOMETHING",
+   "KNOCKED."
   ],
   "sub": "THE SNOW GLOBE"
  },
