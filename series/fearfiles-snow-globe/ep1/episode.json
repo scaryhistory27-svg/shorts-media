@@ -1,0 +1,174 @@
+{
+ "series": "FearFiles: The Snow Globe",
+ "episode": 1,
+ "title": "FEARFILES: THE SNOW GLOBE",
+ "stamp": "DEC 1 · 11:48 PM",
+ "endTitle": "DON'T SHAKE IT.",
+ "endSub": "Who was inside the globe?",
+ "music_level": 0.13,
+ "cta": {
+  "text": "SLEEP WITH THE LIGHTS ON. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "My Snow Globe Has My House Inside It ❄️😨 #shorts",
+  "description": "Two dollars at a thrift store. Same blue door, same broken fence. Every night one tiny window lights up — the room I'm in. ❄️ Tonight the tiny door was open. 👀\n#horrorstory #scary #creepy #wintertales #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "snow globe",
+   "winter horror",
+   "thrift store",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you smash it or keep it? ❄️👇 Did you spot the Watcher? 👁"
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "THE DOOR",
+   "WAS OPEN."
+  ],
+  "sub": "THE SNOW GLOBE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I saw my own house inside a snow globe.",
+   "hl": {
+    "own": "y",
+    "house": "r",
+    "globe.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "shop",
+   "text": "I bought it at a thrift store for two dollars.",
+   "hl": {
+    "thrift": "y",
+    "two": "y"
+   }
+  },
+  {
+   "scene": "same",
+   "text": "Same blue door. Same broken fence. Same crooked mailbox.",
+   "hl": {
+    "blue": "y",
+    "broken": "y",
+    "crooked": "r"
+   }
+  },
+  {
+   "scene": "light",
+   "text": "Then, every night, one tiny window lit up.",
+   "hl": {
+    "tiny": "y",
+    "window": "y",
+    "lit": "r"
+   }
+  },
+  {
+   "scene": "light",
+   "text": "Always the room I was standing in.",
+   "hl": {
+    "Always": "r",
+    "standing": "y"
+   }
+  },
+  {
+   "scene": "walk",
+   "text": "So I tested it. I walked into the kitchen.",
+   "hl": {
+    "tested": "y",
+    "kitchen.": "y"
+   }
+  },
+  {
+   "scene": "kitchenlit",
+   "text": "The tiny kitchen lit up.",
+   "hl": {
+    "kitchen": "r"
+   },
+   "sfx": [
+    {
+     "word": "lit",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "door",
+   "text": "Tonight, the tiny front door was open.",
+   "hl": {
+    "Tonight,": "y",
+    "open.": "r"
+   },
+   "stamp": "DEC 1 · 11:52 PM",
+   "sfx": [
+    {
+     "word": "open.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "prints",
+   "text": "Tiny footprints in the fake snow led to my bedroom window.",
+   "hl": {
+    "footprints": "r",
+    "bedroom": "y"
+   },
+   "sfx": [
+    {
+     "word": "footprints",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "real",
+   "text": "I looked out of my real window.",
+   "hl": {
+    "real": "y"
+   },
+   "stamp": "DEC 1 · 11:54 PM"
+  },
+  {
+   "scene": "realprints",
+   "text": "The same footprints. In my real snow.",
+   "hl": {
+    "same": "r",
+    "real": "r"
+   }
+  },
+  {
+   "scene": "tap",
+   "text": "Then something tapped on the glass of the globe. From the inside.",
+   "hl": {
+    "tapped": "y",
+    "inside.": "r"
+   },
+   "stamp": "DEC 1 · 11:57 PM",
+   "sfx": [
+    {
+     "word": "inside.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "text": "It still sits on my shelf. With my house inside.",
+   "hl": {
+    "shelf.": "y",
+    "inside.": "r"
+   }
+  }
+ ]
+}

@@ -101,3 +101,10 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Risk: YouTube removes mass-produced low-effort AI channels → keep original scripts, own character, verified facts, varied structure.
 - Own data: best SM Short = BODY what-if "11 days without sleep" 1418 views / 80 % viewed; detective cases too new to judge.
 - DECISION: channel 4 → format v2 "What happens if / how to survive / inside your body" in the pseudo-3D toolkit, host Benny, X-ray cutaway. SM keeps space.
+
+## 2026-12-01 (Tue) autopilot review
+- Windsor 7d (lags ~2 d): horror winners Christmas Lights 386 views/3 subs, Extra Plate 366/2, ID in Wallet 287 (74.5 % viewed)/2, Rented Mirror 267; flops Advent 41, Thanksgiving Photo 58, Package 61.
+  SM winners Betelgeuse 1058/4 subs, Fresh Oceans 1046/2, Probe 1 light-day 464, 3,000 calories 452, Black Hole 353 (73 %)/3 subs; flop ISS falling 63. Long videos 3–18 views → stay OFF.
+- Decisions: horror = holiday/December everyday objects + "I found / I saw" hooks (wallet/lights pattern); SM = current sky/space news (Europa Clipper Earth flyby Dec 3, solstice Dec 21);
+  ch4 = winter survival (CO poisoning, stranded in blizzard). TikTok stopped (owner).
+- Trend sources: spaceandsky.com Dec 2026 skywatching (Europa Clipper Dec 3, Geminids Dec 13–14, solstice Dec 21, supermoon Dec 23); NASA APOD Dec 1 (Dimorphos after DART); Wikipedia Europa Clipper (Earth flyby Dec 3 2026).

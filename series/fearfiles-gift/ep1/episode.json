@@ -1,0 +1,172 @@
+{
+ "series": "FearFiles: The Gift",
+ "episode": 1,
+ "title": "FEARFILES: THE GIFT",
+ "stamp": "DEC 1 · 3:04 AM",
+ "endTitle": "SMILE.",
+ "endSub": "Who took the photo?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… OR MISS WHAT HAPPENS NEXT.",
+  "hl": "SUBSCRIBE…"
+ },
+ "youtube": {
+  "title": "I Found A Gift Under My Tree. I Live Alone 🎁😨 #shorts",
+  "description": "A gift under my tree. My name on the tag — in my own handwriting. Inside: a photo of me, asleep, taken tonight. 🎁 Look at the corner. 👀\n#horrorstory #scary #creepy #christmashorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "christmas horror",
+   "gift",
+   "scary story",
+   "december horror",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you have turned around? 🎁👇"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "I LIVE",
+   "ALONE."
+  ],
+  "sub": "THE GIFT · 3:11 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a gift under my tree. I live alone.",
+   "hl": {
+    "gift": "y",
+    "alone.": "r"
+   },
+   "speed": 1.22,
+   "gap": 0.35
+  },
+  {
+   "scene": "tree",
+   "text": "Nobody else has a key. But there it was, wrapped in red.",
+   "hl": {
+    "key.": "y",
+    "red.": "r"
+   }
+  },
+  {
+   "scene": "tag",
+   "text": "The tag had my name. In my own handwriting.",
+   "hl": {
+    "name.": "y",
+    "handwriting.": "r"
+   }
+  },
+  {
+   "scene": "tag",
+   "text": "Under it, a note: Open it tonight.",
+   "hl": {
+    "tonight.": "r"
+   },
+   "stamp": "DEC 1 · 3:06 AM"
+  },
+  {
+   "scene": "open",
+   "text": "So I tore the paper off.",
+   "hl": {
+    "tore": "y"
+   },
+   "sfx": [
+    {
+     "word": "tore",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Inside was a photo of me. Asleep. In my bed.",
+   "hl": {
+    "me.": "y",
+    "Asleep.": "r",
+    "bed.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Asleep.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Taken from the corner of my bedroom.",
+   "hl": {
+    "corner": "r"
+   }
+  },
+  {
+   "scene": "stamp",
+   "text": "The date on it was tonight. 3:12 AM.",
+   "hl": {
+    "tonight.": "r",
+    "3:12": "y"
+   },
+   "say": "The date on it was tonight. Three twelve A.M."
+  },
+  {
+   "scene": "clock",
+   "text": "I looked at my clock. It was 3:11.",
+   "hl": {
+    "clock.": "y",
+    "3:11.": "r"
+   },
+   "say": "I looked at my clock. It was three eleven.",
+   "stamp": "DEC 1 · 3:11 AM",
+   "sfx": [
+    {
+     "word": "3:11.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "corner",
+   "text": "The corner behind me is the only spot I can't see.",
+   "hl": {
+    "corner": "y",
+    "can't": "r"
+   }
+  },
+  {
+   "scene": "corner",
+   "text": "I didn't turn around.",
+   "hl": {
+    "didn't": "r"
+   }
+  },
+  {
+   "scene": "flash",
+   "text": "Then a camera flashed behind me.",
+   "hl": {
+    "camera": "y",
+    "flashed": "r"
+   },
+   "stamp": "DEC 1 · 3:12 AM",
+   "sfx": [
+    {
+     "word": "flashed",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "tree",
+   "text": "And under my tree, a new gift appeared.",
+   "hl": {
+    "new": "r",
+    "gift": "y"
+   }
+  }
+ ]
+}

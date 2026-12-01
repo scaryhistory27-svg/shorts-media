@@ -1,0 +1,162 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 30,
+ "title": "STRANGE MINUTE #30",
+ "stamp": "SOLSTICE · DEC 21",
+ "endTitle": "NO MORE WINTER?",
+ "endSub": "Trade winter for one forever-day?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "What If Earth Stood Perfectly Straight? 🌍😳 #shorts",
+  "description": "Earth leans about 23.5° — that lean is the only reason winter exists. 🌍 Straighten it up and every day becomes the same, forever. Would you want that? 👇\n#space #earth #wintersolstice #whatif #science #shorts",
+  "tags": [
+   "earth tilt",
+   "what if earth had no tilt",
+   "winter solstice",
+   "seasons",
+   "axial tilt",
+   "shortest day",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Winter forever gone — yes or no? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "NO MORE",
+   "WINTER?"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "sources": [
+  "NASA Space Place 'What causes the seasons?': Earth's axis is tilted ~23.5°; seasons come from the tilt, not distance; December solstice 2026 = Dec 21; at the poles the Sun circles the horizon around equinox; no tilt → roughly 12-h days everywhere year-round, no seasons",
+  "Giant-impact (Theia) hypothesis: a large collision may have contributed to Earth's tilt (NASA / Science)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth stood perfectly straight?",
+   "hl": {
+    "Earth": "y",
+    "straight?": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "tilt",
+   "text": "Right now, Earth leans about 23 and a half degrees.",
+   "hl": {
+    "leans": "y",
+    "23": "r"
+   },
+   "say": "Right now, Earth leans about twenty-three and a half degrees."
+  },
+  {
+   "scene": "seasons",
+   "text": "That lean is the only reason we have seasons.",
+   "hl": {
+    "only": "r",
+    "seasons.": "y"
+   }
+  },
+  {
+   "scene": "solstice",
+   "text": "On December 21st, the north leans farthest from the Sun.",
+   "hl": {
+    "December": "y",
+    "21st,": "y",
+    "farthest": "r"
+   },
+   "say": "On December twenty-first, the north leans farthest from the Sun."
+  },
+  {
+   "scene": "short",
+   "text": "The shortest day of the year.",
+   "hl": {
+    "shortest": "r"
+   }
+  },
+  {
+   "scene": "straight",
+   "text": "Now stand Earth up straight.",
+   "hl": {
+    "straight.": "y"
+   },
+   "sfx": [
+    {
+     "word": "straight.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "same",
+   "text": "No winter. No summer. Every day about twelve hours long.",
+   "hl": {
+    "winter.": "y",
+    "summer.": "y",
+    "twelve": "r"
+   }
+  },
+  {
+   "scene": "tropics",
+   "text": "The tropics would stay hot all year.",
+   "hl": {
+    "hot": "r"
+   }
+  },
+  {
+   "scene": "poles",
+   "text": "At the poles, the Sun would just circle the horizon. Forever.",
+   "hl": {
+    "poles,": "y",
+    "Forever.": "r"
+   }
+  },
+  {
+   "scene": "snow",
+   "text": "And snow days? Gone for most of the world.",
+   "hl": {
+    "snow": "y",
+    "Gone": "r"
+   }
+  },
+  {
+   "scene": "theia",
+   "text": "Some scientists think a giant crash billions of years ago tipped us over.",
+   "hl": {
+    "crash": "r",
+    "tipped": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you trade winter for the same weather forever?",
+   "hl": {
+    "winter": "y",
+    "forever?": "r"
+   }
+  }
+ ]
+}

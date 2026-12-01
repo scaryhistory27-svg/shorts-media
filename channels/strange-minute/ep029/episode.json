@@ -1,0 +1,173 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 29,
+ "title": "STRANGE MINUTE #29",
+ "stamp": "DEC 3 · FLYBY",
+ "endTitle": "SEE YOU, JUPITER.",
+ "endSub": "What should it say first?",
+ "cta": {
+  "text": "NEW SPACE MINUTE EVERY DAY.",
+  "hl": "SPACE"
+ },
+ "youtube": {
+  "title": "NASA Is Slingshotting A Probe Off Earth This Week 🛰️😳 #shorts",
+  "description": "On December 3, Europa Clipper skims past Earth and steals a little of our speed — next stop Jupiter, 2030. 🛰️ Target: an icy moon with a hidden ocean. 👇\n#space #nasa #europaclipper #jupiter #science #shorts",
+  "tags": [
+   "europa clipper",
+   "earth flyby",
+   "gravity assist",
+   "nasa",
+   "jupiter",
+   "europa",
+   "space news",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🛰️ If it finds life on Europa, what should we say first? 👇"
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.5,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH'S",
+   "SLINGSHOT"
+  ],
+  "sub": "DEC 3"
+ },
+ "sources": [
+  "NASA/JPL Europa Clipper: launched Oct 14 2024; Mars gravity assist Mar 1 2025; Earth gravity assist Dec 3 2026; arrives at Jupiter April 2030; Earth flyby also used to calibrate the magnetometer (EGU/EPSC abstracts)",
+  "NASA: Europa's subsurface ocean may hold about twice as much water as all of Earth's oceans"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists just aimed a probe right back at Earth.",
+   "hl": {
+    "probe": "y",
+    "Earth.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "launch",
+   "text": "It's Europa Clipper. Launched in 2024, heading for Jupiter.",
+   "hl": {
+    "Europa": "y",
+    "Clipper.": "y",
+    "Jupiter.": "r"
+   },
+   "say": "It's Europa Clipper. Launched in twenty twenty-four, heading for Jupiter."
+  },
+  {
+   "scene": "slow",
+   "text": "But it can't carry enough fuel to get there alone.",
+   "hl": {
+    "fuel": "y",
+    "alone.": "r"
+   }
+  },
+  {
+   "scene": "borrow",
+   "text": "So it borrows speed. From planets.",
+   "hl": {
+    "borrows": "y",
+    "planets.": "r"
+   }
+  },
+  {
+   "scene": "mars",
+   "text": "In 2025, it swung past Mars.",
+   "hl": {
+    "Mars.": "r"
+   },
+   "say": "In twenty twenty-five, it swung past Mars.",
+   "sfx": [
+    {
+     "word": "swung",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "earthpass",
+   "text": "And on December 3rd, it skims past Earth.",
+   "hl": {
+    "December": "y",
+    "3rd,": "y",
+    "Earth.": "r"
+   },
+   "say": "And on December third, it skims past Earth."
+  },
+  {
+   "scene": "sling",
+   "text": "Our gravity flings it like a slingshot, toward Jupiter.",
+   "hl": {
+    "gravity": "y",
+    "slingshot,": "r"
+   },
+   "sfx": [
+    {
+     "word": "flings",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "mag",
+   "text": "On the way, it tests its magnetometer on Earth's magnetic field.",
+   "hl": {
+    "magnetometer": "y",
+    "magnetic": "r"
+   }
+  },
+  {
+   "scene": "bye",
+   "text": "Then it never comes home. It reaches Jupiter in 2030.",
+   "hl": {
+    "never": "r",
+    "2030.": "y"
+   },
+   "say": "Then it never comes home. It reaches Jupiter in twenty thirty."
+  },
+  {
+   "scene": "europa",
+   "text": "Its target: Europa, a moon hiding an ocean under the ice.",
+   "hl": {
+    "Europa,": "y",
+    "ocean": "r",
+    "ice.": "y"
+   }
+  },
+  {
+   "scene": "water",
+   "text": "Maybe twice as much water as all of Earth's oceans.",
+   "hl": {
+    "twice": "r",
+    "oceans.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "If it finds life there, what should we say first?",
+   "hl": {
+    "life": "r",
+    "first?": "y"
+   }
+  }
+ ]
+}
