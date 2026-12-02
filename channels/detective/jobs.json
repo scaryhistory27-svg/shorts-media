@@ -612,7 +612,7 @@
    "series": "case-closed",
    "episode": 13,
    "title": "You're Lost In The Woods. The Sun Just Set 🌲😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -634,12 +634,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-02T18:57:36Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-02T18:57:43Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-02T18:57:43Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-02T18:57:54Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T18:57:36Z",
-   "updated": "2026-12-02T18:57:36Z"
+   "updated": "2026-12-02T18:57:54Z",
+   "metricool_id": 451465978,
+   "publish_time": "2026-12-02T20:30"
   }
  }
 }
