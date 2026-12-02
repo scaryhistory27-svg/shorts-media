@@ -1555,8 +1555,8 @@
    "series": "strange-minute",
    "episode": 29,
    "title": "NASA Is Slingshotting A Probe Off Earth This Week 🛰️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1589,14 +1589,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-01T19:35:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-02T18:42:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-01T19:35:13Z",
-   "updated": "2026-12-01T19:35:40Z",
+   "updated": "2026-12-02T18:42:37Z",
    "metricool_id": 449961186,
-   "publish_time": "2026-12-01T16:00"
+   "publish_time": "2026-12-01T16:00",
+   "youtube_id": "9Xwl7QQ3_GI",
+   "youtube_url": "https://www.youtube.com/shorts/9Xwl7QQ3_GI"
   },
   "2026-12-01T18:30-strange-minute-ep30": {
    "id": "2026-12-01T18:30-strange-minute-ep30",
@@ -1604,8 +1610,8 @@
    "series": "strange-minute",
    "episode": 30,
    "title": "What If Earth Stood Perfectly Straight? 🌍😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1638,14 +1644,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-01T19:35:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-02T18:42:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-01T19:35:13Z",
-   "updated": "2026-12-01T19:35:40Z",
+   "updated": "2026-12-02T18:42:37Z",
    "metricool_id": 449961271,
-   "publish_time": "2026-12-01T18:30"
+   "publish_time": "2026-12-01T18:30",
+   "youtube_id": "jMgLTM2hoUk",
+   "youtube_url": "https://www.youtube.com/shorts/jMgLTM2hoUk"
   }
  }
 }

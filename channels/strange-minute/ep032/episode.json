@@ -1,0 +1,149 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 32,
+ "title": "STRANGE MINUTE #32",
+ "stamp": "CENTAURUS · 5,000 LY",
+ "endTitle": "1 DEGREE.",
+ "endSub": "Colder than empty space?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "You've Never Heard Of The Coldest Place In The Universe 🥶😳 #shorts",
+  "description": "Colder than empty space itself: the Boomerang Nebula sits at about 1 degree above absolute zero. 🥶 And it's freezing itself. 👇\n#space #astronomy #boomerangnebula #universe #science #shorts",
+  "tags": [
+   "coldest place in the universe",
+   "boomerang nebula",
+   "absolute zero",
+   "alma",
+   "space facts",
+   "astronomy",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🥶 Coldest place you've ever been? 👇"
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "COLDER",
+   "THAN SPACE"
+  ],
+  "sub": "−272 °C"
+ },
+ "sources": [
+  "NASA/JPL & ALMA (2013): the Boomerang Nebula, ~5,000 light-years away in Centaurus, is about 1 kelvin (≈ −272 °C / −458 °F), colder than the cosmic microwave background (2.7 K); a dying star's gas outflow expands rapidly and cools itself"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never heard of the coldest place in the universe.",
+   "hl": {
+    "coldest": "r",
+    "universe.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "space",
+   "text": "Empty space is already freezing. Minus 270 degrees Celsius.",
+   "hl": {
+    "freezing.": "y",
+    "270": "r"
+   },
+   "say": "Empty space is already freezing. Minus two hundred seventy degrees Celsius."
+  },
+  {
+   "scene": "boomerang",
+   "text": "But one place is even colder. The Boomerang Nebula.",
+   "hl": {
+    "colder.": "r",
+    "Boomerang": "y"
+   }
+  },
+  {
+   "scene": "where",
+   "text": "It's about five thousand light-years away.",
+   "hl": {
+    "thousand": "y",
+    "light-years": "y"
+   }
+  },
+  {
+   "scene": "temp",
+   "text": "It sits at about one degree above absolute zero.",
+   "hl": {
+    "one": "r",
+    "absolute": "y",
+    "zero.": "y"
+   }
+  },
+  {
+   "scene": "colder",
+   "text": "That's colder than the leftover heat of the Big Bang.",
+   "hl": {
+    "colder": "r",
+    "Big": "y",
+    "Bang.": "y"
+   }
+  },
+  {
+   "scene": "star",
+   "text": "It's a dying star, blowing its gas out at insane speed.",
+   "hl": {
+    "dying": "y",
+    "insane": "r"
+   }
+  },
+  {
+   "scene": "cool",
+   "text": "And gas that expands that fast cools itself down.",
+   "hl": {
+    "expands": "y",
+    "cools": "r"
+   }
+  },
+  {
+   "scene": "spray",
+   "text": "Like a spray can that gets icy when you use it.",
+   "hl": {
+    "spray": "y",
+    "icy": "r"
+   }
+  },
+  {
+   "scene": "alma",
+   "text": "A giant telescope in Chile finally saw its real shape.",
+   "hl": {
+    "Chile": "y",
+    "shape.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So what's the coldest place you've ever been?",
+   "hl": {
+    "coldest": "y",
+    "been?": "r"
+   }
+  }
+ ]
+}

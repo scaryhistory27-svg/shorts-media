@@ -1,0 +1,155 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 31,
+ "title": "STRANGE MINUTE #31",
+ "stamp": "WHAT IF · ALL ICE",
+ "endTitle": "NEW MAP.",
+ "endSub": "Would your town still be there?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE. EVERY DAY.",
+  "hl": "STRANGE MINUTE."
+ },
+ "youtube": {
+  "title": "What If All The Ice On Earth Melted Tonight? 🧊😳 #shorts",
+  "description": "Every glacier, every ice sheet — gone in one night. 🧊 The sea would rise about 70 meters. Here's which places would disappear. 👇\n#space #earth #whatif #sealevel #science #shorts",
+  "tags": [
+   "what if all ice melted",
+   "sea level rise",
+   "antarctica",
+   "greenland",
+   "glaciers",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🧊 Would your town still be on the map? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "+70",
+   "METERS"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "sources": [
+  "USGS FAQ 'How would sea level change if all glaciers melted?': ~70 m (~230 ft) if all glaciers and ice caps melted (other USGS estimates ~80 m; NASA >60 m)",
+  "NSIDC/NASA: Antarctica holds about 90 % of Earth's ice; Greenland about 7 m of sea-level equivalent; real melting would take thousands of years"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if all the ice on Earth melted tonight?",
+   "hl": {
+    "ice": "y",
+    "melted": "r",
+    "tonight?": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "ice",
+   "text": "Every glacier. Every ice sheet. Gone.",
+   "hl": {
+    "glacier.": "y",
+    "sheet.": "y",
+    "Gone.": "r"
+   }
+  },
+  {
+   "scene": "antarctica",
+   "text": "Most of it sits on Antarctica. About ninety percent.",
+   "hl": {
+    "Antarctica.": "y",
+    "ninety": "r"
+   }
+  },
+  {
+   "scene": "water",
+   "text": "All that water pours into the oceans.",
+   "hl": {
+    "oceans.": "y"
+   },
+   "sfx": [
+    {
+     "word": "pours",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "rise",
+   "text": "And the sea rises about 70 meters.",
+   "hl": {
+    "70": "r",
+    "meters.": "r"
+   },
+   "say": "And the sea rises about seventy meters."
+  },
+  {
+   "scene": "building",
+   "text": "That's taller than a twenty-story building.",
+   "hl": {
+    "twenty-story": "y"
+   }
+  },
+  {
+   "scene": "cities",
+   "text": "Miami? Underwater. New York? Mostly gone.",
+   "hl": {
+    "Miami?": "y",
+    "Underwater.": "r",
+    "gone.": "r"
+   }
+  },
+  {
+   "scene": "florida",
+   "text": "Florida disappears from the map.",
+   "hl": {
+    "Florida": "y",
+    "disappears": "r"
+   }
+  },
+  {
+   "scene": "map",
+   "text": "Coastlines move hundreds of miles inland.",
+   "hl": {
+    "hundreds": "r",
+    "inland.": "y"
+   }
+  },
+  {
+   "scene": "slow",
+   "text": "The good news? Real ice takes thousands of years to melt.",
+   "hl": {
+    "good": "y",
+    "thousands": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would your town still be on the map?",
+   "hl": {
+    "town": "y",
+    "map?": "r"
+   }
+  }
+ ]
+}

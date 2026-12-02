@@ -1,0 +1,195 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 12,
+ "title": "IT'S HAPPENING TO YOU · #09",
+ "stamp": "HOME · 3:42 AM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Do you know your second way out?",
+ "youtube": {
+  "title": "Your Smoke Alarm Is Screaming. It's 3 AM 🔥😨 #shorts",
+  "description": "3:42 AM. The room is filling with smoke and you may have less than two minutes. 🔥 Most people stand up and run. Here's why you shouldn't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #firesafety #science #shorts",
+  "tags": [
+   "house fire",
+   "fire escape",
+   "smoke alarm",
+   "crawl low under smoke",
+   "fire safety",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have opened the door? 🔥👇 Does your family have a meeting spot outside?"
+ },
+ "cover": {
+  "seg": 1,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "UNDER 2",
+   "MINUTES."
+  ],
+  "sub": "HOUSE FIRE · 3:42 AM"
+ },
+ "sources": [
+  "American Red Cross home fire safety: a fire may leave less than two minutes to escape; if you must escape through smoke, get low and go under it; check doors with the back of your hand — if hot, use your second way out; get out, stay out, call 911",
+  "UL FSRI 'Close Before You Doze': closing doors slows fire and smoke spread"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your alarm is screaming. It's 3 AM.",
+   "hl": {
+    "alarm": "r",
+    "screaming.": "r",
+    "3": "y",
+    "AM.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3,
+   "say": "Your alarm is screaming. It's three A.M."
+  },
+  {
+   "scene": "wake",
+   "text": "You wake up. The room is filling with smoke.",
+   "hl": {
+    "wake": "y",
+    "smoke.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "time",
+   "text": "Experts say you may have under two minutes.",
+   "hl": {
+    "two": "r",
+    "minutes.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 3:42 AM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people stand up and run. Mistake.",
+   "hl": {
+    "stand": "y",
+    "run.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1,
+   "stamp": "HOME · 3:42 AM"
+  },
+  {
+   "scene": "why",
+   "text": "Hot smoke rises. The clean air is near the floor.",
+   "hl": {
+    "rises.": "r",
+    "floor.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "crawl",
+   "text": "So get low. Crawl under the smoke.",
+   "hl": {
+    "low.": "y",
+    "Crawl": "y"
+   },
+   "speed": 1.04,
+   "stamp": "HOME · 3:43 AM"
+  },
+  {
+   "scene": "door",
+   "text": "At the door, stop. Touch it with the back of your hand.",
+   "hl": {
+    "stop.": "r",
+    "back": "y",
+    "hand.": "y"
+   },
+   "speed": 1.08,
+   "stamp": "HOME · 3:43 AM"
+  },
+  {
+   "scene": "hot",
+   "text": "Hot? Don't open it. Use your other way out.",
+   "hl": {
+    "Hot?": "r",
+    "Don't": "r",
+    "other": "y"
+   },
+   "speed": 1.08,
+   "sfx": [
+    {
+     "word": "Hot?",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "cool",
+   "text": "Cool? Open it slowly, and close it behind you.",
+   "hl": {
+    "Cool?": "y",
+    "slowly,": "y",
+    "close": "y"
+   },
+   "speed": 1.08,
+   "stamp": "HOME · 3:44 AM"
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is racing. Keep crawling.",
+   "hl": {
+    "racing.": "r",
+    "crawling.": "y"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "racing.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "out",
+   "text": "Outside. Don't go back in. Not for anything.",
+   "hl": {
+    "Outside.": "y",
+    "Don't": "r",
+    "anything.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 3:45 AM"
+  },
+  {
+   "scene": "call",
+   "text": "Then call 911 from the street.",
+   "hl": {
+    "911": "r",
+    "street.": "y"
+   },
+   "speed": 1.04,
+   "say": "Then call nine one one from the street."
+  },
+  {
+   "scene": "ask",
+   "text": "Do you know your second way out?",
+   "hl": {
+    "second": "y",
+    "out?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}
