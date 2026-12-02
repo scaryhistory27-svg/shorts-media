@@ -1665,7 +1665,7 @@
    "series": "strange-minute",
    "episode": 32,
    "title": "You've Never Heard Of The Coldest Place In The Universe 🥶😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1687,12 +1687,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-02T19:39:44Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-02T19:39:49Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-02T19:39:49Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-02T19:40:19Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:39:44Z",
-   "updated": "2026-12-02T19:39:44Z"
+   "updated": "2026-12-02T19:40:19Z",
+   "metricool_id": 451524756,
+   "publish_time": "2026-12-02T19:30"
   }
  }
 }
