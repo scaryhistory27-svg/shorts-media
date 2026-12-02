@@ -1,0 +1,191 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 13,
+ "title": "IT'S HAPPENING TO YOU · #10",
+ "stamp": "FOREST · 4:51 PM",
+ "endTitle": "RESCUED.",
+ "endSub": "Would you have kept walking?",
+ "youtube": {
+  "title": "You're Lost In The Woods. The Sun Just Set 🌲😨 #shorts",
+  "description": "No trail, 8 % battery, and it's getting dark. 🌲 Your instinct says keep walking. Searchers say the opposite.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #lostinthewoods #hiking #shorts",
+  "tags": [
+   "lost in the woods",
+   "hiking safety",
+   "stay put",
+   "what to do if lost",
+   "search and rescue",
+   "survival pov",
+   "outdoor safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have kept walking? 🌲👇 What's always in your hiking bag?"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.55,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "THE SUN",
+   "JUST SET."
+  ],
+  "sub": "LOST IN THE WOODS"
+ },
+ "sources": [
+  "US Forest Service / NPS 'If you get lost': S.T.O.P. (Stop, Think, Observe, Plan); stay put — searchers start from the last known point; three whistle blasts = distress signal; insulate yourself from the cold ground; text messages may go through when calls can't (FCC/FEMA)",
+  "Souman et al. 2009 (Current Biology): people without landmarks walk in circles"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're lost in the woods. The sun just set.",
+   "hl": {
+    "lost": "r",
+    "woods.": "y",
+    "set.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "trail",
+   "text": "The trail is gone. Every tree looks the same.",
+   "hl": {
+    "gone.": "r",
+    "same.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "cold",
+   "text": "It's getting cold. Your phone has eight percent.",
+   "hl": {
+    "cold.": "y",
+    "eight": "r",
+    "percent.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "FOREST · 5:10 PM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people keep walking to find the way. Mistake.",
+   "hl": {
+    "walking": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1,
+   "stamp": "FOREST · 5:15 PM"
+  },
+  {
+   "scene": "circles",
+   "text": "Without landmarks, people walk in circles.",
+   "hl": {
+    "landmarks,": "y",
+    "circles.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "stop",
+   "text": "So: stop. Sit down. Breathe.",
+   "hl": {
+    "stop.": "y",
+    "Breathe.": "y"
+   },
+   "speed": 1.0,
+   "stamp": "FOREST · 5:20 PM"
+  },
+  {
+   "scene": "stay",
+   "text": "Stay put. Searchers start where you were last seen.",
+   "hl": {
+    "Stay": "y",
+    "put.": "y",
+    "last": "r"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "text",
+   "text": "Send a text. It can get through when a call can't.",
+   "hl": {
+    "text.": "y",
+    "call": "r"
+   },
+   "speed": 1.08,
+   "stamp": "FOREST · 5:25 PM"
+  },
+  {
+   "scene": "ground",
+   "text": "Get off the cold ground. Sit on leaves or your bag.",
+   "hl": {
+    "cold": "r",
+    "leaves": "y"
+   },
+   "speed": 1.08,
+   "stamp": "FOREST · 8:40 PM"
+  },
+  {
+   "scene": "heart",
+   "text": "Every sound makes your heart pound.",
+   "hl": {
+    "sound": "y",
+    "pound.": "r"
+   },
+   "speed": 1.04,
+   "stamp": "FOREST · 11:15 PM",
+   "sfx": [
+    {
+     "word": "pound.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "whistle",
+   "text": "Three whistle blasts mean: help.",
+   "hl": {
+    "Three": "y",
+    "help.": "r"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "blasts",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "text": "At 2 AM, a flashlight finds you.",
+   "hl": {
+    "flashlight": "y",
+    "finds": "y"
+   },
+   "speed": 1.04,
+   "say": "At two A.M., a flashlight finds you.",
+   "stamp": "FOREST · 2:04 AM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have kept walking?",
+   "hl": {
+    "kept": "r",
+    "walking?": "y"
+   },
+   "speed": 1.0
+  }
+ ]
+}
