@@ -1,0 +1,167 @@
+{
+ "series": "FearFiles: The Window Across",
+ "episode": 1,
+ "title": "FEARFILES: ACROSS THE STREET",
+ "stamp": "DEC 2 · 9:40 PM",
+ "endTitle": "WAVE BACK?",
+ "endSub": "Who took the photo?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "Never Wave Back At The House Across The Street 👋😨 #shorts",
+  "description": "My neighbors are in Florida for the holidays. Their house is dark — except one window, where someone waves at me every night. 👋 So I waved back.\n#horrorstory #scary #creepy #neighbor #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "neighbor",
+   "window",
+   "holiday horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Who was in the window? 👋👇 Did you spot the Watcher? 👁"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "NEVER",
+   "WAVE BACK."
+  ],
+  "sub": "ACROSS THE STREET"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never wave back at the house across the street.",
+   "hl": {
+    "Never": "r",
+    "wave": "y",
+    "across": "y"
+   },
+   "speed": 1.22,
+   "gap": 0.35
+  },
+  {
+   "scene": "away",
+   "text": "My neighbors left for the holidays. Two weeks in Florida.",
+   "hl": {
+    "holidays.": "y",
+    "Florida.": "y"
+   }
+  },
+  {
+   "scene": "dark",
+   "text": "Their house was dark. Except the upstairs window.",
+   "hl": {
+    "dark.": "y",
+    "upstairs": "r"
+   }
+  },
+  {
+   "scene": "figure",
+   "text": "Someone was standing there. Waving at me.",
+   "hl": {
+    "Someone": "r",
+    "Waving": "y"
+   }
+  },
+  {
+   "scene": "waveback",
+   "text": "I figured it was a house sitter. So I waved back.",
+   "hl": {
+    "sitter.": "y",
+    "waved": "r"
+   }
+  },
+  {
+   "scene": "closer",
+   "text": "The next night, they were closer to the glass.",
+   "hl": {
+    "closer": "r",
+    "glass.": "y"
+   },
+   "stamp": "DEC 3 · 9:41 PM"
+  },
+  {
+   "scene": "closer",
+   "text": "Smiling. Still waving.",
+   "hl": {
+    "Smiling.": "r",
+    "waving.": "y"
+   }
+  },
+  {
+   "scene": "text",
+   "text": "I texted my neighbor: Who's staying at your place?",
+   "hl": {
+    "texted": "y",
+    "staying": "y"
+   },
+   "sfx": [
+    {
+     "word": "texted",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "reply",
+   "text": "She wrote back: Nobody. The alarm is on.",
+   "hl": {
+    "Nobody.": "r",
+    "alarm": "y"
+   },
+   "sfx": [
+    {
+     "word": "Nobody.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "empty",
+   "text": "I looked up. The window was empty.",
+   "hl": {
+    "empty.": "r"
+   },
+   "stamp": "DEC 3 · 9:47 PM"
+  },
+  {
+   "scene": "photo",
+   "text": "Then my phone buzzed. A photo. Of me, at my window.",
+   "hl": {
+    "buzzed.": "y",
+    "me,": "r",
+    "window.": "r"
+   },
+   "sfx": [
+    {
+     "word": "buzzed.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "photo",
+   "text": "Waving.",
+   "hl": {
+    "Waving.": "r"
+   }
+  },
+  {
+   "scene": "hook",
+   "text": "So whatever you do, never wave back.",
+   "hl": {
+    "never": "r",
+    "wave": "y",
+    "back.": "y"
+   }
+  }
+ ]
+}

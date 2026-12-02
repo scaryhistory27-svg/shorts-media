@@ -1753,8 +1753,8 @@
    "series": "fearfiles-gift",
    "episode": 1,
    "title": "I Found A Gift Under My Tree. I Live Alone 🎁😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1787,14 +1787,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-01T19:04:48Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-02T18:42:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-01T19:04:23Z",
-   "updated": "2026-12-01T19:04:48Z",
+   "updated": "2026-12-02T18:42:37Z",
    "metricool_id": 449917420,
-   "publish_time": "2026-12-01T18:00"
+   "publish_time": "2026-12-01T18:00",
+   "youtube_id": "pUEoUTYnSyQ",
+   "youtube_url": "https://www.youtube.com/shorts/pUEoUTYnSyQ"
   },
   "2026-12-01T21:00-fearfiles-snow-globe-ep1": {
    "id": "2026-12-01T21:00-fearfiles-snow-globe-ep1",
@@ -1802,8 +1808,8 @@
    "series": "fearfiles-snow-globe",
    "episode": 1,
    "title": "My Snow Globe Has My House Inside It ❄️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1836,14 +1842,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-01T19:04:48Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-02T18:42:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-01T19:04:24Z",
-   "updated": "2026-12-01T19:04:48Z",
+   "updated": "2026-12-02T18:42:37Z",
    "metricool_id": 449917495,
-   "publish_time": "2026-12-01T21:00"
+   "publish_time": "2026-12-01T21:00",
+   "youtube_id": "-3wYQM7OVX0",
+   "youtube_url": "https://www.youtube.com/shorts/-3wYQM7OVX0"
   }
  }
 }

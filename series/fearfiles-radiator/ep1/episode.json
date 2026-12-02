@@ -1,0 +1,172 @@
+{
+ "series": "FearFiles: The Radiator",
+ "episode": 1,
+ "title": "FEARFILES: APT 4C",
+ "stamp": "APT 4C · 3:07 AM",
+ "endTitle": "LET ME IN.",
+ "endSub": "Who was in the pipes?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "youtube": {
+  "title": "My Radiator Started Knocking In Morse Code 🔧😨 #shorts",
+  "description": "Old building, old pipes. But the knocks had a rhythm — and my dad taught me Morse code. 🔧 I wrote it down. Then I knocked back. 👀\n#horrorstory #scary #creepy #apartmenthorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "radiator",
+   "morse code",
+   "apartment horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you have knocked back? 🔧👇"
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT KNOCKED",
+   "BACK."
+  ],
+  "sub": "APT 4C · 3:07 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My radiator started knocking at 3 AM.",
+   "hl": {
+    "radiator": "y",
+    "knocking": "r"
+   },
+   "say": "My radiator started knocking at three A.M.",
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "pipes",
+   "text": "Old building. Old pipes. I figured it was the heat.",
+   "hl": {
+    "Old": "y",
+    "heat.": "y"
+   }
+  },
+  {
+   "scene": "rhythm",
+   "text": "But the knocks had a rhythm. Short. Short. Long.",
+   "hl": {
+    "rhythm.": "r",
+    "Long.": "y"
+   },
+   "sfx": [
+    {
+     "word": "Long.",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "dad",
+   "text": "My dad taught me Morse code when I was a kid.",
+   "hl": {
+    "Morse": "y",
+    "code": "y"
+   }
+  },
+  {
+   "scene": "write",
+   "text": "So I wrote it down.",
+   "hl": {
+    "wrote": "y"
+   }
+  },
+  {
+   "scene": "letters",
+   "text": "Let. Me. In.",
+   "hl": {
+    "Let.": "r",
+    "Me.": "r",
+    "In.": "r"
+   },
+   "sfx": [
+    {
+     "word": "In.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "knockback",
+   "text": "I knocked on the pipe: Who are you?",
+   "hl": {
+    "knocked": "y",
+    "you?": "r"
+   },
+   "sfx": [
+    {
+     "word": "knocked",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "wall",
+   "text": "The answer came from the wall behind my bed.",
+   "hl": {
+    "wall": "r",
+    "bed.": "y"
+   },
+   "stamp": "APT 4C · 3:11 AM",
+   "sfx": [
+    {
+     "word": "wall",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "letters",
+   "text": "Your neighbor. Apartment 4C.",
+   "hl": {
+    "neighbor.": "y",
+    "4C.": "r"
+   },
+   "say": "Your neighbor. Apartment four C."
+  },
+  {
+   "scene": "door4c",
+   "text": "I live in 4C. Alone.",
+   "hl": {
+    "4C.": "r",
+    "Alone.": "r"
+   },
+   "say": "I live in four C. Alone."
+  },
+  {
+   "scene": "silence",
+   "text": "Then the pipes went quiet.",
+   "hl": {
+    "quiet.": "y"
+   },
+   "stamp": "APT 4C · 3:14 AM"
+  },
+  {
+   "scene": "closet",
+   "text": "And my closet door started knocking. Short. Short. Long.",
+   "hl": {
+    "closet": "r",
+    "Long.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Long.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
