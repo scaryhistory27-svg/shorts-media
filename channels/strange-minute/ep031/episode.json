@@ -120,6 +120,16 @@
    }
   },
   {
+   "scene": "cities",
+   "text": "Venice, Shanghai, most of London. All under the sea.",
+   "hl": {
+    "Venice,": "y",
+    "Shanghai,": "y",
+    "London.": "y",
+    "sea.": "r"
+   }
+  },
+  {
    "scene": "florida",
    "text": "Florida disappears from the map.",
    "hl": {

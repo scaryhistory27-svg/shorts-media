@@ -1707,6 +1707,41 @@
    "updated": "2026-12-02T19:40:19Z",
    "metricool_id": 451524756,
    "publish_time": "2026-12-02T19:30"
+  },
+  "2026-12-02T16:30-strange-minute-ep31": {
+   "id": "2026-12-02T16:30-strange-minute-ep31",
+   "slot": "2026-12-02T16:30",
+   "series": "strange-minute",
+   "episode": 31,
+   "title": "What If All The Ice On Earth Melted Tonight? 🧊😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-02T19:41:20Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-02T19:41:20Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-02T19:41:20Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-02T19:41:20Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-02T19:41:20Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-02T19:41:20Z",
+   "updated": "2026-12-02T19:41:20Z"
   }
  }
 }
