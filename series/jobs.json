@@ -1856,6 +1856,41 @@
    "publish_time": "2026-12-01T21:00",
    "youtube_id": "-3wYQM7OVX0",
    "youtube_url": "https://www.youtube.com/shorts/-3wYQM7OVX0"
+  },
+  "2026-12-02T18:30-fearfiles-radiator-ep1": {
+   "id": "2026-12-02T18:30-fearfiles-radiator-ep1",
+   "slot": "2026-12-02T18:30",
+   "series": "fearfiles-radiator",
+   "episode": 1,
+   "title": "My Radiator Started Knocking In Morse Code 🔧😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-02T19:39:33Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-02T19:39:33Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-02T19:39:33Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-02T19:39:33Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-02T19:39:33Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-02T19:39:33Z",
+   "updated": "2026-12-02T19:39:33Z"
   }
  }
 }
