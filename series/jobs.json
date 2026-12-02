@@ -1863,7 +1863,7 @@
    "series": "fearfiles-radiator",
    "episode": 1,
    "title": "My Radiator Started Knocking In Morse Code 🔧😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1885,12 +1885,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-02T19:39:33Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-02T19:39:38Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-02T19:39:38Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:39:33Z",
-   "updated": "2026-12-02T19:39:33Z"
+   "updated": "2026-12-02T19:39:38Z"
+  },
+  "2026-12-02T21:30-fearfiles-wave-ep1": {
+   "id": "2026-12-02T21:30-fearfiles-wave-ep1",
+   "slot": "2026-12-02T21:30",
+   "series": "fearfiles-wave",
+   "episode": 1,
+   "title": "Never Wave Back At The House Across The Street 👋😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-02T19:39:38Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-02T19:39:38Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-02T19:39:38Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-02T19:39:38Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-02T19:39:38Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-02T19:39:38Z",
+   "updated": "2026-12-02T19:39:38Z"
   }
  }
 }
