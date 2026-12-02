@@ -1658,6 +1658,41 @@
    "publish_time": "2026-12-01T18:30",
    "youtube_id": "jMgLTM2hoUk",
    "youtube_url": "https://www.youtube.com/shorts/jMgLTM2hoUk"
+  },
+  "2026-12-02T19:30-strange-minute-ep32": {
+   "id": "2026-12-02T19:30-strange-minute-ep32",
+   "slot": "2026-12-02T19:30",
+   "series": "strange-minute",
+   "episode": 32,
+   "title": "You've Never Heard Of The Coldest Place In The Universe 🥶😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-02T19:39:44Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-02T19:39:44Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-02T19:39:44Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-02T19:39:44Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-02T19:39:44Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-02T19:39:44Z",
+   "updated": "2026-12-02T19:39:44Z"
   }
  }
 }
