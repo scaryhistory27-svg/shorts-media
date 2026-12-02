@@ -1714,7 +1714,7 @@
    "series": "strange-minute",
    "episode": 31,
    "title": "What If All The Ice On Earth Melted Tonight? 🧊😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1736,12 +1736,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-02T19:41:20Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-02T19:41:24Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-02T19:41:24Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-02T19:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:41:20Z",
-   "updated": "2026-12-02T19:41:20Z"
+   "updated": "2026-12-02T19:41:43Z",
+   "metricool_id": 451526686,
+   "publish_time": "2026-12-02T16:30"
   }
  }
 }
