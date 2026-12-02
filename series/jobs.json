@@ -1912,7 +1912,7 @@
    "series": "fearfiles-wave",
    "episode": 1,
    "title": "Never Wave Back At The House Across The Street 👋😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1942,12 +1942,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-02T19:39:43Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-02T19:40:17Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:39:38Z",
-   "updated": "2026-12-02T19:39:43Z"
+   "updated": "2026-12-02T19:40:17Z",
+   "metricool_id": 451524685,
+   "publish_time": "2026-12-02T21:30"
   }
  }
 }
