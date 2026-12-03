@@ -2022,7 +2022,7 @@
    "series": "fearfiles-frost",
    "episode": 1,
    "title": "Don't Read The Frost On Your Windshield ❄️😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2052,12 +2052,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-03T19:08:11Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-03T19:08:35Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:08:06Z",
-   "updated": "2026-12-03T19:08:11Z"
+   "updated": "2026-12-03T19:08:35Z",
+   "metricool_id": 453066164,
+   "publish_time": "2026-12-03T20:00"
   }
  }
 }
