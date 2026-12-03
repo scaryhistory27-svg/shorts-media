@@ -722,7 +722,7 @@
    "series": "case-closed",
    "episode": 14,
    "title": "You're Choking And You're Home Alone 😨🍽️ #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -744,12 +744,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-03T19:03:42Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-03T19:03:48Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-03T19:03:48Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-03T19:03:58Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:03:42Z",
-   "updated": "2026-12-03T19:03:42Z"
+   "updated": "2026-12-03T19:03:58Z",
+   "metricool_id": 453060416,
+   "publish_time": "2026-12-03T17:30"
   }
  }
 }
