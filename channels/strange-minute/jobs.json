@@ -1824,7 +1824,7 @@
    "series": "strange-minute",
    "episode": 34,
    "title": "What If Earth Had Two Suns? ☀️☀️😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1854,12 +1854,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-03T19:05:21Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-03T19:05:46Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:05:18Z",
-   "updated": "2026-12-03T19:05:21Z"
+   "updated": "2026-12-03T19:05:46Z",
+   "metricool_id": 453062321,
+   "publish_time": "2026-12-03T19:00"
   }
  }
 }
