@@ -715,6 +715,41 @@
    "publish_time": "2026-12-02T17:30",
    "youtube_id": "xH5X2_tmUns",
    "youtube_url": "https://www.youtube.com/shorts/xH5X2_tmUns"
+  },
+  "2026-12-03T17:30-case-closed-ep14": {
+   "id": "2026-12-03T17:30-case-closed-ep14",
+   "slot": "2026-12-03T17:30",
+   "series": "case-closed",
+   "episode": 14,
+   "title": "You're Choking And You're Home Alone 😨🍽️ #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-03T19:03:42Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-03T19:03:42Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-03T19:03:42Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-03T19:03:42Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-03T19:03:42Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-03T19:03:42Z",
+   "updated": "2026-12-03T19:03:42Z"
   }
  }
 }

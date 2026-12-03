@@ -32,8 +32,8 @@
   "first_comment": "Did YOU know you could do this on yourself? 🍽️👇 Share it with someone who lives alone."
  },
  "cover": {
-  "seg": 2,
-  "frac": 0.5,
+  "seg": 0,
+  "frac": 0.7,
   "top": "IT'S HAPPENING TO YOU",
   "lines": [
    "NO AIR.",
