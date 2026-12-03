@@ -1,0 +1,155 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 34,
+ "title": "STRANGE MINUTE #34",
+ "stamp": "KEPLER-16 · 245 LY",
+ "endTitle": "TWO SUNS?",
+ "endSub": "Would you want two suns?",
+ "cta": {
+  "text": "STAY CURIOUS. SUBSCRIBE.",
+  "hl": "CURIOUS."
+ },
+ "youtube": {
+  "title": "What If Earth Had Two Suns? ☀️☀️😳 #shorts",
+  "description": "Two shadows, double sunsets — and it's real: NASA's Kepler found a planet circling two stars. ☀️☀️ Here's what our sky would look like. 👇\n#space #whatif #kepler16b #astronomy #science #shorts",
+  "tags": [
+   "two suns",
+   "what if earth had two suns",
+   "kepler-16b",
+   "binary star",
+   "circumbinary planet",
+   "what if",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☀️ Two suns — yes or no? 👇"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "TWO",
+   "SUNS?"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "sources": [
+  "NASA Kepler (Sept 2011): Kepler-16b, a cold Saturn-sized planet, orbits two stars (circumbinary), ~245 light-years away",
+  "Raghavan et al. 2010 / NASA: roughly half (~44–46 %) of Sun-like stars have stellar companions"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth had two suns?",
+   "hl": {
+    "two": "r",
+    "suns?": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "real",
+   "text": "It's not science fiction. Planets like that are real.",
+   "hl": {
+    "fiction.": "y",
+    "real.": "r"
+   }
+  },
+  {
+   "scene": "kepler",
+   "text": "In 2011, NASA's Kepler telescope found one.",
+   "hl": {
+    "2011,": "y",
+    "Kepler": "y"
+   },
+   "say": "In twenty eleven, NASA's Kepler telescope found one."
+  },
+  {
+   "scene": "orbit",
+   "text": "Kepler-16b. It circles two stars at once.",
+   "hl": {
+    "Kepler-16b.": "y",
+    "two": "r"
+   },
+   "say": "Kepler sixteen b. It circles two stars at once."
+  },
+  {
+   "scene": "shadows",
+   "text": "On an Earth with two suns, you'd have two shadows.",
+   "hl": {
+    "two": "r",
+    "shadows.": "y"
+   }
+  },
+  {
+   "scene": "sunset",
+   "text": "And double sunsets. One sun sets, then the other.",
+   "hl": {
+    "double": "r",
+    "sunsets.": "y"
+   },
+   "sfx": [
+    {
+     "word": "other.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "light",
+   "text": "The light would keep changing as the suns circle each other.",
+   "hl": {
+    "changing": "y",
+    "circle": "y"
+   }
+  },
+  {
+   "scene": "cold",
+   "text": "Kepler-16b itself is cold. A gas world about Saturn's size.",
+   "hl": {
+    "cold.": "y",
+    "Saturn's": "r"
+   },
+   "say": "Kepler sixteen b itself is cold. A gas world about Saturn's size."
+  },
+  {
+   "scene": "half",
+   "text": "And nearly half of Sun-like stars have a partner star.",
+   "hl": {
+    "half": "r",
+    "partner": "y"
+   }
+  },
+  {
+   "scene": "alone",
+   "text": "Ours? A loner.",
+   "hl": {
+    "loner.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you want two suns in your sky?",
+   "hl": {
+    "two": "y",
+    "sky?": "r"
+   }
+  }
+ ]
+}

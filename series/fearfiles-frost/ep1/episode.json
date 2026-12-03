@@ -1,0 +1,163 @@
+{
+ "series": "FearFiles: The Frost",
+ "episode": 1,
+ "title": "FEARFILES: THE FROST",
+ "stamp": "DEC 3 · 5:04 AM",
+ "endTitle": "DON'T TURN AROUND.",
+ "endSub": "Whose breath was it?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SLEEP WITH THE LIGHTS ON. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "Don't Read The Frost On Your Windshield ❄️😨 #shorts",
+  "description": "5 AM, 14 degrees, a frozen windshield. There were letters in the frost — written from the inside. My car was locked all night. ❄️ Don't turn around.\n#horrorstory #scary #creepy #winterhorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "frost",
+   "car horror",
+   "winter horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you have looked in the mirror? ❄️👇 Did you spot the Watcher? 👁"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "DON'T TURN",
+   "AROUND."
+  ],
+  "sub": "THE FROST · 5:04 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Don't read the frost on your windshield.",
+   "hl": {
+    "Don't": "r",
+    "frost": "y",
+    "windshield.": "y"
+   },
+   "speed": 1.22,
+   "gap": 0.35
+  },
+  {
+   "scene": "cold",
+   "text": "5 AM. Fourteen degrees. My car was white with frost.",
+   "hl": {
+    "5": "y",
+    "AM.": "y",
+    "frost.": "y"
+   },
+   "say": "Five A.M. Fourteen degrees. My car was white with frost."
+  },
+  {
+   "scene": "scrape",
+   "text": "I started scraping. Then I stopped.",
+   "hl": {
+    "scraping.": "y",
+    "stopped.": "r"
+   },
+   "sfx": [
+    {
+     "word": "stopped.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "letters",
+   "text": "There were letters in the frost. On the inside of the glass.",
+   "hl": {
+    "letters": "y",
+    "inside": "r"
+   }
+  },
+  {
+   "scene": "finger",
+   "text": "Written with a finger. Backwards, so I could read them.",
+   "hl": {
+    "finger.": "y",
+    "Backwards,": "r"
+   }
+  },
+  {
+   "scene": "msg",
+   "text": "They said: Don't turn around.",
+   "hl": {
+    "Don't": "r",
+    "turn": "r",
+    "around.": "r"
+   }
+  },
+  {
+   "scene": "locked",
+   "text": "My car was locked all night. The keys were in my hand.",
+   "hl": {
+    "locked": "y",
+    "keys": "r"
+   }
+  },
+  {
+   "scene": "read",
+   "text": "I didn't turn around. I kept reading.",
+   "hl": {
+    "didn't": "y",
+    "reading.": "y"
+   }
+  },
+  {
+   "scene": "new",
+   "text": "New letters were appearing. Slowly.",
+   "hl": {
+    "New": "r",
+    "Slowly.": "y"
+   },
+   "stamp": "DEC 3 · 5:06 AM"
+  },
+  {
+   "scene": "msg",
+   "text": "I'm in the back seat.",
+   "hl": {
+    "back": "r",
+    "seat.": "r"
+   },
+   "sfx": [
+    {
+     "word": "seat.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "mirror",
+   "text": "I looked in the mirror. The back seat was empty.",
+   "hl": {
+    "mirror.": "y",
+    "empty.": "r"
+   }
+  },
+  {
+   "scene": "breath",
+   "text": "Then a second breath fogged the glass. Right behind my head.",
+   "hl": {
+    "second": "r",
+    "breath": "r",
+    "behind": "y"
+   },
+   "stamp": "DEC 3 · 5:07 AM",
+   "sfx": [
+    {
+     "word": "behind",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}

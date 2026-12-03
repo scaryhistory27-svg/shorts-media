@@ -1,0 +1,160 @@
+{
+ "series": "FearFiles: The Nutcracker",
+ "episode": 1,
+ "title": "FEARFILES: THE NUTCRACKER",
+ "stamp": "DAY 3 · 6:58 AM",
+ "endTitle": "ONE ROOM CLOSER.",
+ "endSub": "Where will it be tomorrow?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "I Found My Nutcracker Facing My Bed 🎄😨 #shorts",
+  "description": "It lives on the living-room shelf. Every morning it's one room closer. The camera skips 3 seconds at 3:33. 🎄 So I locked it in a drawer.\n#horrorstory #scary #creepy #christmashorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "nutcracker",
+   "christmas horror",
+   "haunted doll",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you throw it out — or burn it? 🎄👇"
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT WAS ON",
+   "MY PILLOW."
+  ],
+  "sub": "THE NUTCRACKER"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found my nutcracker facing my bed.",
+   "hl": {
+    "nutcracker": "y",
+    "bed.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "shelf",
+   "text": "It lives on a shelf in the living room. Facing the tree.",
+   "hl": {
+    "shelf": "y",
+    "tree.": "y"
+   },
+   "stamp": "DAY 1 · 7:02 AM"
+  },
+  {
+   "scene": "closer",
+   "text": "Every morning, it's one room closer.",
+   "hl": {
+    "one": "r",
+    "closer.": "r"
+   }
+  },
+  {
+   "scene": "hall",
+   "text": "Day one: the hallway. Day two: my doorway.",
+   "hl": {
+    "hallway.": "y",
+    "doorway.": "r"
+   },
+   "stamp": "DAY 2 · 6:55 AM"
+  },
+  {
+   "scene": "cam",
+   "text": "I live alone. No pets. So I checked the camera.",
+   "hl": {
+    "alone.": "y",
+    "camera.": "y"
+   }
+  },
+  {
+   "scene": "skip",
+   "text": "The footage skips. Three seconds, every night, at 3:33.",
+   "hl": {
+    "skips.": "r",
+    "3:33.": "r"
+   },
+   "say": "The footage skips. Three seconds, every night, at three thirty-three."
+  },
+  {
+   "scene": "drawer",
+   "text": "So I locked it in a drawer. Taped it shut.",
+   "hl": {
+    "drawer.": "y",
+    "Taped": "y"
+   },
+   "sfx": [
+    {
+     "word": "shut.",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "tape",
+   "text": "This morning, the tape was cut. From the inside.",
+   "hl": {
+    "cut.": "r",
+    "inside.": "r"
+   },
+   "stamp": "DAY 3 · 6:58 AM"
+  },
+  {
+   "scene": "pillow",
+   "text": "And the nutcracker was on my pillow.",
+   "hl": {
+    "pillow.": "r"
+   },
+   "sfx": [
+    {
+     "word": "pillow.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "jaw",
+   "text": "Its jaw was open. Something was in its mouth.",
+   "hl": {
+    "jaw": "y",
+    "mouth.": "r"
+   }
+  },
+  {
+   "scene": "key",
+   "text": "My spare house key. The one I lost last winter.",
+   "hl": {
+    "key.": "y",
+    "lost": "r"
+   }
+  },
+  {
+   "scene": "drawer",
+   "text": "Tonight, the drawer is empty. And the camera just skipped.",
+   "hl": {
+    "empty.": "r",
+    "skipped.": "r"
+   },
+   "stamp": "DAY 3 · 3:33 AM",
+   "sfx": [
+    {
+     "word": "skipped.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}

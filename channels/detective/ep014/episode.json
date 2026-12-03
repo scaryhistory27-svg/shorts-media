@@ -1,0 +1,189 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 14,
+ "title": "IT'S HAPPENING TO YOU · #11",
+ "stamp": "KITCHEN · 7:12 PM",
+ "endTitle": "YOU CAN BREATHE.",
+ "endSub": "Did you know you could do that?",
+ "youtube": {
+  "title": "You're Choking And You're Home Alone 😨🍽️ #shorts",
+  "description": "No air, no voice, nobody home. 🍽️ Most people panic. Here's the move you can do on yourself — with a chair.\nFor curiosity and safety awareness only. Not medical advice — take a first-aid course.\n#survival #pov #imagine #firstaid #science #shorts",
+  "tags": [
+   "choking alone",
+   "self heimlich",
+   "heimlich on yourself",
+   "chair method",
+   "first aid",
+   "survival pov",
+   "holiday safety",
+   "benny"
+  ],
+  "first_comment": "Did YOU know you could do this on yourself? 🍽️👇 Share it with someone who lives alone."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.5,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NO AIR.",
+   "NOBODY HOME."
+  ],
+  "sub": "CHOKING · 7:12 PM"
+ },
+ "sources": [
+  "Mayo Clinic 'Choking: First aid': if alone, call 911 first, then perform abdominal thrusts on yourself — fist slightly above the navel, grasp with other hand, bend over a hard surface such as a countertop or chair and shove your fist inward and upward; seek medical care afterwards",
+  "Johns Hopkins Medicine 'Choking and the Heimlich maneuver': you can thrust your upper abdomen against the back of a chair or the edge of a counter"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine you're choking, and nobody's home.",
+   "hl": {
+    "choking,": "r",
+    "nobody's": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "steak",
+   "text": "A bite of steak. It's stuck. No air gets in.",
+   "hl": {
+    "stuck.": "r",
+    "air": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "silent",
+   "text": "You can't talk. You can't cough.",
+   "hl": {
+    "talk.": "y",
+    "cough.": "r"
+   },
+   "speed": 1.04,
+   "stamp": "KITCHEN · 7:12 PM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people panic and run around. Mistake.",
+   "hl": {
+    "panic": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "call",
+   "text": "First, call 911. Leave the line open, even if you can't speak.",
+   "hl": {
+    "911.": "r",
+    "open,": "y"
+   },
+   "speed": 1.12,
+   "say": "First, call nine one one. Leave the line open, even if you can't speak.",
+   "stamp": "KITCHEN · 7:13 PM"
+  },
+  {
+   "scene": "fist",
+   "text": "Make a fist. Put it just above your belly button.",
+   "hl": {
+    "fist.": "y",
+    "belly": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "grab",
+   "text": "Grab that fist with your other hand.",
+   "hl": {
+    "Grab": "y",
+    "hand.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "chair",
+   "text": "Find the back of a chair, or a counter edge.",
+   "hl": {
+    "chair,": "r",
+    "counter": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "thrust",
+   "text": "Lean over it, and push hard: in, and up.",
+   "hl": {
+    "in,": "r",
+    "up.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "push",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is pounding. Again. In and up.",
+   "hl": {
+    "pounding.": "r",
+    "Again.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ],
+   "stamp": "KITCHEN · 7:14 PM"
+  },
+  {
+   "scene": "free",
+   "text": "The food shoots out. You breathe.",
+   "hl": {
+    "shoots": "y",
+    "breathe.": "y"
+   },
+   "speed": 1.02,
+   "sfx": [
+    {
+     "word": "shoots",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "doctor",
+   "text": "Then see a doctor, even if you feel fine.",
+   "hl": {
+    "doctor,": "y",
+    "fine.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know you could do that to yourself?",
+   "hl": {
+    "yourself?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}

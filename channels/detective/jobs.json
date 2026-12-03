@@ -612,8 +612,8 @@
    "series": "case-closed",
    "episode": 13,
    "title": "You're Lost In The Woods. The Sun Just Set 🌲😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -646,14 +646,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-02T18:57:54Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-03T18:41:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T18:57:36Z",
-   "updated": "2026-12-02T18:57:54Z",
+   "updated": "2026-12-03T18:41:55Z",
    "metricool_id": 451465978,
-   "publish_time": "2026-12-02T20:30"
+   "publish_time": "2026-12-02T20:30",
+   "youtube_id": "inZ4PpdG7jk",
+   "youtube_url": "https://www.youtube.com/shorts/inZ4PpdG7jk"
   },
   "2026-12-02T17:30-case-closed-ep12": {
    "id": "2026-12-02T17:30-case-closed-ep12",
@@ -661,8 +667,8 @@
    "series": "case-closed",
    "episode": 12,
    "title": "Your Smoke Alarm Is Screaming. It's 3 AM 🔥😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -695,14 +701,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-02T19:40:13Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-03T18:41:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:39:27Z",
-   "updated": "2026-12-02T19:40:13Z",
+   "updated": "2026-12-03T18:41:55Z",
    "metricool_id": 451524548,
-   "publish_time": "2026-12-02T17:30"
+   "publish_time": "2026-12-02T17:30",
+   "youtube_id": "xH5X2_tmUns",
+   "youtube_url": "https://www.youtube.com/shorts/xH5X2_tmUns"
   }
  }
 }

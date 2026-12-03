@@ -1,0 +1,166 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 33,
+ "title": "STRANGE MINUTE #33",
+ "stamp": "DEC 23 · SUPERMOON",
+ "endTitle": "LOOK UP.",
+ "endSub": "Will you go outside on the 23rd?",
+ "cta": {
+  "text": "NEW SPACE MINUTE EVERY DAY.",
+  "hl": "SPACE"
+ },
+ "youtube": {
+  "title": "Here's What Happens When The Moon Gets Closest 🌕😳 #shorts",
+  "description": "December 23: the closest full Moon of 2026. 🌕 Up to 14 % bigger, 30 % brighter — and extra-high tides. Here's why. 👇\n#space #supermoon #moon #astronomy #science #shorts",
+  "tags": [
+   "supermoon",
+   "supermoon december 2026",
+   "cold moon",
+   "full moon",
+   "moon illusion",
+   "king tides",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌕 Will you go out on the 23rd? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "14% BIGGER",
+   "MOON"
+  ],
+  "sub": "DEC 23"
+ },
+ "sources": [
+  "NASA: a supermoon full Moon can appear up to 14 % bigger and 30 % brighter than a full Moon at apogee; Dec 23–24 2026 Cold Moon is the closest supermoon of 2026 (spaceandsky.com / EarthSky skywatching)",
+  "NOAA: perigean spring ('king') tides are slightly higher; the Moon illusion near the horizon is perceptual; NASA: the Moon recedes ~3.8 cm per year"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens when the Moon gets closest to Earth.",
+   "hl": {
+    "Moon": "y",
+    "closest": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "date",
+   "text": "On December 23rd, we get the closest full Moon of the year.",
+   "hl": {
+    "December": "y",
+    "23rd,": "y",
+    "closest": "r"
+   },
+   "say": "On December twenty-third, we get the closest full Moon of the year."
+  },
+  {
+   "scene": "super",
+   "text": "A supermoon.",
+   "hl": {
+    "supermoon.": "y"
+   }
+  },
+  {
+   "scene": "orbit",
+   "text": "The Moon's orbit isn't a circle. It's an oval.",
+   "hl": {
+    "circle.": "y",
+    "oval.": "r"
+   }
+  },
+  {
+   "scene": "bigger",
+   "text": "At its closest, it can look up to 14 percent bigger,",
+   "hl": {
+    "14": "r",
+    "bigger,": "y"
+   },
+   "say": "At its closest, it can look up to fourteen percent bigger,"
+  },
+  {
+   "scene": "brighter",
+   "text": "and 30 percent brighter than at its farthest.",
+   "hl": {
+    "30": "r",
+    "brighter": "y"
+   },
+   "say": "and thirty percent brighter than at its farthest."
+  },
+  {
+   "scene": "tides",
+   "text": "Tides get higher too. Coasts call them king tides.",
+   "hl": {
+    "higher": "y",
+    "king": "r"
+   },
+   "sfx": [
+    {
+     "word": "higher",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "rise",
+   "text": "Best moment? Right when it rises over the horizon.",
+   "hl": {
+    "Best": "y",
+    "horizon.": "y"
+   }
+  },
+  {
+   "scene": "illusion",
+   "text": "That giant look near the horizon? Your brain makes it up.",
+   "hl": {
+    "giant": "y",
+    "brain": "r"
+   }
+  },
+  {
+   "scene": "drift",
+   "text": "And every year, the Moon drifts about 4 centimeters away.",
+   "hl": {
+    "drifts": "y",
+    "away.": "r"
+   },
+   "say": "And every year, the Moon drifts about four centimeters away."
+  },
+  {
+   "scene": "leave",
+   "text": "So enjoy it. It's slowly leaving us.",
+   "hl": {
+    "enjoy": "y",
+    "leaving": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Will you go outside on the 23rd?",
+   "hl": {
+    "outside": "y",
+    "23rd?": "r"
+   },
+   "say": "Will you go outside on the twenty-third?"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 15,
+ "title": "IT'S HAPPENING TO YOU · #12",
+ "stamp": "HIGHWAY · 6:05 AM",
+ "endTitle": "STILL ON THE ROAD.",
+ "endSub": "Would you have hit the brakes?",
+ "youtube": {
+  "title": "You're Skidding On Black Ice. Right Now 🧊🚗 #shorts",
+  "description": "The road looked wet. It wasn't. 🧊 The back of your car swings out — and your foot wants to stomp the brake. Don't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #winterdriving #blackice #shorts",
+  "tags": [
+   "black ice",
+   "car skid",
+   "winter driving",
+   "how to stop a skid",
+   "steer into skid",
+   "survival pov",
+   "driving safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have hit the brakes? 🧊👇 Tag someone who drives in winter."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "BRAKE."
+  ],
+  "sub": "BLACK ICE · 6:05 AM"
+ },
+ "sources": [
+  "NHTSA / AAA winter driving: in a skid, ease off the accelerator, don't slam the brakes, look and steer gently in the direction you want the car to go; bridges and overpasses freeze first; black ice looks like wet pavement; UK Highway Code rule 126 / AAA: stopping distances can be up to ten times longer on ice"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car is spinning on black ice.",
+   "hl": {
+    "spinning": "r",
+    "ice.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "wet",
+   "text": "The road looked wet. It wasn't.",
+   "hl": {
+    "wet.": "y",
+    "wasn't.": "r"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "swing",
+   "text": "The back of the car swings out.",
+   "hl": {
+    "swings": "r"
+   },
+   "speed": 1.04,
+   "stamp": "HIGHWAY · 6:05 AM",
+   "sfx": [
+    {
+     "word": "swings",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "swing",
+   "text": "Your stomach drops. Your hands lock on the wheel.",
+   "hl": {
+    "drops.": "r",
+    "lock": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people slam the brakes. Mistake.",
+   "hl": {
+    "slam": "y",
+    "brakes.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "locked",
+   "text": "Locked wheels can't steer. You just slide.",
+   "hl": {
+    "Locked": "r",
+    "slide.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "gas",
+   "text": "So: foot off the gas. Don't brake hard.",
+   "hl": {
+    "off": "y",
+    "Don't": "r"
+   },
+   "speed": 1.04,
+   "stamp": "HIGHWAY · 6:05 AM"
+  },
+  {
+   "scene": "look",
+   "text": "Look where you want to go. Not at the ditch.",
+   "hl": {
+    "Look": "y",
+    "ditch.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "steer",
+   "text": "And steer gently that way.",
+   "hl": {
+    "gently": "y"
+   },
+   "speed": 1.0
+  },
+  {
+   "scene": "steer",
+   "text": "If the back slides left, steer gently left.",
+   "hl": {
+    "left,": "y",
+    "gently": "y",
+    "left.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is pounding. Small moves only.",
+   "hl": {
+    "pounding.": "r",
+    "Small": "y"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "grip",
+   "text": "Then the tires grip again.",
+   "hl": {
+    "grip": "y"
+   },
+   "speed": 1.0,
+   "stamp": "HIGHWAY · 6:06 AM"
+  },
+  {
+   "scene": "grip",
+   "text": "Now ease back onto the gas. Slowly.",
+   "hl": {
+    "ease": "y",
+    "Slowly.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "bridge",
+   "text": "Black ice loves bridges and shady roads. Slow down there.",
+   "hl": {
+    "bridges": "r",
+    "shady": "y",
+    "Slow": "y"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "bridge",
+   "text": "On ice, stopping can take up to ten times longer.",
+   "hl": {
+    "ten": "r",
+    "longer.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have hit the brakes?",
+   "hl": {
+    "brakes?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}

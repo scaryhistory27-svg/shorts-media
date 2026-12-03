@@ -1665,8 +1665,8 @@
    "series": "strange-minute",
    "episode": 32,
    "title": "You've Never Heard Of The Coldest Place In The Universe 🥶😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1699,14 +1699,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-02T19:40:19Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-03T18:41:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:39:44Z",
-   "updated": "2026-12-02T19:40:19Z",
+   "updated": "2026-12-03T18:41:55Z",
    "metricool_id": 451524756,
-   "publish_time": "2026-12-02T19:30"
+   "publish_time": "2026-12-02T19:30",
+   "youtube_id": "-EtlTu2Mm4Q",
+   "youtube_url": "https://www.youtube.com/shorts/-EtlTu2Mm4Q"
   },
   "2026-12-02T16:30-strange-minute-ep31": {
    "id": "2026-12-02T16:30-strange-minute-ep31",
@@ -1714,8 +1720,8 @@
    "series": "strange-minute",
    "episode": 31,
    "title": "What If All The Ice On Earth Melted Tonight? 🧊😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1748,14 +1754,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-02T19:41:43Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-03T18:41:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-02T19:41:20Z",
-   "updated": "2026-12-02T19:41:43Z",
+   "updated": "2026-12-03T18:41:55Z",
    "metricool_id": 451526686,
-   "publish_time": "2026-12-02T16:30"
+   "publish_time": "2026-12-02T16:30",
+   "youtube_id": "pmH4a9a9mms",
+   "youtube_url": "https://www.youtube.com/shorts/pmH4a9a9mms"
   }
  }
 }
