@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-02 ~12:00 LA (Wednesday autopilot run)_
+_Updated: 2026-12-03 ~11:15 LA (Thursday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -23,3 +23,5 @@ _Updated: 2026-12-02 ~12:00 LA (Wednesday autopilot run)_
 - Render note: render.js log only prints every 300 frames — a "frame 0" log for 10+ min is NOT a hang if raw.mp4 grows. 3 parallel renders OK.
 - **Dec 2 scheduled (LA):** SM #31 ice melt 16:30 (451526686), #32 Boomerang Nebula 19:30 (451524756); ch4 #09 house fire 17:30 (451524548), #10 lost in woods 20:30 (451465978); horror Radiator 18:30 (451524610), Wave Back 21:30 (451524685). Dec 1 all published.
 - NOTE: horror/SM slot_overrides must be set for EACH day (morning default slots get skipped once past) — set next day's evening overrides in every run. Scratch helpers up.sh/fin.sh (scratchpad) automate upload/finalize.
+- **Dec 3 scheduled (LA):** SM #33 supermoon 16:00 (453062258), #34 two suns 19:00 (453062321); horror Nutcracker 17:00 (453066037), Frost 20:00 (453066164); ch4 #11 choking 17:30 (453060416), #12 black ice 20:30 (453062194). Dec 2 all published.
+- LESSON: horror last scene MUST call endCard(seg,t) (radiator Dec 2 shipped without end title). ch4 scripts need ≥14 lines to reach 40 s.

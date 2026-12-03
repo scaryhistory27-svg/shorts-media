@@ -1,5 +1,7 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
+## 2026-12-03 ~11:15 LA — Thursday run DONE: 6 Shorts scheduled. Windsor 7d: Betelgeuse 1164/+5 subs, Lights 386/+3, Snowman 306/+3. Thursday forum long video skipped (long videos 3–23 views). vidIQ 3 credits.
+
 ## 2026-12-02 ~12:00 LA — Wednesday run DONE: 6 Shorts scheduled (see CURRENT_STATE). Windsor timed out (used Dec 1 numbers). vidIQ 3 credits → no replies. Long videos skipped.
 
 ## 2026-12-01 ~11:40 LA — Tuesday run DONE: 6 Shorts scheduled (see CURRENT_STATE). TikTok stopped by owner (3 pending posts → drafts, trigger prompt updated). Long videos skipped (3–18 views). vidIQ 3 credits → no comment replies until Dec 17.
