@@ -1973,7 +1973,7 @@
    "series": "fearfiles-nutcracker",
    "episode": 1,
    "title": "I Found My Nutcracker Facing My Bed 🎄😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2003,12 +2003,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-03T19:08:06Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-03T19:08:33Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:08:01Z",
-   "updated": "2026-12-03T19:08:06Z"
+   "updated": "2026-12-03T19:08:33Z",
+   "metricool_id": 453066037,
+   "publish_time": "2026-12-03T17:00"
   },
   "2026-12-03T20:00-fearfiles-frost-ep1": {
    "id": "2026-12-03T20:00-fearfiles-frost-ep1",
@@ -2016,7 +2022,7 @@
    "series": "fearfiles-frost",
    "episode": 1,
    "title": "Don't Read The Frost On Your Windshield ❄️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2038,12 +2044,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-03T19:08:06Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-03T19:08:11Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-03T19:08:11Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:08:06Z",
-   "updated": "2026-12-03T19:08:06Z"
+   "updated": "2026-12-03T19:08:11Z"
   }
  }
 }
