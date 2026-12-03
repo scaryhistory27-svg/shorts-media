@@ -17,6 +17,6 @@ const SCN={
   read:(lt,p,t)=>{windshield(t,[["DON'T",1],['TURN AROUND',1]]);walker(880,1300,0.9,t,Object.assign({speed:0,look:-0.6,scared:0.8},ME))},
   new:(lt,p,t)=>{windshield(t,[["DON'T",1],['TURN AROUND',1],["I'M",clamp(lt/2,0,1)]]);heartbeat(t,0.4)},
   mirror:(lt,p,t)=>{mirror(t,{});heartbeat(t,0.45)},
-  breath:(lt,p,t)=>{mirror(t,{fog:clamp(lt/1.5,0,1)*(0.6+0.4*Math.sin(t*2))});windshield;heartbeat(t,0.55)},
+  breath:(lt,p,t,d,seg)=>{mirror(t,{fog:clamp(lt/1.5,0,1)*(0.6+0.4*Math.sin(t*2))});heartbeat(t,0.55);endCard(seg,t)},
 };
 const CAM={hook:[1.08,1.0],cold:[1.0,1.05],scrape:[1.0,1.06],letters:[1.0,1.08],finger:[1.0,1.06],msg:[1.0,1.1],locked:[1.0,1.06],read:[1.0,1.05],new:[1.0,1.08],mirror:[1.0,1.1],breath:[1.0,1.1]};
