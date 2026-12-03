@@ -1768,6 +1768,41 @@
    "publish_time": "2026-12-02T16:30",
    "youtube_id": "pmH4a9a9mms",
    "youtube_url": "https://www.youtube.com/shorts/pmH4a9a9mms"
+  },
+  "2026-12-03T16:00-strange-minute-ep33": {
+   "id": "2026-12-03T16:00-strange-minute-ep33",
+   "slot": "2026-12-03T16:00",
+   "series": "strange-minute",
+   "episode": 33,
+   "title": "Here's What Happens When The Moon Gets Closest 🌕😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-03T19:05:14Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-03T19:05:14Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-03T19:05:14Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-03T19:05:14Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-03T19:05:14Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-03T19:05:14Z",
+   "updated": "2026-12-03T19:05:14Z"
   }
  }
 }
