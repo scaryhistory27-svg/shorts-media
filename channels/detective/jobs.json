@@ -764,6 +764,41 @@
    "updated": "2026-12-03T19:03:58Z",
    "metricool_id": 453060416,
    "publish_time": "2026-12-03T17:30"
+  },
+  "2026-12-03T20:30-case-closed-ep15": {
+   "id": "2026-12-03T20:30-case-closed-ep15",
+   "slot": "2026-12-03T20:30",
+   "series": "case-closed",
+   "episode": 15,
+   "title": "You're Skidding On Black Ice. Right Now 🧊🚗 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-03T19:05:08Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-03T19:05:08Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-03T19:05:08Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-03T19:05:08Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-03T19:05:08Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-03T19:05:08Z",
+   "updated": "2026-12-03T19:05:08Z"
   }
  }
 }
