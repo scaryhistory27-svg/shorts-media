@@ -1,0 +1,160 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 35,
+ "title": "STRANGE MINUTE #35",
+ "stamp": "WHAT IF · NEUTRON STAR",
+ "endTitle": "1 SPOON.",
+ "endSub": "Would you take a spoonful home?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE. EVERY DAY.",
+  "hl": "STRANGE MINUTE."
+ },
+ "youtube": {
+  "title": "What If You Landed On A Neutron Star? ⭐😳 #shorts",
+  "description": "A whole Sun crushed into a ball the size of a city. One teaspoon weighs about a billion tons. ⭐ Here's what would happen to you. 👇\n#space #neutronstar #whatif #astronomy #science #shorts",
+  "tags": [
+   "neutron star",
+   "what if",
+   "pulsar",
+   "teaspoon neutron star",
+   "kilonova gold",
+   "dense star",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ⭐ Would you take a spoonful home? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 3,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "1 SPOON =",
+   "1 BILLION TONS"
+  ],
+  "sub": "NEUTRON STAR"
+ },
+ "sources": [
+  "NASA: a sugar-cube of neutron-star material weighs ~1 billion tons; neutron stars pack more than the Sun's mass into a ~20 km city-sized sphere; surface gravity ~100–200 billion times Earth's (Astronomy.com / Live Science); pulsars spin up to ~716 times per second; the 2017 neutron-star merger GW170817 produced gold and other heavy elements"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if you landed on a neutron star?",
+   "hl": {
+    "landed": "y",
+    "neutron": "r",
+    "star?": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "boom",
+   "text": "It's what's left after a giant star explodes.",
+   "hl": {
+    "left": "y",
+    "explodes.": "r"
+   },
+   "sfx": [
+    {
+     "word": "explodes.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "city",
+   "text": "More mass than our Sun, crushed into a ball the size of a city.",
+   "hl": {
+    "Sun,": "y",
+    "city.": "r"
+   }
+  },
+  {
+   "scene": "spoon",
+   "text": "One teaspoon of it would weigh about a billion tons.",
+   "hl": {
+    "teaspoon": "y",
+    "billion": "r",
+    "tons.": "r"
+   }
+  },
+  {
+   "scene": "mountain",
+   "text": "That's a mountain, on a spoon.",
+   "hl": {
+    "mountain,": "y",
+    "spoon.": "y"
+   }
+  },
+  {
+   "scene": "gravity",
+   "text": "Its gravity is about a hundred billion times stronger than Earth's.",
+   "hl": {
+    "hundred": "r",
+    "billion": "r"
+   }
+  },
+  {
+   "scene": "flat",
+   "text": "You wouldn't land. You'd be flattened thinner than paper.",
+   "hl": {
+    "flattened": "r",
+    "paper.": "y"
+   }
+  },
+  {
+   "scene": "spin",
+   "text": "Some of them spin hundreds of times every second.",
+   "hl": {
+    "hundreds": "y",
+    "second.": "r"
+   }
+  },
+  {
+   "scene": "pulsar",
+   "text": "Their beams sweep space like a lighthouse. Pulsars.",
+   "hl": {
+    "lighthouse.": "y",
+    "Pulsars.": "r"
+   }
+  },
+  {
+   "scene": "gold",
+   "text": "And when two of them crash, they make gold.",
+   "hl": {
+    "crash,": "y",
+    "gold.": "r"
+   },
+   "sfx": [
+    {
+     "word": "crash,",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you take a spoonful home?",
+   "hl": {
+    "spoonful": "y",
+    "home?": "r"
+   }
+  }
+ ]
+}

@@ -1775,8 +1775,8 @@
    "series": "strange-minute",
    "episode": 33,
    "title": "Here's What Happens When The Moon Gets Closest 🌕😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1809,14 +1809,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:05:45Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:05:14Z",
-   "updated": "2026-12-03T19:05:45Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453062258,
-   "publish_time": "2026-12-03T16:00"
+   "publish_time": "2026-12-03T16:00",
+   "youtube_id": "Z9dIJdhMUXg",
+   "youtube_url": "https://www.youtube.com/shorts/Z9dIJdhMUXg"
   },
   "2026-12-03T19:00-strange-minute-ep34": {
    "id": "2026-12-03T19:00-strange-minute-ep34",
@@ -1824,8 +1830,8 @@
    "series": "strange-minute",
    "episode": 34,
    "title": "What If Earth Had Two Suns? ☀️☀️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1858,14 +1864,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:05:46Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:05:18Z",
-   "updated": "2026-12-03T19:05:46Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453062321,
-   "publish_time": "2026-12-03T19:00"
+   "publish_time": "2026-12-03T19:00",
+   "youtube_id": "2rIiIvKgFHQ",
+   "youtube_url": "https://www.youtube.com/shorts/2rIiIvKgFHQ"
   }
  }
 }

@@ -1,0 +1,187 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 17,
+ "title": "IT'S HAPPENING TO YOU · #14",
+ "stamp": "HOME · 11:20 PM",
+ "endTitle": "WARM AGAIN.",
+ "endSub": "Would you have used the oven?",
+ "youtube": {
+  "title": "Your Power Is Out. It's 5 Degrees Outside 🥶🏠 #shorts",
+  "description": "A winter storm knocked the power out. No heat, and the house is getting colder by the hour. 🥶 One move people make here is deadly.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #winterstorm #poweroutage #shorts",
+  "tags": [
+   "power outage winter",
+   "no heat",
+   "winter storm",
+   "stay warm without power",
+   "carbon monoxide",
+   "survival pov",
+   "winter safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have turned on the oven? 🥶👇 What's in your winter kit?"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NO POWER.",
+   "NO HEAT."
+  ],
+  "sub": "WINTER STORM · 11:20 PM"
+ },
+ "sources": [
+  "Ready.gov 'Power Outages' & 'Winter Weather': stay in one room, close off unneeded rooms, block drafts with towels, wear layers and a hat, eat and drink to fuel body heat; never use a gas stove/oven, grill, or generator indoors to heat (carbon monoxide); keep generators outside 20+ ft from windows; check on neighbors"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your power is out. It's five degrees outside.",
+   "hl": {
+    "out.": "r",
+    "five": "y",
+    "degrees": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "storm",
+   "text": "A winter storm took down the lines. No heat.",
+   "hl": {
+    "storm": "y",
+    "heat.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "drop",
+   "text": "Every hour, the house loses a few degrees.",
+   "hl": {
+    "hour,": "y",
+    "degrees.": "r"
+   },
+   "speed": 1.04,
+   "stamp": "HOME · 1:00 AM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people turn on the gas oven for heat. Mistake.",
+   "hl": {
+    "oven": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "why",
+   "text": "Ovens and grills indoors fill the air with carbon monoxide.",
+   "hl": {
+    "carbon": "r",
+    "monoxide.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "room",
+   "text": "So pick one small room, and close the doors.",
+   "hl": {
+    "one": "y",
+    "close": "y"
+   },
+   "speed": 1.04,
+   "stamp": "HOME · 1:10 AM"
+  },
+  {
+   "scene": "towels",
+   "text": "Stuff towels under the doors. Cover the windows.",
+   "hl": {
+    "towels": "y",
+    "windows.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "layers",
+   "text": "Layers. A hat. Socks. Blankets over your head, too.",
+   "hl": {
+    "Layers.": "y",
+    "hat.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "eat",
+   "text": "Eat something and drink water. Your body makes heat from food.",
+   "hl": {
+    "Eat": "y",
+    "heat": "r"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart slows down as you warm up.",
+   "hl": {
+    "slows": "y",
+    "warm": "y"
+   },
+   "speed": 1.02,
+   "sfx": [
+    {
+     "word": "slows",
+     "type": "heart"
+    }
+   ],
+   "stamp": "HOME · 3:30 AM"
+  },
+  {
+   "scene": "generator",
+   "text": "Generator? Only outside. Far from every window.",
+   "hl": {
+    "outside.": "y",
+    "window.": "r"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "neighbor",
+   "text": "And check on your neighbors. Especially the old ones.",
+   "hl": {
+    "neighbors.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "morning",
+   "text": "At 7 AM, the power clicks back on.",
+   "hl": {
+    "7": "y",
+    "AM,": "y",
+    "back": "y"
+   },
+   "speed": 1.02,
+   "say": "At seven A.M., the power clicks back on.",
+   "stamp": "HOME · 7:02 AM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have used the oven?",
+   "hl": {
+    "oven?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}

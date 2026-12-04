@@ -1,0 +1,153 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 36,
+ "title": "STRANGE MINUTE #36",
+ "stamp": "HD 140283 · 190 LY",
+ "endTitle": "ANCIENT.",
+ "endSub": "How old is the oldest star?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "This Tiny Star Looks Older Than The Universe ✨😳 #shorts",
+  "description": "HD 140283 — nicknamed Methuselah — once measured older than the universe itself. ✨ Here's how astronomers fixed the paradox. 👇\n#space #astronomy #methuselahstar #hubble #science #shorts",
+  "tags": [
+   "methuselah star",
+   "hd 140283",
+   "oldest star",
+   "older than the universe",
+   "hubble",
+   "star age",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ✨ Would you look for it with binoculars? 👇"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "OLDER THAN",
+   "THE UNIVERSE?"
+  ],
+  "sub": "HD 140283"
+ },
+ "sources": [
+  "NASA/Hubble (Bond et al. 2013): HD 140283 age 14.5 ± 0.8 billion years; ~190–200 light-years away in Libra, visible in binoculars; early estimates ~16 billion years; Tang & Joyce 2021: ~12 ± 0.5 Gyr; universe age 13.8 Gyr (Planck); extremely metal-poor (formed from nearly pristine gas)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny star looks older than the universe.",
+   "hl": {
+    "tiny": "y",
+    "older": "r",
+    "universe.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "text": "It's called HD 140283. Nickname: Methuselah.",
+   "hl": {
+    "140283.": "y",
+    "Methuselah.": "r"
+   },
+   "say": "It's called H D one four oh two eight three. Nickname: Methuselah."
+  },
+  {
+   "scene": "where",
+   "text": "It's about 190 light-years away. Binoculars can see it.",
+   "hl": {
+    "190": "y",
+    "Binoculars": "y"
+   },
+   "say": "It's about a hundred ninety light-years away. Binoculars can see it."
+  },
+  {
+   "scene": "old16",
+   "text": "Early estimates said: about 16 billion years old.",
+   "hl": {
+    "16": "r",
+    "billion": "r"
+   },
+   "say": "Early estimates said: about sixteen billion years old."
+  },
+  {
+   "scene": "universe",
+   "text": "But the universe is only 13.8 billion years old.",
+   "hl": {
+    "13.8": "y",
+    "billion": "y"
+   },
+   "say": "But the universe is only thirteen point eight billion years old."
+  },
+  {
+   "scene": "paradox",
+   "text": "A star can't be older than the universe itself.",
+   "hl": {
+    "can't": "r",
+    "older": "y"
+   }
+  },
+  {
+   "scene": "hubble",
+   "text": "In 2013, Hubble measured it again: 14.5 billion, plus or minus 800 million.",
+   "hl": {
+    "Hubble": "y",
+    "14.5": "r"
+   },
+   "say": "In twenty thirteen, Hubble measured it again: fourteen point five billion, plus or minus eight hundred million."
+  },
+  {
+   "scene": "newer",
+   "text": "Newer models say about 12 billion.",
+   "hl": {
+    "12": "y",
+    "billion.": "y"
+   },
+   "say": "Newer models say about twelve billion."
+  },
+  {
+   "scene": "first",
+   "text": "It's made of gas from some of the very first stars.",
+   "hl": {
+    "very": "y",
+    "first": "r"
+   }
+  },
+  {
+   "scene": "almost",
+   "text": "So it's almost as old as time itself.",
+   "hl": {
+    "almost": "y",
+    "time": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you look for it on a clear night?",
+   "hl": {
+    "clear": "y",
+    "night?": "r"
+   }
+  }
+ ]
+}
