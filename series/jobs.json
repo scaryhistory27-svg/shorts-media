@@ -2132,7 +2132,7 @@
    "series": "fearfiles-intercom",
    "episode": 1,
    "title": "Never Answer The Intercom After Midnight 🔔😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2162,12 +2162,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-04T18:59:06Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-04T18:59:25Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T18:59:01Z",
-   "updated": "2026-12-04T18:59:06Z"
+   "updated": "2026-12-04T18:59:25Z",
+   "metricool_id": 454584966,
+   "publish_time": "2026-12-04T19:30"
   }
  }
 }
