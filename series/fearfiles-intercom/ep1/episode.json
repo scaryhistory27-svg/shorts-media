@@ -1,0 +1,164 @@
+{
+ "series": "FearFiles: The Intercom",
+ "episode": 1,
+ "title": "FEARFILES: THE INTERCOM",
+ "stamp": "APT 6B · 12:31 AM",
+ "endTitle": "BUZZ.",
+ "endSub": "Who was in 6B?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "Never Answer The Intercom After Midnight 🔔😨 #shorts",
+  "description": "12:31 AM. The intercom buzzed. On the camera: an empty lobby. A voice asked for me by name. 🔔 Then I checked which apartment was calling.\n#horrorstory #scary #creepy #apartmenthorror #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "intercom",
+   "apartment horror",
+   "late night",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you buzz them in? 🔔👇 Did you spot the Watcher? 👁"
+ },
+ "cover": {
+  "seg": 9,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT CAME",
+   "FROM 6B."
+  ],
+  "sub": "THE INTERCOM · 12:31 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never answer the intercom after midnight.",
+   "hl": {
+    "Never": "r",
+    "intercom": "y",
+    "midnight.": "y"
+   },
+   "speed": 1.22,
+   "gap": 0.35
+  },
+  {
+   "scene": "buzz",
+   "text": "12:31 AM. My intercom buzzed.",
+   "hl": {
+    "12:31": "y",
+    "buzzed.": "r"
+   },
+   "say": "Twelve thirty-one A.M. My intercom buzzed.",
+   "sfx": [
+    {
+     "word": "buzzed.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "screen",
+   "text": "The camera showed the lobby. Empty.",
+   "hl": {
+    "lobby.": "y",
+    "Empty.": "r"
+   }
+  },
+  {
+   "scene": "voice",
+   "text": "But a voice said my name. Slowly. Like it was reading it.",
+   "hl": {
+    "name.": "r",
+    "reading": "y"
+   }
+  },
+  {
+   "scene": "who",
+   "text": "I said: Who is this?",
+   "hl": {
+    "Who": "y"
+   }
+  },
+  {
+   "scene": "voice",
+   "text": "It said: Let me up. It's cold down here.",
+   "hl": {
+    "cold": "r"
+   }
+  },
+  {
+   "scene": "panel",
+   "text": "I didn't press the button. I looked at the panel.",
+   "hl": {
+    "didn't": "y",
+    "panel.": "y"
+   }
+  },
+  {
+   "scene": "panel",
+   "text": "It shows which apartment is calling.",
+   "hl": {
+    "which": "y",
+    "calling.": "r"
+   }
+  },
+  {
+   "scene": "six",
+   "text": "It said: 6B.",
+   "hl": {
+    "6B.": "r"
+   },
+   "say": "It said: six B.",
+   "sfx": [
+    {
+     "word": "6B.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "mine",
+   "text": "I live in 6B.",
+   "hl": {
+    "6B.": "r"
+   },
+   "say": "I live in six B."
+  },
+  {
+   "scene": "hall",
+   "text": "Then the buzzing stopped. And my bedroom door opened.",
+   "hl": {
+    "stopped.": "y",
+    "bedroom": "r",
+    "opened.": "r"
+   },
+   "stamp": "APT 6B · 12:34 AM",
+   "sfx": [
+    {
+     "word": "opened.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "hall",
+   "text": "Someone inside whispered: Thanks for not letting it in.",
+   "hl": {
+    "inside": "r",
+    "not": "y"
+   },
+   "sfx": [
+    {
+     "word": "whispered:",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
