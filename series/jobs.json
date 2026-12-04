@@ -1973,8 +1973,8 @@
    "series": "fearfiles-nutcracker",
    "episode": 1,
    "title": "I Found My Nutcracker Facing My Bed 🎄😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2007,14 +2007,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:08:33Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:08:01Z",
-   "updated": "2026-12-03T19:08:33Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453066037,
-   "publish_time": "2026-12-03T17:00"
+   "publish_time": "2026-12-03T17:00",
+   "youtube_id": "23UL2R7V6IE",
+   "youtube_url": "https://www.youtube.com/shorts/23UL2R7V6IE"
   },
   "2026-12-03T20:00-fearfiles-frost-ep1": {
    "id": "2026-12-03T20:00-fearfiles-frost-ep1",
@@ -2022,8 +2028,8 @@
    "series": "fearfiles-frost",
    "episode": 1,
    "title": "Don't Read The Frost On Your Windshield ❄️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2056,14 +2062,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:08:35Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:08:06Z",
-   "updated": "2026-12-03T19:08:35Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453066164,
-   "publish_time": "2026-12-03T20:00"
+   "publish_time": "2026-12-03T20:00",
+   "youtube_id": "ZwpbBU2Wh9Y",
+   "youtube_url": "https://www.youtube.com/shorts/ZwpbBU2Wh9Y"
+  },
+  "2026-12-04T16:30-fearfiles-mailbox-ep1": {
+   "id": "2026-12-04T16:30-fearfiles-mailbox-ep1",
+   "slot": "2026-12-04T16:30",
+   "series": "fearfiles-mailbox",
+   "episode": 1,
+   "title": "My Mailbox Started Getting Letters From Me ✉️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-04T18:58:56Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-04T18:58:56Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-04T18:58:56Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-04T18:58:56Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-04T18:58:56Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-04T18:58:56Z",
+   "updated": "2026-12-04T18:58:56Z"
   }
  }
 }

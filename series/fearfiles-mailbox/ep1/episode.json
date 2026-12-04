@@ -1,0 +1,159 @@
+{
+ "series": "FearFiles: The Mailbox",
+ "episode": 1,
+ "title": "FEARFILES: THE MAILBOX",
+ "stamp": "DEC 4 · 8:50 PM",
+ "endTitle": "OPEN UP.",
+ "endSub": "Which one of you was outside?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "youtube": {
+  "title": "My Mailbox Started Getting Letters From Me ✉️😨 #shorts",
+  "description": "My handwriting. My signature. Dated tomorrow. Every letter described my next day exactly. ✉️ The last one said: don't open the door at 9:14.\n#horrorstory #scary #creepy #mystery #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "letters",
+   "time loop",
+   "mystery horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you open the door? ✉️👇"
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "DON'T OPEN",
+   "AT 9:14."
+  ],
+  "sub": "THE MAILBOX"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My mailbox started getting letters from me.",
+   "hl": {
+    "mailbox": "y",
+    "me.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "hand",
+   "text": "My handwriting. My signature. Dated tomorrow.",
+   "hl": {
+    "handwriting.": "y",
+    "tomorrow.": "r"
+   }
+  },
+  {
+   "scene": "first",
+   "text": "The first one said: You'll spill coffee on your white shirt.",
+   "hl": {
+    "coffee": "y",
+    "white": "y"
+   }
+  },
+  {
+   "scene": "coffee",
+   "text": "The next morning, I did.",
+   "hl": {
+    "did.": "r"
+   },
+   "stamp": "DEC 2 · 7:41 AM"
+  },
+  {
+   "scene": "second",
+   "text": "The second one said: The bus won't come. Walk.",
+   "hl": {
+    "bus": "y",
+    "Walk.": "y"
+   }
+  },
+  {
+   "scene": "bus",
+   "text": "It didn't come.",
+   "hl": {
+    "didn't": "r"
+   },
+   "stamp": "DEC 3 · 8:12 AM"
+  },
+  {
+   "scene": "third",
+   "text": "Today's letter was shaky. Like I wrote it in a hurry.",
+   "hl": {
+    "shaky.": "r",
+    "hurry.": "y"
+   },
+   "stamp": "DEC 4 · 5:30 PM"
+  },
+  {
+   "scene": "read",
+   "text": "It said: Don't open the door at 9:14.",
+   "hl": {
+    "Don't": "r",
+    "9:14.": "r"
+   },
+   "say": "It said: Don't open the door at nine fourteen.",
+   "sfx": [
+    {
+     "word": "9:14.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "clock",
+   "text": "It's 9:13.",
+   "hl": {
+    "9:13.": "r"
+   },
+   "say": "It's nine thirteen.",
+   "stamp": "DEC 4 · 9:13 PM"
+  },
+  {
+   "scene": "knock",
+   "text": "Someone knocks.",
+   "hl": {
+    "knocks.": "r"
+   },
+   "stamp": "DEC 4 · 9:14 PM",
+   "sfx": [
+    {
+     "word": "knocks.",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "voice",
+   "text": "And from the other side, my own voice says:",
+   "hl": {
+    "own": "r",
+    "voice": "r"
+   }
+  },
+  {
+   "scene": "voice",
+   "text": "Open up. I wrote you a letter.",
+   "hl": {
+    "Open": "r",
+    "letter.": "r"
+   },
+   "sfx": [
+    {
+     "word": "letter.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
