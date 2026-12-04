@@ -881,7 +881,7 @@
    "series": "case-closed",
    "episode": 17,
    "title": "Your Power Is Out. It's 5 Degrees Outside 🥶🏠 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -903,12 +903,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-04T19:13:04Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-04T19:13:46Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:03Z",
-   "updated": "2026-12-04T19:13:04Z"
+   "updated": "2026-12-04T19:13:46Z",
+   "metricool_id": 454602240,
+   "publish_time": "2026-12-04T20:30"
   }
  }
 }
