@@ -832,7 +832,7 @@
    "series": "case-closed",
    "episode": 16,
    "title": "The Crowd Is Crushing You. You Can't Breathe 😨🎤 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -854,12 +854,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-04T18:54:12Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-04T18:54:18Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-04T18:54:18Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-04T18:54:29Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T18:54:12Z",
-   "updated": "2026-12-04T18:54:12Z"
+   "updated": "2026-12-04T18:54:29Z",
+   "metricool_id": 454579601,
+   "publish_time": "2026-12-04T17:30"
   }
  }
 }
