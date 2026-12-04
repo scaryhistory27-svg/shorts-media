@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-03 ~11:15 LA (Thursday autopilot run)_
+_Updated: 2026-12-04 ~11:15 LA (Friday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -25,3 +25,4 @@ _Updated: 2026-12-03 ~11:15 LA (Thursday autopilot run)_
 - NOTE: horror/SM slot_overrides must be set for EACH day (morning default slots get skipped once past) — set next day's evening overrides in every run. Scratch helpers up.sh/fin.sh (scratchpad) automate upload/finalize.
 - **Dec 3 scheduled (LA):** SM #33 supermoon 16:00 (453062258), #34 two suns 19:00 (453062321); horror Nutcracker 17:00 (453066037), Frost 20:00 (453066164); ch4 #11 choking 17:30 (453060416), #12 black ice 20:30 (453062194). Dec 2 all published.
 - LESSON: horror last scene MUST call endCard(seg,t) (radiator Dec 2 shipped without end title). ch4 scripts need ≥14 lines to reach 40 s.
+- **Dec 4 scheduled (LA):** horror Mailbox 16:30 (454584924), Intercom 19:30 (454584966); SM #35 neutron star 17:00 (454602287), #36 Methuselah star 20:00 (454602334); ch4 #13 crowd crush 17:30 (454579601), #14 power outage 20:30 (454602240). Dec 3 all published.

@@ -1,6 +1,6 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
-## 2026-12-04 ~10:45 LA — Friday run IN PROGRESS (resume here after compaction)
+## 2026-12-04 ~11:15 LA — Friday run DONE: 6 Shorts scheduled (see CURRENT_STATE); SM Friday long video skipped (flop); no new stats pull (context saver).
 Slots: horror 16:30+19:30, SM 17:00+20:00, ch4 17:30+20:30. Mark Dec 3 posts published first. Helpers: scratchpad up.sh/fin.sh (upload/finalize). Horror last scene must call endCard. ch4 ≥14 lines. Long video (SM Friday) skipped (flop).
 
 ## 2026-12-03 ~11:15 LA — Thursday run DONE: 6 Shorts scheduled. Windsor 7d: Betelgeuse 1164/+5 subs, Lights 386/+3, Snowman 306/+3. Thursday forum long video skipped (long videos 3–23 views). vidIQ 3 credits.
