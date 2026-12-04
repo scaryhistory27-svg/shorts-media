@@ -1934,7 +1934,7 @@
    "series": "strange-minute",
    "episode": 36,
    "title": "This Tiny Star Looks Older Than The Universe ✨😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1964,12 +1964,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-04T19:13:16Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-04T19:13:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:12Z",
-   "updated": "2026-12-04T19:13:16Z"
+   "updated": "2026-12-04T19:13:49Z",
+   "metricool_id": 454602334,
+   "publish_time": "2026-12-04T20:00"
   }
  }
 }
