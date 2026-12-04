@@ -2083,7 +2083,7 @@
    "series": "fearfiles-mailbox",
    "episode": 1,
    "title": "My Mailbox Started Getting Letters From Me ✉️😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2113,12 +2113,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-04T18:59:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-04T18:59:23Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T18:58:56Z",
-   "updated": "2026-12-04T18:59:01Z"
+   "updated": "2026-12-04T18:59:23Z",
+   "metricool_id": 454584924,
+   "publish_time": "2026-12-04T16:30"
   },
   "2026-12-04T19:30-fearfiles-intercom-ep1": {
    "id": "2026-12-04T19:30-fearfiles-intercom-ep1",
@@ -2126,7 +2132,7 @@
    "series": "fearfiles-intercom",
    "episode": 1,
    "title": "Never Answer The Intercom After Midnight 🔔😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2148,12 +2154,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-04T18:59:01Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-04T18:59:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-04T18:59:06Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T18:59:01Z",
-   "updated": "2026-12-04T18:59:01Z"
+   "updated": "2026-12-04T18:59:06Z"
   }
  }
 }
