@@ -1885,7 +1885,7 @@
    "series": "strange-minute",
    "episode": 35,
    "title": "What If You Landed On A Neutron Star? ⭐😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1907,12 +1907,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-04T19:13:12Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-04T19:13:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:08Z",
-   "updated": "2026-12-04T19:13:08Z"
+   "updated": "2026-12-04T19:13:12Z"
+  },
+  "2026-12-04T20:00-strange-minute-ep36": {
+   "id": "2026-12-04T20:00-strange-minute-ep36",
+   "slot": "2026-12-04T20:00",
+   "series": "strange-minute",
+   "episode": 36,
+   "title": "This Tiny Star Looks Older Than The Universe ✨😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-04T19:13:12Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-04T19:13:12Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-04T19:13:12Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-04T19:13:12Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-04T19:13:12Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-04T19:13:12Z",
+   "updated": "2026-12-04T19:13:12Z"
   }
  }
 }
