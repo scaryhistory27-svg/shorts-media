@@ -1878,6 +1878,41 @@
    "publish_time": "2026-12-03T19:00",
    "youtube_id": "2rIiIvKgFHQ",
    "youtube_url": "https://www.youtube.com/shorts/2rIiIvKgFHQ"
+  },
+  "2026-12-04T17:00-strange-minute-ep35": {
+   "id": "2026-12-04T17:00-strange-minute-ep35",
+   "slot": "2026-12-04T17:00",
+   "series": "strange-minute",
+   "episode": 35,
+   "title": "What If You Landed On A Neutron Star? ⭐😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-04T19:13:08Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-04T19:13:08Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-04T19:13:08Z",
+   "updated": "2026-12-04T19:13:08Z"
   }
  }
 }
