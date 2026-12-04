@@ -722,8 +722,8 @@
    "series": "case-closed",
    "episode": 14,
    "title": "You're Choking And You're Home Alone 😨🍽️ #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -756,14 +756,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:03:58Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:03:42Z",
-   "updated": "2026-12-03T19:03:58Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453060416,
-   "publish_time": "2026-12-03T17:30"
+   "publish_time": "2026-12-03T17:30",
+   "youtube_id": "pl1PnqsQs5A",
+   "youtube_url": "https://www.youtube.com/shorts/pl1PnqsQs5A"
   },
   "2026-12-03T20:30-case-closed-ep15": {
    "id": "2026-12-03T20:30-case-closed-ep15",
@@ -771,8 +777,8 @@
    "series": "case-closed",
    "episode": 15,
    "title": "You're Skidding On Black Ice. Right Now 🧊🚗 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -805,14 +811,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-03T19:05:42Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-04T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-03T19:05:08Z",
-   "updated": "2026-12-03T19:05:42Z",
+   "updated": "2026-12-04T18:42:16Z",
    "metricool_id": 453062194,
-   "publish_time": "2026-12-03T20:30"
+   "publish_time": "2026-12-03T20:30",
+   "youtube_id": "mT3UXFKbix0",
+   "youtube_url": "https://www.youtube.com/shorts/mT3UXFKbix0"
+  },
+  "2026-12-04T17:30-case-closed-ep16": {
+   "id": "2026-12-04T17:30-case-closed-ep16",
+   "slot": "2026-12-04T17:30",
+   "series": "case-closed",
+   "episode": 16,
+   "title": "The Crowd Is Crushing You. You Can't Breathe 😨🎤 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-04T18:54:12Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-04T18:54:12Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-04T18:54:12Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-04T18:54:12Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-04T18:54:12Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-04T18:54:12Z",
+   "updated": "2026-12-04T18:54:12Z"
   }
  }
 }

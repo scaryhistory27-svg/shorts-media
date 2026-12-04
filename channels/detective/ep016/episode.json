@@ -1,0 +1,193 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 16,
+ "title": "IT'S HAPPENING TO YOU · #13",
+ "stamp": "CONCERT · 10:41 PM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Would you have stayed calm?",
+ "youtube": {
+  "title": "The Crowd Is Crushing You. You Can't Breathe 😨🎤 #shorts",
+  "description": "A concert, a sudden surge, and no room to move. 🎤 Your arms are pinned. Here's the boxer trick that saves your breath.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #crowdsafety #science #shorts",
+  "tags": [
+   "crowd crush",
+   "crowd surge",
+   "concert safety",
+   "how to survive a crowd crush",
+   "boxer stance",
+   "survival pov",
+   "festival safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have stayed calm? 🎤👇 Share this before your next concert."
+ },
+ "cover": {
+  "seg": 1,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NO ROOM",
+   "TO BREATHE."
+  ],
+  "sub": "CROWD SURGE · 10:41 PM"
+ },
+ "sources": [
+  "Prof. G. Keith Still (crowd science) via Scroll/NPR/Scientific American: keep your hands up by your chest like a boxer to protect breathing space; stay on your feet; go with the flow, don't push against it; move toward where the crowd thins out in the lulls between surges; if you fall, get up immediately; most deaths are compressive asphyxia, not trampling"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're in a crowd crush. You can't breathe.",
+   "hl": {
+    "crowd": "r",
+    "crush.": "r",
+    "breathe.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "pinned",
+   "text": "A concert. A sudden push. Your arms are pinned.",
+   "hl": {
+    "push.": "y",
+    "pinned.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "press",
+   "text": "Hundreds of people lean on your chest at once.",
+   "hl": {
+    "Hundreds": "r",
+    "chest": "y"
+   },
+   "speed": 1.04,
+   "stamp": "CONCERT · 10:41 PM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people fight it and push back. Mistake.",
+   "hl": {
+    "push": "y",
+    "back.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "why",
+   "text": "Pushing wastes air. And air is the real danger here.",
+   "hl": {
+    "air.": "r",
+    "danger": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "boxer",
+   "text": "So: hands up to your chest, like a boxer.",
+   "hl": {
+    "chest,": "y",
+    "boxer.": "y"
+   },
+   "speed": 1.04,
+   "stamp": "CONCERT · 10:42 PM"
+  },
+  {
+   "scene": "space",
+   "text": "That keeps a little pocket of space for your lungs.",
+   "hl": {
+    "pocket": "y",
+    "lungs.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "feet",
+   "text": "Stay on your feet. Bend your knees a little.",
+   "hl": {
+    "feet.": "y",
+    "knees": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "flow",
+   "text": "Go with the wave. Don't fight it.",
+   "hl": {
+    "wave.": "y",
+    "Don't": "r"
+   },
+   "speed": 1.02,
+   "sfx": [
+    {
+     "word": "wave.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is racing. Wait for the lull.",
+   "hl": {
+    "racing.": "r",
+    "lull.": "y"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "racing.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "edge",
+   "text": "In each lull, step toward where the crowd thins out.",
+   "hl": {
+    "lull,": "y",
+    "thins": "y"
+   },
+   "speed": 1.06,
+   "stamp": "CONCERT · 10:44 PM"
+  },
+  {
+   "scene": "fall",
+   "text": "If you fall, get up immediately.",
+   "hl": {
+    "fall,": "r",
+    "immediately.": "y"
+   },
+   "speed": 1.02
+  },
+  {
+   "scene": "out",
+   "text": "Three lulls later, you're at the edge. You breathe.",
+   "hl": {
+    "edge.": "y",
+    "breathe.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "CONCERT · 10:47 PM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have stayed calm?",
+   "hl": {
+    "calm?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}
