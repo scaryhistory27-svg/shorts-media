@@ -874,6 +874,41 @@
    "updated": "2026-12-04T18:54:29Z",
    "metricool_id": 454579601,
    "publish_time": "2026-12-04T17:30"
+  },
+  "2026-12-04T20:30-case-closed-ep17": {
+   "id": "2026-12-04T20:30-case-closed-ep17",
+   "slot": "2026-12-04T20:30",
+   "series": "case-closed",
+   "episode": 17,
+   "title": "Your Power Is Out. It's 5 Degrees Outside 🥶🏠 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-04T19:13:03Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-04T19:13:03Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-04T19:13:04Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-04T19:13:04Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-04T19:13:04Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-04T19:13:03Z",
+   "updated": "2026-12-04T19:13:04Z"
   }
  }
 }
