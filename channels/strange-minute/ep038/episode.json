@@ -1,0 +1,148 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 38,
+ "title": "STRANGE MINUTE #38",
+ "stamp": "55 CANCRI e · 41 LY",
+ "endTitle": "DIAMOND?",
+ "endSub": "Would you go mining there?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "youtube": {
+  "title": "Scientists Think This Planet Might Be Made Of Diamond 💎😳 #shorts",
+  "description": "55 Cancri e: twice Earth's size, an 18-hour year, a lava-hot surface — and maybe a diamond interior. 💎 Here's what we actually know. 👇\n#space #exoplanet #55cancrie #jwst #science #shorts",
+  "tags": [
+   "diamond planet",
+   "55 cancri e",
+   "exoplanet",
+   "james webb",
+   "carbon planet",
+   "lava world",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 💎 Would you go mining there? 👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "A DIAMOND",
+   "PLANET?"
+  ],
+  "sub": "55 CANCRI e"
+ },
+ "sources": [
+  "Madhusudhan et al. 2012 (Yale, ApJ Letters): 55 Cancri e could be carbon-rich, up to a third diamond — later disputed after the star's C/O ratio was revised; NASA: ~2× Earth's diameter, ~8 Earth masses, orbit 18 hours, ~41 light-years; Spitzer (Demory 2016): day side > 2,000 °C; Hu et al. 2024 (Nature, JWST): evidence of a secondary atmosphere"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists think this planet might be made of diamond.",
+   "hl": {
+    "planet": "y",
+    "diamond.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "text": "It's called 55 Cancri e. Forty-one light-years away.",
+   "hl": {
+    "Cancri": "y",
+    "Forty-one": "y"
+   },
+   "say": "It's called fifty-five Cancri e. Forty-one light-years away."
+  },
+  {
+   "scene": "size",
+   "text": "It's about twice as wide as Earth.",
+   "hl": {
+    "twice": "r"
+   }
+  },
+  {
+   "scene": "year",
+   "text": "A year there lasts just 18 hours.",
+   "hl": {
+    "18": "r",
+    "hours.": "y"
+   },
+   "say": "A year there lasts just eighteen hours."
+  },
+  {
+   "scene": "hot",
+   "text": "The surface is over 2,000 degrees Celsius. Hotter than lava.",
+   "hl": {
+    "2,000": "r",
+    "lava.": "y"
+   },
+   "say": "The surface is over two thousand degrees Celsius. Hotter than lava."
+  },
+  {
+   "scene": "diamond",
+   "text": "In 2012, a study said up to a third of it could be diamond.",
+   "hl": {
+    "third": "y",
+    "diamond.": "r"
+   },
+   "say": "In twenty twelve, a study said up to a third of it could be diamond."
+  },
+  {
+   "scene": "press",
+   "text": "Carbon, crushed under huge pressure, deep inside.",
+   "hl": {
+    "Carbon,": "y",
+    "pressure,": "r"
+   }
+  },
+  {
+   "scene": "doubt",
+   "text": "Later studies weren't so sure.",
+   "hl": {
+    "weren't": "r"
+   }
+  },
+  {
+   "scene": "webb",
+   "text": "In 2024, the James Webb telescope found signs of an atmosphere.",
+   "hl": {
+    "Webb": "y",
+    "atmosphere.": "r"
+   },
+   "say": "In twenty twenty-four, the James Webb telescope found signs of an atmosphere."
+  },
+  {
+   "scene": "strange",
+   "text": "Diamond world or not, it's one of the strangest planets we know.",
+   "hl": {
+    "strangest": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you go mining there?",
+   "hl": {
+    "mining": "y",
+    "there?": "r"
+   }
+  }
+ ]
+}

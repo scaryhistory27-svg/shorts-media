@@ -1,0 +1,157 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 37,
+ "title": "STRANGE MINUTE #37",
+ "stamp": "WHAT IF · 12,742 KM",
+ "endTitle": "38 MINUTES.",
+ "endSub": "Would you jump?",
+ "cta": {
+  "text": "NEW SPACE MINUTE EVERY DAY.",
+  "hl": "SPACE"
+ },
+ "youtube": {
+  "title": "What If You Jumped Into A Tunnel Through Earth? 🌍😳 #shorts",
+  "description": "Straight down, 12,742 km, out the other side of the planet. 🌍 Here's the wild physics of falling through Earth. 👇\n#space #earth #whatif #physics #science #shorts",
+  "tags": [
+   "tunnel through earth",
+   "gravity train",
+   "falling through earth",
+   "38 minutes",
+   "earth core",
+   "what if",
+   "physics",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Where would your tunnel come out? 👇 Did you spot Tick? ⏱"
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THROUGH",
+   "THE EARTH"
+  ],
+  "sub": "38 MINUTES"
+ },
+ "sources": [
+  "Klotz 2015 (American Journal of Physics, 'The gravity tunnel in a non-uniform Earth'): ~38 minutes to fall through Earth (42 min for uniform density); weightless at the center; without air you'd oscillate back and forth; Earth's diameter ~12,742 km; inner core ~5,200 °C (comparable to the Sun's surface, ~5,500 °C — USGS/NASA); gravity-train result: any straight frictionless chord takes ~42 min in a uniform Earth"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if you jumped into a tunnel through the Earth?",
+   "hl": {
+    "tunnel": "y",
+    "Earth?": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "down",
+   "text": "Straight down. Twelve thousand kilometers to the other side.",
+   "hl": {
+    "Straight": "y",
+    "Twelve": "r"
+   }
+  },
+  {
+   "scene": "faster",
+   "text": "You'd fall faster and faster.",
+   "hl": {
+    "faster": "y"
+   },
+   "sfx": [
+    {
+     "word": "fall",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "bullet",
+   "text": "By the center, you'd be moving faster than a bullet.",
+   "hl": {
+    "center,": "y",
+    "bullet.": "r"
+   }
+  },
+  {
+   "scene": "float",
+   "text": "Right at the center, you'd feel weightless.",
+   "hl": {
+    "weightless.": "r"
+   }
+  },
+  {
+   "scene": "slow",
+   "text": "Then gravity would start pulling you back.",
+   "hl": {
+    "back.": "y"
+   }
+  },
+  {
+   "scene": "pop",
+   "text": "You'd pop out the other side in about 38 minutes.",
+   "hl": {
+    "other": "y",
+    "38": "r"
+   },
+   "say": "You'd pop out the other side in about thirty-eight minutes."
+  },
+  {
+   "scene": "pop",
+   "text": "Weirdly, any straight tunnel through Earth takes about the same time.",
+   "hl": {
+    "any": "y",
+    "same": "r"
+   }
+  },
+  {
+   "scene": "forever",
+   "text": "Then fall back in. Again and again. Forever.",
+   "hl": {
+    "Again": "y",
+    "Forever.": "r"
+   }
+  },
+  {
+   "scene": "core",
+   "text": "In real life? The core is about as hot as the surface of the Sun.",
+   "hl": {
+    "core": "y",
+    "Sun.": "r"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "And air would slow you down until you stopped, right in the middle.",
+   "hl": {
+    "air": "y",
+    "middle.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you jump?",
+   "hl": {
+    "jump?": "r"
+   }
+  }
+ ]
+}
