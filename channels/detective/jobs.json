@@ -991,7 +991,7 @@
    "series": "case-closed",
    "episode": 19,
    "title": "A Bee Swarm Is Chasing You. Right Now 🐝😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1021,12 +1021,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-05T18:59:53Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:45Z",
-   "updated": "2026-12-05T18:58:49Z"
+   "updated": "2026-12-05T18:59:53Z",
+   "metricool_id": 455691509,
+   "publish_time": "2026-12-05T20:30"
   }
  }
 }
