@@ -942,7 +942,7 @@
    "series": "case-closed",
    "episode": 18,
    "title": "You're Adrift At Sea On A Life Raft 🌊😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -972,12 +972,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-05T18:58:45Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-05T18:59:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:40Z",
-   "updated": "2026-12-05T18:58:45Z"
+   "updated": "2026-12-05T18:59:51Z",
+   "metricool_id": 455691489,
+   "publish_time": "2026-12-05T17:30"
   },
   "2026-12-05T20:30-case-closed-ep19": {
    "id": "2026-12-05T20:30-case-closed-ep19",
@@ -985,7 +991,7 @@
    "series": "case-closed",
    "episode": 19,
    "title": "A Bee Swarm Is Chasing You. Right Now 🐝😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1007,12 +1013,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-05T18:58:45Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-05T18:58:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:45Z",
-   "updated": "2026-12-05T18:58:45Z"
+   "updated": "2026-12-05T18:58:49Z"
   }
  }
 }
