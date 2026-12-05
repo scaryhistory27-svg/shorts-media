@@ -832,8 +832,8 @@
    "series": "case-closed",
    "episode": 16,
    "title": "The Crowd Is Crushing You. You Can't Breathe 😨🎤 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -866,14 +866,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-04T18:54:29Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-05T18:44:11Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T18:54:12Z",
-   "updated": "2026-12-04T18:54:29Z",
+   "updated": "2026-12-05T18:44:11Z",
    "metricool_id": 454579601,
-   "publish_time": "2026-12-04T17:30"
+   "publish_time": "2026-12-04T17:30",
+   "youtube_id": "e1abLt4jQOc",
+   "youtube_url": "https://www.youtube.com/shorts/e1abLt4jQOc"
   },
   "2026-12-04T20:30-case-closed-ep17": {
    "id": "2026-12-04T20:30-case-closed-ep17",
@@ -881,8 +887,8 @@
    "series": "case-closed",
    "episode": 17,
    "title": "Your Power Is Out. It's 5 Degrees Outside 🥶🏠 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -915,14 +921,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-04T19:13:46Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-05T18:44:11Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:03Z",
-   "updated": "2026-12-04T19:13:46Z",
+   "updated": "2026-12-05T18:44:11Z",
    "metricool_id": 454602240,
-   "publish_time": "2026-12-04T20:30"
+   "publish_time": "2026-12-04T20:30",
+   "youtube_id": "JbV-woXSx6A",
+   "youtube_url": "https://www.youtube.com/shorts/JbV-woXSx6A"
   }
  }
 }

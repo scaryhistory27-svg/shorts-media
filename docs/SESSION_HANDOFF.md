@@ -1,5 +1,15 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
+## 2026-12-05 ~10:45 LA — Saturday run IN PROGRESS (context 86 % → compaction expected; RESUME HERE)
+Steps: 1) mark Dec 4 jobs (6, stage scheduled) published via getScheduledPosts of 3 brands (Dec 4 12:00–23:59 LA).
+2) next-slots: horror 16:00+19:00, SM 16:30+19:30, ch4 17:30+20:30 (overrides already set for Dec 5).
+3) Planned topics (no repeats checked against titles):
+   horror: "I found a voicemail from myself, left tomorrow" ✗(voicemail exists) → use "My dog started growling at the hallway mirror" (My X started) + "Never count the stairs in your own house" (Never).
+   SM: "What if the Earth stopped spinning for one second?" + "Scientists just found a planet made of diamond" (55 Cancri e, carbon-rich claim is disputed → say 'might be').
+   ch4: "You're trapped in a sinking elevator"✗ → "You're hit by a rogue wave on the beach" ✗(rip done) → use "You've fallen into a frozen river"✗(ice done) → USE: "You're lost at sea on a life raft" + "A bee swarm is chasing you" (run, cover face, don't jump in water — Texas A&M AgriLife).
+4) Helpers in scratchpad: up.sh <horror|sm|ch4> <slot> <series> <ep> <dir> <vname>; fin.sh <ch> <job> <mcid> <time> <vname>; qa.sh <dir> <name>; head.js (ch4 header), smhead.js (SM helpers). Scratchpad may be wiped → copy from previous ep scenes.js if missing.
+5) Rules: horror last scene calls endCard(seg,t); ch4 ≥14 lines; titles hook-first; check_hook + check_variety PASS; QA; publish; memory; report RU.
+
 ## 2026-12-04 ~11:15 LA — Friday run DONE: 6 Shorts scheduled (see CURRENT_STATE); SM Friday long video skipped (flop); no new stats pull (context saver).
 Slots: horror 16:30+19:30, SM 17:00+20:00, ch4 17:30+20:30. Mark Dec 3 posts published first. Helpers: scratchpad up.sh/fin.sh (upload/finalize). Horror last scene must call endCard. ch4 ≥14 lines. Long video (SM Friday) skipped (flop).
 

@@ -1885,8 +1885,8 @@
    "series": "strange-minute",
    "episode": 35,
    "title": "What If You Landed On A Neutron Star? ⭐😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1919,14 +1919,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-04T19:13:48Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-05T18:44:10Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:08Z",
-   "updated": "2026-12-04T19:13:48Z",
+   "updated": "2026-12-05T18:44:10Z",
    "metricool_id": 454602287,
-   "publish_time": "2026-12-04T17:00"
+   "publish_time": "2026-12-04T17:00",
+   "youtube_id": "AQ6OmJ0DoIM",
+   "youtube_url": "https://www.youtube.com/shorts/AQ6OmJ0DoIM"
   },
   "2026-12-04T20:00-strange-minute-ep36": {
    "id": "2026-12-04T20:00-strange-minute-ep36",
@@ -1934,8 +1940,8 @@
    "series": "strange-minute",
    "episode": 36,
    "title": "This Tiny Star Looks Older Than The Universe ✨😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1968,14 +1974,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-04T19:13:49Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-05T18:44:10Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-04T19:13:12Z",
-   "updated": "2026-12-04T19:13:49Z",
+   "updated": "2026-12-05T18:44:10Z",
    "metricool_id": 454602334,
-   "publish_time": "2026-12-04T20:00"
+   "publish_time": "2026-12-04T20:00",
+   "youtube_id": "7vboRFWi6Dw",
+   "youtube_url": "https://www.youtube.com/shorts/7vboRFWi6Dw"
   }
  }
 }
