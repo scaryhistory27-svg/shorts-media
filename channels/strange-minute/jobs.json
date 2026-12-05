@@ -2044,7 +2044,7 @@
    "series": "strange-minute",
    "episode": 38,
    "title": "Scientists Think This Planet Might Be Made Of Diamond 💎😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2074,12 +2074,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-05T18:59:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-05T19:00:00Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:59:01Z",
-   "updated": "2026-12-05T18:59:04Z"
+   "updated": "2026-12-05T19:00:00Z",
+   "metricool_id": 455691587,
+   "publish_time": "2026-12-05T19:30"
   }
  }
 }
