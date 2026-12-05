@@ -1,0 +1,151 @@
+{
+ "series": "FearFiles: The Stairs",
+ "episode": 1,
+ "title": "FEARFILES: THE STAIRS",
+ "stamp": "NIGHT 1 · 11:52 PM",
+ "endTitle": "COUNT AGAIN.",
+ "endSub": "How many stairs are in your house?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "Never Count The Stairs In Your Own House 🪜😨 #shorts",
+  "description": "Thirteen stairs. I've walked them a thousand times. Last night the power went out and I counted. 🪜 This morning there were fourteen.\n#horrorstory #scary #creepy #stairs #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "stairs",
+   "counting stairs",
+   "house horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Go count your stairs. How many? 🪜👇 Did you spot the Watcher? 👁"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "13 STAIRS.",
+   "NOW 14."
+  ],
+  "sub": "THE STAIRS"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never count the stairs in your own house.",
+   "hl": {
+    "Never": "r",
+    "count": "y",
+    "stairs": "y"
+   },
+   "speed": 1.22,
+   "gap": 0.35
+  },
+  {
+   "scene": "thirteen",
+   "text": "Mine has thirteen. I've walked them a thousand times.",
+   "hl": {
+    "thirteen.": "y",
+    "thousand": "y"
+   }
+  },
+  {
+   "scene": "dark",
+   "text": "Last night the power went out. I counted on the way up.",
+   "hl": {
+    "power": "y",
+    "counted": "r"
+   },
+   "stamp": "NIGHT 1 · 11:52 PM"
+  },
+  {
+   "scene": "count",
+   "text": "Thirteen.",
+   "hl": {
+    "Thirteen.": "y"
+   }
+  },
+  {
+   "scene": "morning",
+   "text": "This morning I counted again. Fourteen.",
+   "hl": {
+    "again.": "y",
+    "Fourteen.": "r"
+   },
+   "stamp": "DAY 2 · 7:10 AM",
+   "sfx": [
+    {
+     "word": "Fourteen.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "measure",
+   "text": "Same stairs. Same house. One more step.",
+   "hl": {
+    "Same": "y",
+    "more": "r"
+   }
+  },
+  {
+   "scene": "down",
+   "text": "Tonight I walked down in the dark, counting.",
+   "hl": {
+    "down": "y",
+    "counting.": "r"
+   },
+   "stamp": "NIGHT 2 · 11:58 PM"
+  },
+  {
+   "scene": "count",
+   "text": "Fifteen. Sixteen.",
+   "hl": {
+    "Fifteen.": "r",
+    "Sixteen.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Sixteen.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "bottom",
+   "text": "I never reached the bottom.",
+   "hl": {
+    "never": "r",
+    "bottom.": "y"
+   }
+  },
+  {
+   "scene": "voice",
+   "text": "Then, below me, something started counting back.",
+   "hl": {
+    "below": "y",
+    "counting": "r",
+    "back.": "r"
+   },
+   "sfx": [
+    {
+     "word": "back.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "voice",
+   "text": "Seventeen.",
+   "hl": {
+    "Seventeen.": "r"
+   }
+  }
+ ]
+}

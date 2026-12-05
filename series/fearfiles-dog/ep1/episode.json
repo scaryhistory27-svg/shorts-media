@@ -1,0 +1,137 @@
+{
+ "series": "FearFiles: The Corner",
+ "episode": 1,
+ "title": "FEARFILES: THE CORNER",
+ "stamp": "NIGHT 4 · 2:47 AM",
+ "endTitle": "GOOD BOY.",
+ "endSub": "What was under the bed?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… OR MISS WHAT HAPPENS NEXT.",
+  "hl": "SUBSCRIBE…"
+ },
+ "youtube": {
+  "title": "My Dog Started Growling At An Empty Corner 🐕😨 #shorts",
+  "description": "Every night, the same empty corner of my bedroom. Ears back, teeth out. 🐕 So I filmed it. The corner on the video wasn't empty.\n#horrorstory #scary #creepy #dogsknow #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "dog growling",
+   "dogs sense ghosts",
+   "bedroom horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Do you trust your dog's instincts? 🐕👇"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT WASN'T",
+   "EMPTY."
+  ],
+  "sub": "THE CORNER · 2:47 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My dog started growling at an empty corner.",
+   "hl": {
+    "dog": "y",
+    "growling": "r",
+    "empty": "y"
+   },
+   "speed": 1.24,
+   "gap": 0.35
+  },
+  {
+   "scene": "night",
+   "text": "Every night. The same empty corner.",
+   "hl": {
+    "Every": "y",
+    "empty": "r"
+   },
+   "stamp": "NIGHT 1 · 2:47 AM"
+  },
+  {
+   "scene": "teeth",
+   "text": "Ears back. Teeth out. He never growls.",
+   "hl": {
+    "Teeth": "r",
+    "never": "y"
+   }
+  },
+  {
+   "scene": "film",
+   "text": "So I filmed it, to show my friends.",
+   "hl": {
+    "filmed": "y"
+   },
+   "stamp": "NIGHT 3 · 2:47 AM"
+  },
+  {
+   "scene": "video",
+   "text": "On the video, he's staring at the corner.",
+   "hl": {
+    "staring": "y",
+    "corner.": "y"
+   }
+  },
+  {
+   "scene": "figure",
+   "text": "But on the video, the corner wasn't empty.",
+   "hl": {
+    "wasn't": "r",
+    "empty.": "r"
+   },
+   "sfx": [
+    {
+     "word": "empty.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "figure",
+   "text": "Someone was standing there. Facing the wall.",
+   "hl": {
+    "Someone": "r",
+    "wall.": "y"
+   }
+  },
+  {
+   "scene": "tonight",
+   "text": "Tonight, he growled again.",
+   "hl": {
+    "Tonight,": "y",
+    "growled": "r"
+   },
+   "stamp": "NIGHT 4 · 2:47 AM"
+  },
+  {
+   "scene": "bed",
+   "text": "But not at the corner. At my bed. Under it.",
+   "hl": {
+    "not": "y",
+    "Under": "r"
+   }
+  },
+  {
+   "scene": "bed",
+   "text": "Then something under the bed whispered his name.",
+   "hl": {
+    "whispered": "r",
+    "name.": "r"
+   },
+   "sfx": [
+    {
+     "word": "whispered",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
