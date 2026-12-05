@@ -2186,6 +2186,41 @@
    "publish_time": "2026-12-04T19:30",
    "youtube_id": "z0BTrKn1tro",
    "youtube_url": "https://www.youtube.com/shorts/z0BTrKn1tro"
+  },
+  "2026-12-05T16:00-fearfiles-dog-ep1": {
+   "id": "2026-12-05T16:00-fearfiles-dog-ep1",
+   "slot": "2026-12-05T16:00",
+   "series": "fearfiles-dog",
+   "episode": 1,
+   "title": "My Dog Started Growling At An Empty Corner 🐕😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-05T18:58:49Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-05T18:58:49Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-05T18:58:49Z",
+   "updated": "2026-12-05T18:58:49Z"
   }
  }
 }
