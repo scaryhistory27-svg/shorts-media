@@ -1,7 +1,7 @@
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
 ## 2026-12-05 ~10:45 LA — Saturday run IN PROGRESS (context 86 % → compaction expected; RESUME HERE)
-Steps: 1) mark Dec 4 jobs (6, stage scheduled) published via getScheduledPosts of 3 brands (Dec 4 12:00–23:59 LA).
+PROGRESS: Dec 4 marked published ✓. ch4 ep018 (raft, 17:30) + ep019 (bees, 20:30) written+preview OK, full renders started (logs scratchpad ep018.log ep019.log). NEXT: horror + SM scripts, then QA+publish all.
 2) next-slots: horror 16:00+19:00, SM 16:30+19:30, ch4 17:30+20:30 (overrides already set for Dec 5).
 3) Planned topics (no repeats checked against titles):
    horror: "I found a voicemail from myself, left tomorrow" ✗(voicemail exists) → use "My dog started growling at the hallway mirror" (My X started) + "Never count the stairs in your own house" (Never).

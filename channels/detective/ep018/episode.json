@@ -1,0 +1,191 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 18,
+ "title": "IT'S HAPPENING TO YOU · #15",
+ "stamp": "OPEN SEA · DAY 1",
+ "endTitle": "RESCUED.",
+ "endSub": "Would you have drunk the seawater?",
+ "youtube": {
+  "title": "You're Adrift At Sea On A Life Raft 🌊😨 #shorts",
+  "description": "The boat is gone. Just you, a raft and endless water. 🌊 Your thirst says drink the sea. That's the mistake that kills.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #lostatsea #science #shorts",
+  "tags": [
+   "lost at sea",
+   "life raft survival",
+   "drinking seawater",
+   "sea survival",
+   "rescue at sea",
+   "survival pov",
+   "ocean safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have drunk the seawater? 🌊👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "ALONE",
+   "AT SEA."
+  ],
+  "sub": "LIFE RAFT · DAY 1"
+ },
+ "sources": [
+  "US Coast Guard / NOAA / Red Cross sea-survival guidance: never drink seawater (salt overloads the kidneys and speeds dehydration); stay with the raft and near the last known position; shade from sun, stay dry; collect rainwater; signal with a mirror, whistle or bright cloth; ration energy"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're adrift at sea on a life raft.",
+   "hl": {
+    "adrift": "r",
+    "raft.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "gone",
+   "text": "The boat is gone. Just water, everywhere.",
+   "hl": {
+    "gone.": "r",
+    "everywhere.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "sun",
+   "text": "The sun is brutal. Your lips crack. You're so thirsty.",
+   "hl": {
+    "brutal.": "y",
+    "thirsty.": "r"
+   },
+   "speed": 1.06,
+   "stamp": "OPEN SEA · DAY 1"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people finally drink the seawater. Mistake.",
+   "hl": {
+    "seawater.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "salt",
+   "text": "Salt water dries you out faster. Your kidneys can't keep up.",
+   "hl": {
+    "faster.": "r",
+    "kidneys": "y"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "stay",
+   "text": "So stay with the raft. Rescuers search where you went missing.",
+   "hl": {
+    "stay": "y",
+    "missing.": "y"
+   },
+   "speed": 1.08,
+   "stamp": "OPEN SEA · DAY 1"
+  },
+  {
+   "scene": "shade",
+   "text": "Make shade. Cover your skin. Stay as dry as you can.",
+   "hl": {
+    "shade.": "y",
+    "dry": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "rest",
+   "text": "Move less. Every move costs water.",
+   "hl": {
+    "less.": "y",
+    "water.": "r"
+   },
+   "speed": 1.02
+  },
+  {
+   "scene": "rain",
+   "text": "When it rains, catch every drop.",
+   "hl": {
+    "rains,": "y",
+    "every": "y"
+   },
+   "speed": 1.02,
+   "stamp": "OPEN SEA · DAY 2",
+   "sfx": [
+    {
+     "word": "rains,",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "A plane hums far away. Your heart jumps.",
+   "hl": {
+    "plane": "y",
+    "jumps.": "r"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "jumps.",
+     "type": "heart"
+    }
+   ],
+   "stamp": "OPEN SEA · DAY 3"
+  },
+  {
+   "scene": "signal",
+   "text": "Flash a mirror at it. Wave something bright.",
+   "hl": {
+    "mirror": "y",
+    "bright.": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "seen",
+   "text": "The plane turns. It saw the flash.",
+   "hl": {
+    "turns.": "y",
+    "flash.": "y"
+   },
+   "speed": 1.02
+  },
+  {
+   "scene": "boat",
+   "text": "Hours later, a boat pulls you out.",
+   "hl": {
+    "boat": "y"
+   },
+   "speed": 1.02,
+   "stamp": "OPEN SEA · DAY 3"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have drunk the seawater?",
+   "hl": {
+    "seawater?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}

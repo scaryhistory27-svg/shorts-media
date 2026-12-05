@@ -1,0 +1,194 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 19,
+ "title": "IT'S HAPPENING TO YOU · #16",
+ "stamp": "TRAIL · 2:14 PM",
+ "endTitle": "YOU GOT AWAY.",
+ "endSub": "Would you have jumped in the pond?",
+ "youtube": {
+  "title": "A Bee Swarm Is Chasing You. Right Now 🐝😨 #shorts",
+  "description": "One kick of an old log, and the air turns into bees. 🐝 Your instinct says swat and jump in the pond. Both are mistakes.\nFor curiosity and safety awareness only. Not medical advice.\n#survival #pov #imagine #bees #science #shorts",
+  "tags": [
+   "bee swarm",
+   "africanized bees",
+   "how to escape bees",
+   "bee attack",
+   "run from bees",
+   "survival pov",
+   "outdoor safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have jumped in the pond? 🐝👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "RUN.",
+   "DON'T SWAT."
+  ],
+  "sub": "BEE SWARM · 2:14 PM"
+ },
+ "sources": [
+  "Texas A&M AgriLife / University of Arizona / UC IPM on stinging-bee attacks: run in a straight line to a car or building, pull your shirt over your face (bees target the head and are drawn to exhaled CO2), don't swat or flail, don't jump into water (bees wait above it), keep running — defensive bees may chase hundreds of meters; scrape out stingers quickly; seek medical help if many stings or allergy"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine a bee swarm is chasing you.",
+   "hl": {
+    "bee": "r",
+    "swarm": "r",
+    "chasing": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "log",
+   "text": "You kicked an old log. The air turned into bees.",
+   "hl": {
+    "log.": "y",
+    "bees.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "bees.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "face",
+   "text": "They go for your face. Your breath draws them in.",
+   "hl": {
+    "face.": "r",
+    "breath": "y"
+   },
+   "speed": 1.06,
+   "stamp": "TRAIL · 2:14 PM"
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people stop and swat at them. Mistake.",
+   "hl": {
+    "swat": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "swat",
+   "text": "Swatting makes them angrier, and you stop moving.",
+   "hl": {
+    "angrier,": "r",
+    "stop": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "run",
+   "text": "So run. Straight line. Don't stop.",
+   "hl": {
+    "run.": "y",
+    "Straight": "y",
+    "stop.": "r"
+   },
+   "speed": 1.02,
+   "stamp": "TRAIL · 2:15 PM"
+  },
+  {
+   "scene": "shirt",
+   "text": "Pull your shirt up over your nose and mouth.",
+   "hl": {
+    "shirt": "y",
+    "nose": "y"
+   },
+   "speed": 1.04
+  },
+  {
+   "scene": "pond",
+   "text": "You see a pond. Don't jump in. They'll wait for you above it.",
+   "hl": {
+    "pond.": "y",
+    "Don't": "r",
+    "wait": "r"
+   },
+   "speed": 1.1
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is pounding. Keep going.",
+   "hl": {
+    "pounding.": "r",
+    "going.": "y"
+   },
+   "speed": 1.04,
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "car",
+   "text": "Get inside a car or a building. Shut the door.",
+   "hl": {
+    "car": "y",
+    "building.": "y",
+    "Shut": "y"
+   },
+   "speed": 1.06,
+   "stamp": "TRAIL · 2:17 PM"
+  },
+  {
+   "scene": "few",
+   "text": "A few bees follow you in. That's okay. Move away from them.",
+   "hl": {
+    "few": "y",
+    "okay.": "y"
+   },
+   "speed": 1.08
+  },
+  {
+   "scene": "sting",
+   "text": "Scrape the stingers out fast, with a card or a fingernail.",
+   "hl": {
+    "Scrape": "y",
+    "fast,": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "doctor",
+   "text": "Many stings or trouble breathing? Get help right away.",
+   "hl": {
+    "breathing?": "r",
+    "help": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have jumped in the pond?",
+   "hl": {
+    "pond?": "r"
+   },
+   "speed": 1.0
+  }
+ ]
+}
