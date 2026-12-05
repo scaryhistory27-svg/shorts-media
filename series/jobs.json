@@ -2242,7 +2242,7 @@
    "series": "fearfiles-stairs",
    "episode": 1,
    "title": "Never Count The Stairs In Your Own House 🪜😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2272,12 +2272,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-05T18:58:57Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-05T18:59:56Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:53Z",
-   "updated": "2026-12-05T18:58:57Z"
+   "updated": "2026-12-05T18:59:56Z",
+   "metricool_id": 455691546,
+   "publish_time": "2026-12-05T19:00"
   }
  }
 }
