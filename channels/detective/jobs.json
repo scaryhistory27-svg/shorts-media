@@ -935,6 +935,41 @@
    "publish_time": "2026-12-04T20:30",
    "youtube_id": "JbV-woXSx6A",
    "youtube_url": "https://www.youtube.com/shorts/JbV-woXSx6A"
+  },
+  "2026-12-05T17:30-case-closed-ep18": {
+   "id": "2026-12-05T17:30-case-closed-ep18",
+   "slot": "2026-12-05T17:30",
+   "series": "case-closed",
+   "episode": 18,
+   "title": "You're Adrift At Sea On A Life Raft 🌊😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-05T18:58:40Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-05T18:58:40Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-05T18:58:40Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-05T18:58:40Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-05T18:58:40Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-05T18:58:40Z",
+   "updated": "2026-12-05T18:58:40Z"
   }
  }
 }
