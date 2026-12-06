@@ -1050,7 +1050,7 @@
    "series": "case-closed",
    "episode": 20,
    "title": "Your Pan Is On Fire. Don't Grab The Water 🔥😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1072,12 +1072,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:40Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:19:59Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:40Z",
-   "updated": "2026-12-06T19:18:40Z"
+   "updated": "2026-12-06T19:19:59Z",
+   "metricool_id": 456744879,
+   "publish_time": "2026-12-06T17:30"
   },
   "2026-12-06T20:30-case-closed-ep21": {
    "id": "2026-12-06T20:30-case-closed-ep21",
@@ -1085,7 +1099,7 @@
    "series": "case-closed",
    "episode": 21,
    "title": "Your Chest Feels Crushed. You're Home Alone 💔😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1107,12 +1121,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:41Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:41Z",
-   "updated": "2026-12-06T19:18:41Z"
+   "updated": "2026-12-06T19:19:01Z"
   }
  }
 }
