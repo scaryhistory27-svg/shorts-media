@@ -2329,6 +2329,41 @@
    "errors": [],
    "created": "2026-12-06T19:18:36Z",
    "updated": "2026-12-06T19:18:36Z"
+  },
+  "2026-12-06T20:00-fearfiles-streetlight-ep1": {
+   "id": "2026-12-06T20:00-fearfiles-streetlight-ep1",
+   "slot": "2026-12-06T20:00",
+   "series": "fearfiles-streetlight",
+   "episode": 1,
+   "title": "Never Look Outside When The Streetlight Goes Out 💡😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:37Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:37Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:37Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:37Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:37Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:37Z",
+   "updated": "2026-12-06T19:18:37Z"
   }
  }
 }
