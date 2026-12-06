@@ -2103,7 +2103,7 @@
    "series": "strange-minute",
    "episode": 39,
    "title": "You've Never Seen A Night Sky With Two Moons 🌕🌕😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2125,12 +2125,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:38Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:19:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:38Z",
-   "updated": "2026-12-06T19:18:38Z"
+   "updated": "2026-12-06T19:19:55Z",
+   "metricool_id": 456744838,
+   "publish_time": "2026-12-06T16:00"
   },
   "2026-12-06T19:30-strange-minute-ep40": {
    "id": "2026-12-06T19:30-strange-minute-ep40",
@@ -2138,7 +2152,7 @@
    "series": "strange-minute",
    "episode": 40,
    "title": "Here's What Happens If Earth Spun Twice As Fast 🌍💨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2160,12 +2174,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:39Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:39Z",
-   "updated": "2026-12-06T19:18:39Z"
+   "updated": "2026-12-06T19:19:01Z"
   }
  }
 }
