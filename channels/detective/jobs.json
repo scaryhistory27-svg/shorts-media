@@ -1078,6 +1078,41 @@
    "errors": [],
    "created": "2026-12-06T19:18:40Z",
    "updated": "2026-12-06T19:18:40Z"
+  },
+  "2026-12-06T20:30-case-closed-ep21": {
+   "id": "2026-12-06T20:30-case-closed-ep21",
+   "slot": "2026-12-06T20:30",
+   "series": "case-closed",
+   "episode": 21,
+   "title": "Your Chest Feels Crushed. You're Home Alone 💔😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:41Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:41Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:41Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:41Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:41Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:41Z",
+   "updated": "2026-12-06T19:18:41Z"
   }
  }
 }
