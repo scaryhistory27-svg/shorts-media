@@ -1,5 +1,12 @@
 ## 2026-12-06T19:16:02Z — auto checkpoint before context compaction
 
+## 2026-12-06 ~11:25 LA — Sunday run DONE
+- Dec 5 jobs (6) marked published (dog g2619YW_g4Q, stairs Ajq-ASSRZHU, SM37 bm6AWaHAuHc, SM38 5TTASsAO1h0, ch4 #15 VGx4XpEeSZc, #16 fW0I1WDRzG8).
+- Review (Metricool; Windsor quota out, vidIQ 3 cr): horror winners = outside watcher/closer (Wave Back 666, Snowman 328); SM winners = Earth/Moon what-ifs (~1k); ch4 winners = HOME emergencies (gas 1149, choking 1011, smoke 1004).
+- Dec 6 scheduled (QA+hook+variety PASS, custom covers): horror Footprints 17:00 (456744796), Streetlight 20:00 (456744812); SM #39 two moons 16:00 (456744838), #40 Earth 2x spin 19:30 (456744855); ch4 #17 grease fire 17:30 (456744879), #18 chest pain home alone 20:30 (456744897).
+- Dec 7 overrides set: horror 16:30/19:30, SM 17:00/20:00 (ch4 default 17:30/20:30). MONDAY run = weekly tasks (deep-research, xlsx, docs report, hour_test +7 d). Owner still hasn't answered horror 1/day / long-videos-off.
+- Lesson: up.sh push can be rejected if the Stop hook pushed meanwhile → git pull --rebase, push, use HEAD-pinned raw URLs.
+
 ```
 jobs file: series/jobs.json — 41 jobs
   done/scheduled: 2026-12-04T19:30-fearfiles-intercom-ep1  stage=published  title=Never Answer The Intercom After Midnight 🔔😨 #shorts  url=https://www.youtube.com/shorts/z0BTrKn1tro

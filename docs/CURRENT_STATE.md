@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-05 ~11:05 LA (Saturday autopilot run)_
+_Updated: 2026-12-06 ~11:25 LA (Sunday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Signature:** mid 3-s subscribe fragment; FearFiles Watcher eyes / SM hidden Tick; voice tag on end card. Detective: signature:false, own CASE CLOSED stamp.
@@ -28,3 +28,4 @@ _Updated: 2026-12-05 ~11:05 LA (Saturday autopilot run)_
 - **Dec 4 scheduled (LA):** horror Mailbox 16:30 (454584924), Intercom 19:30 (454584966); SM #35 neutron star 17:00 (454602287), #36 Methuselah star 20:00 (454602334); ch4 #13 crowd crush 17:30 (454579601), #14 power outage 20:30 (454602240). Dec 3 all published.
 
 - **Dec 5 scheduled:** horror Dog 16:00 / Stairs 19:00; SM #37 tunnel 16:30 / #38 diamond 19:30; ch4 #15 raft 17:30 / #16 bees 20:30. Dec 6 overrides set.
+- **Dec 6 scheduled:** horror Footprints 17:00 / Streetlight 20:00; SM #39 two moons 16:00 / #40 2x spin 19:30; ch4 #17 grease fire 17:30 / #18 chest pain 20:30. Winners: horror=watcher outside, SM=Earth/Moon what-if, ch4=HOME emergencies. Dec 7 overrides set.
