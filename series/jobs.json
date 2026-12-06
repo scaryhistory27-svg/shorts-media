@@ -2301,7 +2301,7 @@
    "series": "fearfiles-footprints",
    "episode": 1,
    "title": "I Found Footprints In The Snow. None Led Away 👣😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2323,12 +2323,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:36Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:00Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:00Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:19:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:36Z",
-   "updated": "2026-12-06T19:18:36Z"
+   "updated": "2026-12-06T19:19:51Z",
+   "metricool_id": 456744796,
+   "publish_time": "2026-12-06T17:00"
   },
   "2026-12-06T20:00-fearfiles-streetlight-ep1": {
    "id": "2026-12-06T20:00-fearfiles-streetlight-ep1",
@@ -2336,7 +2350,7 @@
    "series": "fearfiles-streetlight",
    "episode": 1,
    "title": "Never Look Outside When The Streetlight Goes Out 💡😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2358,12 +2372,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-06T19:18:37Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-06T19:19:00Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-06T19:19:00Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:37Z",
-   "updated": "2026-12-06T19:18:37Z"
+   "updated": "2026-12-06T19:19:00Z"
   }
  }
 }
