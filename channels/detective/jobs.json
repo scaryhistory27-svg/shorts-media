@@ -1043,6 +1043,41 @@
    "metricool_id": 455691509,
    "publish_time": "2026-12-05T20:30",
    "youtube_url": "https://www.youtube.com/shorts/fW0I1WDRzG8"
+  },
+  "2026-12-06T17:30-case-closed-ep20": {
+   "id": "2026-12-06T17:30-case-closed-ep20",
+   "slot": "2026-12-06T17:30",
+   "series": "case-closed",
+   "episode": 20,
+   "title": "Your Pan Is On Fire. Don't Grab The Water 🔥😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:40Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:40Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:40Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:40Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:40Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:40Z",
+   "updated": "2026-12-06T19:18:40Z"
   }
  }
 }
