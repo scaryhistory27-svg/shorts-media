@@ -2294,6 +2294,41 @@
    "metricool_id": 455691546,
    "publish_time": "2026-12-05T19:00",
    "youtube_url": "https://www.youtube.com/shorts/Ajq-ASSRZHU"
+  },
+  "2026-12-06T17:00-fearfiles-footprints-ep1": {
+   "id": "2026-12-06T17:00-fearfiles-footprints-ep1",
+   "slot": "2026-12-06T17:00",
+   "series": "fearfiles-footprints",
+   "episode": 1,
+   "title": "I Found Footprints In The Snow. None Led Away 👣😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:36Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:36Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:36Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:36Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:36Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:36Z",
+   "updated": "2026-12-06T19:18:36Z"
   }
  }
 }
