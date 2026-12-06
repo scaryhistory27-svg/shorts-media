@@ -1995,8 +1995,8 @@
    "series": "strange-minute",
    "episode": 37,
    "title": "What If You Jumped Into A Tunnel Through Earth? 🌍😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2029,14 +2029,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-05T18:59:58Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-06T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:57Z",
-   "updated": "2026-12-05T18:59:58Z",
+   "updated": "2026-12-06T18:42:01Z",
    "metricool_id": 455691571,
-   "publish_time": "2026-12-05T16:30"
+   "publish_time": "2026-12-05T16:30",
+   "youtube_url": "https://www.youtube.com/shorts/bm6AWaHAuHc"
   },
   "2026-12-05T19:30-strange-minute-ep38": {
    "id": "2026-12-05T19:30-strange-minute-ep38",
@@ -2044,8 +2049,8 @@
    "series": "strange-minute",
    "episode": 38,
    "title": "Scientists Think This Planet Might Be Made Of Diamond 💎😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2078,14 +2083,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-05T19:00:00Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-06T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:59:01Z",
-   "updated": "2026-12-05T19:00:00Z",
+   "updated": "2026-12-06T18:42:01Z",
    "metricool_id": 455691587,
-   "publish_time": "2026-12-05T19:30"
+   "publish_time": "2026-12-05T19:30",
+   "youtube_url": "https://www.youtube.com/shorts/5TTASsAO1h0"
   }
  }
 }

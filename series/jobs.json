@@ -2193,8 +2193,8 @@
    "series": "fearfiles-dog",
    "episode": 1,
    "title": "My Dog Started Growling At An Empty Corner 🐕😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2227,14 +2227,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-05T18:59:54Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-06T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:49Z",
-   "updated": "2026-12-05T18:59:54Z",
+   "updated": "2026-12-06T18:42:01Z",
    "metricool_id": 455691529,
-   "publish_time": "2026-12-05T16:00"
+   "publish_time": "2026-12-05T16:00",
+   "youtube_url": "https://www.youtube.com/shorts/g2619YW_g4Q"
   },
   "2026-12-05T19:00-fearfiles-stairs-ep1": {
    "id": "2026-12-05T19:00-fearfiles-stairs-ep1",
@@ -2242,8 +2247,8 @@
    "series": "fearfiles-stairs",
    "episode": 1,
    "title": "Never Count The Stairs In Your Own House 🪜😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2276,14 +2281,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-05T18:59:56Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-06T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-05T18:58:53Z",
-   "updated": "2026-12-05T18:59:56Z",
+   "updated": "2026-12-06T18:42:01Z",
    "metricool_id": 455691546,
-   "publish_time": "2026-12-05T19:00"
+   "publish_time": "2026-12-05T19:00",
+   "youtube_url": "https://www.youtube.com/shorts/Ajq-ASSRZHU"
   }
  }
 }

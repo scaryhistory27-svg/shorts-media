@@ -1,0 +1,194 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 20,
+ "title": "IT'S HAPPENING TO YOU · #17",
+ "stamp": "KITCHEN · 6:42 PM",
+ "endTitle": "FIRE OUT.",
+ "endSub": "Would you have grabbed the water?",
+ "youtube": {
+  "title": "Your Pan Is On Fire. Don't Grab The Water 🔥😨 #shorts",
+  "description": "One minute away from the stove, and the oil is in flames. 🔥 Your hand goes for the water. That's how kitchens burn down.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #firesafety #science #shorts",
+  "tags": [
+   "grease fire",
+   "kitchen fire",
+   "how to put out a grease fire",
+   "never use water on oil fire",
+   "fire safety",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have grabbed the water? 🔥👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "PAN ON",
+   "FIRE."
+  ],
+  "sub": "KITCHEN · 6:42 PM"
+ },
+ "sources": [
+  "NFPA & U.S. Fire Administration cooking-fire guidance: never use water on a grease fire; turn off the heat; cover the pan with a metal lid or cookie sheet; for a small fire pour on baking soda or salt (not flour); don't move or carry the pan; leave it covered until cool; if the fire grows, get out, close the door and call 911",
+  "Water flashes to steam (~1,700x volume expansion), throwing burning oil upward"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your pan is on fire.",
+   "hl": {
+    "pan": "r",
+    "fire.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "spread",
+   "text": "You looked away for one minute. Now flames reach the cabinets.",
+   "hl": {
+    "minute.": "y",
+    "cabinets.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "water",
+   "text": "Your hand goes for the water. Most people do this.",
+   "hl": {
+    "water.": "y",
+    "Most": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Mistake. Never pour water on burning oil.",
+   "hl": {
+    "Mistake.": "r",
+    "Never": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Mistake.",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "steam",
+   "text": "Water sinks under the oil and flashes into steam.",
+   "hl": {
+    "steam.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "fireball",
+   "text": "It throws burning oil up into a fireball.",
+   "hl": {
+    "fireball.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "fireball.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart rate doubles. Breathe. You have seconds.",
+   "hl": {
+    "doubles.": "r",
+    "seconds.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "doubles.",
+     "type": "heart"
+    }
+   ],
+   "stamp": "KITCHEN · 6:43 PM"
+  },
+  {
+   "scene": "burner",
+   "text": "First, turn off the burner.",
+   "hl": {
+    "off": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "lid",
+   "text": "Then slide a metal lid over the pan. No air, no fire.",
+   "hl": {
+    "lid": "y",
+    "air,": "y",
+    "fire.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sheet",
+   "text": "No lid? A cookie sheet. Or lots of baking soda.",
+   "hl": {
+    "sheet.": "y",
+    "baking": "y",
+    "soda.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "flour",
+   "text": "Never flour. It can burn too.",
+   "hl": {
+    "flour.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "cool",
+   "text": "Don't carry the pan outside. Leave it covered until it cools.",
+   "hl": {
+    "Don't": "r",
+    "covered": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "out",
+   "text": "If it spreads past the pan, get out, close the door, and call 911.",
+   "hl": {
+    "out,": "y",
+    "911.": "y"
+   },
+   "speed": 1.06,
+   "say": "If it spreads past the pan, get out, close the door, and call nine one one."
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have grabbed the water?",
+   "hl": {
+    "water?": "y"
+   },
+   "speed": 1.06
+  }
+ ]
+}

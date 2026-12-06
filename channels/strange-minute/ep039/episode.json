@@ -1,0 +1,176 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 39,
+ "title": "STRANGE MINUTE #39",
+ "stamp": "EARTH · 2 MOONS",
+ "endTitle": "TWO MOONS?",
+ "endSub": "Would you want a second Moon?",
+ "cta": {
+  "text": "MORE WHAT-IFS DAILY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "A 12-HOUR DAY",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH WITH",
+   "TWO MOONS"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "You've Never Seen A Night Sky With Two Moons 🌕🌕😳 #shorts",
+  "description": "Two Moons in the sky: brighter nights, wilder tides, eclipses everywhere. 🌕🌕 And a twist — Earth may already have had a second moon. 👇\n#space #moon #whatif #earth #science #shorts",
+  "tags": [
+   "two moons",
+   "what if earth had two moons",
+   "second moon",
+   "moon",
+   "tides",
+   "lunar far side",
+   "what if",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌕🌕 Would you want a second Moon? 👇 Did you spot Tick? ⏱"
+ },
+ "sources": [
+  "Jutzi & Asphaug 2011, Nature: a ~1,200-km companion moon may have collided slowly with the Moon, forming the far-side highlands (thicker crust)",
+  "Moon drives tides via gravity; a second large moon adds a second tidal pull; alignments raise spring-tide heights (NOAA tides basics)",
+  "Neil F. Comins, 'What If the Earth Had Two Moons?' — multiple large moons would perturb each other's orbits over time"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never seen a night sky with two moons.",
+   "hl": {
+    "never": "y",
+    "two": "y",
+    "moons.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "text": "Put a second Moon in the sky, right next to ours.",
+   "hl": {
+    "second": "y",
+    "Moon": "y"
+   }
+  },
+  {
+   "scene": "bright",
+   "text": "Nights would be brighter. Some nights would barely get dark.",
+   "hl": {
+    "brighter.": "y",
+    "dark.": "r"
+   }
+  },
+  {
+   "scene": "tides",
+   "text": "Tides would get wild, with two moons pulling on the oceans.",
+   "hl": {
+    "Tides": "y",
+    "wild,": "r"
+   }
+  },
+  {
+   "scene": "align",
+   "text": "When both moons line up, their pull adds together.",
+   "hl": {
+    "line": "y",
+    "together.": "y"
+   },
+   "sfx": [
+    {
+     "word": "together.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "surge",
+   "text": "High tides would climb much higher on the coasts.",
+   "hl": {
+    "higher": "r"
+   }
+  },
+  {
+   "scene": "eclipse",
+   "text": "And eclipses? Far more often.",
+   "hl": {
+    "eclipses?": "y",
+    "often.": "y"
+   }
+  },
+  {
+   "scene": "tug",
+   "text": "But two big moons don't share a sky peacefully. They tug on each other.",
+   "hl": {
+    "peacefully.": "r",
+    "tug": "y"
+   }
+  },
+  {
+   "scene": "crash",
+   "text": "Over time, one could slam into the other.",
+   "hl": {
+    "slam": "r"
+   },
+   "sfx": [
+    {
+     "word": "slam",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "twist",
+   "text": "Here's the twist: that may have already happened.",
+   "hl": {
+    "twist:": "y",
+    "already": "r"
+   }
+  },
+  {
+   "scene": "hit",
+   "text": "Some scientists think a small second moon hit ours, billions of years ago.",
+   "hl": {
+    "second": "y",
+    "billions": "y"
+   }
+  },
+  {
+   "scene": "far",
+   "text": "It could explain why the Moon's far side has a much thicker crust.",
+   "hl": {
+    "far": "y",
+    "thicker": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you want two moons tonight?",
+   "hl": {
+    "two": "y",
+    "tonight?": "y"
+   }
+  }
+ ]
+}

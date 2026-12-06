@@ -1,0 +1,157 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 40,
+ "title": "STRANGE MINUTE #40",
+ "stamp": "EARTH · 12-HOUR DAY",
+ "endTitle": "12-HOUR DAY.",
+ "endSub": "Would you trade your day for 12 hours?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH SPINS",
+   "2X FASTER"
+  ],
+  "sub": "WHAT HAPPENS?"
+ },
+ "youtube": {
+  "title": "Here's What Happens If Earth Spun Twice As Fast 🌍💨 #shorts",
+  "description": "A 12-hour day, 3,300 km/h at the equator, and oceans on the move. 🌍💨 Here's what a faster Earth would do. 👇\n#space #earth #whatif #physics #science #shorts",
+  "tags": [
+   "earth spinning faster",
+   "what if earth spun faster",
+   "12 hour day",
+   "earth rotation",
+   "equatorial bulge",
+   "ocean flooding",
+   "what if",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 What would you do with a 12-hour day? 👇"
+ },
+ "sources": [
+  "Equatorial rotation speed today ≈ 1,670 km/h (NASA); doubling the spin ≈ 3,340 km/h and a ~12-h day",
+  "Centrifugal acceleration at the equator ≈ 0.034 m/s² (~0.35% of g); it scales with spin² → ~1.4% at 2× spin",
+  "Faster rotation enlarges the equatorial bulge; oceans migrate toward the equator (Witze/NASA-style explainers on Earth spin changes)",
+  "Coriolis force scales with rotation rate — stronger deflection of winds and storm rotation"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens if Earth spun twice as fast.",
+   "hl": {
+    "twice": "y",
+    "fast.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "day",
+   "text": "A full day would last just twelve hours.",
+   "hl": {
+    "twelve": "y"
+   }
+  },
+  {
+   "scene": "cycle",
+   "text": "About six hours of sunlight. Then six hours of night.",
+   "hl": {
+    "six": "y",
+    "night.": "y"
+   }
+  },
+  {
+   "scene": "speed",
+   "text": "At the equator, you'd be moving over 3,300 kilometers an hour.",
+   "hl": {
+    "3,300": "y"
+   },
+   "say": "At the equator, you'd be moving over thirty-three hundred kilometers an hour.",
+   "sfx": [
+    {
+     "word": "hour.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "light",
+   "text": "You'd even feel a bit lighter there. Around one percent.",
+   "hl": {
+    "lighter": "y",
+    "percent.": "y"
+   }
+  },
+  {
+   "scene": "oceans",
+   "text": "Then the oceans would start to move.",
+   "hl": {
+    "oceans": "r",
+    "move.": "y"
+   }
+  },
+  {
+   "scene": "push",
+   "text": "Faster spin pushes water toward the equator.",
+   "hl": {
+    "equator.": "y"
+   }
+  },
+  {
+   "scene": "flood",
+   "text": "Coastal cities near the equator would flood.",
+   "hl": {
+    "flood.": "r"
+   }
+  },
+  {
+   "scene": "poles",
+   "text": "Near the poles, the sea would pull back and reveal new land.",
+   "hl": {
+    "new": "y",
+    "land.": "y"
+   }
+  },
+  {
+   "scene": "storms",
+   "text": "Winds and storms would spin harder all over the planet.",
+   "hl": {
+    "harder": "r"
+   }
+  },
+  {
+   "scene": "clock",
+   "text": "And your body clock? Completely lost.",
+   "hl": {
+    "lost.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you trade your day for twelve hours?",
+   "hl": {
+    "twelve": "y"
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 21,
+ "title": "IT'S HAPPENING TO YOU · #18",
+ "stamp": "LIVING ROOM · 9:04 PM",
+ "endTitle": "YOU MADE IT.",
+ "endSub": "Would you have called, or waited?",
+ "youtube": {
+  "title": "Your Chest Feels Crushed. You're Home Alone 💔😨 #shorts",
+  "description": "9 PM, home alone, and something is sitting on your chest. 💔 Most people wait it out. Here's what actually saves you.\nFor curiosity and safety awareness only. Not medical advice.\n#survival #pov #imagine #heartattack #science #shorts",
+  "tags": [
+   "heart attack",
+   "heart attack symptoms",
+   "heart attack home alone",
+   "what to do heart attack",
+   "call 911",
+   "survival pov",
+   "health awareness",
+   "benny"
+  ],
+  "first_comment": "Would YOU have called right away, or waited? 💔👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "HOME",
+   "ALONE."
+  ],
+  "sub": "CHEST PAIN · 9:04 PM"
+ },
+ "sources": [
+  "American Heart Association: heart attack warning signs (chest pressure/squeezing, pain spreading to arms, jaw, neck, back; shortness of breath); call 911 right away — EMS can begin treatment on arrival; don't drive yourself; chew aspirin only if advised by the 911 dispatcher/doctor and not allergic",
+  "NHLBI: 'time is muscle' — every minute without blood flow damages heart muscle; unlock the door and stay seated while waiting"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine your chest suddenly feels crushed.",
+   "hl": {
+    "chest": "r",
+    "crushed.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "alone",
+   "text": "It's nine at night. You're home alone.",
+   "hl": {
+    "alone.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "pressure",
+   "text": "It's like a weight on your chest, spreading into your arm and jaw.",
+   "hl": {
+    "weight": "r",
+    "arm": "y",
+    "jaw.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "weight",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "oxygen",
+   "text": "Part of your heart muscle is losing blood. Every minute counts.",
+   "hl": {
+    "blood.": "r",
+    "minute": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "wait",
+   "text": "Most people wait. They think it's heartburn. Mistake.",
+   "hl": {
+    "wait.": "y",
+    "Mistake.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Mistake.",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "drive",
+   "text": "Others try to drive to the hospital. Also a mistake.",
+   "hl": {
+    "drive": "y",
+    "mistake.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 right now. Say: chest pain.",
+   "hl": {
+    "911": "y",
+    "chest": "r",
+    "pain.": "r"
+   },
+   "speed": 1.06,
+   "say": "Call nine one one right now. Say: chest pain.",
+   "stamp": "LIVING ROOM · 9:05 PM"
+  },
+  {
+   "scene": "medics",
+   "text": "Paramedics can start treatment the moment they arrive.",
+   "hl": {
+    "treatment": "y",
+    "arrive.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "door",
+   "text": "Unlock your front door, so they can get in.",
+   "hl": {
+    "Unlock": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sit",
+   "text": "Then sit down. Don't walk around.",
+   "hl": {
+    "sit": "y",
+    "Don't": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sit",
+   "text": "Slow breaths. Help is already on the way.",
+   "hl": {
+    "Slow": "y",
+    "way.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "aspirin",
+   "text": "Aspirin? Only if the dispatcher says so, and you're not allergic.",
+   "hl": {
+    "dispatcher": "y",
+    "allergic.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sirens",
+   "text": "Sirens. Twelve minutes after your call. You made it.",
+   "hl": {
+    "Sirens.": "y",
+    "made": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Sirens.",
+     "type": "whoosh"
+    }
+   ],
+   "stamp": "LIVING ROOM · 9:16 PM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have called, or waited?",
+   "hl": {
+    "called,": "y",
+    "waited?": "y"
+   },
+   "speed": 1.06
+  }
+ ]
+}

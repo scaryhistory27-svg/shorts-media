@@ -1,0 +1,177 @@
+{
+ "series": "FearFiles: The Footprints",
+ "episode": 1,
+ "title": "FEARFILES: THE FOOTPRINTS",
+ "stamp": "DEC 6 · 6:40 AM",
+ "endTitle": "WHOSE FEET?",
+ "endSub": "Did you count the prints?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "next_promise": "THE STREETLIGHT",
+ "cover": {
+  "seg": 8,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "NONE LED",
+   "AWAY."
+  ],
+  "sub": "THE FOOTPRINTS"
+ },
+ "youtube": {
+  "title": "I Found Footprints In The Snow. None Led Away 👣😨 #shorts",
+  "description": "Bare footprints in fresh snow, all the way to my door. None leading away. 👣 And they were exactly my size.\n#horrorstory #scary #creepy #footprints #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "footprints in the snow",
+   "winter horror",
+   "scary story",
+   "fearfiles",
+   "creepy footprints"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Who left the prints? 👣👇"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found footprints in the snow leading to my door.",
+   "hl": {
+    "footprints": "y",
+    "door.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "away",
+   "text": "None of them led away.",
+   "hl": {
+    "None": "r",
+    "away.": "r"
+   }
+  },
+  {
+   "scene": "bare",
+   "text": "Bare feet. In December.",
+   "hl": {
+    "Bare": "y",
+    "December.": "y"
+   },
+   "sfx": [
+    {
+     "word": "December.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "rooms",
+   "text": "I live alone, so I searched every room.",
+   "hl": {
+    "alone,": "y",
+    "every": "y"
+   },
+   "sfx": [
+    {
+     "word": "room.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "locks",
+   "text": "Nobody. Every lock still closed from the inside.",
+   "hl": {
+    "Nobody.": "r",
+    "inside.": "y"
+   }
+  },
+  {
+   "scene": "closer",
+   "text": "Then I looked closer at the prints.",
+   "hl": {
+    "closer": "y"
+   }
+  },
+  {
+   "scene": "size",
+   "text": "Same size as mine. Same crooked toe.",
+   "hl": {
+    "mine.": "r",
+    "crooked": "y"
+   },
+   "sfx": [
+    {
+     "word": "toe.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "DEC 6 · 6:47 AM"
+  },
+  {
+   "scene": "around",
+   "text": "So I followed the snow around the house.",
+   "hl": {
+    "around": "y"
+   }
+  },
+  {
+   "scene": "window",
+   "text": "And found more prints, leading away from my bedroom window.",
+   "hl": {
+    "away": "y",
+    "bedroom": "r",
+    "window.": "r"
+   },
+   "sfx": [
+    {
+     "word": "window.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "bed",
+   "text": "The window I'd slept beside all night.",
+   "hl": {
+    "slept": "y",
+    "night.": "r"
+   }
+  },
+  {
+   "scene": "window",
+   "text": "Whatever came to my door... left from inside my room.",
+   "hl": {
+    "inside": "r",
+    "room.": "r"
+   }
+  },
+  {
+   "scene": "snow",
+   "text": "Tonight, it's snowing again.",
+   "hl": {
+    "again.": "y"
+   },
+   "stamp": "DEC 6 · 11:58 PM"
+  },
+  {
+   "scene": "final",
+   "text": "And there are footprints leading to my door.",
+   "hl": {
+    "footprints": "r",
+    "door.": "r"
+   },
+   "sfx": [
+    {
+     "word": "door.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}

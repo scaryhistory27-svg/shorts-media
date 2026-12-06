@@ -108,3 +108,12 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Decisions: horror = holiday/December everyday objects + "I found / I saw" hooks (wallet/lights pattern); SM = current sky/space news (Europa Clipper Earth flyby Dec 3, solstice Dec 21);
   ch4 = winter survival (CO poisoning, stranded in blizzard). TikTok stopped (owner).
 - Trend sources: spaceandsky.com Dec 2026 skywatching (Europa Clipper Dec 3, Geminids Dec 13–14, solstice Dec 21, supermoon Dec 23); NASA APOD Dec 1 (Dimorphos after DART); Wikipedia Europa Clipper (Earth flyby Dec 3 2026).
+
+## 2026-12-06 (Sun) — daily review (Metricool video stats; Windsor quota exhausted, vidIQ 3 credits)
+- FearFiles last 7 d: top Wave Back At The House Across The Street 666, Snowman Moved Closer 328, Nutcracker 182; flops Carolers 32, Thanksgiving Photo 33, Frost 37, Advent 38.
+  → "something outside watching / getting closer" wins; holiday gimmicks flop. Today: Footprints In The Snow (I found…) + Streetlight figure getting closer (Never…).
+- Strange Minute: top Earth Stood Straight 1081, Moon Closest 1038, Two Suns 957; flops NASA probe 5, Solar Flare 39, Coldest Place 59.
+  → Earth/Moon what-ifs win, pure news flops. Today: Two Moons + Earth spinning 2x.
+- It's Happening To You: top Gas You Can't Smell 1149, Choking Home Alone 1011, Smoke Alarm 3 AM 1004; outdoor cold ones weaker (black ice 197, blizzard 371, ice 265).
+  → HOME emergencies win. Today: grease fire (Your pan is on fire) + chest pain home alone.
+- Trend check (web, extended): ESA Hera found DART crater on Dimorphos (Phys.org, Nov 2026) — kept for a later "Scientists just…" slot; no Earth-specific Dec 2026 discovery found.

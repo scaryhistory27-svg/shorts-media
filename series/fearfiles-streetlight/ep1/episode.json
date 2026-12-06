@@ -1,0 +1,168 @@
+{
+ "series": "FearFiles: The Streetlight",
+ "episode": 1,
+ "title": "FEARFILES: THE STREETLIGHT",
+ "stamp": "NIGHT · 1:14 AM",
+ "endTitle": "NINE SECONDS.",
+ "endSub": "Where was he standing now?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "DON'T LOOK",
+   "OUTSIDE."
+  ],
+  "sub": "THE STREETLIGHT"
+ },
+ "youtube": {
+  "title": "Never Look Outside When The Streetlight Goes Out 💡😨 #shorts",
+  "description": "One lamp on my street. Every night at 1:14 it goes dark for nine seconds. 💡 Each time it comes back, he's closer.\n#horrorstory #scary #creepy #streetlight #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "streetlight",
+   "someone outside my window",
+   "night horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would YOU have closed the blinds? 💡👇 Did you spot the Watcher? 👁"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never look outside when the streetlight goes out.",
+   "hl": {
+    "Never": "r",
+    "streetlight": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "lamp",
+   "text": "There's one lamp on my street, right outside my window.",
+   "hl": {
+    "one": "y",
+    "window.": "y"
+   }
+  },
+  {
+   "scene": "clock",
+   "text": "Every night at 1:14, it goes dark. For exactly nine seconds.",
+   "hl": {
+    "1:14,": "y",
+    "nine": "r"
+   },
+   "say": "Every night at one fourteen, it goes dark. For exactly nine seconds."
+  },
+  {
+   "scene": "watch",
+   "text": "Last night, I stayed up and watched.",
+   "hl": {
+    "watched.": "y"
+   }
+  },
+  {
+   "scene": "under",
+   "text": "When it came back on, someone was standing under it.",
+   "hl": {
+    "someone": "r",
+    "under": "y"
+   },
+   "sfx": [
+    {
+     "word": "someone",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "facing",
+   "text": "Facing my house.",
+   "hl": {
+    "house.": "r"
+   }
+  },
+  {
+   "scene": "dark",
+   "text": "The light went out again. Nine seconds.",
+   "hl": {
+    "out": "y",
+    "Nine": "r"
+   }
+  },
+  {
+   "scene": "half",
+   "text": "Now he was halfway across the street.",
+   "hl": {
+    "halfway": "r"
+   },
+   "sfx": [
+    {
+     "word": "halfway",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "gate",
+   "text": "Out. On. He was at my gate.",
+   "hl": {
+    "Out.": "y",
+    "On.": "y",
+    "gate.": "r"
+   }
+  },
+  {
+   "scene": "blinds",
+   "text": "I shut the blinds and counted to nine.",
+   "hl": {
+    "blinds": "y",
+    "nine.": "y"
+   },
+   "sfx": [
+    {
+     "word": "blinds",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "slats",
+   "text": "Through the slats, the light came back on.",
+   "hl": {
+    "light": "y"
+   }
+  },
+  {
+   "scene": "slats",
+   "text": "The street was empty.",
+   "hl": {
+    "empty.": "r"
+   }
+  },
+  {
+   "scene": "bedlamp",
+   "text": "Then the lamp beside my bed went out.",
+   "hl": {
+    "lamp": "y",
+    "bed": "r",
+    "out.": "r"
+   },
+   "sfx": [
+    {
+     "word": "out.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
