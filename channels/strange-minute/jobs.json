@@ -2152,7 +2152,7 @@
    "series": "strange-minute",
    "episode": 40,
    "title": "Here's What Happens If Earth Spun Twice As Fast 🌍💨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2182,12 +2182,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:19:57Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:39Z",
-   "updated": "2026-12-06T19:19:01Z"
+   "updated": "2026-12-06T19:19:57Z",
+   "metricool_id": 456744855,
+   "publish_time": "2026-12-06T19:30"
   }
  }
 }
