@@ -1099,7 +1099,7 @@
    "series": "case-closed",
    "episode": 21,
    "title": "Your Chest Feels Crushed. You're Home Alone 💔😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1129,12 +1129,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-06T19:19:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:20:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:41Z",
-   "updated": "2026-12-06T19:19:01Z"
+   "updated": "2026-12-06T19:20:01Z",
+   "metricool_id": 456744897,
+   "publish_time": "2026-12-06T20:30"
   }
  }
 }
