@@ -2350,7 +2350,7 @@
    "series": "fearfiles-streetlight",
    "episode": 1,
    "title": "Never Look Outside When The Streetlight Goes Out 💡😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2380,12 +2380,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-06T19:19:00Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-06T19:19:53Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:37Z",
-   "updated": "2026-12-06T19:19:00Z"
+   "updated": "2026-12-06T19:19:53Z",
+   "metricool_id": 456744812,
+   "publish_time": "2026-12-06T20:00"
   }
  }
 }
