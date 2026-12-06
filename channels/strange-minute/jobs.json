@@ -2096,6 +2096,41 @@
    "metricool_id": 455691587,
    "publish_time": "2026-12-05T19:30",
    "youtube_url": "https://www.youtube.com/shorts/5TTASsAO1h0"
+  },
+  "2026-12-06T16:00-strange-minute-ep39": {
+   "id": "2026-12-06T16:00-strange-minute-ep39",
+   "slot": "2026-12-06T16:00",
+   "series": "strange-minute",
+   "episode": 39,
+   "title": "You've Never Seen A Night Sky With Two Moons 🌕🌕😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:38Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:38Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:38Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:38Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:38Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:38Z",
+   "updated": "2026-12-06T19:18:38Z"
   }
  }
 }
