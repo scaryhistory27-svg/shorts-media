@@ -2131,6 +2131,41 @@
    "errors": [],
    "created": "2026-12-06T19:18:38Z",
    "updated": "2026-12-06T19:18:38Z"
+  },
+  "2026-12-06T19:30-strange-minute-ep40": {
+   "id": "2026-12-06T19:30-strange-minute-ep40",
+   "slot": "2026-12-06T19:30",
+   "series": "strange-minute",
+   "episode": 40,
+   "title": "Here's What Happens If Earth Spun Twice As Fast 🌍💨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-06T19:18:39Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-06T19:18:39Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-06T19:18:39Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-06T19:18:39Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-06T19:18:39Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-06T19:18:39Z",
+   "updated": "2026-12-06T19:18:39Z"
   }
  }
 }
