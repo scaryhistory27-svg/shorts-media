@@ -1,3 +1,16 @@
+## 2026-12-06T18:07:19Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 41 jobs
+  done/scheduled: 2026-12-04T19:30-fearfiles-intercom-ep1  stage=published  title=Never Answer The Intercom After Midnight 🔔😨 #shorts  url=https://www.youtube.com/shorts/z0BTrKn1tro
+  done/scheduled: 2026-12-05T16:00-fearfiles-dog-ep1  stage=scheduled  title=My Dog Started Growling At An Empty Corner 🐕😨 #shorts  url=-
+  done/scheduled: 2026-12-05T19:00-fearfiles-stairs-ep1  stage=scheduled  title=Never Count The Stairs In Your Own House 🪜😨 #shorts  url=-
+  UNFINISHED: 2026-12-05T16:00-fearfiles-dog-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-05T19:00-fearfiles-stairs-ep1  stage=scheduled  status=active  retries=0
+2026-12-05T16:00-fearfiles-dog-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: d22cc1b Dec 5 run done: 6 Shorts scheduled, Dec 6 overrides
+```
+
 ## 2026-11-30T18:53:26Z — auto checkpoint before context compaction
 
 ## 2026-12-05 ~11:05 LA — Saturday run DONE
