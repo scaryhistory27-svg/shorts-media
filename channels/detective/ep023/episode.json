@@ -1,0 +1,190 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 23,
+ "title": "IT'S HAPPENING TO YOU · #20",
+ "stamp": "BASEMENT · 11:48 PM",
+ "endTitle": "STAYED DRY.",
+ "endSub": "Would you have stepped into the water?",
+ "youtube": {
+  "title": "Your Basement Is Flooding. Don't Step In 🌊⚡ #shorts",
+  "description": "Six hours of rain, and the basement is filling fast. 🌊 Your first move is to wade in and save your stuff. That water might be live.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #flood #science #shorts",
+  "tags": [
+   "flooded basement",
+   "basement flood",
+   "electrical safety",
+   "flood safety",
+   "electrocution water",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have stepped into the water? ⚡👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "STEP IN."
+  ],
+  "sub": "BASEMENT · 11:48 PM"
+ },
+ "sources": [
+  "American Red Cross / ESFi (Electrical Safety Foundation) flood guidance: never enter a flooded basement while power may be on — water touching outlets or appliances can be energized; turn off power at the main breaker only if you can reach it without standing in water, otherwise call the utility; never run a generator indoors (carbon monoxide); leave if water keeps rising"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your basement is flooding fast.",
+   "hl": {
+    "basement": "y",
+    "flooding": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "rain",
+   "text": "Six hours of rain, and now it's pouring in.",
+   "hl": {
+    "Six": "y",
+    "pouring": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "step",
+   "text": "Your first instinct: wade in and save your stuff.",
+   "hl": {
+    "wade": "y",
+    "stuff.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Mistake. That water might be electrified.",
+   "hl": {
+    "Mistake.": "r",
+    "electrified.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Mistake.",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "outlet",
+   "text": "It's already touching outlets and the washer.",
+   "hl": {
+    "outlets": "r",
+    "washer.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "current",
+   "text": "Electricity can spread through the water. You won't see it.",
+   "hl": {
+    "spread": "r",
+    "see": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "it.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is pounding. Stay on the stairs.",
+   "hl": {
+    "pounding.": "r",
+    "stairs.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "up",
+   "text": "Do not go down there.",
+   "hl": {
+    "not": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "current",
+   "text": "Even a few inches of water can carry a deadly current.",
+   "hl": {
+    "deadly": "r"
+   }
+  },
+  {
+   "scene": "breaker",
+   "text": "Shut off the main breaker, but only if you can reach it standing on dry ground.",
+   "hl": {
+    "main": "y",
+    "dry": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "call",
+   "text": "If you can't, call your power company.",
+   "hl": {
+    "power": "y",
+    "company.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "gen",
+   "text": "And never run a generator or pump engine indoors. Carbon monoxide.",
+   "hl": {
+    "never": "r",
+    "monoxide.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "rise",
+   "text": "If the water keeps rising, get out of the house.",
+   "hl": {
+    "rising,": "y",
+    "out": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have stepped into the water?",
+   "hl": {
+    "water?": "y"
+   },
+   "speed": 1.06
+  }
+ ]
+}

@@ -117,3 +117,10 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - It's Happening To You: top Gas You Can't Smell 1149, Choking Home Alone 1011, Smoke Alarm 3 AM 1004; outdoor cold ones weaker (black ice 197, blizzard 371, ice 265).
   → HOME emergencies win. Today: grease fire (Your pan is on fire) + chest pain home alone.
 - Trend check (web, extended): ESA Hera found DART crater on Dimorphos (Phys.org, Nov 2026) — kept for a later "Scientists just…" slot; no Earth-specific Dec 2026 discovery found.
+
+## 2026-12-07 (Monday weekly) — own data, week Nov 30 – Dec 6 (Metricool views)
+- Horror: "something outside watching / getting closer" wins (Wave Back 666, Nutcracker 182, Radiator 126); holiday gimmicks flop (Carolers 32, Frost 37, Snow Globe 66). → Dec 7: Doorbell man + Floodlight (outside presence).
+- Strange Minute: big Earth/Moon what-ifs ~1k (Earth Straight 1081, Moon Closest 1038, Two Suns 957); news hooks flop (NASA probe 5, Solar Flare 39). → Dec 7: Earth 2× size, a year on the Moon.
+- Ch4: home emergencies at 17:30 win (Gas 1149, Choking 1011, Smoke 1004); outdoor cold scenarios weaker (Ice 156, Avalanche 80). → Dec 7: tornado at home, flooded basement.
+- Hours: best views this week came at 16:00–18:30 LA (SM, ch4) and 21:30 (horror Wave Back). Dec 8–14 hour plan extended in log.json hour_test.
+- Long videos: comps flopped (23 / 3 views) → kept skipped this week.

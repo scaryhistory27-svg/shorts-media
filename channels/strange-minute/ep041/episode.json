@@ -1,0 +1,158 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 41,
+ "title": "STRANGE MINUTE #41",
+ "stamp": "EARTH · 2× SIZE",
+ "endTitle": "TOO BIG?",
+ "endSub": "Would you live on a 2× Earth?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "A YEAR ON THE MOON",
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH, BUT",
+   "TWICE AS BIG"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "What If Earth Were Twice As Big? 🌍😳 #shorts",
+  "description": "Double Earth's size: 8× the mass, 2× the gravity, flatter mountains — and rockets that can barely leave. 🌍🚀 👇\n#space #earth #whatif #gravity #science #shorts",
+  "tags": [
+   "what if earth was twice as big",
+   "super earth",
+   "gravity",
+   "escape velocity",
+   "bigger earth",
+   "space",
+   "what if",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Could humans still reach space? 👇 Did you spot Tick? ⏱"
+ },
+ "sources": [
+  "Same density, radius ×2 → mass ×8, surface gravity ×2 (g ∝ M/R²)",
+  "Escape velocity ∝ √(M/R): 11.2 → ~22.4 km/s",
+  "Max mountain height scales ~1/g (Weisskopf)",
+  "Hippke 2018 (Int. J. Astrobiology): chemical rockets become impractical on massive super-Earths"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth were twice as big?",
+   "hl": {
+    "twice": "y",
+    "big?": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "size",
+   "text": "Twice as wide, made of the same rock.",
+   "hl": {
+    "wide,": "y"
+   }
+  },
+  {
+   "scene": "mass",
+   "text": "That's eight times the mass.",
+   "hl": {
+    "eight": "y"
+   }
+  },
+  {
+   "scene": "heavy",
+   "text": "Gravity would double. You'd weigh twice as much.",
+   "hl": {
+    "double.": "r",
+    "twice": "y"
+   },
+   "sfx": [
+    {
+     "word": "double.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heavy",
+   "text": "A seventy-kilo person would feel like one hundred forty.",
+   "hl": {
+    "seventy-kilo": "y",
+    "forty.": "r"
+   }
+  },
+  {
+   "scene": "tired",
+   "text": "Every step, every stair, every jump. Exhausting.",
+   "hl": {
+    "Exhausting.": "r"
+   }
+  },
+  {
+   "scene": "flat",
+   "text": "Mountains couldn't grow as tall. The planet would be flatter.",
+   "hl": {
+    "flatter.": "y"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "It could hold on to a much thicker atmosphere.",
+   "hl": {
+    "thicker": "y"
+   }
+  },
+  {
+   "scene": "rocket",
+   "text": "But here's the scary part. Rockets.",
+   "hl": {
+    "scary": "r",
+    "Rockets.": "y"
+   }
+  },
+  {
+   "scene": "escape",
+   "text": "To leave, you'd need twice the speed. Twenty-two kilometers per second.",
+   "hl": {
+    "twice": "y",
+    "Twenty-two": "r"
+   }
+  },
+  {
+   "scene": "stuck",
+   "text": "With today's rockets, reaching space would be almost impossible.",
+   "hl": {
+    "impossible.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Bigger planet, smaller chance to explore. Would you live there?",
+   "hl": {
+    "Bigger": "y",
+    "smaller": "y"
+   }
+  }
+ ]
+}

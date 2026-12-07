@@ -1,0 +1,155 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 42,
+ "title": "STRANGE MINUTE #42",
+ "stamp": "MOON · DAY 365",
+ "endTitle": "ONE YEAR.",
+ "endSub": "Would you sign up for a year on the Moon?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "1 YEAR ON",
+   "THE MOON"
+  ],
+  "sub": "HERE'S WHAT HAPPENS"
+ },
+ "youtube": {
+  "title": "Here's What Happens If You Live On The Moon For A Year 🌕😳 #shorts",
+  "description": "Two-week days, −130 °C nights, razor-sharp dust and weak gravity that slowly changes your body. 🌕 Here's a year on the Moon. 👇\n#space #moon #artemis #astronaut #science #shorts",
+  "tags": [
+   "living on the moon",
+   "year on the moon",
+   "moon base",
+   "lunar gravity",
+   "artemis",
+   "astronaut health",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌕 Would you sign up for a year up there? 👇"
+ },
+ "sources": [
+  "NASA: lunar day ≈ 29.5 Earth days (≈2 weeks of daylight); surface ≈ +120 °C in sunlight, ≈ −130 °C at night",
+  "Moon gravity ≈ 1/6 of Earth",
+  "NASA HRP: astronauts in microgravity lose ~1–1.5% bone mass per month; muscle atrophy without exercise",
+  "Lunar regolith is sharp and abrasive (Apollo reports)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens if you live on the Moon for a year.",
+   "hl": {
+    "happens": "y",
+    "Moon": "y",
+    "year.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "step",
+   "text": "First, every step turns into a slow bounce. One-sixth gravity.",
+   "hl": {
+    "bounce.": "y",
+    "One-sixth": "y"
+   }
+  },
+  {
+   "scene": "day",
+   "text": "A single day lasts about two weeks.",
+   "hl": {
+    "two": "y",
+    "weeks.": "y"
+   }
+  },
+  {
+   "scene": "hot",
+   "text": "In sunlight, the ground hits 120 degrees Celsius.",
+   "hl": {
+    "120": "r"
+   },
+   "say": "In sunlight, the ground hits one hundred twenty degrees Celsius."
+  },
+  {
+   "scene": "night",
+   "text": "Then two weeks of night, at minus 130.",
+   "hl": {
+    "night,": "y",
+    "minus": "r"
+   },
+   "say": "Then two weeks of night, at minus one thirty."
+  },
+  {
+   "scene": "base",
+   "text": "So you live inside a sealed base, almost all the time.",
+   "hl": {
+    "sealed": "y"
+   }
+  },
+  {
+   "scene": "dust",
+   "text": "Moon dust is sharp like glass. It gets into everything.",
+   "hl": {
+    "glass.": "r",
+    "everything.": "y"
+   },
+   "sfx": [
+    {
+     "word": "glass.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "bones",
+   "text": "In weak gravity, your bones slowly thin out.",
+   "hl": {
+    "bones": "y",
+    "thin": "r"
+   }
+  },
+  {
+   "scene": "muscle",
+   "text": "Without hard daily exercise, muscles shrink too.",
+   "hl": {
+    "exercise,": "y",
+    "shrink": "r"
+   }
+  },
+  {
+   "scene": "home",
+   "text": "Back on Earth, your own body would feel incredibly heavy.",
+   "hl": {
+    "heavy.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you sign up for a year on the Moon?",
+   "hl": {
+    "year": "y",
+    "Moon?": "y"
+   }
+  }
+ ]
+}

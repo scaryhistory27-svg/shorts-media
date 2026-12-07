@@ -2402,6 +2402,41 @@
    "metricool_id": 456744812,
    "publish_time": "2026-12-06T20:00",
    "youtube_url": "https://www.youtube.com/shorts/pQSbhZoJqSQ"
+  },
+  "2026-12-07T19:30-fearfiles-floodlight-ep1": {
+   "id": "2026-12-07T19:30-fearfiles-floodlight-ep1",
+   "slot": "2026-12-07T19:30",
+   "series": "fearfiles-floodlight",
+   "episode": 1,
+   "title": "My Floodlight Started Turning On At 3 AM 💡😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-07T19:13:56Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-07T19:13:56Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-07T19:13:56Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-07T19:13:56Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-07T19:13:56Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-07T19:13:56Z",
+   "updated": "2026-12-07T19:13:56Z"
   }
  }
 }

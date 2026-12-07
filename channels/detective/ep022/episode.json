@@ -1,0 +1,198 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 22,
+ "title": "IT'S HAPPENING TO YOU · #19",
+ "stamp": "HOME · 4:17 PM",
+ "endTitle": "SHELTER HELD.",
+ "endSub": "Would you have looked out the window?",
+ "youtube": {
+  "title": "You're Home And The Tornado Siren Just Started 🌪️😨 #shorts",
+  "description": "The siren is wailing, your phone is screaming, and you have about ten minutes. 🌪️ Most people walk to the window.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #tornado #science #shorts",
+  "tags": [
+   "tornado",
+   "tornado warning",
+   "what to do in a tornado",
+   "tornado safety",
+   "storm shelter",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have looked out the window? 🌪️👇"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "10 MINUTES.",
+   "HIDE."
+  ],
+  "sub": "TORNADO · 4:17 PM"
+ },
+ "sources": [
+  "NWS / Ready.gov tornado safety: go to the lowest floor, a small interior room without windows (closet, bathroom, hallway); stay away from windows; cover head and neck with a mattress, blankets or helmet; don't open windows; average warning lead time ~10 minutes; strongest tornado winds exceed 300 km/h (EF5 > 200 mph)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're home alone when the tornado siren starts.",
+   "hl": {
+    "tornado": "r",
+    "siren": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "phone",
+   "text": "Your phone screams. Tornado warning. About ten minutes.",
+   "hl": {
+    "warning.": "r",
+    "ten": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "screams.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "window",
+   "text": "Most people walk to the window to look.",
+   "hl": {
+    "window": "y",
+    "look.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Mistake. Windows are the most dangerous place in the house.",
+   "hl": {
+    "Mistake.": "r",
+    "dangerous": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Mistake.",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "glass",
+   "text": "Wind can turn the glass into flying blades.",
+   "hl": {
+    "glass": "y",
+    "blades.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "blades.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heart",
+   "text": "Adrenaline floods your body. Use it. Move.",
+   "hl": {
+    "Adrenaline": "r",
+    "Move.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "body.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "down",
+   "text": "Go to the lowest floor of the house.",
+   "hl": {
+    "lowest": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "inner",
+   "text": "Find a small room with no windows. A closet or a bathroom.",
+   "hl": {
+    "no": "y",
+    "windows.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "cover",
+   "text": "Pull a mattress or blankets over you. Protect your head.",
+   "hl": {
+    "mattress": "y",
+    "head.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "helmet",
+   "text": "Got a bike helmet? Put it on.",
+   "hl": {
+    "helmet?": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "roar",
+   "text": "It sounds like a freight train passing over the house.",
+   "hl": {
+    "freight": "r",
+    "train": "r"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 4:29 PM"
+  },
+  {
+   "scene": "quiet",
+   "text": "Then silence. You stay down until it's officially over.",
+   "hl": {
+    "silence.": "y",
+    "over.": "y"
+   },
+   "speed": 1.06,
+   "stamp": "HOME · 4:33 PM"
+  },
+  {
+   "scene": "quiet",
+   "text": "When you come out, wear shoes. Glass and nails are everywhere.",
+   "hl": {
+    "shoes.": "y"
+   },
+   "stamp": "HOME · 4:33 PM"
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have looked out the window?",
+   "hl": {
+    "window?": "y"
+   },
+   "speed": 1.06
+  }
+ ]
+}
