@@ -1,0 +1,155 @@
+{
+ "series": "FearFiles: The Floodlight",
+ "episode": 1,
+ "title": "FEARFILES: THE FLOODLIGHT",
+ "stamp": "NIGHT · 3:00 AM",
+ "endTitle": "MOTION.",
+ "endSub": "Who walked past the door?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… OR MISS WHAT HAPPENS NEXT.",
+  "hl": "SUBSCRIBE…"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "IT'S GETTING",
+   "CLOSER."
+  ],
+  "sub": "THE FLOODLIGHT"
+ },
+ "youtube": {
+  "title": "My Floodlight Started Turning On At 3 AM 💡😨 #shorts",
+  "description": "Motion sensor. Empty camera. And every night the light that clicks on is closer to the house. 💡 So I unplugged them all.\n#horrorstory #scary #creepy #motionlight #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "motion sensor light",
+   "3am horror",
+   "scary story",
+   "fearfiles",
+   "something outside"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Would you open that door? 🚪👇 Did you spot the Watcher? 👁"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My floodlight started turning on at 3 AM.",
+   "hl": {
+    "floodlight": "y",
+    "3": "r",
+    "AM.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35,
+   "say": "My floodlight started turning on at three A.M."
+  },
+  {
+   "scene": "cam",
+   "text": "It's a motion sensor. But the camera shows nothing.",
+   "hl": {
+    "motion": "y",
+    "nothing.": "r"
+   }
+  },
+  {
+   "scene": "closer",
+   "text": "And every night, the light that clicks on is closer.",
+   "hl": {
+    "closer.": "r"
+   }
+  },
+  {
+   "scene": "gate",
+   "text": "First, the gate.",
+   "hl": {
+    "gate.": "y"
+   }
+  },
+  {
+   "scene": "drive",
+   "text": "Then the driveway.",
+   "hl": {
+    "driveway.": "y"
+   }
+  },
+  {
+   "scene": "porch",
+   "text": "Then the porch light, right under my window.",
+   "hl": {
+    "porch": "r",
+    "window.": "r"
+   },
+   "sfx": [
+    {
+     "word": "window.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "unplug",
+   "text": "So tonight, I unplugged every outdoor light.",
+   "hl": {
+    "unplugged": "y",
+    "every": "y"
+   }
+  },
+  {
+   "scene": "woke",
+   "text": "At three, I woke up anyway.",
+   "hl": {
+    "three,": "y",
+    "anyway.": "r"
+   },
+   "say": "At three, I woke up anyway."
+  },
+  {
+   "scene": "under",
+   "text": "Because there was light under my bedroom door.",
+   "hl": {
+    "light": "y",
+    "door.": "r"
+   },
+   "sfx": [
+    {
+     "word": "door.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "sensor",
+   "text": "The hallway light has a motion sensor too.",
+   "hl": {
+    "hallway": "y",
+    "too.": "r"
+   }
+  },
+  {
+   "scene": "alone",
+   "text": "And I live alone.",
+   "hl": {
+    "alone.": "r"
+   }
+  },
+  {
+   "scene": "final",
+   "text": "Something just walked past my door.",
+   "hl": {
+    "walked": "r",
+    "door.": "r"
+   },
+   "sfx": [
+    {
+     "word": "door.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}

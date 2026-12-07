@@ -1,4 +1,22 @@
+## 2026-12-07T18:49:08Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 43 jobs
+  done/scheduled: 2026-12-05T19:00-fearfiles-stairs-ep1  stage=published  title=Never Count The Stairs In Your Own House 🪜😨 #shorts  url=https://www.youtube.com/shorts/Ajq-ASSRZHU
+  done/scheduled: 2026-12-06T17:00-fearfiles-footprints-ep1  stage=published  title=I Found Footprints In The Snow. None Led Away 👣😨 #shorts  url=https://www.youtube.com/shorts/CDZF1vf4-EA
+  done/scheduled: 2026-12-06T20:00-fearfiles-streetlight-ep1  stage=published  title=Never Look Outside When The Streetlight Goes Out 💡😨 #shorts  url=https://www.youtube.com/shorts/pQSbhZoJqSQ
+  no unfinished jobs
+nothing to resume
+HEAD: 733a7f5 auto-checkpoint (precompact): 1 file(s)
+```
+
 ## 2026-12-07T07:52:15Z — auto checkpoint before context compaction
+
+## 2026-12-07 ~10:45 LA — MONDAY run IN PROGRESS (context 76 %; RESUME HERE after compaction)
+Plan: 1) mark Dec 6 jobs published (getScheduledPosts Dec 6 12:00–23:59 of 3 brands). 2) stats via Metricool YTVP02/17/06/09/11 per brand (Windsor quota may be out).
+3) next-slots: horror 16:30+19:30, SM 17:00+20:00, ch4 17:30+20:30. Winners: horror = watcher outside/closer; SM = Earth/Moon what-if; ch4 = HOME emergencies.
+4) make 6 Shorts with scratchpad helpers (head.js / smhead.js / up.sh / fin.sh / qa.sh; if scratchpad lost: rebuild head from channels/detective/ep021/scenes.js up to "function capShade", smhead from ep040 up to "function fastEarth").
+5) weekly (Monday): research notes + xlsx reports/weekly-2026-12-07.xlsx + short docs report; extend hour_test. Long videos skipped (flop).
 
 ```
 jobs file: series/jobs.json — 41 jobs

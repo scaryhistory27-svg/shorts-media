@@ -1,164 +1,166 @@
 {
- "series": "FearFiles: Doorbell",
+ "series": "FearFiles: The Doorbell",
  "episode": 1,
- "title": "FEARFILES #5: DOORBELL",
- "stamp": "BEDROOM · 3:04 AM",
- "endTitle": "DON'T LOOK.",
- "endSub": "What's in YOUR chime history?",
+ "title": "FEARFILES: THE DOORBELL",
+ "stamp": "DEC 7 · 7:12 AM",
+ "endTitle": "HE'S BACK.",
+ "endSub": "Did you see him in the window?",
  "music_level": 0.12,
  "cta": {
-  "text": "SUBSCRIBE… OR MISS WHAT HAPPENS NEXT.",
-  "hl": "SUBSCRIBE…"
+  "text": "DON'T WATCH ALONE. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
  },
- "next_promise": "THE MIRROR THAT SHOWS TOMORROW",
+ "next_promise": "THE FLOODLIGHT",
+ "cover": {
+  "seg": 7,
+  "frac": 0.8,
+  "top": "FEARFILES",
+  "lines": [
+   "HE NEVER",
+   "MOVED."
+  ],
+  "sub": "THE DOORBELL"
+ },
+ "youtube": {
+  "title": "I Found A Man On My Doorbell Camera. He Never Moved 🚪😨 #shorts",
+  "description": "Three hours on my porch, facing the door. No knock. No footprints. 🚪 Then, at 4:02, he turned his head.\n#horrorstory #scary #creepy #doorbellcamera #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "doorbell camera",
+   "ring camera horror",
+   "scary story",
+   "fearfiles",
+   "porch"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Did you see him before the end? 👀👇"
+ },
  "lines": [
   {
    "scene": "hook",
-   "text": "Never answer a doorbell that rings from your bedroom.",
+   "text": "I found a man on my doorbell camera.",
    "hl": {
-    "Never": "r",
-    "doorbell": "y",
-    "bedroom.": "r"
+    "man": "y",
+    "doorbell": "r"
    },
-   "speed": 1.25,
+   "speed": 1.2,
    "gap": 0.35
   },
   {
-   "scene": "notif",
-   "text": "3:04 AM. My phone lit up: person detected.",
-   "say": "Three oh four A.M. My phone lit up: person detected.",
+   "scene": "hours",
+   "text": "He never moved. Three hours, facing my door.",
    "hl": {
-    "3:04": "y",
-    "person": "r",
-    "detected.": "r"
+    "never": "r",
+    "Three": "y"
    }
   },
   {
-   "scene": "porch",
-   "text": "The front door camera showed an empty porch.",
+   "scene": "home",
+   "text": "I was home the whole time. I never heard a thing.",
    "hl": {
-    "empty": "y"
+    "home": "y",
+    "thing.": "r"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "No knock. No ring.",
+   "hl": {
+    "knock.": "y",
+    "ring.": "y"
    },
    "sfx": [
     {
-     "word": "camera",
-     "type": "buzz"
+     "word": "ring.",
+     "type": "creak"
     }
    ]
   },
   {
-   "scene": "me",
-   "text": "Then it chimed again. Not from the hallway.",
+   "scene": "porch",
+   "text": "This morning, I opened the door and looked.",
    "hl": {
-    "chimed": "y",
-    "Not": "r"
+    "looked.": "y"
    }
   },
   {
-   "scene": "under",
-   "text": "It was coming from under my bed.",
+   "scene": "steps",
+   "text": "Fresh snow on every step. Not one footprint.",
    "hl": {
-    "under": "r",
-    "bed.": "r"
+    "Not": "r",
+    "footprint.": "r"
    },
    "sfx": [
     {
-     "word": "under",
+     "word": "footprint.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "replay",
+   "text": "So I played the clip again.",
+   "hl": {
+    "again.": "y"
+   }
+  },
+  {
+   "scene": "turn",
+   "text": "At 4:02, he turns his head.",
+   "hl": {
+    "4:02,": "y",
+    "turns": "r"
+   },
+   "say": "At four oh two, he turns his head.",
+   "sfx": [
+    {
+     "word": "head.",
      "type": "heart"
     }
    ]
   },
   {
-   "scene": "history",
-   "text": "I opened the chime history.",
+   "scene": "window",
+   "text": "Not toward the street. Toward my window.",
    "hl": {
-    "history.": "y"
+    "window.": "r"
    }
   },
   {
-   "scene": "history",
-   "text": "Every night at 3:04. For eleven months.",
-   "say": "Every night at three oh four. For eleven months.",
+   "scene": "sitting",
+   "text": "Toward the couch where I'm sitting right now.",
    "hl": {
-    "3:04.": "r",
-    "eleven": "y"
+    "couch": "y",
+    "now.": "r"
    }
   },
   {
-   "scene": "boxes",
-   "text": "I moved in ten months ago.",
+   "scene": "live",
+   "text": "The camera is still live.",
    "hl": {
-    "ten": "r",
-    "months": "r"
+    "live.": "r"
    },
    "sfx": [
     {
-     "word": "ago.",
-     "type": "sting"
+     "word": "live.",
+     "type": "buzz"
     }
    ]
   },
   {
-   "scene": "whisper",
-   "text": "The last chime had a voice message.",
+   "scene": "back",
+   "text": "And he's back on my porch.",
    "hl": {
-    "voice": "y"
-   }
-  },
-  {
-   "scene": "whisper",
-   "text": "A whisper: don't look under the bed.",
-   "hl": {
-    "whisper:": "y",
-    "under": "r"
-   }
-  },
-  {
-   "scene": "me",
-   "text": "Look behind you.",
-   "hl": {
-    "behind": "r",
-    "you.": "r"
-   }
-  },
-  {
-   "scene": "behind",
-   "text": "So never answer a doorbell that rings from your bedroom.",
-   "hl": {
-    "never": "r",
-    "bedroom.": "r"
+    "back": "r",
+    "porch.": "r"
    },
    "sfx": [
     {
-     "word": "bedroom.",
+     "word": "porch.",
      "type": "sting"
     }
    ]
   }
- ],
- "youtube": {
-  "title": "FearFiles #5: My Doorbell Rang From Inside My Room 🔔😨 #shorts",
-  "description": "3:04 AM: person detected. The porch was empty. The chime came from under my bed. 🔔 Who rang it? 👀\n#horrorstory #scary #creepy #smarthome #fearfiles #shorts",
-  "tags": [
-   "horror story",
-   "scary",
-   "creepy",
-   "smart doorbell",
-   "smart home horror",
-   "scary story",
-   "horror animation",
-   "fearfiles"
-  ],
-  "first_comment": "New FearFiles case every day 🕯 Would YOU look behind you… or under the bed? 👇"
- },
- "cover": {
-  "seg": 11,
-  "frac": 0.75,
-  "top": "FEARFILES #5",
-  "lines": [
-   "IT RANG FROM",
-   "MY BEDROOM"
-  ],
-  "sub": "DOORBELL"
- }
+ ]
 }
