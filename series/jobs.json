@@ -2409,7 +2409,7 @@
    "series": "fearfiles-floodlight",
    "episode": 1,
    "title": "My Floodlight Started Turning On At 3 AM 💡😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2439,12 +2439,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-07T19:14:02Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-07T19:15:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:13:56Z",
-   "updated": "2026-12-07T19:14:02Z"
+   "updated": "2026-12-07T19:15:49Z",
+   "metricool_id": 458282870,
+   "publish_time": "2026-12-07T19:30"
   },
   "2026-12-07T16:30-fearfiles-porchman-ep1": {
    "id": "2026-12-07T16:30-fearfiles-porchman-ep1",
