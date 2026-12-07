@@ -1158,7 +1158,7 @@
    "series": "case-closed",
    "episode": 22,
    "title": "You're Home And The Tornado Siren Just Started 🌪️😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1188,12 +1188,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-07T19:14:52Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-07T19:15:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:47Z",
-   "updated": "2026-12-07T19:14:52Z"
+   "updated": "2026-12-07T19:15:55Z",
+   "metricool_id": 458282968,
+   "publish_time": "2026-12-07T17:30"
   },
   "2026-12-07T20:30-case-closed-ep23": {
    "id": "2026-12-07T20:30-case-closed-ep23",
@@ -1201,7 +1207,7 @@
    "series": "case-closed",
    "episode": 23,
    "title": "Your Basement Is Flooding. Don't Step In 🌊⚡ #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1223,12 +1229,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-07T19:14:52Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-07T19:14:57Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-07T19:14:57Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:52Z",
-   "updated": "2026-12-07T19:14:52Z"
+   "updated": "2026-12-07T19:14:57Z"
   }
  }
 }
