@@ -2409,7 +2409,7 @@
    "series": "fearfiles-floodlight",
    "episode": 1,
    "title": "My Floodlight Started Turning On At 3 AM 💡😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2431,12 +2431,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-07T19:13:56Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-07T19:14:02Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-07T19:14:02Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:13:56Z",
-   "updated": "2026-12-07T19:13:56Z"
+   "updated": "2026-12-07T19:14:02Z"
+  },
+  "2026-12-07T16:30-fearfiles-porchman-ep1": {
+   "id": "2026-12-07T16:30-fearfiles-porchman-ep1",
+   "slot": "2026-12-07T16:30",
+   "series": "fearfiles-porchman",
+   "episode": 1,
+   "title": "I Found A Man On My Doorbell Camera. He Never Moved 🚪😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-07T19:14:30Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-07T19:14:30Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-07T19:14:30Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-07T19:14:30Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-07T19:14:30Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-07T19:14:30Z",
+   "updated": "2026-12-07T19:14:30Z"
   }
  }
 }

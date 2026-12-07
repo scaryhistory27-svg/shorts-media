@@ -1,0 +1,166 @@
+{
+ "series": "FearFiles: The Doorbell",
+ "episode": 1,
+ "title": "FEARFILES: THE DOORBELL",
+ "stamp": "DEC 7 · 7:12 AM",
+ "endTitle": "HE'S BACK.",
+ "endSub": "Did you see him in the window?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "DON'T WATCH ALONE. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "THE FLOODLIGHT",
+ "cover": {
+  "seg": 7,
+  "frac": 0.8,
+  "top": "FEARFILES",
+  "lines": [
+   "HE NEVER",
+   "MOVED."
+  ],
+  "sub": "THE DOORBELL"
+ },
+ "youtube": {
+  "title": "I Found A Man On My Doorbell Camera. He Never Moved 🚪😨 #shorts",
+  "description": "Three hours on my porch, facing the door. No knock. No footprints. 🚪 Then, at 4:02, he turned his head.\n#horrorstory #scary #creepy #doorbellcamera #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "doorbell camera",
+   "ring camera horror",
+   "scary story",
+   "fearfiles",
+   "porch"
+  ],
+  "first_comment": "A new nightmare every day 🕯 Did you see him before the end? 👀👇"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a man on my doorbell camera.",
+   "hl": {
+    "man": "y",
+    "doorbell": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "hours",
+   "text": "He never moved. Three hours, facing my door.",
+   "hl": {
+    "never": "r",
+    "Three": "y"
+   }
+  },
+  {
+   "scene": "home",
+   "text": "I was home the whole time. I never heard a thing.",
+   "hl": {
+    "home": "y",
+    "thing.": "r"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "No knock. No ring.",
+   "hl": {
+    "knock.": "y",
+    "ring.": "y"
+   },
+   "sfx": [
+    {
+     "word": "ring.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "porch",
+   "text": "This morning, I opened the door and looked.",
+   "hl": {
+    "looked.": "y"
+   }
+  },
+  {
+   "scene": "steps",
+   "text": "Fresh snow on every step. Not one footprint.",
+   "hl": {
+    "Not": "r",
+    "footprint.": "r"
+   },
+   "sfx": [
+    {
+     "word": "footprint.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "replay",
+   "text": "So I played the clip again.",
+   "hl": {
+    "again.": "y"
+   }
+  },
+  {
+   "scene": "turn",
+   "text": "At 4:02, he turns his head.",
+   "hl": {
+    "4:02,": "y",
+    "turns": "r"
+   },
+   "say": "At four oh two, he turns his head.",
+   "sfx": [
+    {
+     "word": "head.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "window",
+   "text": "Not toward the street. Toward my window.",
+   "hl": {
+    "window.": "r"
+   }
+  },
+  {
+   "scene": "sitting",
+   "text": "Toward the couch where I'm sitting right now.",
+   "hl": {
+    "couch": "y",
+    "now.": "r"
+   }
+  },
+  {
+   "scene": "live",
+   "text": "The camera is still live.",
+   "hl": {
+    "live.": "r"
+   },
+   "sfx": [
+    {
+     "word": "live.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "back",
+   "text": "And he's back on my porch.",
+   "hl": {
+    "back": "r",
+    "porch.": "r"
+   },
+   "sfx": [
+    {
+     "word": "porch.",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}
