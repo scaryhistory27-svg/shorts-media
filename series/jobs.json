@@ -2452,7 +2452,7 @@
    "series": "fearfiles-porchman",
    "episode": 1,
    "title": "I Found A Man On My Doorbell Camera. He Never Moved 🚪😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2474,12 +2474,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-07T19:14:30Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-07T19:14:35Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-07T19:14:35Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-07T19:15:47Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:30Z",
-   "updated": "2026-12-07T19:14:30Z"
+   "updated": "2026-12-07T19:15:47Z",
+   "metricool_id": 458282822,
+   "publish_time": "2026-12-07T16:30"
   }
  }
 }
