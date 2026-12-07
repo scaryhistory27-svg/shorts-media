@@ -2260,7 +2260,7 @@
    "series": "strange-minute",
    "episode": 42,
    "title": "Here's What Happens If You Live On The Moon For A Year 🌕😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2290,12 +2290,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-07T19:14:47Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-07T19:15:53Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:43Z",
-   "updated": "2026-12-07T19:14:47Z"
+   "updated": "2026-12-07T19:15:53Z",
+   "metricool_id": 458282937,
+   "publish_time": "2026-12-07T20:00"
   }
  }
 }
