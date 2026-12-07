@@ -1,3 +1,9 @@
+## 2026-12-07 ~11:20 LA — MONDAY run DONE
+- 6 Shorts scheduled (ids in CURRENT_STATE). QA passed: all at −14.1…−14.3 LUFS, peak ≤ −1.0 dB, no silences, 41–48 s; hook + variety PASS.
+- Fixes: ch4 #19/#20 too short + same end title → added a safety line each, new end titles SHELTER HELD. / STAYED DRY.; doorbell slug collision → fearfiles-porchman, old Nov 23 episode restored.
+- Weekly: reports/weekly-2026-12-07.xlsx, RESEARCH_NOTES Dec 7 entry, hour plan Dec 8–14. Long videos skipped (flop). Docs report skipped (limit saver).
+- Next run (Tue Dec 8): mark Dec 7 published; slots horror 17:00/21:30, SM 16:00/19:00, ch4 17:30/20:30.
+
 ## 2026-12-07T18:49:08Z — auto checkpoint before context compaction
 
 ```
@@ -12,7 +18,7 @@ HEAD: 733a7f5 auto-checkpoint (precompact): 1 file(s)
 
 ## 2026-12-07T07:52:15Z — auto checkpoint before context compaction
 
-## 2026-12-07 ~10:45 LA — MONDAY run IN PROGRESS (context 76 %; RESUME HERE after compaction)
+## 2026-12-07 ~10:45 LA — MONDAY run (DONE, see the entry above)
 Plan: 1) mark Dec 6 jobs published (getScheduledPosts Dec 6 12:00–23:59 of 3 brands). 2) stats via Metricool YTVP02/17/06/09/11 per brand (Windsor quota may be out).
 3) next-slots: horror 16:30+19:30, SM 17:00+20:00, ch4 17:30+20:30. Winners: horror = watcher outside/closer; SM = Earth/Moon what-if; ch4 = HOME emergencies.
 4) make 6 Shorts with scratchpad helpers (head.js / smhead.js / up.sh / fin.sh / qa.sh; if scratchpad lost: rebuild head from channels/detective/ep021/scenes.js up to "function capShade", smhead from ep040 up to "function fastEarth").
