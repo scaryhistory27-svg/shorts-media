@@ -1207,7 +1207,7 @@
    "series": "case-closed",
    "episode": 23,
    "title": "Your Basement Is Flooding. Don't Step In 🌊⚡ #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1237,12 +1237,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-07T19:14:57Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-07T19:15:57Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:52Z",
-   "updated": "2026-12-07T19:14:57Z"
+   "updated": "2026-12-07T19:15:57Z",
+   "metricool_id": 458283002,
+   "publish_time": "2026-12-07T20:30"
   }
  }
 }
