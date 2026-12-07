@@ -1050,8 +1050,8 @@
    "series": "case-closed",
    "episode": 20,
    "title": "Your Pan Is On Fire. Don't Grab The Water 🔥😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1084,14 +1084,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-06T19:19:59Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-07T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:40Z",
-   "updated": "2026-12-06T19:19:59Z",
+   "updated": "2026-12-07T18:42:08Z",
    "metricool_id": 456744879,
-   "publish_time": "2026-12-06T17:30"
+   "publish_time": "2026-12-06T17:30",
+   "youtube_url": "https://www.youtube.com/shorts/uZLE8zztCos"
   },
   "2026-12-06T20:30-case-closed-ep21": {
    "id": "2026-12-06T20:30-case-closed-ep21",
@@ -1099,8 +1104,8 @@
    "series": "case-closed",
    "episode": 21,
    "title": "Your Chest Feels Crushed. You're Home Alone 💔😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1133,14 +1138,54 @@
     {
      "stage": "scheduled",
      "at": "2026-12-06T19:20:01Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-07T18:42:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-06T19:18:41Z",
-   "updated": "2026-12-06T19:20:01Z",
+   "updated": "2026-12-07T18:42:08Z",
    "metricool_id": 456744897,
-   "publish_time": "2026-12-06T20:30"
+   "publish_time": "2026-12-06T20:30",
+   "youtube_url": "https://www.youtube.com/shorts/jBCCXZk_pOQ"
+  },
+  "2026-12-07T17:30-case-closed-ep22": {
+   "id": "2026-12-07T17:30-case-closed-ep22",
+   "slot": "2026-12-07T17:30",
+   "series": "case-closed",
+   "episode": 22,
+   "title": "You're Home And The Tornado Siren Just Started 🌪️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-07T19:14:47Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-07T19:14:47Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-07T19:14:47Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-07T19:14:47Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-07T19:14:47Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-07T19:14:47Z",
+   "updated": "2026-12-07T19:14:47Z"
   }
  }
 }
