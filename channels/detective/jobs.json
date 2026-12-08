@@ -1266,7 +1266,7 @@
    "series": "case-closed",
    "episode": 24,
    "title": "Your Christmas Tree Just Caught Fire. Don't Grab Water 🎄🔥 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1296,12 +1296,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-08T19:05:14Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-08T19:06:20Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:05:09Z",
-   "updated": "2026-12-08T19:05:14Z"
+   "updated": "2026-12-08T19:06:20Z",
+   "metricool_id": 459785600,
+   "publish_time": "2026-12-08T17:30"
   },
   "2026-12-08T20:30-case-closed-ep25": {
    "id": "2026-12-08T20:30-case-closed-ep25",
@@ -1309,7 +1315,7 @@
    "series": "case-closed",
    "episode": 25,
    "title": "Your Car Just Stalled On The Train Tracks 🚆😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -1331,12 +1337,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-08T19:05:14Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-08T19:05:19Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-08T19:05:19Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:05:14Z",
-   "updated": "2026-12-08T19:05:14Z"
+   "updated": "2026-12-08T19:05:19Z"
   }
  }
 }
