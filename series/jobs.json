@@ -2566,7 +2566,7 @@
    "series": "fearfiles-idlecar",
    "episode": 1,
    "title": "I Found A Car Idling Outside My House. Nobody's Inside 🚗😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2596,12 +2596,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-08T19:06:13Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:04:54Z",
-   "updated": "2026-12-08T19:04:59Z"
+   "updated": "2026-12-08T19:06:13Z",
+   "metricool_id": 459785504,
+   "publish_time": "2026-12-08T21:30"
   }
  }
 }
