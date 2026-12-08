@@ -2320,7 +2320,7 @@
    "series": "strange-minute",
    "episode": 43,
    "title": "This Tiny Asteroid Has Been Following Earth For 100 Years 🌍☄️ #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2342,12 +2342,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-08T19:05:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-08T19:05:04Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:04:59Z",
-   "updated": "2026-12-08T19:04:59Z"
+   "updated": "2026-12-08T19:05:04Z"
+  },
+  "2026-12-08T19:00-strange-minute-ep44": {
+   "id": "2026-12-08T19:00-strange-minute-ep44",
+   "slot": "2026-12-08T19:00",
+   "series": "strange-minute",
+   "episode": 44,
+   "title": "What If You Visited A Planet Where It Rains Glass? 🌧️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-08T19:05:04Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-08T19:05:04Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-08T19:05:04Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-08T19:05:04Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-08T19:05:04Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-08T19:05:04Z",
+   "updated": "2026-12-08T19:05:04Z"
   }
  }
 }
