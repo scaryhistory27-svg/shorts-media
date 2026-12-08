@@ -1259,6 +1259,41 @@
    "metricool_id": 458283002,
    "publish_time": "2026-12-07T20:30",
    "youtube_url": "https://www.youtube.com/shorts/lTTPUP_cglg"
+  },
+  "2026-12-08T17:30-case-closed-ep24": {
+   "id": "2026-12-08T17:30-case-closed-ep24",
+   "slot": "2026-12-08T17:30",
+   "series": "case-closed",
+   "episode": 24,
+   "title": "Your Christmas Tree Just Caught Fire. Don't Grab Water 🎄🔥 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-08T19:05:09Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-08T19:05:09Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-08T19:05:09Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-08T19:05:09Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-08T19:05:09Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-08T19:05:09Z",
+   "updated": "2026-12-08T19:05:09Z"
   }
  }
 }
