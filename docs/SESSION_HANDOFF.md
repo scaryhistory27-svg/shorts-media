@@ -1,3 +1,8 @@
+## 2026-12-08 ~11:10 LA — Tuesday run DONE
+- Dec 7 six posts marked published. 6 new Shorts scheduled (ids in CURRENT_STATE); QA all pass (−14.2…−14.3 LUFS, peak ≤ −1.4 dB, no silence, 41–54 s; hook + variety PASS).
+- Fixes: hooks too long (idlecar, SM43), ch4 hook pattern (tree fire, train), Miso cat too small/dark, SM44 Tick over end text, SM43 label under subscribe fragment, idlecar/ep025 figures under captions.
+- Next run (Wed Dec 9): mark Dec 8 published; slots per hour plan (horror 16:30/20:30, SM 17:30/20:00, ch4 17:30/20:30).
+
 ## 2026-12-07 ~11:20 LA — MONDAY run DONE
 - 6 Shorts scheduled (ids in CURRENT_STATE). QA passed: all at −14.1…−14.3 LUFS, peak ≤ −1.0 dB, no silences, 41–48 s; hook + variety PASS.
 - Fixes: ch4 #19/#20 too short + same end title → added a safety line each, new end titles SHELTER HELD. / STAYED DRY.; doorbell slug collision → fearfiles-porchman, old Nov 23 episode restored.
