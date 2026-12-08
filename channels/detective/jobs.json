@@ -1315,7 +1315,7 @@
    "series": "case-closed",
    "episode": 25,
    "title": "Your Car Just Stalled On The Train Tracks 🚆😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1345,12 +1345,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-08T19:05:19Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-08T19:06:22Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:05:14Z",
-   "updated": "2026-12-08T19:05:19Z"
+   "updated": "2026-12-08T19:06:22Z",
+   "metricool_id": 459785632,
+   "publish_time": "2026-12-08T20:30"
   }
  }
 }
