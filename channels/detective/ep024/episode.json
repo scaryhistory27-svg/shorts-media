@@ -1,0 +1,196 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 24,
+ "title": "IT'S HAPPENING TO YOU · #21",
+ "stamp": "LIVING ROOM · 7:42 PM",
+ "endTitle": "EVERYONE OUT.",
+ "endSub": "Would you have grabbed the water?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "30",
+   "SECONDS."
+  ],
+  "sub": "TREE FIRE · 7:42 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're watching your Christmas tree burn.",
+   "hl": {
+    "Christmas": "y",
+    "burn.": "r"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "spark",
+   "text": "A spark from old lights, right in the dry branches.",
+   "hl": {
+    "spark": "y",
+    "dry": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "water",
+   "text": "Most people grab a pot of water and run at it.",
+   "hl": {
+    "water": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Mistake. A dry tree can be fully on fire in about thirty seconds.",
+   "hl": {
+    "Mistake.": "r",
+    "thirty": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "flash",
+   "text": "Within a minute, the whole room can go up.",
+   "hl": {
+    "minute,": "y",
+    "whole": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "up.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "smoke",
+   "text": "And the smoke is the real killer. Hot, black and toxic.",
+   "hl": {
+    "smoke": "r",
+    "toxic.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart is racing. Use that adrenaline to move, not to fight.",
+   "hl": {
+    "move,": "y",
+    "fight.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "racing.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "yell",
+   "text": "Yell fire. Get everyone out. Now.",
+   "hl": {
+    "fire.": "r",
+    "everyone": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "low",
+   "text": "Stay low. The cleanest air is near the floor.",
+   "hl": {
+    "low.": "y",
+    "floor.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "door",
+   "text": "Close the door behind you. It slows the fire and the smoke.",
+   "hl": {
+    "Close": "y",
+    "door": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "door",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "back",
+   "text": "Never go back in. Not for presents. Not for anything.",
+   "hl": {
+    "Never": "r",
+    "presents.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 from outside.",
+   "hl": {
+    "911": "y",
+    "outside.": "y"
+   },
+   "speed": 1.06,
+   "say": "Call nine one one from outside."
+  },
+  {
+   "scene": "next",
+   "text": "Next year, water your tree every day. A fresh tree burns far slower.",
+   "hl": {
+    "water": "y",
+    "slower.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have run at it with a pot of water?",
+   "hl": {
+    "water?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "Your Christmas Tree Just Caught Fire. Don't Grab Water 🎄🔥 #shorts",
+  "description": "A spark from old lights, and the dry branches go up. 🎄🔥 You have about 30 seconds before the whole tree is burning.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #firesafety #science #shorts",
+  "tags": [
+   "christmas tree fire",
+   "tree fire safety",
+   "house fire",
+   "what to do in a fire",
+   "holiday fire safety",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have run at it with water? 🎄👇"
+ },
+ "sources": [
+  "NIST / UL Christmas tree burn demos: a dry tree can be fully engulfed in ~30 seconds and the room can reach flashover in under a minute; a well-watered tree burns far slower",
+  "NFPA: Christmas tree fires are rare but deadly; keep trees watered, check lights, keep away from heat",
+  "NFPA / Red Cross escape advice: get out, stay low under smoke, close doors behind you, never go back inside, call 911 from outside",
+  "Smoke inhalation is the leading cause of home-fire deaths (USFA/NFPA)"
+ ]
+}

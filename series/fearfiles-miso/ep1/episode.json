@@ -1,0 +1,159 @@
+{
+ "series": "FearFiles: Miso",
+ "episode": 1,
+ "title": "FEARFILES: MISO",
+ "stamp": "BEDROOM · 2:40 AM",
+ "endTitle": "SHE KNOWS.",
+ "endSub": "So who is sleeping in my bed?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "next_promise": "THE IDLING CAR",
+ "cover": {
+  "seg": 9,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "SHE WON'T",
+   "COME IN."
+  ],
+  "sub": "MISO"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never ignore a cat that won't enter your bedroom.",
+   "hl": {
+    "Never": "r",
+    "bedroom.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "bed",
+   "text": "Miso has slept on my bed for six years.",
+   "hl": {
+    "Miso": "y",
+    "six": "y"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "Tonight she stopped at the door. And stared.",
+   "hl": {
+    "stared.": "r"
+   }
+  },
+  {
+   "scene": "under",
+   "text": "Not at me. At the dark space under my bed.",
+   "hl": {
+    "under": "r"
+   },
+   "sfx": [
+    {
+     "word": "under",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "backs",
+   "text": "Her fur stood up. She backed away, slowly.",
+   "hl": {
+    "fur": "y",
+    "slowly.": "r"
+   }
+  },
+  {
+   "scene": "me",
+   "text": "I told myself it was a mouse.",
+   "hl": {
+    "mouse.": "y"
+   }
+  },
+  {
+   "scene": "scratch",
+   "text": "At 2:40, I heard her scratching at my door.",
+   "hl": {
+    "2:40,": "r",
+    "scratching": "y"
+   },
+   "say": "At two forty, I heard her scratching at my door.",
+   "sfx": [
+    {
+     "word": "scratching",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "open",
+   "text": "Which made no sense. I never close that door.",
+   "hl": {
+    "never": "r"
+   }
+  },
+  {
+   "scene": "hall",
+   "text": "Miso was sitting at the far end of the hall.",
+   "hl": {
+    "far": "y"
+   }
+  },
+  {
+   "scene": "past",
+   "text": "Not looking at me. Looking past me. Into my room.",
+   "hl": {
+    "past": "r",
+    "room.": "r"
+   }
+  },
+  {
+   "scene": "whisper",
+   "text": "Then, from under my bed, my own voice whispered, \"Here, kitty.\"",
+   "hl": {
+    "own": "r",
+    "voice": "r"
+   },
+   "sfx": [
+    {
+     "word": "whispered,",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "last",
+   "text": "And now Miso won't come near me either.",
+   "hl": {
+    "me": "r",
+    "either.": "r"
+   },
+   "sfx": [
+    {
+     "word": "either.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Never Ignore A Cat That Won't Enter Your Bedroom 🐈‍⬛😨 #shorts",
+  "description": "Six years she slept on my bed. Tonight she stopped at the door and stared under it. 🐈‍⬛ Then something called her in my voice.\n#horrorstory #scary #creepy #catsofyoutube #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "cat horror",
+   "cats sense ghosts",
+   "scary story",
+   "fearfiles",
+   "under the bed"
+  ],
+  "first_comment": "New case every day 🕯 Which one is the real me — the one in the bed or the one in the hall? 👇"
+ }
+}

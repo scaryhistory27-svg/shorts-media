@@ -1,0 +1,168 @@
+{
+ "series": "FearFiles: The Idling Car",
+ "episode": 1,
+ "title": "FEARFILES: THE IDLING CAR",
+ "stamp": "DEC 8 · 11:02 PM",
+ "endTitle": "IT WAVED.",
+ "endSub": "Which one of us came home?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "cover": {
+  "seg": 3,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "NOBODY'S",
+   "INSIDE."
+  ],
+  "sub": "THE IDLING CAR"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a car idling outside my house.",
+   "hl": {
+    "idling": "y",
+    "house.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "watch",
+   "text": "Nobody inside. Headlights on. Engine running.",
+   "hl": {
+    "Nobody": "r",
+    "Engine": "y"
+   }
+  },
+  {
+   "scene": "hour",
+   "text": "I watched it for an hour. Nobody came back.",
+   "hl": {
+    "hour.": "y",
+    "Nobody": "r"
+   }
+  },
+  {
+   "scene": "walk",
+   "text": "So I walked out to check the plate.",
+   "hl": {
+    "plate.": "y"
+   }
+  },
+  {
+   "scene": "plate",
+   "text": "It was my license plate.",
+   "hl": {
+    "my": "r"
+   },
+   "sfx": [
+    {
+     "word": "plate.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "dent",
+   "text": "Same color. Same dent on the driver's door.",
+   "hl": {
+    "dent": "r"
+   }
+  },
+  {
+   "scene": "garage",
+   "text": "I ran to my garage. My car was there. Cold.",
+   "hl": {
+    "Cold.": "y"
+   },
+   "sfx": [
+    {
+     "word": "garage.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "gone",
+   "text": "When I came back out, the street was empty.",
+   "hl": {
+    "empty.": "r"
+   }
+  },
+  {
+   "scene": "porch",
+   "text": "My porch light was off. My front door was open.",
+   "hl": {
+    "off.": "y",
+    "open.": "r"
+   },
+   "sfx": [
+    {
+     "word": "open.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "keys",
+   "text": "My keys were on the table. Still warm.",
+   "hl": {
+    "warm.": "r"
+   }
+  },
+  {
+   "scene": "window",
+   "text": "Through the window, I saw my car pull out of the garage.",
+   "hl": {
+    "my": "r",
+    "garage.": "y"
+   },
+   "sfx": [
+    {
+     "word": "garage.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "driver",
+   "text": "I was in the driver's seat.",
+   "hl": {
+    "I": "r"
+   }
+  },
+  {
+   "scene": "wave",
+   "text": "And I waved.",
+   "hl": {
+    "waved.": "r"
+   },
+   "sfx": [
+    {
+     "word": "waved.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "I Found A Car Idling Outside My House. Nobody's Inside 🚗😨 #shorts",
+  "description": "Engine running, headlights on, nobody inside. 🚗 Then I checked the plate.\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "car horror",
+   "doppelganger",
+   "scary story",
+   "fearfiles",
+   "night horror"
+  ],
+  "first_comment": "New case every day 🕯 Which one of them came home? 👇 Did you spot the Watcher? 👁"
+ }
+}

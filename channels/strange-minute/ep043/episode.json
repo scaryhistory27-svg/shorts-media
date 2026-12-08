@@ -1,0 +1,169 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 43,
+ "title": "STRANGE MINUTE #43",
+ "stamp": "EARTH · MINI MOON",
+ "endTitle": "MINI MOON?",
+ "endSub": "A piece of the Moon — or just a visitor?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "A PLANET THAT RAINS GLASS",
+ "cover": {
+  "seg": 3,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH HAS A",
+   "SECRET MOON?"
+  ],
+  "sub": "KAMOʻOALEWA"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny asteroid follows Earth everywhere.",
+   "hl": {
+    "tiny": "y",
+    "follows": "y",
+    "Earth": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "size",
+   "text": "It's called Kamoʻoalewa. About fifty meters wide.",
+   "hl": {
+    "Kamoʻoalewa.": "y",
+    "fifty": "y"
+   },
+   "say": "It's called Kamo-oh-ah-lay-vah. About fifty meters wide."
+  },
+  {
+   "scene": "orbit",
+   "text": "It orbits the Sun, not us. But for a century, it hasn't left our side.",
+   "hl": {
+    "Sun,": "y",
+    "century,": "y"
+   }
+  },
+  {
+   "scene": "loop",
+   "text": "From Earth, it looks like it's looping around us. A mini moon.",
+   "hl": {
+    "looping": "y",
+    "mini": "y",
+    "moon.": "y"
+   }
+  },
+  {
+   "scene": "quasi",
+   "text": "Astronomers call it a quasi-satellite.",
+   "hl": {
+    "quasi-satellite.": "y"
+   },
+   "say": "Astronomers call it a quasi satellite."
+  },
+  {
+   "scene": "moonrock",
+   "text": "And here's the strange part. Its rock looks like Moon rock.",
+   "hl": {
+    "strange": "y",
+    "Moon": "y"
+   }
+  },
+  {
+   "scene": "weather",
+   "text": "Its reddish color matches lunar soil, weathered by space.",
+   "hl": {
+    "lunar": "y"
+   }
+  },
+  {
+   "scene": "impact",
+   "text": "One idea: a giant impact blasted it off the Moon.",
+   "hl": {
+    "impact": "y",
+    "Moon.": "y"
+   }
+  },
+  {
+   "scene": "crater",
+   "text": "Scientists even named a suspect: the Giordano Bruno crater.",
+   "hl": {
+    "suspect:": "y",
+    "crater.": "y"
+   }
+  },
+  {
+   "scene": "belt",
+   "text": "Others think it came from the asteroid belt instead.",
+   "hl": {
+    "asteroid": "y",
+    "belt": "y"
+   }
+  },
+  {
+   "scene": "probe",
+   "text": "So China sent a probe, Tianwen-2, to grab a sample.",
+   "hl": {
+    "Tianwen-2,": "y",
+    "sample.": "y"
+   },
+   "say": "So China sent a probe, Tee-en-wen Two, to grab a sample."
+  },
+  {
+   "scene": "second",
+   "text": "If it's Moon rock, a lost piece of the Moon has been circling with us all along.",
+   "hl": {
+    "lost": "y",
+    "piece": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "What would you name our tiny moon?",
+   "hl": {
+    "name": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "This Tiny Asteroid Has Been Following Earth For 100 Years 🌍☄️ #shorts",
+  "description": "Kamoʻoalewa orbits the Sun but never leaves Earth's side — and its rock looks like it might be a lost piece of our Moon. 🌕 China's Tianwen-2 went to grab a sample. 👇\n#space #moon #asteroid #tianwen2 #science #shorts",
+  "tags": [
+   "kamooalewa",
+   "quasi satellite",
+   "mini moon",
+   "earth second moon",
+   "tianwen-2",
+   "asteroid",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 What would YOU name Earth's mini moon? 👇"
+ },
+ "sources": [
+  "Sharkey et al. 2021 (Communications Earth & Environment): Kamoʻoalewa spectrum resembles space-weathered lunar silicates",
+  "Jiao et al. 2024 Nature Astronomy: Giordano Bruno crater (22 km) proposed source",
+  "NASA/JPL: 2016 HO3 (Kamoʻoalewa) quasi-satellite for ~100 years, ~40–100 m",
+  "Fenucci et al. 2026 / other studies: main-belt origin possible",
+  "Tianwen-2 (CNSA) asteroid sample-return mission to Kamoʻoalewa"
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 25,
+ "title": "IT'S HAPPENING TO YOU · #22",
+ "stamp": "RAIL CROSSING · 9:14 PM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Would you have kept turning the key?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "GET",
+   "OUT."
+  ],
+  "sub": "TRAIN CROSSING · 9:14 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car is stalled on the train tracks.",
+   "hl": {
+    "stalled": "r",
+    "tracks.": "y"
+   },
+   "speed": 1.18,
+   "gap": 0.3
+  },
+  {
+   "scene": "gates",
+   "text": "The lights start flashing. The gates come down.",
+   "hl": {
+    "flashing.": "r",
+    "gates": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "key",
+   "text": "Most people keep turning the key. Again and again.",
+   "hl": {
+    "turning": "y",
+    "key.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "Mistake. Your car doesn't matter. Seconds do.",
+   "hl": {
+    "Mistake.": "r",
+    "Seconds": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mile",
+   "text": "A freight train can need a mile or more to stop.",
+   "hl": {
+    "mile": "r",
+    "stop.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "driver",
+   "text": "The engineer can see you. They just can't stop in time.",
+   "hl": {
+    "can't": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "out",
+   "text": "Your hands are shaking. Unbuckle. Get out. Now.",
+   "hl": {
+    "Unbuckle.": "y",
+    "out.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "shaking.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "run",
+   "text": "Run away from the tracks, toward the train, at an angle.",
+   "hl": {
+    "toward": "y",
+    "angle.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "debris",
+   "text": "When it hits, pieces of your car fly forward, the way the train is going.",
+   "hl": {
+    "forward,": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "hits,",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "safe",
+   "text": "Running toward the train keeps you out of that path.",
+   "hl": {
+    "toward": "y",
+    "out": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sign",
+   "text": "Then find the blue sign posted at the crossing.",
+   "hl": {
+    "blue": "y",
+    "sign": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "call",
+   "text": "Call that number, then 911. They can stop other trains.",
+   "hl": {
+    "911.": "y",
+    "stop": "y"
+   },
+   "speed": 1.06,
+   "say": "Call that number, then nine one one. They can stop other trains."
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have kept turning the key?",
+   "hl": {
+    "key?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "Your Car Just Stalled On The Train Tracks 🚆😨 #shorts",
+  "description": "The lights are flashing, the gates are coming down, and your engine won't start. 🚆 Most people keep turning the key.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #railsafety #science #shorts",
+  "tags": [
+   "car stalled on train tracks",
+   "railroad crossing safety",
+   "what to do if your car stalls on tracks",
+   "train safety",
+   "operation lifesaver",
+   "survival pov",
+   "driving safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have kept turning the key? 🚆👇"
+ },
+ "sources": [
+  "Operation Lifesaver / FRA: a freight train at 55 mph can take a mile or more to stop",
+  "Operation Lifesaver: if your vehicle stalls on the tracks, get out immediately and move quickly away from the tracks in the direction the train is coming from, at a 45-degree angle, so you are not hit by debris",
+  "FRA: every public crossing has a blue Emergency Notification System sign with a phone number and crossing ID; call it, then 911"
+ ]
+}

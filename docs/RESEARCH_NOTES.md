@@ -124,3 +124,11 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Ch4: home emergencies at 17:30 win (Gas 1149, Choking 1011, Smoke 1004); outdoor cold scenarios weaker (Ice 156, Avalanche 80). → Dec 7: tornado at home, flooded basement.
 - Hours: best views this week came at 16:00–18:30 LA (SM, ch4) and 21:30 (horror Wave Back). Dec 8–14 hour plan extended in log.json hour_test.
 - Long videos: comps flopped (23 / 3 views) → kept skipped this week.
+
+## 2026-12-08 (Tue) — review + trends
+- Metricool (views at Dec 8): horror top = Dog growling at empty corner 899, Nutcracker facing bed 538, Intercom 202; flops = Frost 64, Mailbox 128.
+  SM top = Neutron star 1050, Tunnel through Earth 1017, Diamond planet 922 (exotic extreme what-ifs); flop = Methuselah star 7 (old-star fact).
+  Ch4 top = Crowd crush 1050, Power out at 5 °F 957, Black ice 547; weaker = Life raft 279, Bee swarm 342.
+- Trends (WebSearch): NASA Roman telescope first images (Dec 7), China's Tianwen-2 sampled Earth quasi-satellite Kamoʻoalewa (early Dec), Geminids peak Dec 13; zombie-outbreak "where would you survive" POV stories trending (Yahoo, Dec 2026).
+- Orders today: horror = pet senses something (Miso, cat) + doppelgänger at home (idling car with my plate); SM = Kamoʻoalewa mini moon (news + Earth/Moon winner) + glass-rain planet (exotic extreme); ch4 = home emergency (Christmas tree fire) + vehicle emergency (stalled on rail tracks). Hours unchanged (Dec 8 plan: horror 17:00/21:30, SM 16:00/19:00, ch4 17:30/20:30).
+- Sources: astronomy.com sky-this-month Dec 2026; space.com; Univ. of Arizona (Kamoʻoalewa lunar origin, 2024); NASA "Blue and bizarre" (HD 189733 b); Operation Lifesaver (rail crossings); NIST/NFPA (tree fires).

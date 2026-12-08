@@ -1,0 +1,167 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 44,
+ "title": "STRANGE MINUTE #44",
+ "stamp": "HD 189733 b · 63 LY",
+ "endTitle": "GLASS RAIN.",
+ "endSub": "Would you go for one look?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "IT RAINS",
+   "GLASS"
+  ],
+  "sub": "SIDEWAYS"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if you visited a planet where it rains glass?",
+   "hl": {
+    "rains": "y",
+    "glass?": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "real",
+   "text": "It's real. HD 189733 b, sixty-three light-years away.",
+   "hl": {
+    "real.": "y",
+    "sixty-three": "y"
+   },
+   "say": "It's real. H D one eight nine seven three three b, sixty-three light-years away."
+  },
+  {
+   "scene": "marble",
+   "text": "From space, it looks like a calm blue marble. Almost like Earth.",
+   "hl": {
+    "blue": "y",
+    "Earth.": "y"
+   }
+  },
+  {
+   "scene": "blue",
+   "text": "But that blue isn't water. Scientists think it's tiny drops of glass.",
+   "hl": {
+    "isn't": "y",
+    "glass.": "y"
+   }
+  },
+  {
+   "scene": "hot",
+   "text": "The day side is around a thousand degrees Celsius.",
+   "hl": {
+    "thousand": "y"
+   }
+  },
+  {
+   "scene": "melt",
+   "text": "Hot enough to turn rock into vapor, which rains back down as glass.",
+   "hl": {
+    "vapor,": "y",
+    "glass.": "y"
+   }
+  },
+  {
+   "scene": "straight",
+   "text": "But it doesn't fall straight down.",
+   "hl": {
+    "doesn't": "y"
+   }
+  },
+  {
+   "scene": "wind",
+   "text": "Winds hit eight thousand seven hundred kilometers per hour.",
+   "hl": {
+    "Winds": "y",
+    "kilometers": "y"
+   }
+  },
+  {
+   "scene": "sideways",
+   "text": "So the glass rains sideways.",
+   "hl": {
+    "sideways.": "y"
+   },
+   "sfx": [
+    {
+     "word": "sideways.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "ship",
+   "text": "Any ship flying in would be sandblasted by glass.",
+   "hl": {
+    "sandblasted": "y"
+   }
+  },
+  {
+   "scene": "locked",
+   "text": "One side always faces its star. The other never sees daylight.",
+   "hl": {
+    "always": "y",
+    "never": "y"
+   }
+  },
+  {
+   "scene": "gas",
+   "text": "And it's a gas giant. There's no ground to land on.",
+   "hl": {
+    "gas": "y",
+    "ground": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you still go, just to see that blue sky?",
+   "hl": {
+    "blue": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What If You Visited A Planet Where It Rains Glass? 🌧️😳 #shorts",
+  "description": "HD 189733 b looks like a calm blue marble — but scientists think its blue comes from glass that rains sideways in winds 7× the speed of sound. 🌧️ 👇\n#space #exoplanet #whatif #astronomy #science #shorts",
+  "tags": [
+   "planet where it rains glass",
+   "hd 189733b",
+   "exoplanet",
+   "glass rain",
+   "what if",
+   "weirdest planets",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌧️ Weirder planet: glass rain or diamond rain? 👇 Did you spot Tick? ⏱"
+ },
+ "sources": [
+  "NASA (Hubble, 2013): HD 189733 b, 63 light-years; blue color likely from silicate particles — possibly glass rain, sideways, in howling winds",
+  "Univ. of Warwick 2015 (HARPS): winds ~8,700 km/h (5,400 mph), ~7x speed of sound",
+  "Day-side temperature ~1,000 °C (NASA ~2,000 °F)",
+  "Hot Jupiter, tidally locked; gas giant with no solid surface"
+ ]
+}

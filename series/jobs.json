@@ -2409,8 +2409,8 @@
    "series": "fearfiles-floodlight",
    "episode": 1,
    "title": "My Floodlight Started Turning On At 3 AM 💡😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2443,14 +2443,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-07T19:15:49Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-08T18:42:02Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:13:56Z",
-   "updated": "2026-12-07T19:15:49Z",
+   "updated": "2026-12-08T18:42:02Z",
    "metricool_id": 458282870,
-   "publish_time": "2026-12-07T19:30"
+   "publish_time": "2026-12-07T19:30",
+   "youtube_url": "https://www.youtube.com/shorts/eCv0R1CqdbM"
   },
   "2026-12-07T16:30-fearfiles-porchman-ep1": {
    "id": "2026-12-07T16:30-fearfiles-porchman-ep1",
@@ -2458,8 +2463,8 @@
    "series": "fearfiles-porchman",
    "episode": 1,
    "title": "I Found A Man On My Doorbell Camera. He Never Moved 🚪😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2492,14 +2497,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-07T19:15:47Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-08T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-07T19:14:30Z",
-   "updated": "2026-12-07T19:15:47Z",
+   "updated": "2026-12-08T18:42:01Z",
    "metricool_id": 458282822,
-   "publish_time": "2026-12-07T16:30"
+   "publish_time": "2026-12-07T16:30",
+   "youtube_url": "https://www.youtube.com/shorts/spuTzKsYmgw"
   }
  }
 }
