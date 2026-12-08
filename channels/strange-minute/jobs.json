@@ -2313,6 +2313,41 @@
    "metricool_id": 458282937,
    "publish_time": "2026-12-07T20:00",
    "youtube_url": "https://www.youtube.com/shorts/kXMFq0Fg06w"
+  },
+  "2026-12-08T16:00-strange-minute-ep43": {
+   "id": "2026-12-08T16:00-strange-minute-ep43",
+   "slot": "2026-12-08T16:00",
+   "series": "strange-minute",
+   "episode": 43,
+   "title": "This Tiny Asteroid Has Been Following Earth For 100 Years 🌍☄️ #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-08T19:04:59Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-08T19:04:59Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-08T19:04:59Z",
+   "updated": "2026-12-08T19:04:59Z"
   }
  }
 }
