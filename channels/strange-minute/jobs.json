@@ -2369,7 +2369,7 @@
    "series": "strange-minute",
    "episode": 44,
    "title": "What If You Visited A Planet Where It Rains Glass? 🌧️😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2399,12 +2399,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-08T19:05:09Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-08T19:06:18Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:05:04Z",
-   "updated": "2026-12-08T19:05:09Z"
+   "updated": "2026-12-08T19:06:18Z",
+   "metricool_id": 459785564,
+   "publish_time": "2026-12-08T19:00"
   }
  }
 }
