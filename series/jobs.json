@@ -2517,7 +2517,7 @@
    "series": "fearfiles-miso",
    "episode": 1,
    "title": "Never Ignore A Cat That Won't Enter Your Bedroom 🐈‍⬛😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2539,12 +2539,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-08T19:04:48Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-08T19:04:54Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-08T19:04:54Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:04:48Z",
-   "updated": "2026-12-08T19:04:48Z"
+   "updated": "2026-12-08T19:04:54Z"
+  },
+  "2026-12-08T21:30-fearfiles-idlecar-ep1": {
+   "id": "2026-12-08T21:30-fearfiles-idlecar-ep1",
+   "slot": "2026-12-08T21:30",
+   "series": "fearfiles-idlecar",
+   "episode": 1,
+   "title": "I Found A Car Idling Outside My House. Nobody's Inside 🚗😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-08T19:04:54Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-08T19:04:54Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-08T19:04:54Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-08T19:04:54Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-08T19:04:54Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-08T19:04:54Z",
+   "updated": "2026-12-08T19:04:54Z"
   }
  }
 }
