@@ -2674,7 +2674,7 @@
    "series": "fearfiles-kiwi",
    "episode": 1,
    "title": "My Parrot Started Whispering A Word I Never Taught Him 🦜😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2696,12 +2696,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-09T19:10:53Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-09T19:11:22Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:10:53Z",
-   "updated": "2026-12-09T19:10:53Z"
+   "updated": "2026-12-09T19:11:22Z",
+   "metricool_id": 461347968,
+   "publish_time": "2026-12-09T16:30"
   }
  }
 }
