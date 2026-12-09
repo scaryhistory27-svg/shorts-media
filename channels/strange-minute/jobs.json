@@ -2477,7 +2477,7 @@
    "series": "strange-minute",
    "episode": 46,
    "title": "What If A Rogue Planet Flew Through Our Solar System? 🪐😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2507,12 +2507,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-09T19:02:00Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-09T19:02:33Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:01:55Z",
-   "updated": "2026-12-09T19:02:00Z"
+   "updated": "2026-12-09T19:02:33Z",
+   "metricool_id": 461337027,
+   "publish_time": "2026-12-09T20:00"
   }
  }
 }
