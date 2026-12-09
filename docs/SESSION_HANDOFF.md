@@ -1,3 +1,16 @@
+## 2026-12-09T18:41:40Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 47 jobs
+  done/scheduled: 2026-12-07T19:30-fearfiles-floodlight-ep1  stage=published  title=My Floodlight Started Turning On At 3 AM 💡😨 #shorts  url=https://www.youtube.com/shorts/eCv0R1CqdbM
+  done/scheduled: 2026-12-08T17:00-fearfiles-miso-ep1  stage=scheduled  title=Never Ignore A Cat That Won't Enter Your Bedroom 🐈‍⬛😨 #shorts  url=-
+  done/scheduled: 2026-12-08T21:30-fearfiles-idlecar-ep1  stage=scheduled  title=I Found A Car Idling Outside My House. Nobody's Inside 🚗😨 #shorts  url=-
+  UNFINISHED: 2026-12-08T17:00-fearfiles-miso-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-08T21:30-fearfiles-idlecar-ep1  stage=scheduled  status=active  retries=0
+2026-12-08T17:00-fearfiles-miso-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: a3123b8 Dec 8 run: 6 Shorts scheduled; memory updated
+```
+
 ## 2026-12-08 ~11:10 LA — Tuesday run DONE
 - Dec 7 six posts marked published. 6 new Shorts scheduled (ids in CURRENT_STATE); QA all pass (−14.2…−14.3 LUFS, peak ≤ −1.4 dB, no silence, 41–54 s; hook + variety PASS).
 - Fixes: hooks too long (idlecar, SM43), ch4 hook pattern (tree fire, train), Miso cat too small/dark, SM44 Tick over end text, SM43 label under subscribe fragment, idlecar/ep025 figures under captions.
