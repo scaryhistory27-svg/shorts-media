@@ -2428,7 +2428,7 @@
    "series": "strange-minute",
    "episode": 45,
    "title": "What If One Side Of Earth Never Saw Night? 🌍🌗 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2458,12 +2458,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-09T19:01:55Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-09T19:02:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:01:49Z",
-   "updated": "2026-12-09T19:01:55Z"
+   "updated": "2026-12-09T19:02:30Z",
+   "metricool_id": 461336982,
+   "publish_time": "2026-12-09T17:45"
   },
   "2026-12-09T20:00-strange-minute-ep46": {
    "id": "2026-12-09T20:00-strange-minute-ep46",
@@ -2471,7 +2477,7 @@
    "series": "strange-minute",
    "episode": 46,
    "title": "What If A Rogue Planet Flew Through Our Solar System? 🪐😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2493,12 +2499,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-09T19:01:56Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-09T19:02:00Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-09T19:02:00Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:01:55Z",
-   "updated": "2026-12-09T19:01:56Z"
+   "updated": "2026-12-09T19:02:00Z"
   }
  }
 }
