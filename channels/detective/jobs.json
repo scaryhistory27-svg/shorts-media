@@ -1374,7 +1374,7 @@
    "series": "case-closed",
    "episode": 27,
    "title": "A Loose Dog Is Coming Straight For You. Don't Run 🐕😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1396,12 +1396,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-09T19:11:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-09T19:11:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-09T19:11:24Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:10:59Z",
-   "updated": "2026-12-09T19:10:59Z"
+   "updated": "2026-12-09T19:11:24Z",
+   "metricool_id": 461348013,
+   "publish_time": "2026-12-09T20:30"
   }
  }
 }
