@@ -2517,8 +2517,8 @@
    "series": "fearfiles-miso",
    "episode": 1,
    "title": "Never Ignore A Cat That Won't Enter Your Bedroom 🐈‍⬛😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2551,14 +2551,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-08T19:06:10Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-09T18:42:47Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:04:48Z",
-   "updated": "2026-12-08T19:06:10Z",
+   "updated": "2026-12-09T18:42:47Z",
    "metricool_id": 459785471,
-   "publish_time": "2026-12-08T17:00"
+   "publish_time": "2026-12-08T17:00",
+   "youtube_url": "https://www.youtube.com/shorts/lfhuc_HqxN8"
   },
   "2026-12-08T21:30-fearfiles-idlecar-ep1": {
    "id": "2026-12-08T21:30-fearfiles-idlecar-ep1",
@@ -2566,8 +2571,8 @@
    "series": "fearfiles-idlecar",
    "episode": 1,
    "title": "I Found A Car Idling Outside My House. Nobody's Inside 🚗😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2600,14 +2605,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-08T19:06:13Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-09T18:42:47Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-08T19:04:54Z",
-   "updated": "2026-12-08T19:06:13Z",
+   "updated": "2026-12-09T18:42:47Z",
    "metricool_id": 459785504,
-   "publish_time": "2026-12-08T21:30"
+   "publish_time": "2026-12-08T21:30",
+   "youtube_url": "https://www.youtube.com/shorts/FzTNzDEm8lk"
   }
  }
 }
