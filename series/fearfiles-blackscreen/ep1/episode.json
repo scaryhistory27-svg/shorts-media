@@ -1,0 +1,153 @@
+{
+ "series": "FearFiles: The Black Screen",
+ "episode": 1,
+ "title": "FEARFILES: BLACK SCREEN",
+ "stamp": "DEN · 12:04 AM",
+ "endTitle": "IT'S CLOSER.",
+ "endSub": "Is your TV off right now?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… BEFORE YOUR SCREEN GOES BLACK.",
+  "hl": "SUBSCRIBE…"
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT DIDN'T",
+   "COPY ME."
+  ],
+  "sub": "THE BLACK SCREEN"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Don't look at your TV after you turn it off.",
+   "hl": {
+    "Don't": "r",
+    "off.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "mirror",
+   "text": "A black screen is a mirror. It shows your whole room.",
+   "hl": {
+    "mirror.": "y"
+   }
+  },
+  {
+   "scene": "list",
+   "text": "Your couch. Your lamp. You.",
+   "hl": {
+    "You.": "r"
+   }
+  },
+  {
+   "scene": "click",
+   "text": "Last night, I clicked my TV off and stood up.",
+   "hl": {
+    "off": "y"
+   }
+  },
+  {
+   "scene": "reflect",
+   "text": "In the black screen, I was still sitting on the couch.",
+   "hl": {
+    "sitting": "r"
+   },
+   "sfx": [
+    {
+     "word": "sitting",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "froze",
+   "text": "I froze. My reflection didn't.",
+   "hl": {
+    "froze.": "y",
+    "didn't.": "r"
+   }
+  },
+  {
+   "scene": "turn",
+   "text": "It turned its head. Slowly. Toward me.",
+   "hl": {
+    "Slowly.": "r",
+    "me.": "r"
+   }
+  },
+  {
+   "scene": "couch",
+   "text": "I looked at the couch. Empty.",
+   "hl": {
+    "Empty.": "r"
+   }
+  },
+  {
+   "scene": "standing",
+   "text": "I looked back at the screen. Now it was standing.",
+   "hl": {
+    "standing.": "r"
+   },
+   "sfx": [
+    {
+     "word": "standing.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "behind",
+   "text": "Right behind me.",
+   "hl": {
+    "behind": "r"
+   }
+  },
+  {
+   "scene": "on",
+   "text": "I didn't turn around. I turned the TV back on.",
+   "hl": {
+    "didn't": "r",
+    "on.": "y"
+   }
+  },
+  {
+   "scene": "last",
+   "text": "Now it stays on all night. Because when it's off, it's closer.",
+   "hl": {
+    "closer.": "r"
+   },
+   "sfx": [
+    {
+     "word": "closer.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Don't Look At Your TV After You Turn It Off 📺😨 #shorts",
+  "description": "A black screen is a mirror. Last night my reflection stayed on the couch after I stood up. 📺\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "tv reflection",
+   "black mirror horror",
+   "scary story",
+   "fearfiles",
+   "reflection horror"
+  ],
+  "first_comment": "New case every day 🕯 Would YOU have turned around? 👇 Did you spot the Watcher? 👁"
+ },
+ "signature": {
+  "t": 26.6,
+  "x": 780,
+  "y": 660
+ }
+}

@@ -2618,6 +2618,41 @@
    "metricool_id": 459785504,
    "publish_time": "2026-12-08T21:30",
    "youtube_url": "https://www.youtube.com/shorts/FzTNzDEm8lk"
+  },
+  "2026-12-09T20:30-fearfiles-blackscreen-ep1": {
+   "id": "2026-12-09T20:30-fearfiles-blackscreen-ep1",
+   "slot": "2026-12-09T20:30",
+   "series": "fearfiles-blackscreen",
+   "episode": 1,
+   "title": "Don't Look At Your TV After You Turn It Off 📺😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-09T19:02:01Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-09T19:02:01Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-09T19:02:01Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-09T19:02:01Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-09T19:02:01Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-09T19:02:01Z",
+   "updated": "2026-12-09T19:02:01Z"
   }
  }
 }
