@@ -1,0 +1,164 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 45,
+ "title": "STRANGE MINUTE #45",
+ "stamp": "EARTH · NO SUNSET",
+ "endTitle": "NO SUNSET.",
+ "endSub": "Day side, night side or the sunset ring?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "NO NIGHT",
+   "EVER"
+  ],
+  "sub": "HALF OF EARTH"
+ },
+ "youtube": {
+  "title": "What If One Side Of Earth Never Saw Night? 🌍🌗 #shorts",
+  "description": "If Earth were tidally locked like our Moon, one half would bake in endless noon and the other would freeze in endless night. 🌗 The only comfy place? A thin ring of forever-sunset. 👇\n#space #earth #whatif #science #astronomy #shorts",
+  "tags": [
+   "what if earth was tidally locked",
+   "tidal locking",
+   "earth no night",
+   "terminator zone",
+   "eyeball planet",
+   "what if",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Day side, night side or the sunset ring — where are you living? 👇"
+ },
+ "next_promise": "A PLANET WITH NO SUN",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if one side of Earth never saw night?",
+   "hl": {
+    "never": "y",
+    "night?": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "face",
+   "text": "Imagine Earth always showing the Sun the same face.",
+   "hl": {
+    "same": "y",
+    "face.": "y"
+   }
+  },
+  {
+   "scene": "moon",
+   "text": "That's called tidal locking. Our Moon already does it to us.",
+   "hl": {
+    "tidal": "y",
+    "locking.": "y",
+    "Moon": "y"
+   }
+  },
+  {
+   "scene": "noon",
+   "text": "Half the planet gets endless noon. The Sun never moves.",
+   "hl": {
+    "endless": "y",
+    "noon.": "y"
+   }
+  },
+  {
+   "scene": "storms",
+   "text": "Oceans there would steam into giant walls of storm clouds.",
+   "hl": {
+    "steam": "y",
+    "storm": "y"
+   }
+  },
+  {
+   "scene": "night",
+   "text": "The other half gets endless night. No sunrise, ever.",
+   "hl": {
+    "night.": "y",
+    "ever.": "y"
+   }
+  },
+  {
+   "scene": "freeze",
+   "text": "It would get colder than Antarctica, and the seas would freeze solid.",
+   "hl": {
+    "Antarctica,": "y",
+    "freeze": "y"
+   }
+  },
+  {
+   "scene": "wind",
+   "text": "Hot air would race toward the dark side in nonstop winds.",
+   "hl": {
+    "nonstop": "y",
+    "winds.": "y"
+   }
+  },
+  {
+   "scene": "ring",
+   "text": "And between them? A thin ring of never-ending sunset.",
+   "hl": {
+    "never-ending": "y",
+    "sunset.": "y"
+   }
+  },
+  {
+   "scene": "zone",
+   "text": "Scientists call it the terminator zone. It might be the only comfy place.",
+   "hl": {
+    "terminator": "y",
+    "comfy": "y"
+   }
+  },
+  {
+   "scene": "crowd",
+   "text": "Everyone would crowd into one long golden twilight.",
+   "hl": {
+    "twilight.": "y"
+   }
+  },
+  {
+   "scene": "real",
+   "text": "And many planets out there might really be like this.",
+   "hl": {
+    "really": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So which side would you live on?",
+   "hl": {
+    "which": "y",
+    "side": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: the Moon is tidally locked to Earth (same face always toward us)",
+  "NASA/exoplanet science: many planets around red dwarfs are expected to be tidally locked ('eyeball planets'); terminator zone studied as possibly habitable (UC Irvine 2023, Lobo et al.)",
+  "Climate models of tidally locked planets: thick clouds over the day side, heat carried to night side by strong winds (Yang, Cowan & Abbot 2013)"
+ ]
+}

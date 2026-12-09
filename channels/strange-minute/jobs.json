@@ -2421,6 +2421,41 @@
    "metricool_id": 459785564,
    "publish_time": "2026-12-08T19:00",
    "youtube_url": "https://www.youtube.com/shorts/IJuUcSOYIvg"
+  },
+  "2026-12-09T17:30-strange-minute-ep45": {
+   "id": "2026-12-09T17:30-strange-minute-ep45",
+   "slot": "2026-12-09T17:30",
+   "series": "strange-minute",
+   "episode": 45,
+   "title": "What If One Side Of Earth Never Saw Night? 🌍🌗 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-09T19:01:49Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-09T19:01:49Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-09T19:01:49Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-09T19:01:49Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-09T19:01:49Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-09T19:01:49Z",
+   "updated": "2026-12-09T19:01:49Z"
   }
  }
 }
