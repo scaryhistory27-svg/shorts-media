@@ -1,0 +1,156 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 46,
+ "title": "STRANGE MINUTE #46",
+ "stamp": "ROGUE PLANET · NO SUN",
+ "endTitle": "NO SUN.",
+ "endSub": "Want a warning?",
+ "cta": {
+  "text": "CURIOUS? SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "NO SUN",
+   "AT ALL"
+  ],
+  "sub": "ROGUE PLANET"
+ },
+ "youtube": {
+  "title": "What If A Rogue Planet Flew Through Our Solar System? 🪐😳 #shorts",
+  "description": "Billions of planets may drift through the galaxy with no sun at all. 🪐 Here's what would happen if one wandered into our neighborhood. 👇\n#space #rogueplanet #whatif #astronomy #science #shorts",
+  "tags": [
+   "rogue planet",
+   "what if a rogue planet hit earth",
+   "free floating planet",
+   "earth without the sun",
+   "what if",
+   "space",
+   "astronomy",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🪐 Would YOU want to know it's coming? 👇 Did you spot Tick? ⏱"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists think billions of planets have no sun.",
+   "hl": {
+    "billions": "y",
+    "no": "y",
+    "sun.": "y"
+   },
+   "speed": 1.3,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "text": "They're called rogue planets. Dark, frozen, kicked out of their homes.",
+   "hl": {
+    "rogue": "y",
+    "kicked": "y"
+   }
+  },
+  {
+   "scene": "enter",
+   "text": "So what if one drifted into our solar system?",
+   "hl": {
+    "our": "y"
+   }
+  },
+  {
+   "scene": "tug",
+   "text": "Even from far away, its gravity could tug on every orbit.",
+   "hl": {
+    "gravity": "y",
+    "tug": "y"
+   }
+  },
+  {
+   "scene": "fling",
+   "text": "Pass too close, and it could fling Earth out into the dark.",
+   "hl": {
+    "fling": "y",
+    "dark.": "y"
+   }
+  },
+  {
+   "scene": "star",
+   "text": "The Sun would shrink into just another bright star.",
+   "hl": {
+    "bright": "y",
+    "star.": "y"
+   }
+  },
+  {
+   "scene": "cold",
+   "text": "Within weeks, it would be colder than any winter on record.",
+   "hl": {
+    "weeks,": "y",
+    "colder": "y"
+   }
+  },
+  {
+   "scene": "ice",
+   "text": "Within about a year, the oceans would start freezing over.",
+   "hl": {
+    "year,": "y",
+    "freezing": "y"
+   }
+  },
+  {
+   "scene": "deep",
+   "text": "But deep down, Earth's own heat could keep water liquid.",
+   "hl": {
+    "heat": "y",
+    "liquid.": "y"
+   }
+  },
+  {
+   "scene": "vents",
+   "text": "Life might hang on around hot vents, in total darkness.",
+   "hl": {
+    "vents,": "y",
+    "darkness.": "y"
+   }
+  },
+  {
+   "scene": "odds",
+   "text": "The good news? The odds of this happening are tiny.",
+   "hl": {
+    "tiny.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you want a warning? Or rather not know?",
+   "hl": {
+    "warning?": "y",
+    "know?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: rogue (free-floating) planets; the Milky Way may hold billions or more; Roman Space Telescope will search for them",
+  "Sumi et al. 2023 (MOA microlensing): free-floating planets may outnumber stars",
+  "Scientific American / Laughlin & Adams 2000: an Earth ejected from the solar system — surface freezes, oceans ice over (ice layer insulates), geothermal heat could keep deep water liquid",
+  "Chance of a close rogue-planet encounter in the Sun's remaining lifetime is very small"
+ ]
+}
