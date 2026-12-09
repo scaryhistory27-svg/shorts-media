@@ -2667,6 +2667,41 @@
    "updated": "2026-12-09T19:02:36Z",
    "metricool_id": 461337089,
    "publish_time": "2026-12-09T20:45"
+  },
+  "2026-12-09T16:30-fearfiles-kiwi-ep1": {
+   "id": "2026-12-09T16:30-fearfiles-kiwi-ep1",
+   "slot": "2026-12-09T16:30",
+   "series": "fearfiles-kiwi",
+   "episode": 1,
+   "title": "My Parrot Started Whispering A Word I Never Taught Him 🦜😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-09T19:10:53Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-09T19:10:53Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-09T19:10:53Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-09T19:10:53Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-09T19:10:53Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-09T19:10:53Z",
+   "updated": "2026-12-09T19:10:53Z"
   }
  }
 }
