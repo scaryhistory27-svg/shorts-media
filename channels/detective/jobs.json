@@ -1367,6 +1367,41 @@
    "metricool_id": 459785632,
    "publish_time": "2026-12-08T20:30",
    "youtube_url": "https://www.youtube.com/shorts/XYo_w4v705Y"
+  },
+  "2026-12-09T20:30-case-closed-ep27": {
+   "id": "2026-12-09T20:30-case-closed-ep27",
+   "slot": "2026-12-09T20:30",
+   "series": "case-closed",
+   "episode": 27,
+   "title": "A Loose Dog Is Coming Straight For You. Don't Run 🐕😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-09T19:10:59Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-09T19:10:59Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-09T19:10:59Z",
+   "updated": "2026-12-09T19:10:59Z"
   }
  }
 }
