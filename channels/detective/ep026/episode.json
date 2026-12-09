@@ -1,0 +1,201 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 26,
+ "title": "IT'S HAPPENING TO YOU · #23",
+ "stamp": "BEDROOM · 4:31 AM",
+ "endTitle": "YOU HELD ON.",
+ "endSub": "Would you have run for the door?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "RUN."
+  ],
+  "sub": "EARTHQUAKE · 4:31 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're in bed, and the whole house starts shaking.",
+   "hl": {
+    "bed,": "y",
+    "shaking.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.3
+  },
+  {
+   "scene": "shatter",
+   "text": "Glass shatters in the kitchen. The walls groan.",
+   "hl": {
+    "shatters": "r",
+    "groan.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "heart",
+   "text": "Adrenaline floods you. Your heart pounds past 150.",
+   "hl": {
+    "Adrenaline": "y",
+    "150.": "r"
+   },
+   "speed": 1.06,
+   "say": "Adrenaline floods you. Your heart pounds past one fifty.",
+   "sfx": [
+    {
+     "word": "pounds",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "run",
+   "text": "Every instinct screams: run outside!",
+   "hl": {
+    "run": "r",
+    "outside!": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "That's the mistake most people make.",
+   "hl": {
+    "mistake": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "injuries",
+   "text": "Most quake injuries happen to people moving around while it shakes.",
+   "hl": {
+    "injuries": "r",
+    "moving": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "door",
+   "text": "And the doorway trick? In modern homes, it's not safer.",
+   "hl": {
+    "doorway": "y",
+    "not": "r",
+    "safer.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "stay",
+   "text": "Here's the move: stay right where you are. In bed.",
+   "hl": {
+    "stay": "y",
+    "bed.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "pillow",
+   "text": "Roll face down. Pull your pillow over your head and neck.",
+   "hl": {
+    "pillow": "y",
+    "neck.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "hold",
+   "text": "Hold on until the shaking stops.",
+   "hl": {
+    "Hold": "y",
+    "stops.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "shoes",
+   "text": "Then shoes on, before your feet touch the floor. Broken glass.",
+   "hl": {
+    "shoes": "y",
+    "glass.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "gas",
+   "text": "Smell gas? Don't touch any switches. Just get out.",
+   "hl": {
+    "gas?": "r",
+    "switches.": "y",
+    "out.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "after",
+   "text": "And expect aftershocks. If it shakes again, do it all again.",
+   "hl": {
+    "aftershocks.": "r",
+    "again.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "aftershocks.",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "safe",
+   "text": "You didn't run. That's exactly why you're okay.",
+   "hl": {
+    "didn't": "y",
+    "okay.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have run for the door?",
+   "hl": {
+    "run": "y",
+    "door?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "You're In Bed And An Earthquake Hits 🌍😨 #shorts",
+  "description": "4:31 AM. The whole house is shaking and every instinct says run. 🌍 That's the mistake.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #earthquake #science #shorts",
+  "tags": [
+   "what to do in an earthquake",
+   "earthquake in bed",
+   "drop cover hold on",
+   "earthquake safety",
+   "doorway myth",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have run for the door? 🌍👇"
+ },
+ "sources": [
+  "Ready.gov / Great ShakeOut: Drop, Cover, Hold On; if you are in bed, stay there, lie face down and cover your head and neck with a pillow",
+  "ShakeOut / USGS: doorways are no safer than other parts of modern houses; most injuries happen when people try to move during shaking (falling objects, glass)",
+  "Ready.gov: after shaking, wear sturdy shoes (broken glass), if you smell gas leave and don't use switches; expect aftershocks — drop, cover, hold on again"
+ ]
+}

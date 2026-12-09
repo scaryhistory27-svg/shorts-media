@@ -1,0 +1,163 @@
+{
+ "series": "FearFiles: Kiwi",
+ "episode": 1,
+ "title": "FEARFILES: KIWI",
+ "stamp": "LIVING ROOM · 3:12 AM",
+ "endTitle": "HE'S LEARNING.",
+ "endSub": "Who taught him the first word?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "THE NEXT CASE WON'T WAIT. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "THE BLACK SCREEN",
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "HE WHISPERS",
+   "AT NIGHT."
+  ],
+  "sub": "KIWI"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My parrot started whispering a word I never taught him.",
+   "hl": {
+    "parrot": "y",
+    "never": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "cage",
+   "text": "Kiwi is a grey parrot. He copies everything he hears.",
+   "hl": {
+    "Kiwi": "y",
+    "copies": "y"
+   }
+  },
+  {
+   "scene": "copy",
+   "text": "The microwave. My ringtone. My laugh.",
+   "hl": {
+    "ringtone.": "y",
+    "laugh.": "y"
+   }
+  },
+  {
+   "scene": "word",
+   "text": "Last week, he started saying one new word. Quietly.",
+   "hl": {
+    "new": "r",
+    "Quietly.": "r"
+   }
+  },
+  {
+   "scene": "hungry",
+   "text": "\"Hungry.\" Over and over, in a low, slow voice.",
+   "hl": {
+    "\"Hungry.\"": "r",
+    "slow": "y"
+   }
+  },
+  {
+   "scene": "nobody",
+   "text": "Nobody in this house talks like that.",
+   "hl": {
+    "Nobody": "r"
+   }
+  },
+  {
+   "scene": "camera",
+   "text": "So I set up a camera on his cage for the night.",
+   "hl": {
+    "camera": "y"
+   }
+  },
+  {
+   "scene": "cam",
+   "text": "At 3:12, Kiwi woke up and turned his head to the ceiling.",
+   "hl": {
+    "3:12,": "r",
+    "ceiling.": "y"
+   },
+   "say": "At three twelve, Kiwi woke up and turned his head to the ceiling.",
+   "sfx": [
+    {
+     "word": "ceiling.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "listen",
+   "text": "He whispered it. \"Hungry.\" Then he waited. Listening.",
+   "hl": {
+    "\"Hungry.\"": "r",
+    "Listening.": "y"
+   }
+  },
+  {
+   "scene": "hatch",
+   "text": "The attic hatch creaked open, and something answered.",
+   "hl": {
+    "attic": "r",
+    "answered.": "r"
+   },
+   "sfx": [
+    {
+     "word": "creaked",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "voice",
+   "text": "It used my voice. It said, \"Soon.\"",
+   "hl": {
+    "my": "r",
+    "voice.": "r",
+    "\"Soon.\"": "r"
+   },
+   "sfx": [
+    {
+     "word": "\"Soon.\"",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "last",
+   "text": "This morning, Kiwi learned a new word. My name.",
+   "hl": {
+    "new": "y",
+    "name.": "r"
+   },
+   "sfx": [
+    {
+     "word": "name.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "My Parrot Started Whispering A Word I Never Taught Him 🦜😨 #shorts",
+  "description": "Kiwi copies everything he hears. So who taught him to whisper \"hungry\" at 3 AM? 🦜 I set up a camera.\n#horrorstory #scary #creepy #parrot #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "parrot horror",
+   "talking parrot",
+   "scary story",
+   "fearfiles",
+   "attic horror"
+  ],
+  "first_comment": "New case every day 🕯 Where did Kiwi hear that voice first? 👇"
+ }
+}

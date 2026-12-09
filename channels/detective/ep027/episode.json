@@ -1,0 +1,201 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 27,
+ "title": "IT'S HAPPENING TO YOU · #24",
+ "stamp": "SIDEWALK · 6:12 PM",
+ "endTitle": "IT WALKED AWAY.",
+ "endSub": "Would you have run?",
+ "cover": {
+  "seg": 1,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "RUN."
+  ],
+  "sub": "CHARGING DOG · 6:12 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're face to face with a charging dog.",
+   "hl": {
+    "charging": "r",
+    "dog.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.3
+  },
+  {
+   "scene": "close",
+   "text": "It's snarling, barking, and closing in fast.",
+   "hl": {
+    "snarling,": "r",
+    "fast.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart slams. Every muscle wants to sprint.",
+   "hl": {
+    "slams.": "r",
+    "sprint.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "slams.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "run",
+   "text": "Don't run. A dog is way faster than you.",
+   "hl": {
+    "Don't": "r",
+    "run.": "r",
+    "faster": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "speed",
+   "text": "Many dogs hit twenty-five miles an hour. You won't.",
+   "hl": {
+    "twenty-five": "y",
+    "won't.": "r"
+   },
+   "speed": 1.06,
+   "say": "Many dogs hit twenty five miles an hour. You won't."
+  },
+  {
+   "scene": "prey",
+   "text": "And running tells its brain one thing: chase.",
+   "hl": {
+    "chase.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "stare",
+   "text": "Don't scream. Don't stare into its eyes.",
+   "hl": {
+    "scream.": "r",
+    "eyes.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "tree",
+   "text": "Here's the move: be a tree.",
+   "hl": {
+    "tree.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "still",
+   "text": "Stand still. Arms at your sides. Look at its feet.",
+   "hl": {
+    "still.": "y",
+    "feet.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "calm",
+   "text": "Then say it, low and calm: no. Go home.",
+   "hl": {
+    "calm:": "y",
+    "home.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sniff",
+   "text": "Most charging dogs stop, sniff, and lose interest.",
+   "hl": {
+    "sniff,": "y",
+    "interest.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "back",
+   "text": "Then back away slowly. Never turn and run.",
+   "hl": {
+    "slowly.": "y",
+    "Never": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "jacket",
+   "text": "If it jumps, put your bag or jacket in front of you.",
+   "hl": {
+    "bag": "y",
+    "jacket": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ball",
+   "text": "Knocked down? Curl into a ball and cover your neck.",
+   "hl": {
+    "ball": "y",
+    "neck.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "safe",
+   "text": "You stood still. And the dog trotted away.",
+   "hl": {
+    "still.": "y",
+    "away.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have run?",
+   "hl": {
+    "run?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "A Loose Dog Is Coming Straight For You. Don't Run 🐕😨 #shorts",
+  "description": "No owner, no fence, and it's coming straight at you. 🐕 Every muscle says sprint. Don't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #dogsafety #science #shorts",
+  "tags": [
+   "what to do if a dog charges you",
+   "dog attack safety",
+   "be a tree dog",
+   "aggressive dog",
+   "dog bite prevention",
+   "survival pov",
+   "safety tips",
+   "benny"
+  ],
+  "first_comment": "Would YOU have run? 🐕👇"
+ },
+ "sources": [
+  "AVMA / CDC dog-bite prevention: if approached by an unfamiliar dog, stay still ('be a tree'), avoid eye contact, don't run or scream; back away slowly once the dog loses interest",
+  "Dogs can run roughly 20–30 mph (many breeds ~25 mph+); average humans sprint far slower",
+  "AVMA: if knocked down, curl into a ball and protect your head/neck with your arms; put a bag or jacket between you and the dog"
+ ]
+}

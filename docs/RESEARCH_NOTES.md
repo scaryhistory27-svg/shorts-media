@@ -1,4 +1,14 @@
 
+## 2026-12-09 (Wed) — daily review (Metricool; Windsor quota out, vidIQ 3 credits)
+- Horror (7 d): Dog growling 996, Nutcracker 714, Wave Back 675 vs flops Gift 48, Snow globe 44, Streetlight 51, Porch man 52, Footprints 87, Floodlight 115.
+  → INSIDE-the-home + a pet/object REACTING wins; outdoor "someone watching outside" has died (4 flops in a row). Today: parrot (pet) + TV reflection (in-home object).
+- SM: Earth/Moon/extreme what-ifs all ~1k (two moons 1103, Earth 2× 1058, Moon year 977, neutron star 1053); flops = old-star fact 7, NASA news 1, coldest place 188.
+  → today tidally-locked Earth (Earth what-if) + rogue planet (extreme what-if with Earth stake).
+- ch4: home emergencies 17:30 still strongest (choking 1236, crowd 1139, smoke 1138, power out 1032); outdoor/sea weaker (raft 451, basement 185 early).
+  → today earthquake in bed (home, 17:30) + charging dog (animal like bee swarm 908, 20:30).
+- Web trend check (extended): blogs only list generic formats (POV storytime, animals evergreen); no niche-specific signal — weak evidence, decisions driven by own data.
+- Times: same-minute collisions avoided: horror 16:30/20:45, SM 17:45/20:00, ch4 17:30/20:30.
+
 ## 2026-11-17 — vidIQ trending Shorts "scary story animation" (sort: recent VPH, EN, last 4 weeks)
 - Short "two-sentence horror" Shorts (13–20 s) from a big channel keep 1–1.3K VPH → a very short, punchy twist works; our 50–60 s
   format must keep a twist/beat every few seconds.
