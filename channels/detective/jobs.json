@@ -1423,7 +1423,7 @@
    "series": "case-closed",
    "episode": 26,
    "title": "You're In Bed And An Earthquake Hits 🌍😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1445,12 +1445,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-09T21:08:52Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-09T21:08:58Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-09T21:08:58Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-09T21:09:14Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T21:08:52Z",
-   "updated": "2026-12-09T21:08:52Z"
+   "updated": "2026-12-09T21:09:14Z",
+   "metricool_id": 461497038,
+   "publish_time": "2026-12-09T17:30"
   }
  }
 }
