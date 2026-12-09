@@ -1,3 +1,6 @@
+## 2026-12-09 (Wed) — autopilot run
+- Recovery: 6 Dec 8 posts published (ids in jobs). Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies).
+- Scheduled 5/6: Kiwi 16:30, Black Screen 20:45, SM45 17:45, SM46 20:00, ch4 dog 20:30. ch4 earthquake (channels/detective/ep026, slot 2026-12-09T17:30) rendering → up.sh ch4 2026-12-09T17:30 case-closed 26 … then Metricool 17:30 blog 8396167.
 ## 2026-12-09T18:41:40Z — auto checkpoint before context compaction
 
 ```
