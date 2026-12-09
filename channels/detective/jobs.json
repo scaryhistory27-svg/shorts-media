@@ -1416,6 +1416,41 @@
    "updated": "2026-12-09T19:11:24Z",
    "metricool_id": 461348013,
    "publish_time": "2026-12-09T20:30"
+  },
+  "2026-12-09T17:30-case-closed-ep26": {
+   "id": "2026-12-09T17:30-case-closed-ep26",
+   "slot": "2026-12-09T17:30",
+   "series": "case-closed",
+   "episode": 26,
+   "title": "You're In Bed And An Earthquake Hits 🌍😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-09T21:08:52Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-09T21:08:52Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-09T21:08:52Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-09T21:08:52Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-09T21:08:52Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-09T21:08:52Z",
+   "updated": "2026-12-09T21:08:52Z"
   }
  }
 }
