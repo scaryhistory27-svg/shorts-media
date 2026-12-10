@@ -2428,8 +2428,8 @@
    "series": "strange-minute",
    "episode": 45,
    "title": "What If One Side Of Earth Never Saw Night? 🌍🌗 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2462,14 +2462,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T19:02:30Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:01:49Z",
-   "updated": "2026-12-09T19:02:30Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461336982,
-   "publish_time": "2026-12-09T17:45"
+   "publish_time": "2026-12-09T17:45",
+   "youtube_id": "dTCXsiD09Us",
+   "youtube_url": "https://www.youtube.com/shorts/dTCXsiD09Us"
   },
   "2026-12-09T20:00-strange-minute-ep46": {
    "id": "2026-12-09T20:00-strange-minute-ep46",
@@ -2477,8 +2483,8 @@
    "series": "strange-minute",
    "episode": 46,
    "title": "What If A Rogue Planet Flew Through Our Solar System? 🪐😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2511,14 +2517,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T19:02:33Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:01:55Z",
-   "updated": "2026-12-09T19:02:33Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461337027,
-   "publish_time": "2026-12-09T20:00"
+   "publish_time": "2026-12-09T20:00",
+   "youtube_id": "sSQ20tDz6uY",
+   "youtube_url": "https://www.youtube.com/shorts/sSQ20tDz6uY"
+  },
+  "2026-12-10T16:00-strange-minute-ep47": {
+   "id": "2026-12-10T16:00-strange-minute-ep47",
+   "slot": "2026-12-10T16:00",
+   "series": "strange-minute",
+   "episode": 47,
+   "title": "What If Earth's Invisible Shield Switched Off? 🧲🌍 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T19:05:03Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T19:05:03Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T19:05:03Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T19:05:03Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T19:05:03Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T19:05:03Z",
+   "updated": "2026-12-10T19:05:03Z"
   }
  }
 }
