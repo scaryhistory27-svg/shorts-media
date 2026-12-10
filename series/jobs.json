@@ -2784,7 +2784,7 @@
    "series": "fearfiles-toothbrush",
    "episode": 1,
    "title": "I Found A Second Toothbrush In My Cup. I Live Alone 🪥😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2806,12 +2806,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-10T19:12:09Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-10T19:12:14Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-10T19:12:14Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-10T19:12:24Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:12:09Z",
-   "updated": "2026-12-10T19:12:09Z"
+   "updated": "2026-12-10T19:12:24Z",
+   "metricool_id": 462907145,
+   "publish_time": "2026-12-10T19:30"
   }
  }
 }
