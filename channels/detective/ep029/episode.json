@@ -1,0 +1,210 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 29,
+ "title": "IT'S HAPPENING TO YOU · #26",
+ "stamp": "UPSTAIRS · 2:13 AM",
+ "endTitle": "YOU STAYED HIDDEN.",
+ "endSub": "Would you have gone downstairs?",
+ "cover": {
+  "seg": 1,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T GO",
+   "DOWN."
+  ],
+  "sub": "BREAK-IN · 2:13 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You wake at 2 AM to glass breaking downstairs.",
+   "hl": {
+    "2": "y",
+    "AM": "y",
+    "breaking": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.3,
+   "say": "You wake at two A.M. to glass breaking downstairs."
+  },
+  {
+   "scene": "steps",
+   "text": "Footsteps. Someone is inside your house.",
+   "hl": {
+    "Footsteps.": "r",
+    "inside": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Footsteps.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "body",
+   "text": "Your pupils go wide. Your hearing sharpens. Your heart races.",
+   "hl": {
+    "pupils": "y",
+    "hearing": "y",
+    "races.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "races.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "check",
+   "text": "Every instinct says: go down and check.",
+   "hl": {
+    "go": "r",
+    "check.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "That's the mistake. Never walk toward the noise.",
+   "hl": {
+    "mistake.": "r",
+    "toward": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "stuff",
+   "text": "Your stuff can be replaced. You can't.",
+   "hl": {
+    "replaced.": "y",
+    "can't.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "lock",
+   "text": "Here's the move: get into a room that locks.",
+   "hl": {
+    "room": "y",
+    "locks.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "push",
+   "text": "Lock it. Shove something heavy against the door.",
+   "hl": {
+    "Lock": "y",
+    "heavy": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "Shove",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "call",
+   "text": "Call 911. Whisper your address first.",
+   "hl": {
+    "911.": "r",
+    "address": "y"
+   },
+   "speed": 1.06,
+   "say": "Call nine one one. Whisper your address first."
+  },
+  {
+   "scene": "line",
+   "text": "Keep the line open, even if you can't talk.",
+   "hl": {
+    "open,": "y",
+    "talk.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "quiet",
+   "text": "Ringer off. Lights off. Stay low and quiet.",
+   "hl": {
+    "off.": "y",
+    "quiet.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "window",
+   "text": "Safe way out? A ground floor window? Take it.",
+   "hl": {
+    "Safe": "y",
+    "window?": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "sirens",
+   "text": "Then you hear it. Sirens, getting closer.",
+   "hl": {
+    "Sirens,": "y",
+    "closer.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "safe",
+   "text": "You never saw them. That's exactly the point.",
+   "hl": {
+    "never": "y",
+    "point.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have gone downstairs to check?",
+   "hl": {
+    "downstairs": "y",
+    "check?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "Someone Just Broke Into Your House. It's 2 AM 🚪😨 #shorts",
+  "description": "2:13 AM. Glass breaks downstairs and every instinct says go check. 🚪 Don't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #homesafety #science #shorts",
+  "tags": [
+   "what to do if someone breaks in",
+   "home intruder safety",
+   "break in at night",
+   "safe room",
+   "call 911 quietly",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Be honest: would YOU have gone downstairs? 🚪👇"
+ },
+ "sources": [
+  "Police department home-invasion guidance (e.g. NYPD/ local PD crime-prevention pages): do not confront an intruder or investigate; retreat to a room you can lock, call 911",
+  "911 guidance: give your address first; if you cannot speak, keep the line open so the dispatcher can listen (and text-to-911 where available)",
+  "Crime-prevention guidance: barricade the door, silence your phone, stay quiet; leave through a safe exit if you can do so without passing the intruder",
+  "Body under acute stress (fight-or-flight): pupils dilate, heart rate rises, senses sharpen — adrenaline/norepinephrine (Cleveland Clinic)"
+ ]
+}
