@@ -1,0 +1,171 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 48,
+ "title": "STRANGE MINUTE #48",
+ "stamp": "EARTH · HALF GRAVITY",
+ "endTitle": "BYE, MOON.",
+ "endSub": "Worth it for the jump?",
+ "cta": {
+  "text": "FOLLOW THE WEIRD. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 8,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "HALF",
+   "GRAVITY"
+  ],
+  "sub": "BYE, MOON?"
+ },
+ "youtube": {
+  "title": "What If Earth's Gravity Dropped By Half Right Now? 🌍🪶 #shorts",
+  "description": "You'd jump twice as high… but the air thins out and the Moon is suddenly moving at escape speed. 🌕 Here's what half gravity really does. 👇\n#space #earth #whatif #science #gravity #shorts",
+  "tags": [
+   "what if gravity was half",
+   "half gravity",
+   "earth gravity",
+   "escape velocity moon",
+   "what if the moon left",
+   "what if",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🪶 Double jump or keep the Moon — what do you pick? 🌕👇 Did you spot Tick? ⏱"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth's gravity dropped by half, right now?",
+   "hl": {
+    "gravity": "y",
+    "half,": "y"
+   },
+   "speed": 1.3,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "light",
+   "text": "First, you'd feel light. Half your weight, gone.",
+   "hl": {
+    "light.": "y",
+    "Half": "y"
+   }
+  },
+  {
+   "scene": "jump",
+   "text": "You could jump twice as high. Dunk on any hoop.",
+   "hl": {
+    "twice": "y",
+    "Dunk": "y"
+   }
+  },
+  {
+   "scene": "throw",
+   "text": "A baseball would fly twice as far.",
+   "hl": {
+    "twice": "y",
+    "far.": "y"
+   }
+  },
+  {
+   "scene": "rain",
+   "text": "Even raindrops would fall slower.",
+   "hl": {
+    "slower.": "y"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "But gravity holds our air down too.",
+   "hl": {
+    "air": "y"
+   }
+  },
+  {
+   "scene": "mountain",
+   "text": "Air pressure would drop by half. Like standing 18,000 feet up a mountain.",
+   "hl": {
+    "half.": "y",
+    "18,000": "y"
+   },
+   "say": "Air pressure would drop by half. Like standing eighteen thousand feet up a mountain."
+  },
+  {
+   "scene": "boil",
+   "text": "Breathing gets hard. Water boils at about 180 degrees.",
+   "hl": {
+    "Breathing": "y",
+    "180": "y"
+   },
+   "say": "Breathing gets hard. Water boils at about one eighty degrees Fahrenheit."
+  },
+  {
+   "scene": "moon",
+   "text": "And the Moon? It's moving just fast enough to stay in orbit.",
+   "hl": {
+    "Moon?": "y",
+    "orbit.": "y"
+   }
+  },
+  {
+   "scene": "escape",
+   "text": "With half the gravity, that speed becomes escape speed.",
+   "hl": {
+    "escape": "y",
+    "speed.": "y"
+   }
+  },
+  {
+   "scene": "away",
+   "text": "The Moon would drift away. Forever.",
+   "hl": {
+    "away.": "y",
+    "Forever.": "y"
+   }
+  },
+  {
+   "scene": "tides",
+   "text": "Tides would shrink, and our nights would get much darker.",
+   "hl": {
+    "shrink,": "y",
+    "darker.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you trade the Moon for a double-height jump?",
+   "hl": {
+    "Moon": "y",
+    "jump?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Jump height and projectile range scale as 1/g (basic kinematics): half g → about twice as high/far",
+  "Terminal velocity of a falling drop scales with sqrt(g) → slower raindrops",
+  "Surface air pressure = weight of the air column; half g → ~half pressure (~500 hPa ≈ 5.5 km / 18,000 ft altitude, standard atmosphere)",
+  "Water boils near 82 °C / 180 °F at ~500 hPa (boiling-point vs pressure tables)",
+  "Circular orbit speed v = sqrt(GM/r); escape speed = sqrt(2GM/r). If Earth's pull halved, the Moon's current speed equals the new escape speed → it would leave (NASA orbital mechanics basics)"
+ ],
+ "signature": {
+  "t": 33.8,
+  "x": 190,
+  "y": 1100
+ }
+}

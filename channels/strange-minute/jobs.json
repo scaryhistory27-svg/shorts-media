@@ -2580,6 +2580,41 @@
    "updated": "2026-12-10T19:05:18Z",
    "metricool_id": 462898526,
    "publish_time": "2026-12-10T17:00"
+  },
+  "2026-12-10T18:30-strange-minute-ep48": {
+   "id": "2026-12-10T18:30-strange-minute-ep48",
+   "slot": "2026-12-10T18:30",
+   "series": "strange-minute",
+   "episode": 48,
+   "title": "What If Earth's Gravity Dropped By Half Right Now? 🌍🪶 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T19:13:47Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T19:13:47Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T19:13:47Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T19:13:47Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T19:13:47Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T19:13:47Z",
+   "updated": "2026-12-10T19:13:47Z"
   }
  }
 }
