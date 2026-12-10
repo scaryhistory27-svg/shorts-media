@@ -2538,7 +2538,7 @@
    "series": "strange-minute",
    "episode": 47,
    "title": "What If Earth's Invisible Shield Switched Off? 🧲🌍 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2560,12 +2560,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-10T19:05:03Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-10T19:05:08Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-10T19:05:08Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-10T19:05:18Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:05:03Z",
-   "updated": "2026-12-10T19:05:03Z"
+   "updated": "2026-12-10T19:05:18Z",
+   "metricool_id": 462898526,
+   "publish_time": "2026-12-10T17:00"
   }
  }
 }
