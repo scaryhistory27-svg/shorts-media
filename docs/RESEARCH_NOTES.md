@@ -1,4 +1,17 @@
 
+## 2026-12-10 (Thu) — daily review (Metricool; Windsor quota out, vidIQ 3 credits until Dec 17)
+- Horror (7 d): Dog growling 996, Nutcracker 714, Wave Back 473, Stairs 271 vs flops Streetlight 51, Doorbell man 52, Footprints 87, Frost 101, Radiator 107, Floodlight 115.
+  → indoor + a pet/object REACTING still wins; today robot vacuum (object reacts, 16:15) + second toothbrush (in-home doppelganger, 19:30).
+- SM: Earth/Moon/extreme what-ifs ~1k each (two moons 1103, Moon closest 1103, Earth 2x 1058, neutron star 1053, diamond planet 1031); flops old-star fact 7, ice melt 125, coldest place 188.
+  → today Earth's magnetic field off (17:00) + half gravity / Moon escapes (20:00). (Tilt topic rejected: already made as ep030.)
+- ch4: home/body emergencies strongest (choking 1236, crowd crush 1139, power out 1032, bee swarm 908, chest pain 873, tornado 872); weak: basement flood 185, pan fire 0 (likely not pushed).
+  → today anaphylaxis at dinner (17:30) + 2 AM break-in (20:30).
+- Web trend check (extended): horror = generic "narrated AI horror / found-footage" formats only (anijam.ai, shortsninja.com — vendor blogs, weak);
+  space news Dec 2026: JWST exomoon candidates (could not verify the object name → not used), Earth's mini-moon 2026 QQ8 left Dec 7, Tianwen-2 sample, Moon perigee Dec 24 (space.com, spacedaily.com, dailygalaxy.com);
+  winter safety: CO poisoning, hypothermia, black ice in December news (wbko.com, coresafety.org) — CO/ice/blizzard already covered.
+- Best time (Metricool, Thu, all brands): 16:00 = 11979 (peak), 17:00 = 10004, 18:00 = 9656, 20:00 = 6087. Own data: horror hits at 16–17 LA.
+  Times today: horror 16:15 / 19:30, SM 17:00 / 20:00, ch4 17:30 / 20:30 (no same-minute collisions).
+
 ## 2026-12-09 (Wed) — daily review (Metricool; Windsor quota out, vidIQ 3 credits)
 - Horror (7 d): Dog growling 996, Nutcracker 714, Wave Back 675 vs flops Gift 48, Snow globe 44, Streetlight 51, Porch man 52, Footprints 87, Floodlight 115.
   → INSIDE-the-home + a pet/object REACTING wins; outdoor "someone watching outside" has died (4 flops in a row). Today: parrot (pet) + TV reflection (in-home object).

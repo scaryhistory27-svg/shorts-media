@@ -1,3 +1,6 @@
+## 2026-12-10 (Thu) — autopilot run
+- Recovery: 6 Dec 9 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
+- Scheduled: Vacuum 16:15, Toothbrush 19:30, SM47 17:00, SM48 20:00, ch4 anaphylaxis 17:30; ch4 break-in 20:30 (rendering at this entry).
 ## 2026-12-09 (Wed) — autopilot run
 - Recovery: 6 Dec 8 posts published (ids in jobs). Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies).
 - Scheduled 6/6: Kiwi 16:30, Black Screen 20:45, SM45 17:45, SM46 20:00, ch4 earthquake 17:30 (461497038), ch4 dog 20:30. Run complete.
