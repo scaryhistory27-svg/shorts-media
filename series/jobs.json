@@ -2777,6 +2777,41 @@
    "updated": "2026-12-10T19:01:25Z",
    "metricool_id": 462893326,
    "publish_time": "2026-12-10T16:15"
+  },
+  "2026-12-10T21:30-fearfiles-toothbrush-ep1": {
+   "id": "2026-12-10T21:30-fearfiles-toothbrush-ep1",
+   "slot": "2026-12-10T21:30",
+   "series": "fearfiles-toothbrush",
+   "episode": 1,
+   "title": "I Found A Second Toothbrush In My Cup. I Live Alone 🪥😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T19:12:09Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T19:12:09Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T19:12:09Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T19:12:09Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T19:12:09Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T19:12:09Z",
+   "updated": "2026-12-10T19:12:09Z"
   }
  }
 }

@@ -1,0 +1,153 @@
+{
+ "series": "FearFiles: The Second Toothbrush",
+ "episode": 1,
+ "title": "FEARFILES: TWO TOOTHBRUSHES",
+ "stamp": "BATHROOM · 4:40 AM",
+ "endTitle": "WAS IT ME?",
+ "endSub": "How many toothbrushes are in your cup?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "NEW CASE EVERY NIGHT. DON'T MISS ONE.",
+  "hl": "NEW CASE"
+ },
+ "cover": {
+  "seg": 9,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "I LIVE",
+   "ALONE."
+  ],
+  "sub": "THE SECOND TOOTHBRUSH"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a second toothbrush in my cup. Still wet.",
+   "hl": {
+    "second": "r",
+    "wet.": "y"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "alone",
+   "text": "I live alone. I've lived alone for six years.",
+   "hl": {
+    "alone.": "y",
+    "six": "y"
+   }
+  },
+  {
+   "scene": "same",
+   "text": "Same brand as mine. Same color. Same bent bristles.",
+   "hl": {
+    "Same": "y",
+    "bent": "r"
+   }
+  },
+  {
+   "scene": "trash",
+   "text": "So I threw it away and went to bed.",
+   "hl": {
+    "threw": "y"
+   }
+  },
+  {
+   "scene": "back",
+   "text": "In the morning, it was back. In the cup. Wet.",
+   "hl": {
+    "back.": "r",
+    "Wet.": "r"
+   },
+   "sfx": [
+    {
+     "word": "back.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "record",
+   "text": "That night, I left my phone recording the bathroom.",
+   "hl": {
+    "recording": "y"
+   }
+  },
+  {
+   "scene": "light",
+   "text": "4:40 AM. The bathroom light clicks on by itself.",
+   "hl": {
+    "4:40": "y",
+    "itself.": "r"
+   },
+   "say": "Four forty A.M. The bathroom light clicks on by itself."
+  },
+  {
+   "scene": "fog",
+   "text": "The mirror fogs up, like someone's breathing right on it.",
+   "hl": {
+    "fogs": "y",
+    "breathing": "r"
+   },
+   "sfx": [
+    {
+     "word": "fogs",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "lift",
+   "text": "Then one toothbrush rises out of the cup.",
+   "hl": {
+    "rises": "r"
+   }
+  },
+  {
+   "scene": "reflection",
+   "text": "And in the mirror, someone is brushing their teeth. It's me.",
+   "hl": {
+    "brushing": "y",
+    "me.": "r"
+   },
+   "sfx": [
+    {
+     "word": "me.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "last",
+   "text": "But at 4:40, I was in bed. Asleep. Wasn't I?",
+   "hl": {
+    "bed.": "y",
+    "Wasn't": "r",
+    "I?": "r"
+   },
+   "say": "But at four forty, I was in bed. Asleep. Wasn't I?"
+  }
+ ],
+ "youtube": {
+  "title": "I Found A Second Toothbrush In My Cup. I Live Alone 🪥😨 #shorts",
+  "description": "Same brand, same color, same bent bristles — and still wet. I threw it away. In the morning it was back. 🪥\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "living alone horror",
+   "doppelganger",
+   "scary story",
+   "fearfiles",
+   "bathroom horror"
+  ],
+  "first_comment": "New case every day 🕯 Who was really brushing at 4:40? 👇 Did you spot the Watcher? 👁"
+ },
+ "signature": {
+  "t": 32.4,
+  "x": 130,
+  "y": 620
+ }
+}
