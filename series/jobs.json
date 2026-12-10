@@ -2625,8 +2625,8 @@
    "series": "fearfiles-blackscreen",
    "episode": 1,
    "title": "Don't Look At Your TV After You Turn It Off 📺😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2659,14 +2659,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T19:02:36Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:02:01Z",
-   "updated": "2026-12-09T19:02:36Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461337089,
-   "publish_time": "2026-12-09T20:45"
+   "publish_time": "2026-12-09T20:45",
+   "youtube_id": "20Nm4G9mjIw",
+   "youtube_url": "https://www.youtube.com/shorts/20Nm4G9mjIw"
   },
   "2026-12-09T16:30-fearfiles-kiwi-ep1": {
    "id": "2026-12-09T16:30-fearfiles-kiwi-ep1",
@@ -2674,8 +2680,8 @@
    "series": "fearfiles-kiwi",
    "episode": 1,
    "title": "My Parrot Started Whispering A Word I Never Taught Him 🦜😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2708,14 +2714,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T19:11:22Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:10:53Z",
-   "updated": "2026-12-09T19:11:22Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461347968,
-   "publish_time": "2026-12-09T16:30"
+   "publish_time": "2026-12-09T16:30",
+   "youtube_id": "jlPhUaum1yg",
+   "youtube_url": "https://www.youtube.com/shorts/jlPhUaum1yg"
+  },
+  "2026-12-10T18:00-fearfiles-vacuum-ep1": {
+   "id": "2026-12-10T18:00-fearfiles-vacuum-ep1",
+   "slot": "2026-12-10T18:00",
+   "series": "fearfiles-vacuum",
+   "episode": 1,
+   "title": "My Robot Vacuum Keeps Stopping Under My Bed 🤖😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T19:01:08Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T19:01:08Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T19:01:08Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T19:01:08Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T19:01:08Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T19:01:08Z",
+   "updated": "2026-12-10T19:01:08Z"
   }
  }
 }

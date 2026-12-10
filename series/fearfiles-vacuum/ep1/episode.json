@@ -1,0 +1,169 @@
+{
+ "series": "FearFiles: The Obstacle",
+ "episode": 1,
+ "title": "FEARFILES: THE OBSTACLE",
+ "stamp": "BEDROOM · 3:12 AM",
+ "endTitle": "IT MOVED IN.",
+ "endSub": "Is your vacuum mapping tonight?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… OR SLEEP WITH THE LIGHTS ON.",
+  "hl": "SUBSCRIBE…"
+ },
+ "next_promise": "THE SECOND TOOTHBRUSH",
+ "cover": {
+  "seg": 0,
+  "frac": 0.5,
+  "top": "FEARFILES",
+  "lines": [
+   "IT WAS",
+   "UNDER ME."
+  ],
+  "sub": "THE OBSTACLE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My vacuum stopped under my bed. Again.",
+   "hl": {
+    "stopped": "r",
+    "Again.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "dock",
+   "text": "Every night at 3:12, it leaves its dock alone.",
+   "hl": {
+    "3:12,": "y",
+    "alone.": "r"
+   },
+   "say": "Every night at three twelve, it leaves its dock alone."
+  },
+  {
+   "scene": "drive",
+   "text": "Drives into my bedroom. Stops. Right under me.",
+   "hl": {
+    "Stops.": "r",
+    "under": "r"
+   }
+  },
+  {
+   "scene": "app",
+   "text": "I opened the app. It maps every room.",
+   "hl": {
+    "app.": "y",
+    "maps": "y"
+   }
+  },
+  {
+   "scene": "blob",
+   "text": "Under my bed, it marked an obstacle. Shaped like a person.",
+   "hl": {
+    "obstacle.": "y",
+    "person.": "r"
+   }
+  },
+  {
+   "scene": "look",
+   "text": "I looked under the bed. Nothing. Just dust.",
+   "hl": {
+    "Nothing.": "y",
+    "dust.": "y"
+   }
+  },
+  {
+   "scene": "watch",
+   "text": "Last night, I stayed awake and watched.",
+   "hl": {
+    "awake": "y",
+    "watched.": "r"
+   }
+  },
+  {
+   "scene": "bump",
+   "text": "3:12. It rolled in. Bumped something. Backed up.",
+   "hl": {
+    "Bumped": "r",
+    "something.": "r"
+   },
+   "say": "Three twelve. It rolled in. Bumped something. Backed up.",
+   "sfx": [
+    {
+     "word": "Bumped",
+     "type": "thud"
+    }
+   ]
+  },
+  {
+   "scene": "again",
+   "text": "Tried again. Bumped again. Something was down there.",
+   "hl": {
+    "again.": "y",
+    "there.": "r"
+   }
+  },
+  {
+   "scene": "ping",
+   "text": "Then my phone buzzed.",
+   "hl": {
+    "buzzed.": "y"
+   },
+   "sfx": [
+    {
+     "word": "buzzed.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "moved",
+   "text": "Obstacle moved.",
+   "hl": {
+    "moved.": "r"
+   },
+   "sfx": [
+    {
+     "word": "moved.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "last",
+   "text": "The new map puts it in my bed. Where I'm lying.",
+   "hl": {
+    "my": "r",
+    "bed.": "r",
+    "lying.": "r"
+   },
+   "sfx": [
+    {
+     "word": "lying.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "My Robot Vacuum Keeps Stopping Under My Bed 🤖😨 #shorts",
+  "description": "Every night at 3:12 it leaves the dock, drives into my room and stops under my bed. Then I checked the map. 🤖\n#horrorstory #scary #creepy #robotvacuum #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "robot vacuum horror",
+   "under the bed",
+   "scary story",
+   "fearfiles",
+   "smart home horror"
+  ],
+  "first_comment": "New case every day 🕯 Would YOU look under the bed again? 👇"
+ },
+ "signature": {
+  "t": 34.7,
+  "x": 990,
+  "y": 860
+ }
+}
