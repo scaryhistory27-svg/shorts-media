@@ -1533,7 +1533,7 @@
    "series": "case-closed",
    "episode": 29,
    "title": "Someone Just Broke Into Your House. It's 2 AM 🚪😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1555,12 +1555,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-10T20:02:51Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-10T20:02:57Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-10T20:02:57Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-10T20:03:10Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T20:02:51Z",
-   "updated": "2026-12-10T20:02:51Z"
+   "updated": "2026-12-10T20:03:10Z",
+   "metricool_id": 462971281,
+   "publish_time": "2026-12-10T20:30"
   }
  }
 }
