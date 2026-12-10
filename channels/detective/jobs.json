@@ -1484,7 +1484,7 @@
    "series": "case-closed",
    "episode": 28,
    "title": "Your Throat Is Closing. Two Bites Into Dinner 🥜😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1506,12 +1506,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-10T19:14:22Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-10T19:14:26Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-10T19:14:26Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-10T19:14:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:14:21Z",
-   "updated": "2026-12-10T19:14:22Z"
+   "updated": "2026-12-10T19:14:37Z",
+   "metricool_id": 462909885,
+   "publish_time": "2026-12-10T17:30"
   }
  }
 }
