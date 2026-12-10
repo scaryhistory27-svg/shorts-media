@@ -1374,8 +1374,8 @@
    "series": "case-closed",
    "episode": 27,
    "title": "A Loose Dog Is Coming Straight For You. Don't Run 🐕😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1408,14 +1408,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T19:11:24Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T19:10:59Z",
-   "updated": "2026-12-09T19:11:24Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461348013,
-   "publish_time": "2026-12-09T20:30"
+   "publish_time": "2026-12-09T20:30",
+   "youtube_id": "S47rjrSr88Q",
+   "youtube_url": "https://www.youtube.com/shorts/S47rjrSr88Q"
   },
   "2026-12-09T17:30-case-closed-ep26": {
    "id": "2026-12-09T17:30-case-closed-ep26",
@@ -1423,8 +1429,8 @@
    "series": "case-closed",
    "episode": 26,
    "title": "You're In Bed And An Earthquake Hits 🌍😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1457,14 +1463,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-09T21:09:14Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-10T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-09T21:08:52Z",
-   "updated": "2026-12-09T21:09:14Z",
+   "updated": "2026-12-10T18:41:52Z",
    "metricool_id": 461497038,
-   "publish_time": "2026-12-09T17:30"
+   "publish_time": "2026-12-09T17:30",
+   "youtube_id": "sSa9NpgNPg4",
+   "youtube_url": "https://www.youtube.com/shorts/sSa9NpgNPg4"
+  },
+  "2026-12-10T17:30-case-closed-ep28": {
+   "id": "2026-12-10T17:30-case-closed-ep28",
+   "slot": "2026-12-10T17:30",
+   "series": "case-closed",
+   "episode": 28,
+   "title": "Your Throat Is Closing. Two Bites Into Dinner 🥜😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T19:14:21Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T19:14:21Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T19:14:21Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T19:14:22Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T19:14:22Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T19:14:21Z",
+   "updated": "2026-12-10T19:14:22Z"
   }
  }
 }

@@ -1,0 +1,206 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 28,
+ "title": "IT'S HAPPENING TO YOU · #25",
+ "stamp": "KITCHEN · 7:42 PM",
+ "endTitle": "YOU USED IT.",
+ "endSub": "Would you have used the pen in time?",
+ "cover": {
+  "seg": 2,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "WAIT."
+  ],
+  "sub": "ALLERGIC REACTION · 7:42 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your throat is closing, two bites into dinner.",
+   "hl": {
+    "closing,": "r",
+    "dinner.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.3
+  },
+  {
+   "scene": "sauce",
+   "text": "There were peanuts in the sauce. Nobody told you.",
+   "hl": {
+    "peanuts": "r",
+    "sauce.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "hives",
+   "text": "Hives race across your skin. Your lips swell.",
+   "hl": {
+    "Hives": "r",
+    "swell.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "pressure",
+   "text": "Your blood vessels open wide. Your blood pressure crashes.",
+   "hl": {
+    "open": "y",
+    "crashes.": "r"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "crashes.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "airway",
+   "text": "Your airway is swelling shut. Every breath whistles.",
+   "hl": {
+    "airway": "y",
+    "shut.": "r",
+    "whistles.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "pill",
+   "text": "Most people grab an allergy pill and wait.",
+   "hl": {
+    "pill": "y",
+    "wait.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "mistake",
+   "text": "That's the mistake. A pill is far too slow.",
+   "hl": {
+    "mistake.": "r",
+    "slow.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "pen",
+   "text": "Here's the move: your epinephrine pen. Right now.",
+   "hl": {
+    "epinephrine": "y",
+    "now.": "y"
+   },
+   "speed": 1.06,
+   "say": "Here's the move: your epi-nefrin pen. Right now."
+  },
+  {
+   "scene": "thigh",
+   "text": "Outer thigh. Push hard, straight through your jeans.",
+   "hl": {
+    "Outer": "y",
+    "thigh.": "y",
+    "jeans.": "y"
+   },
+   "speed": 1.06,
+   "sfx": [
+    {
+     "word": "hard,",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "hold",
+   "text": "Hold it there for a few seconds.",
+   "hl": {
+    "Hold": "y",
+    "seconds.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "call",
+   "text": "Then call 911, even if you feel better.",
+   "hl": {
+    "911,": "r",
+    "better.": "y"
+   },
+   "speed": 1.06,
+   "say": "Then call nine one one, even if you feel better."
+  },
+  {
+   "scene": "wave",
+   "text": "A second wave can hit hours later.",
+   "hl": {
+    "second": "r",
+    "later.": "r"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "lie",
+   "text": "Don't get up and walk around. Lie down, wait for help.",
+   "hl": {
+    "walk": "r",
+    "Lie": "y",
+    "help.": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "safe",
+   "text": "Your throat opens. Air rushes back in.",
+   "hl": {
+    "opens.": "y",
+    "Air": "y"
+   },
+   "speed": 1.06
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have used the pen in time?",
+   "hl": {
+    "pen": "y",
+    "time?": "y"
+   },
+   "speed": 1.06
+  }
+ ],
+ "youtube": {
+  "title": "Your Throat Is Closing. Two Bites Into Dinner 🥜😨 #shorts",
+  "description": "7:42 PM. There were peanuts in the sauce and your throat is getting tight. 🥜 Most people make one slow mistake.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #allergy #science #shorts",
+  "tags": [
+   "anaphylaxis",
+   "what to do in anaphylaxis",
+   "epipen how to use",
+   "peanut allergy",
+   "allergic reaction",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have grabbed the pen or the pill? 🥜👇"
+ },
+ "sources": [
+  "Mayo Clinic / ACAAI: anaphylaxis signs — hives, swelling of lips and throat, wheezing, low blood pressure, dizziness, within minutes",
+  "ACAAI / AAAAI: epinephrine is the first-line treatment; antihistamines are too slow and do not stop anaphylaxis — do not wait",
+  "EpiPen instructions: inject into the outer thigh, can go through clothing, hold for 3 seconds",
+  "ACAAI: call 911 after using epinephrine even if symptoms improve — a biphasic (second) reaction can occur hours later",
+  "AAAAI / Resuscitation guidelines: do not stand up or walk suddenly; lie down with legs raised (sit up if breathing is hard)"
+ ]
+}
