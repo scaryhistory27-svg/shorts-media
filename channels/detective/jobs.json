@@ -1526,6 +1526,41 @@
    "updated": "2026-12-10T19:14:37Z",
    "metricool_id": 462909885,
    "publish_time": "2026-12-10T17:30"
+  },
+  "2026-12-10T20:30-case-closed-ep29": {
+   "id": "2026-12-10T20:30-case-closed-ep29",
+   "slot": "2026-12-10T20:30",
+   "series": "case-closed",
+   "episode": 29,
+   "title": "Someone Just Broke Into Your House. It's 2 AM 🚪😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-10T20:02:51Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-10T20:02:51Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-10T20:02:51Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-10T20:02:51Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-10T20:02:51Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-10T20:02:51Z",
+   "updated": "2026-12-10T20:02:51Z"
   }
  }
 }
