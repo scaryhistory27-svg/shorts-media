@@ -2587,7 +2587,7 @@
    "series": "strange-minute",
    "episode": 48,
    "title": "What If Earth's Gravity Dropped By Half Right Now? 🌍🪶 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2609,12 +2609,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-10T19:13:47Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-10T19:13:51Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-10T19:13:51Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-10T19:14:15Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:13:47Z",
-   "updated": "2026-12-10T19:13:47Z"
+   "updated": "2026-12-10T19:14:15Z",
+   "metricool_id": 462909205,
+   "publish_time": "2026-12-10T20:00"
   }
  }
 }
