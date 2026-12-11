@@ -1,0 +1,30 @@
+{
+ "series": "FearFiles: The 3:14 Photo",
+ "episode": 1,
+ "title": "FEARFILES: THE 3:14 PHOTO",
+ "stamp": "GALLERY · 3:14 AM",
+ "endTitle": "SAY CHEESE.",
+ "endSub": "Check your gallery. What time was the last photo?",
+ "music_level": 0.12,
+ "cta": {"text": "A NEW NIGHTMARE EVERY DAY.", "hl": "NIGHTMARE"},
+ "cover": {"seg": 9, "frac": 0.75, "top": "FEARFILES", "lines": ["WHO TOOK", "THIS PHOTO?"], "sub": "3:14 AM"},
+ "lines": [
+  {"scene": "hook", "text": "My phone started taking photos of me asleep.", "hl": {"photos": "y", "asleep.": "r"}, "speed": 1.3, "gap": 0.35},
+  {"scene": "gallery", "text": "Every morning there's a new one. Always 3:14 AM.", "hl": {"new": "y", "3:14": "r"}, "say": "Every morning there's a new one. Always three fourteen A.M."},
+  {"scene": "angle", "text": "Taken from up near the ceiling, looking down at my bed.", "hl": {"ceiling,": "r", "bed.": "y"}},
+  {"scene": "nightstand", "text": "But my phone charges on the nightstand. Face down.", "hl": {"nightstand.": "y", "down.": "r"}},
+  {"scene": "drawer", "text": "So last night, I locked it in the kitchen drawer.", "hl": {"locked": "y", "drawer.": "r"}, "sfx": [{"word": "locked", "type": "creak"}]},
+  {"scene": "flash", "text": "3:14 AM. A white flash lights up my bedroom door.", "hl": {"3:14": "y", "flash": "r"}, "say": "Three fourteen A.M. A white flash lights up my bedroom door."},
+  {"scene": "morning", "text": "In the morning, the drawer was still locked.", "hl": {"still": "r", "locked.": "y"}, "sfx": [{"word": "still", "type": "heart"}]},
+  {"scene": "closer", "text": "And there was a new photo. Closer this time.", "hl": {"new": "y", "Closer": "r"}},
+  {"scene": "pillow", "text": "Taken right next to my pillow.", "hl": {"pillow.": "r"}},
+  {"scene": "hand", "text": "At the edge of the frame, a long grey hand holds the phone.", "hl": {"grey": "r", "hand": "r", "phone.": "y"}, "sfx": [{"word": "hand", "type": "sting"}]},
+  {"scene": "last", "text": "It's 3:13 now. I'm awake. So who's taking this one?", "hl": {"3:13": "y", "awake.": "y", "this": "r", "one?": "r"}, "say": "It's three thirteen now. I'm awake. So who's taking this one?", "sfx": [{"word": "one?", "type": "sting"}]}
+ ],
+ "youtube": {
+  "title": "My Phone Takes Photos Of Me While I Sleep 📸😨 #shorts",
+  "description": "Every morning there's a new photo in my gallery, always 3:14 AM, taken from the ceiling. So I locked my phone in a drawer. 📸\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": ["horror story", "scary", "creepy", "phone horror", "sleep horror", "3am", "scary story", "fearfiles"],
+  "first_comment": "New case every day 🕯 Whose hand was it? 👇 Did you spot the Watcher? 👁"
+ }
+}
