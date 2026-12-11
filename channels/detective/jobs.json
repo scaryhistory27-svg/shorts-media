@@ -1594,7 +1594,7 @@
    "series": "case-closed",
    "episode": 30,
    "title": "Your Hand Is Stuck In The Garbage Disposal 😨🚰 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1616,12 +1616,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-11T19:15:23Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-11T19:15:28Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-11T19:15:28Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-11T19:15:38Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:15:23Z",
-   "updated": "2026-12-11T19:15:23Z"
+   "updated": "2026-12-11T19:15:38Z",
+   "metricool_id": 464390354,
+   "publish_time": "2026-12-11T17:30"
   }
  }
 }
