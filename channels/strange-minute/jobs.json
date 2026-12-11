@@ -2697,7 +2697,7 @@
    "series": "strange-minute",
    "episode": 49,
    "title": "Here's What Happens If You Fall Into The Sun ☀️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2719,12 +2719,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-11T19:04:22Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-11T19:04:27Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-11T19:04:27Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-11T19:04:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:04:22Z",
-   "updated": "2026-12-11T19:04:22Z"
+   "updated": "2026-12-11T19:04:52Z",
+   "metricool_id": 464377813,
+   "publish_time": "2026-12-11T16:30"
   }
  }
 }
