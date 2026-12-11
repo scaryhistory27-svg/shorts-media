@@ -1,6 +1,6 @@
 ## 2026-12-11 (Fri) — autopilot run
 - Recovery: 6 Dec 10 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
-- Scheduled: Goldfish 17:00, 3:14 Photo 20:00, SM49 16:30, SM50 19:30; ch4 disposal 17:30 + freezer 20:30 rendering/publishing in this run.
+- Scheduled: Goldfish 17:00, 3:14 Photo 20:00, SM49 16:30, SM50 19:30; ch4 disposal 17:30 (464390354), freezer 20:30 (464415291). Run complete 6/6.
 ## 2026-12-10 (Thu) — autopilot run
 - Recovery: 6 Dec 9 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
 - Scheduled: Vacuum 16:15, Toothbrush 19:30, SM47 17:00, SM48 20:00, ch4 anaphylaxis 17:30; ch4 break-in 20:30 (462971281). Run complete 6/6.
