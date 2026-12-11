@@ -2690,6 +2690,41 @@
    "updated": "2026-12-11T19:02:23Z",
    "metricool_id": 464375015,
    "publish_time": "2026-12-11T19:30"
+  },
+  "2026-12-11T16:30-strange-minute-ep49": {
+   "id": "2026-12-11T16:30-strange-minute-ep49",
+   "slot": "2026-12-11T16:30",
+   "series": "strange-minute",
+   "episode": 49,
+   "title": "Here's What Happens If You Fall Into The Sun ☀️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-11T19:04:22Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-11T19:04:22Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-11T19:04:22Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-11T19:04:22Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-11T19:04:22Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-11T19:04:22Z",
+   "updated": "2026-12-11T19:04:22Z"
   }
  }
 }

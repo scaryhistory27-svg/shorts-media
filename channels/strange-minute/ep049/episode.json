@@ -1,0 +1,174 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 49,
+ "title": "STRANGE MINUTE #49",
+ "stamp": "DESTINATION · THE SUN",
+ "endTitle": "IN OR OUT?",
+ "endSub": "Which trip is yours?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "next_promise": "FLYING ON TITAN",
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "FALL INTO",
+   "THE SUN"
+  ],
+  "sub": "64 DAYS DOWN"
+ },
+ "youtube": {
+  "title": "Here's What Happens If You Fall Into The Sun ☀️😳 #shorts",
+  "description": "Hitting the Sun is harder than leaving the Solar System. But if you stop dead, you fall for 64 days and hit at over 600 km/s. ☀️ Here's the whole trip. 👇\n#space #sun #whatif #science #astronomy #shorts",
+  "tags": [
+   "what if you fell into the sun",
+   "fall into the sun",
+   "how long to fall into the sun",
+   "parker solar probe",
+   "sun facts",
+   "what if",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☀️ Into the Sun or out of the Solar System — which trip do you take? 👇"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens if you try to fall into the Sun.",
+   "hl": {
+    "fall": "y",
+    "Sun.": "y"
+   },
+   "speed": 1.3,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "step",
+   "text": "Step out of a spaceship near Earth, and you won't fall in.",
+   "hl": {
+    "won't": "y"
+   }
+  },
+  {
+   "scene": "sideways",
+   "text": "You're already flying sideways at 30 kilometers every second.",
+   "hl": {
+    "sideways": "y",
+    "30": "y"
+   },
+   "say": "You're already flying sideways at thirty kilometers every second."
+  },
+  {
+   "scene": "orbit",
+   "text": "So you just circle the Sun, like Earth does.",
+   "hl": {
+    "circle": "y"
+   }
+  },
+  {
+   "scene": "cancel",
+   "text": "To fall in, you'd have to cancel almost all of that speed.",
+   "hl": {
+    "cancel": "y"
+   }
+  },
+  {
+   "scene": "harder",
+   "text": "That's why reaching the Sun is harder than leaving the Solar System.",
+   "hl": {
+    "harder": "y",
+    "leaving": "y"
+   }
+  },
+  {
+   "scene": "stop",
+   "text": "But say you stop dead. Now you fall.",
+   "hl": {
+    "stop": "y",
+    "fall.": "y"
+   },
+   "sfx": [
+    {
+     "word": "fall.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "days",
+   "text": "For about 64 days, you drop faster and faster.",
+   "hl": {
+    "64": "y",
+    "faster.": "y"
+   },
+   "say": "For about sixty-four days, you drop faster and faster."
+  },
+  {
+   "scene": "speed",
+   "text": "At the end, you're doing over 600 kilometers a second.",
+   "hl": {
+    "600": "y"
+   },
+   "say": "At the end, you're doing over six hundred kilometers a second."
+  },
+  {
+   "scene": "parker",
+   "text": "Three times faster than Parker Solar Probe, our fastest machine ever.",
+   "hl": {
+    "Three": "y",
+    "Parker": "y"
+   }
+  },
+  {
+   "scene": "corona",
+   "text": "The corona is over a million degrees, but so thin you fly right through.",
+   "hl": {
+    "million": "y",
+    "thin": "y"
+   }
+  },
+  {
+   "scene": "surface",
+   "text": "Then the surface, at 5,500 degrees Celsius. And you're gone.",
+   "hl": {
+    "5,500": "y",
+    "gone.": "y"
+   },
+   "say": "Then the surface, at five thousand five hundred degrees Celsius. And you're gone."
+  },
+  {
+   "scene": "ask",
+   "text": "So which trip are you taking: in, or out?",
+   "hl": {
+    "in,": "y",
+    "out?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Earth's mean orbital speed ≈ 29.8 km/s (NASA Earth fact sheet)",
+  "Reaching the Sun needs more delta-v than escaping the Solar System: escape from 1 AU needs ~12 km/s extra, falling in needs ~30 km/s cancelled (NASA Parker Solar Probe: 'it takes 55 times more energy to go to the Sun than to Mars')",
+  "Free-fall time from 1 AU to the Sun ≈ 64.6 days (radial Kepler orbit, t = (π/2√2)·T/... ≈ 0.177 yr)",
+  "Impact speed ≈ solar escape velocity at the surface ≈ 617.7 km/s (NASA Sun fact sheet)",
+  "Parker Solar Probe top speed ≈ 192 km/s (692,000 km/h), Dec 2024 (NASA)",
+  "Corona > 1 million °C but extremely low density; photosphere ≈ 5,500 °C (NASA)"
+ ]
+}
