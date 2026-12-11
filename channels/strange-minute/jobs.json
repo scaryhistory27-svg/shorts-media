@@ -2648,7 +2648,7 @@
    "series": "strange-minute",
    "episode": 50,
    "title": "On This Moon, You Could Fly With Your Own Arms 🪽😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2670,12 +2670,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-11T19:01:59Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-11T19:02:03Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-11T19:02:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-11T19:02:23Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:01:59Z",
-   "updated": "2026-12-11T19:01:59Z"
+   "updated": "2026-12-11T19:02:23Z",
+   "metricool_id": 464375015,
+   "publish_time": "2026-12-11T19:30"
   }
  }
 }
