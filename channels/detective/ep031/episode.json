@@ -1,0 +1,36 @@
+{
+ "series": "It's Happening To You", "style": "dark", "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2", "lang": "en-us", "voice_fx": "lively", "speed": 1.06, "gap": 0.22,
+ "signature": false, "sig_voice": false, "bed": "light", "music_level": 0.08, "sfx_level": 0.24,
+ "episode": 31, "title": "IT'S HAPPENING TO YOU · #28", "stamp": "WALK-IN FREEZER · 9:42 PM",
+ "endTitle": "YOU GOT OUT.", "endSub": "Would you check the door first?",
+ "cover": {"seg": 0, "frac": 0.6, "top": "IT'S HAPPENING TO YOU", "lines": ["LOCKED IN", "AT 0°F."], "sub": "WALK-IN FREEZER"},
+ "lines": [
+  {"scene": "hook", "text": "You're locked inside a walk-in freezer.", "hl": {"locked": "r", "freezer.": "y"}, "speed": 1.2, "gap": 0.3},
+  {"scene": "door", "text": "The door just slammed behind you. It's 0°F in here.", "hl": {"slammed": "r", "0°F": "r"}, "say": "The door just slammed behind you. It's zero degrees Fahrenheit in here."},
+  {"scene": "shiver", "text": "No signal on your phone. Your fingers start to sting.", "hl": {"signal": "r", "sting.": "r"}},
+  {"scene": "bang", "text": "Most people pound on the door and yell until they sweat.", "hl": {"pound": "r", "sweat.": "r"}, "sfx": [{"word": "pound", "type": "knock"}]},
+  {"scene": "mistake", "text": "That's the mistake. Water pulls heat from you 25 times faster than air.", "hl": {"mistake.": "r", "25": "r"}, "say": "That's the mistake. Water pulls heat from you twenty-five times faster than air."},
+  {"scene": "core", "text": "A sweaty shirt lets the cold reach your core.", "hl": {"sweaty": "r", "core.": "r"}},
+  {"scene": "move", "text": "Here's the move: check the door first.", "hl": {"move:": "y", "door": "y"}},
+  {"scene": "knob", "text": "Most walk-in freezers have a safety release on the inside.", "hl": {"safety": "y", "release": "y"}},
+  {"scene": "knob2", "text": "Usually a big knob or plunger, right by the latch.", "hl": {"knob": "y", "latch.": "y"}},
+  {"scene": "push", "text": "Push it hard, and the door pops open.", "hl": {"Push": "y", "open.": "y"}, "sfx": [{"word": "pops", "type": "creak"}]},
+  {"scene": "box", "text": "No release? Get off the frozen floor. Stand on a box.", "hl": {"floor.": "r", "box.": "y"}},
+  {"scene": "warm", "text": "Hands in your armpits. Cover your head.", "hl": {"armpits.": "y", "head.": "y"}},
+  {"scene": "march", "text": "March in place, slow and steady. Warm, never sweaty.", "hl": {"March": "y", "never": "r"}},
+  {"scene": "knock", "text": "Every few minutes, bang on the door. Someone will hear.", "hl": {"bang": "y", "hear.": "y"}, "sfx": [{"word": "bang", "type": "knock"}]},
+  {"scene": "out", "text": "The latch clicks. Warm air hits your face.", "hl": {"clicks.": "y", "Warm": "y"}},
+  {"scene": "ask", "text": "Be honest. Would you have checked the door first?", "hl": {"checked": "y", "first?": "y"}}
+ ],
+ "youtube": {
+  "title": "You're Locked Inside A Walk-In Freezer 🥶🚪 #shorts",
+  "description": "9:42 PM. The freezer door slams behind you and it's 0°F inside. 🥶 Most people make one move that drains their body heat fast.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #safety #science #shorts",
+  "tags": ["locked in a walk in freezer", "walk in freezer safety release", "what to do if trapped in a freezer", "cold survival", "workplace safety", "survival pov", "hypothermia", "benny"],
+  "first_comment": "Would YOU have pounded on the door or looked for the release knob first? 🥶👇"
+ },
+ "sources": [
+  "Water conducts heat away from the body roughly 25 times faster than air (US Navy / wilderness medicine hypothermia guidance) — avoid sweating and wet clothing in the cold",
+  "Walk-in coolers and freezers are normally fitted with an interior safety release (push knob/plunger) so the door can be opened from inside (manufacturer and NSF/UL walk-in standards; OSHA entrapment guidance)",
+  "Cold-exposure guidance: insulate from cold surfaces, cover head and hands, keep moving moderately without sweating, signal for help periodically"
+ ]
+}

@@ -1,4 +1,14 @@
 
+## 2026-12-11 (Fri) — daily review (Metricool; Windsor quota out, vidIQ 3 credits until Dec 17)
+- Horror (7 d): Dog 994, Miso cat 557, Nutcracker 536 vs flops Streetlight 51, Idling car 55, Frost 64, Doorbell 89, Footprints 90.
+  → pets/objects INSIDE the home win, outdoor dies; today goldfish staring at closet (17:00) + phone taking photos of you asleep (20:00).
+- SM: ~1k each for Earth/Moon/extreme what-ifs (two moons 1118, Earth 2x 1073, glass rain 1056, neutron star 1055, Moon year 1002); flops old star 7, two suns 61, Moon closest 74.
+  → today falling into the Sun (16:30) + flying on Titan with your own arms (19:30).
+- ch4: crowd crush 1139, power out 1032, tornado 986, chest 977, bee 908; weak pan fire 0, choking 228, train 261, basement 385.
+  → home/work emergencies: hand stuck in garbage disposal (17:30) + locked in a walk-in freezer (20:30).
+- Trends (WebSearch): space news = NRO Falcon 9 launch Dec 10, BepiColombo module separation at Mercury Dec 9, Tianwen-2 asteroid sample, Webb young flaring planets; horror sources generic (hidden-cam pet stories trending on TikTok).
+- Best time Fri (brand 8091052): 16:00 10698, 14:00 10485, 17:00 8930, 18:00 8178, 19:00 6448, 20:00 5280.
+
 ## 2026-12-10 (Thu) — daily review (Metricool; Windsor quota out, vidIQ 3 credits until Dec 17)
 - Horror (7 d): Dog growling 996, Nutcracker 714, Wave Back 473, Stairs 271 vs flops Streetlight 51, Doorbell man 52, Footprints 87, Frost 101, Radiator 107, Floodlight 115.
   → indoor + a pet/object REACTING still wins; today robot vacuum (object reacts, 16:15) + second toothbrush (in-home doppelganger, 19:30).
