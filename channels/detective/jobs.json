@@ -1484,8 +1484,8 @@
    "series": "case-closed",
    "episode": 28,
    "title": "Your Throat Is Closing. Two Bites Into Dinner 🥜😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1518,14 +1518,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-10T19:14:37Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-11T18:41:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:14:21Z",
-   "updated": "2026-12-10T19:14:37Z",
+   "updated": "2026-12-11T18:41:49Z",
    "metricool_id": 462909885,
-   "publish_time": "2026-12-10T17:30"
+   "publish_time": "2026-12-10T17:30",
+   "youtube_id": "etCPY91XDw8",
+   "youtube_url": "https://www.youtube.com/shorts/etCPY91XDw8"
   },
   "2026-12-10T20:30-case-closed-ep29": {
    "id": "2026-12-10T20:30-case-closed-ep29",
@@ -1533,8 +1539,8 @@
    "series": "case-closed",
    "episode": 29,
    "title": "Someone Just Broke Into Your House. It's 2 AM 🚪😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1567,14 +1573,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-10T20:03:10Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-11T18:41:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T20:02:51Z",
-   "updated": "2026-12-10T20:03:10Z",
+   "updated": "2026-12-11T18:41:49Z",
    "metricool_id": 462971281,
-   "publish_time": "2026-12-10T20:30"
+   "publish_time": "2026-12-10T20:30",
+   "youtube_id": "RSPrw93HWkw",
+   "youtube_url": "https://www.youtube.com/shorts/RSPrw93HWkw"
   }
  }
 }

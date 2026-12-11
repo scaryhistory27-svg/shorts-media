@@ -1,0 +1,36 @@
+{
+ "series": "It's Happening To You", "style": "dark", "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2", "lang": "en-us", "voice_fx": "lively", "speed": 1.06, "gap": 0.22,
+ "signature": false, "sig_voice": false, "bed": "light", "music_level": 0.08, "sfx_level": 0.24,
+ "episode": 30, "title": "IT'S HAPPENING TO YOU · #27", "stamp": "KITCHEN SINK · 6:18 PM",
+ "endTitle": "YOU SLID FREE.", "endSub": "Would you have stopped pulling?",
+ "cover": {"seg": 0, "frac": 0.6, "top": "IT'S HAPPENING TO YOU", "lines": ["DON'T", "PULL."], "sub": "HAND STUCK · 6:18 PM"},
+ "lines": [
+  {"scene": "hook", "text": "Your hand is stuck inside the garbage disposal.", "hl": {"stuck": "r", "disposal.": "y"}, "speed": 1.2, "gap": 0.3},
+  {"scene": "ring", "text": "You reached in for your ring. Now your wrist won't come out.", "hl": {"ring.": "y", "won't": "r"}},
+  {"scene": "heart", "text": "Your heart hits 130. Your hand starts to swell.", "hl": {"130.": "r", "swell.": "r"}, "say": "Your heart hits a hundred thirty. Your hand starts to swell.", "sfx": [{"word": "130.", "type": "heart"}]},
+  {"scene": "switch", "text": "And the switch is right there on the wall.", "hl": {"switch": "r", "wall.": "y"}},
+  {"scene": "yank", "text": "Most people yank harder. That's the mistake.", "hl": {"yank": "r", "mistake.": "r"}},
+  {"scene": "swell", "text": "Pulling makes your hand swell even more, and it locks tighter.", "hl": {"swell": "r", "tighter.": "r"}},
+  {"scene": "power", "text": "Here's the move: kill the power first.", "hl": {"move:": "y", "power": "y"}},
+  {"scene": "unplug", "text": "Reach under the sink with your free hand and unplug it.", "hl": {"unplug": "y"}, "sfx": [{"word": "unplug", "type": "whoosh"}]},
+  {"scene": "nobody", "text": "Now nobody can switch it on. Not even by accident.", "hl": {"nobody": "y", "accident.": "y"}},
+  {"scene": "soap", "text": "Pour dish soap around your wrist.", "hl": {"soap": "y"}},
+  {"scene": "relax", "text": "Slow breaths. Relax your hand, fingers together.", "hl": {"Relax": "y", "together.": "y"}},
+  {"scene": "twist", "text": "Now twist slowly, like pulling off a tight ring.", "hl": {"twist": "y", "slowly,": "y"}},
+  {"scene": "call", "text": "Still stuck? Call 911. Firefighters free hands from disposals.", "hl": {"911.": "r", "Firefighters": "y"}, "say": "Still stuck? Call nine one one. Firefighters free hands from disposals."},
+  {"scene": "free", "text": "Your hand slides out. The ring? Still down there.", "hl": {"slides": "y", "Still": "y"}},
+  {"scene": "ask", "text": "Be honest. Would you have stopped pulling?", "hl": {"stopped": "y", "pulling?": "y"}}
+ ],
+ "youtube": {
+  "title": "Your Hand Is Stuck In The Garbage Disposal 😨🚰 #shorts",
+  "description": "6:18 PM. You reached in for your ring and now your wrist won't come back out. 🚰 Most people make one move that locks them in tighter.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #homesafety #science #shorts",
+  "tags": ["hand stuck in garbage disposal", "garbage disposal safety", "what to do if your hand is stuck", "kitchen safety", "home emergency", "survival pov", "home safety", "benny"],
+  "first_comment": "Would YOU have kept pulling or grabbed the soap? 🚰👇"
+ },
+ "sources": [
+  "Fire departments regularly free hands stuck in garbage disposals; they advise: cut the power (unplug or breaker) first so the unit cannot be switched on (e.g. local fire department rescue reports, InSinkErator safety guidance: never put your hand in a disposal; disconnect power before reaching in)",
+  "Pulling and panic increase swelling of a trapped hand, making it tighter; lubricate with dish soap or oil, relax the hand and rotate gently (EMS / fire-rescue entrapment guidance)",
+  "Stress raises heart rate quickly (sympathetic response) — 120–140 bpm is typical in acute panic",
+  "If you cannot free it, call 911 — firefighters can remove the disposal unit with the hand still inside"
+ ]
+}
