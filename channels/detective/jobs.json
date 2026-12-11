@@ -1587,6 +1587,41 @@
    "publish_time": "2026-12-10T20:30",
    "youtube_id": "RSPrw93HWkw",
    "youtube_url": "https://www.youtube.com/shorts/RSPrw93HWkw"
+  },
+  "2026-12-11T17:30-case-closed-ep30": {
+   "id": "2026-12-11T17:30-case-closed-ep30",
+   "slot": "2026-12-11T17:30",
+   "series": "case-closed",
+   "episode": 30,
+   "title": "Your Hand Is Stuck In The Garbage Disposal 😨🚰 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-11T19:15:23Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-11T19:15:23Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-11T19:15:23Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-11T19:15:23Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-11T19:15:23Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-11T19:15:23Z",
+   "updated": "2026-12-11T19:15:23Z"
   }
  }
 }
