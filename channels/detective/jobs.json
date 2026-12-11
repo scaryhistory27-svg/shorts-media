@@ -1636,6 +1636,41 @@
    "updated": "2026-12-11T19:15:38Z",
    "metricool_id": 464390354,
    "publish_time": "2026-12-11T17:30"
+  },
+  "2026-12-11T20:30-case-closed-ep31": {
+   "id": "2026-12-11T20:30-case-closed-ep31",
+   "slot": "2026-12-11T20:30",
+   "series": "case-closed",
+   "episode": 31,
+   "title": "You're Locked Inside A Walk-In Freezer 🥶🚪 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-11T19:36:53Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-11T19:36:53Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-11T19:36:53Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-11T19:36:53Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-11T19:36:53Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-11T19:36:53Z",
+   "updated": "2026-12-11T19:36:53Z"
   }
  }
 }
