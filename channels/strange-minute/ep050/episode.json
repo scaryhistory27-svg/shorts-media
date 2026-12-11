@@ -1,0 +1,172 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 50,
+ "title": "STRANGE MINUTE #50",
+ "stamp": "TITAN · −179 °C",
+ "endTitle": "FLAP HARDER.",
+ "endSub": "Would you fly?",
+ "cta": {
+  "text": "MORE WEIRD WORLDS EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "YOU COULD",
+   "FLY HERE"
+  ],
+  "sub": "SATURN'S MOON TITAN"
+ },
+ "youtube": {
+  "title": "On This Moon, You Could Fly With Your Own Arms 🪽😳 #shorts",
+  "description": "Titan has 14% of Earth's gravity and air four times thicker than ours. Strap on wings and you could really fly. 🪽 Here's what it's like. 👇\n#space #titan #saturn #science #astronomy #shorts",
+  "tags": [
+   "titan saturn moon",
+   "could humans fly on titan",
+   "flying on titan",
+   "titan methane lakes",
+   "dragonfly nasa",
+   "saturn moon",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🪽 Would you risk a flight over a methane sea? 👇 Did you spot Tick? ⏱"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never been anywhere you could fly with your own arms.",
+   "hl": {
+    "fly": "y",
+    "arms.": "y"
+   },
+   "speed": 1.3,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "titan",
+   "text": "But on Saturn's moon Titan, you could.",
+   "hl": {
+    "Titan,": "y"
+   }
+  },
+  {
+   "scene": "gravity",
+   "text": "Titan's gravity is only 14 percent of Earth's.",
+   "hl": {
+    "14": "y"
+   },
+   "say": "Titan's gravity is only fourteen percent of Earth's."
+  },
+  {
+   "scene": "air",
+   "text": "And its air is about four times denser than ours.",
+   "hl": {
+    "four": "y",
+    "denser": "y"
+   }
+  },
+  {
+   "scene": "flap",
+   "text": "Strap wings to your arms, flap, and you'd lift right off.",
+   "hl": {
+    "wings": "y",
+    "lift": "y"
+   },
+   "sfx": [
+    {
+     "word": "lift",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "mask",
+   "text": "No pressure suit needed. Just an oxygen mask...",
+   "hl": {
+    "pressure": "y",
+    "oxygen": "y"
+   }
+  },
+  {
+   "scene": "cold",
+   "text": "...and serious heating. It's minus 179 degrees Celsius.",
+   "hl": {
+    "heating.": "y",
+    "179": "y"
+   },
+   "say": "...and serious heating. It's minus one hundred seventy-nine degrees Celsius."
+  },
+  {
+   "scene": "lakes",
+   "text": "Below you: lakes and rivers. Not water. Liquid methane.",
+   "hl": {
+    "lakes": "y",
+    "methane.": "y"
+   }
+  },
+  {
+   "scene": "rain",
+   "text": "Methane rain falls here too, drifting down slower than snow.",
+   "hl": {
+    "rain": "y",
+    "slower": "y"
+   }
+  },
+  {
+   "scene": "haze",
+   "text": "And the whole sky is a thick orange haze. You can't even see Saturn.",
+   "hl": {
+    "orange": "y",
+    "Saturn.": "y"
+   }
+  },
+  {
+   "scene": "drone",
+   "text": "NASA's Dragonfly drone is set to fly there for real, in the 2030s.",
+   "hl": {
+    "Dragonfly": "y",
+    "real,": "y"
+   },
+   "say": "NASA's Dragonfly drone is set to fly there for real, in the twenty-thirties."
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you take the first human flight on Titan?",
+   "hl": {
+    "first": "y",
+    "Titan?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Titan surface gravity 1.35 m/s² ≈ 14% of Earth's (NASA Titan facts)",
+  "Titan surface pressure ≈ 1.5 bar, atmosphere ~4x denser than Earth's at the surface; human-powered flight considered possible (NASA Solar System Exploration: 'humans could fly by flapping wings')",
+  "Surface temperature ≈ 94 K ≈ −179 °C (NASA)",
+  "Lakes and seas of liquid methane/ethane (Cassini, NASA)",
+  "Methane raindrops fall about 6x slower than on Earth (Lorenz 1993; NASA) — slower than Earth snowflakes (~1 m/s)",
+  "Thick orange haze hides Saturn from the surface in visible light (NASA/ESA Huygens)",
+  "NASA Dragonfly rotorcraft: launch planned July 2028, arrival 2034 (NASA)"
+ ],
+ "signature": {
+  "t": 32.8,
+  "x": 150,
+  "y": 1180
+ }
+}
