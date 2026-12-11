@@ -2845,7 +2845,7 @@
    "series": "fearfiles-goldfish",
    "episode": 1,
    "title": "My Goldfish Won't Stop Staring At My Closet 🐟😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2867,12 +2867,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-11T19:01:52Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-11T19:01:59Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-11T19:01:59Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-11T19:02:22Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:01:51Z",
-   "updated": "2026-12-11T19:01:52Z"
+   "updated": "2026-12-11T19:02:22Z",
+   "metricool_id": 464374968,
+   "publish_time": "2026-12-11T17:00"
   }
  }
 }
