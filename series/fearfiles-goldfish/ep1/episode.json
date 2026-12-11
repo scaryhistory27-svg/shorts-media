@@ -1,0 +1,168 @@
+{
+ "series": "FearFiles: The Goldfish",
+ "episode": 1,
+ "title": "FEARFILES: THE GOLDFISH",
+ "stamp": "BEDROOM · 2:50 AM",
+ "endTitle": "NOW HE FACES THE BED.",
+ "endSub": "What is your pet staring at right now?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "next_promise": "THE 3 AM PHOTO",
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "HE WON'T",
+   "LOOK AWAY."
+  ],
+  "sub": "THE GOLDFISH"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never ignore a goldfish staring at your closet.",
+   "hl": {
+    "goldfish": "y",
+    "closet.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "corner",
+   "text": "Every night, Bubbles swims to the same corner.",
+   "hl": {
+    "Bubbles": "y",
+    "same": "r"
+   }
+  },
+  {
+   "scene": "stare",
+   "text": "Nose on the glass. Facing my closet door.",
+   "hl": {
+    "Nose": "y",
+    "closet": "r"
+   }
+  },
+  {
+   "scene": "turn",
+   "text": "So I turned the whole tank around.",
+   "hl": {
+    "turned": "y"
+   }
+  },
+  {
+   "scene": "back",
+   "text": "By morning, he was back. Still facing it.",
+   "hl": {
+    "back.": "r",
+    "Still": "r"
+   },
+   "sfx": [
+    {
+     "word": "Still",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "tap",
+   "text": "I tapped the glass. He didn't blink.",
+   "hl": {
+    "tapped": "y",
+    "blink.": "r"
+   }
+  },
+  {
+   "scene": "film",
+   "text": "So I filmed the room in the dark.",
+   "hl": {
+    "filmed": "y"
+   }
+  },
+  {
+   "scene": "circles",
+   "text": "2:50 AM. Bubbles starts swimming in panicked circles.",
+   "hl": {
+    "2:50": "y",
+    "panicked": "r"
+   },
+   "say": "Two fifty A.M. Bubbles starts swimming in panicked circles."
+  },
+  {
+   "scene": "creak",
+   "text": "Then my closet door creaks open. Just an inch.",
+   "hl": {
+    "creaks": "r",
+    "inch.": "y"
+   },
+   "sfx": [
+    {
+     "word": "creaks",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "slide",
+   "text": "Something long and pale slides out, low to the floor.",
+   "hl": {
+    "pale": "r",
+    "floor.": "y"
+   },
+   "sfx": [
+    {
+     "word": "slides",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "stop",
+   "text": "It stops at my bed. Then it looks at the tank.",
+   "hl": {
+    "bed.": "y",
+    "tank.": "r"
+   },
+   "sfx": [
+    {
+     "word": "tank.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "last",
+   "text": "This morning, Bubbles turned around. Now he faces my bed.",
+   "hl": {
+    "turned": "y",
+    "bed.": "r"
+   },
+   "sfx": [
+    {
+     "word": "bed.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "My Goldfish Won't Stop Staring At My Closet 🐟😨 #shorts",
+  "description": "Every night he swims to the same corner and presses his nose to the glass, facing my closet. So I filmed the room at night. 🐟\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "pet horror",
+   "goldfish",
+   "closet horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 What came out of the closet? 👇 Would YOU sleep in that room tonight? 🐟"
+ }
+}

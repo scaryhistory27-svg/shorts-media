@@ -2735,8 +2735,8 @@
    "series": "fearfiles-vacuum",
    "episode": 1,
    "title": "My Robot Vacuum Keeps Stopping Under My Bed 🤖😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2769,14 +2769,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-10T19:01:25Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-11T18:41:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:01:08Z",
-   "updated": "2026-12-10T19:01:25Z",
+   "updated": "2026-12-11T18:41:49Z",
    "metricool_id": 462893326,
-   "publish_time": "2026-12-10T16:15"
+   "publish_time": "2026-12-10T16:15",
+   "youtube_id": "cJ4ov0WOyXk",
+   "youtube_url": "https://www.youtube.com/shorts/cJ4ov0WOyXk"
   },
   "2026-12-10T21:30-fearfiles-toothbrush-ep1": {
    "id": "2026-12-10T21:30-fearfiles-toothbrush-ep1",
@@ -2784,8 +2790,8 @@
    "series": "fearfiles-toothbrush",
    "episode": 1,
    "title": "I Found A Second Toothbrush In My Cup. I Live Alone 🪥😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2818,14 +2824,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-10T19:12:24Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-11T18:41:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-10T19:12:09Z",
-   "updated": "2026-12-10T19:12:24Z",
+   "updated": "2026-12-11T18:41:49Z",
    "metricool_id": 462907145,
-   "publish_time": "2026-12-10T19:30"
+   "publish_time": "2026-12-10T19:30",
+   "youtube_id": "tK-VrzVPKu8",
+   "youtube_url": "https://www.youtube.com/shorts/tK-VrzVPKu8"
+  },
+  "2026-12-11T17:00-fearfiles-goldfish-ep1": {
+   "id": "2026-12-11T17:00-fearfiles-goldfish-ep1",
+   "slot": "2026-12-11T17:00",
+   "series": "fearfiles-goldfish",
+   "episode": 1,
+   "title": "My Goldfish Won't Stop Staring At My Closet 🐟😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-11T19:01:51Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-11T19:01:52Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-11T19:01:52Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-11T19:01:52Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-11T19:01:52Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-11T19:01:51Z",
+   "updated": "2026-12-11T19:01:52Z"
   }
  }
 }
