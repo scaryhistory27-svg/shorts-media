@@ -1,6 +1,6 @@
 ## 2026-12-12 (Sat) — autopilot run
 - Recovery: 6 Dec 11 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
-- Scheduled: Collar 16:30, SM51 16:00, SM52 18:30, ch4 car fire 17:30; Cat Mirror 21:00 + ch4 elevator 20:30 rendering (finish them if this entry is the last one).
+- Scheduled: Collar 16:30, SM51 16:00, SM52 18:30, ch4 car fire 17:30; Cat Mirror 21:00 (465507530), ch4 elevator 20:30 (465516578). Run complete 6/6.
 ## 2026-12-11 (Fri) — autopilot run
 - Recovery: 6 Dec 10 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
 - Scheduled: Goldfish 17:00, 3:14 Photo 20:00, SM49 16:30, SM50 19:30; ch4 disposal 17:30 (464390354), freezer 20:30 (464415291). Run complete 6/6.
