@@ -1704,7 +1704,7 @@
    "series": "case-closed",
    "episode": 32,
    "title": "Your Car Is On Fire. You're Doing 60 🔥🚗 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1726,12 +1726,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-12T18:51:37Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-12T18:51:42Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-12T18:51:43Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-12T18:52:17Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T18:51:37Z",
-   "updated": "2026-12-12T18:51:37Z"
+   "updated": "2026-12-12T18:52:17Z",
+   "metricool_id": 465489777,
+   "publish_time": "2026-12-12T17:30"
   }
  }
 }
