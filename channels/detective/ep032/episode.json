@@ -1,0 +1,189 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 32,
+ "title": "IT'S HAPPENING TO YOU · #29",
+ "stamp": "HIGHWAY · 7:52 PM",
+ "endTitle": "YOU WALKED AWAY.",
+ "endSub": "Would you have kept driving?",
+ "cover": {
+  "seg": 1,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "KEEP GOING."
+  ],
+  "sub": "CAR FIRE · 60 MPH"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car is on fire. You're doing 60.",
+   "hl": {
+    "fire.": "r",
+    "60": "y"
+   },
+   "say": "Your car is on fire. You're doing sixty.",
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "smoke",
+   "text": "Gray smoke is pouring out from under the hood.",
+   "hl": {
+    "smoke": "r",
+    "hood.": "y"
+   }
+  },
+  {
+   "scene": "dash",
+   "text": "You smell burning plastic. The dash lights flicker.",
+   "hl": {
+    "burning": "r",
+    "flicker.": "y"
+   }
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart jumps to 140. Your hands lock on the wheel.",
+   "hl": {
+    "140.": "r",
+    "lock": "r"
+   },
+   "say": "Your heart jumps to a hundred forty. Your hands lock on the wheel.",
+   "sfx": [
+    {
+     "word": "140.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "exit",
+   "text": "Most people keep driving to the next exit. That's the mistake.",
+   "hl": {
+    "driving": "r",
+    "mistake.": "r"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "Air rushing through the engine feeds the fire like a bellows.",
+   "hl": {
+    "feeds": "r",
+    "bellows.": "y"
+   }
+  },
+  {
+   "scene": "move",
+   "text": "Here's the move: signal and pull onto the shoulder now.",
+   "hl": {
+    "move:": "y",
+    "shoulder": "y"
+   }
+  },
+  {
+   "scene": "off",
+   "text": "Engine off. Forget your bags.",
+   "hl": {
+    "off.": "y",
+    "bags.": "r"
+   }
+  },
+  {
+   "scene": "outside",
+   "text": "Get out on the side away from traffic.",
+   "hl": {
+    "away": "y",
+    "traffic.": "r"
+   }
+  },
+  {
+   "scene": "walk",
+   "text": "Walk at least 100 feet back. Behind the guardrail if you can.",
+   "hl": {
+    "100": "y",
+    "guardrail": "y"
+   },
+   "say": "Walk at least a hundred feet back. Behind the guardrail if you can."
+  },
+  {
+   "scene": "hood",
+   "text": "Never pop the hood. Fresh air turns smoke into flames.",
+   "hl": {
+    "Never": "r",
+    "flames.": "r"
+   },
+   "sfx": [
+    {
+     "word": "flames.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 from there. Tell them your mile marker.",
+   "hl": {
+    "911": "r",
+    "marker.": "y"
+   },
+   "say": "Call nine one one from there. Tell them your mile marker."
+  },
+  {
+   "scene": "blaze",
+   "text": "Minutes later, flames swallow the whole front end.",
+   "hl": {
+    "flames": "r",
+    "whole": "r"
+   }
+  },
+  {
+   "scene": "safe",
+   "text": "Your bag is gone. Your phone charger too. You're not.",
+   "hl": {
+    "gone.": "r",
+    "not.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have kept driving?",
+   "hl": {
+    "kept": "y",
+    "driving?": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your Car Is On Fire. You're Doing 60 🔥🚗 #shorts",
+  "description": "7:52 PM on the highway. Smoke is pouring from under your hood. 🔥 Most drivers make one move that feeds the fire.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #carsafety #science #shorts",
+  "tags": [
+   "car on fire what to do",
+   "car fire while driving",
+   "smoke from hood",
+   "car fire safety",
+   "highway emergency",
+   "survival pov",
+   "driving safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have pulled over right away or tried to reach the exit? 🔥👇"
+ },
+ "sources": [
+  "NFPA 'Car fires' safety tip sheet: if you see smoke or flames, signal, pull over to a safe place as quickly as possible, turn off the engine, get everyone out, move at least 100 feet away and away from traffic, call 911; never return for belongings; never open the hood or trunk (more air feeds the fire)",
+  "Warning signs of vehicle fire: smoke, burning rubber/plastic smell, blown fuses, flickering lights (NFPA, US Fire Administration)",
+  "Acute stress raises heart rate to roughly 120–150 bpm (sympathetic response)"
+ ]
+}
