@@ -2648,8 +2648,8 @@
    "series": "strange-minute",
    "episode": 50,
    "title": "On This Moon, You Could Fly With Your Own Arms 🪽😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2682,14 +2682,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-11T19:02:23Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-12T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:01:59Z",
-   "updated": "2026-12-11T19:02:23Z",
+   "updated": "2026-12-12T18:42:01Z",
    "metricool_id": 464375015,
-   "publish_time": "2026-12-11T19:30"
+   "publish_time": "2026-12-11T19:30",
+   "youtube_id": "dXD0qDuVW28",
+   "youtube_url": "https://www.youtube.com/shorts/dXD0qDuVW28"
   },
   "2026-12-11T16:30-strange-minute-ep49": {
    "id": "2026-12-11T16:30-strange-minute-ep49",
@@ -2697,8 +2703,8 @@
    "series": "strange-minute",
    "episode": 49,
    "title": "Here's What Happens If You Fall Into The Sun ☀️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2731,14 +2737,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-11T19:04:52Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-12T18:42:01Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-11T19:04:22Z",
-   "updated": "2026-12-11T19:04:52Z",
+   "updated": "2026-12-12T18:42:01Z",
    "metricool_id": 464377813,
-   "publish_time": "2026-12-11T16:30"
+   "publish_time": "2026-12-11T16:30",
+   "youtube_id": "90Jil8cAZhI",
+   "youtube_url": "https://www.youtube.com/shorts/90Jil8cAZhI"
+  },
+  "2026-12-12T16:00-strange-minute-ep51": {
+   "id": "2026-12-12T16:00-strange-minute-ep51",
+   "slot": "2026-12-12T16:00",
+   "series": "strange-minute",
+   "episode": 51,
+   "title": "What If Earth Lost All Its Air For 5 Seconds? 🌍😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-12T19:01:58Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-12T19:01:58Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-12T19:01:58Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-12T19:01:58Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-12T19:01:58Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-12T19:01:58Z",
+   "updated": "2026-12-12T19:01:58Z"
   }
  }
 }

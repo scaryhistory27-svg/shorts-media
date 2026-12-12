@@ -1,0 +1,175 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 51,
+ "title": "STRANGE MINUTE #51",
+ "stamp": "EARTH · AIR 0 %",
+ "endTitle": "BREATHE OUT.",
+ "endSub": "Stars at noon?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 1,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "NO AIR FOR",
+   "5 SECONDS"
+  ],
+  "sub": "EARTH, RIGHT NOW"
+ },
+ "youtube": {
+  "title": "What If Earth Lost All Its Air For 5 Seconds? 🌍😳 #shorts",
+  "description": "For five seconds the sky goes black, every sound stops and the water on your tongue starts to boil. 🌍 Here's the whole five seconds. 👇\n#space #earth #whatif #science #physics #shorts",
+  "tags": [
+   "what if earth lost its air for 5 seconds",
+   "earth without atmosphere",
+   "what if there was no air",
+   "vacuum exposure",
+   "armstrong limit",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Would you step outside to see the stars at noon? 👇"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth lost all its air for five seconds?",
+   "hl": {
+    "air": "y",
+    "five": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "sky",
+   "text": "Second one: the blue sky turns black. Stars come out at noon.",
+   "hl": {
+    "black.": "y",
+    "noon.": "y"
+   }
+  },
+  {
+   "scene": "silent",
+   "text": "Every sound stops. There's no air left to carry it.",
+   "hl": {
+    "sound": "y",
+    "stops.": "y"
+   }
+  },
+  {
+   "scene": "ears",
+   "text": "Your ears pop so hard they hurt.",
+   "hl": {
+    "pop": "r",
+    "hurt.": "r"
+   }
+  },
+  {
+   "scene": "exhale",
+   "text": "Don't hold your breath. Trapped air could tear your lungs. Breathe out.",
+   "hl": {
+    "Don't": "r",
+    "lungs.": "r",
+    "out.": "y"
+   }
+  },
+  {
+   "scene": "boil",
+   "text": "Second three: the water on your tongue starts to boil. Not hot. Just no pressure.",
+   "hl": {
+    "boil.": "y",
+    "pressure.": "y"
+   }
+  },
+  {
+   "scene": "nasa",
+   "text": "A NASA tester felt exactly that in a vacuum chamber in 1966.",
+   "hl": {
+    "NASA": "y",
+    "1966.": "y"
+   },
+   "say": "A NASA tester felt exactly that in a vacuum chamber in nineteen sixty-six."
+  },
+  {
+   "scene": "ocean",
+   "text": "The ocean's surface starts boiling, while staying ice cold.",
+   "hl": {
+    "boiling,": "y",
+    "cold.": "y"
+   }
+  },
+  {
+   "scene": "planes",
+   "text": "Birds and planes drop. Their wings have nothing to push on.",
+   "hl": {
+    "drop.": "r",
+    "nothing": "y"
+   }
+  },
+  {
+   "scene": "awake",
+   "text": "You stay awake. People get about ten to fifteen seconds.",
+   "hl": {
+    "awake.": "y",
+    "fifteen": "y"
+   }
+  },
+  {
+   "scene": "back",
+   "text": "Second five: the air slams back, and every ear on Earth pops at once.",
+   "hl": {
+    "slams": "y",
+    "once.": "y"
+   },
+   "sfx": [
+    {
+     "word": "slams",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "after",
+   "text": "You'd survive. But you'd never see a blue sky the same way.",
+   "hl": {
+    "survive.": "y",
+    "blue": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Five seconds without air. Would you step outside to see the stars?",
+   "hl": {
+    "stars?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Without an atmosphere there is no Rayleigh scattering: the daytime sky is black and stars are visible (as on the Moon) — NASA",
+  "Sound needs a medium; no air, no sound",
+  "Armstrong limit (~6.3 kPa): body-temperature water boils; in vacuum saliva and tears boil — NASA vacuum chamber accident 1966 (Jim LeBlanc felt saliva bubbling on his tongue)",
+  "Holding breath during rapid decompression can cause pulmonary barotrauma; exhale (NASA / aviation physiology)",
+  "Useful consciousness in vacuum about 10–15 seconds (NASA bioastronautics data)",
+  "Wings generate lift by pushing on air; without air there is no lift"
+ ],
+ "next_promise": "LIVING ON VENUS"
+}
