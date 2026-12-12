@@ -1,0 +1,36 @@
+{
+ "series": "It's Happening To You", "style": "dark", "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2", "lang": "en-us", "voice_fx": "lively", "speed": 1.06, "gap": 0.22,
+ "signature": false, "sig_voice": false, "bed": "light", "music_level": 0.08, "sfx_level": 0.24,
+ "episode": 33, "title": "IT'S HAPPENING TO YOU · #30", "stamp": "OFFICE TOWER · 6:47 PM",
+ "endTitle": "THE DOORS OPENED.", "endSub": "Would you have pried the doors?",
+ "cover": {"seg": 2, "frac": 0.6, "top": "IT'S HAPPENING TO YOU", "lines": ["STUCK", "BETWEEN FLOORS."], "sub": "ELEVATOR · 6:47 PM"},
+ "lines": [
+  {"scene": "hook", "text": "You're stuck in an elevator between floors.", "hl": {"stuck": "r", "between": "y"}, "speed": 1.15, "gap": 0.3},
+  {"scene": "jolt", "text": "It jolted, groaned, and stopped. Then the lights went out.", "hl": {"jolted,": "r", "out.": "r"}},
+  {"scene": "dim", "text": "A dim emergency light clicks on. Your phone shows one bar.", "hl": {"emergency": "y", "one": "r"}},
+  {"scene": "heart", "text": "Your heart hits 130. The walls feel closer every second.", "hl": {"130.": "r", "closer": "r"}, "say": "Your heart hits a hundred thirty. The walls feel closer every second.", "sfx": [{"word": "130.", "type": "heart"}]},
+  {"scene": "air", "text": "Good news first: elevators aren't airtight. You won't run out of air.", "hl": {"airtight.": "y", "air.": "y"}},
+  {"scene": "cables", "text": "And the car hangs on several steel cables. Any one could hold it alone.", "hl": {"several": "y", "alone.": "y"}},
+  {"scene": "pry", "text": "Most people pry the doors open and climb out. That's the mistake.", "hl": {"pry": "r", "mistake.": "r"}, "sfx": [{"word": "pry", "type": "creak"}]},
+  {"scene": "gap", "text": "The car can move while you're halfway out. Or you drop into the shaft.", "hl": {"move": "r", "shaft.": "r"}},
+  {"scene": "move", "text": "Here's the move: press the alarm or call button.", "hl": {"move:": "y", "alarm": "y"}},
+  {"scene": "line", "text": "US elevators must have a phone line for exactly this.", "hl": {"phone": "y", "this.": "y"}},
+  {"scene": "tell", "text": "Tell them the address and the car number on the panel.", "hl": {"address": "y", "number": "y"}},
+  {"scene": "sit", "text": "Then sit down, breathe slow, and wait.", "hl": {"sit": "y", "wait.": "y"}},
+  {"scene": "daily", "text": "Crews free stuck riders every single day. You're just today's call.", "hl": {"every": "y", "today's": "y"}},
+  {"scene": "open", "text": "Forty minutes later, the doors slide open. A technician waves you out.", "hl": {"open.": "y", "technician": "y"}},
+  {"scene": "ask", "text": "Be honest. Would you have pried those doors?", "hl": {"pried": "y", "doors?": "y"}}
+ ],
+ "youtube": {
+  "title": "You're Stuck In An Elevator Between Floors 😨🛗 #shorts",
+  "description": "6:47 PM. The elevator jolts, stops, and the lights go out. 🛗 Most people make one move that turns a delay into a disaster.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #safety #science #shorts",
+  "tags": ["stuck in an elevator what to do", "elevator stuck between floors", "elevator safety", "trapped in elevator", "elevator emergency button", "survival pov", "building safety", "benny"],
+  "first_comment": "Would YOU have waited 40 minutes or tried to climb out? 🛗👇"
+ },
+ "sources": [
+  "Elevator cars hang on multiple hoist ropes, each able to support the car on its own, plus a governor-activated safety brake (elevator industry / NEII safety guidance)",
+  "Elevator cars are not airtight — passengers will not run out of air (NEII / Elevator Escalator Safety Foundation)",
+  "Riders should never try to force doors open or climb out; injuries and deaths occur when trapped passengers self-evacuate (Elevator Escalator Safety Foundation, OSHA/CPWR)",
+  "ASME A17.1 requires two-way emergency communication in US passenger elevators; use the alarm/call button and wait for trained rescuers"
+ ]
+}

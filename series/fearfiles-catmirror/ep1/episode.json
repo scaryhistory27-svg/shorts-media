@@ -1,0 +1,178 @@
+{
+ "series": "FearFiles: The Cat in the Mirror",
+ "episode": 1,
+ "title": "FEARFILES: THE MIRROR CAT",
+ "stamp": "BATHROOM · 3:02 AM",
+ "endTitle": "IT WAS SMILING.",
+ "endSub": "Does your pet stare at mirrors?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "cover": {
+  "seg": 10,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "IT WASN'T",
+   "MY REFLECTION."
+  ],
+  "sub": "BATHROOM · 3:02 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My cat stares at the mirror at 3 AM. Never blinking.",
+   "hl": {
+    "mirror": "y",
+    "3": "r",
+    "blinking.": "r"
+   },
+   "speed": 1.35,
+   "gap": 0.35,
+   "say": "My cat stares at the mirror at three A.M. Never blinking."
+  },
+  {
+   "scene": "sink",
+   "text": "Every night, Pepper sits on the sink. Facing the glass.",
+   "hl": {
+    "Pepper": "y",
+    "glass.": "r"
+   },
+   "stamp": "BATHROOM · 11:40 PM"
+  },
+  {
+   "scene": "phone",
+   "text": "So last night, I left my phone on the shelf. Recording.",
+   "hl": {
+    "phone": "y",
+    "Recording.": "r"
+   },
+   "stamp": "BATHROOM · 11:52 PM"
+  },
+  {
+   "scene": "jump",
+   "text": "3:02 AM. She jumps up. Ears flat.",
+   "hl": {
+    "3:02": "r",
+    "flat.": "y"
+   },
+   "say": "Three oh two A.M. She jumps up. Ears flat.",
+   "stamp": "PHONE · 3:02 AM"
+  },
+  {
+   "scene": "stare",
+   "text": "She stares. Her reflection stares back. Normal.",
+   "hl": {
+    "reflection": "y",
+    "Normal.": "y"
+   },
+   "stamp": "PHONE · 3:02 AM"
+  },
+  {
+   "scene": "blink",
+   "text": "Then her reflection blinks. Pepper doesn't.",
+   "hl": {
+    "blinks.": "r",
+    "doesn't.": "r"
+   },
+   "sfx": [
+    {
+     "word": "blinks.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "PHONE · 3:02 AM"
+  },
+  {
+   "scene": "walk",
+   "text": "The cat in the mirror gets up. And walks away.",
+   "hl": {
+    "mirror": "y",
+    "away.": "r"
+   },
+   "stamp": "PHONE · 3:03 AM"
+  },
+  {
+   "scene": "empty",
+   "text": "The real Pepper stays. Staring at an empty mirror.",
+   "hl": {
+    "real": "y",
+    "empty": "r"
+   },
+   "stamp": "PHONE · 3:03 AM"
+  },
+  {
+   "scene": "door",
+   "text": "In the mirror, the door swings open. Ours stays shut.",
+   "hl": {
+    "open.": "r",
+    "shut.": "y"
+   },
+   "sfx": [
+    {
+     "word": "swings",
+     "type": "creak"
+    }
+   ],
+   "stamp": "PHONE · 3:04 AM"
+  },
+  {
+   "scene": "enter",
+   "text": "Someone steps in. And stops right behind her.",
+   "hl": {
+    "Someone": "r",
+    "behind": "r"
+   },
+   "sfx": [
+    {
+     "word": "stops",
+     "type": "heart"
+    }
+   ],
+   "stamp": "PHONE · 3:04 AM"
+  },
+  {
+   "scene": "face",
+   "text": "It's me. In my pajamas. Smiling at the camera.",
+   "hl": {
+    "me.": "r",
+    "Smiling": "r"
+   },
+   "sfx": [
+    {
+     "word": "Smiling",
+     "type": "sting"
+    }
+   ],
+   "stamp": "PHONE · 3:05 AM"
+  },
+  {
+   "scene": "bed",
+   "text": "At 3:02, I was asleep. So who is she staring at?",
+   "hl": {
+    "asleep.": "y",
+    "who": "r"
+   },
+   "say": "At three oh two, I was asleep. So who is she staring at?",
+   "stamp": "BEDROOM · 7:10 AM"
+  }
+ ],
+ "youtube": {
+  "title": "Why Does My Cat Stare At The Mirror At 3 AM? 🐈😨 #shorts",
+  "description": "Every night, Pepper sits on the bathroom sink and stares at the mirror. So I left my phone recording. At 3:02 AM her reflection blinked first. 🪞\n#horrorstory #scary #creepy #catstory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "cat horror",
+   "cat staring at mirror",
+   "mirror horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Who was really standing behind Pepper? 👇"
+ },
+ "gap": 0.38
+}
