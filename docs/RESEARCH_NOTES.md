@@ -165,3 +165,8 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Trends (WebSearch): NASA Roman telescope first images (Dec 7), China's Tianwen-2 sampled Earth quasi-satellite Kamoʻoalewa (early Dec), Geminids peak Dec 13; zombie-outbreak "where would you survive" POV stories trending (Yahoo, Dec 2026).
 - Orders today: horror = pet senses something (Miso, cat) + doppelgänger at home (idling car with my plate); SM = Kamoʻoalewa mini moon (news + Earth/Moon winner) + glass-rain planet (exotic extreme); ch4 = home emergency (Christmas tree fire) + vehicle emergency (stalled on rail tracks). Hours unchanged (Dec 8 plan: horror 17:00/21:30, SM 16:00/19:00, ch4 17:30/20:30).
 - Sources: astronomy.com sky-this-month Dec 2026; space.com; Univ. of Arizona (Kamoʻoalewa lunar origin, 2024); NASA "Blue and bizarre" (HD 189733 b); Operation Lifesaver (rail crossings); NIST/NFPA (tree fires).
+
+## 2026-12-12 (Sat) — review + trends
+- Own data (Metricool, Dec 5–12): horror winners = pets (Dog 995, Cat Miso 943), Car idling 290, Stairs 272; flops = household objects (Vacuum 23, Toothbrush 36, Intercom 48, Mailbox 51, Streetlight 51, Parrot 73). SM ~1k for Earth/Moon/space extremes (two moons 1128, glass rain 1097, Earth 2x 1080); flops magnetic shield 128, old star 8, neutron star 20 (latest, still young). ch4 tornado 1044, chest 967, tree fire 953, dog 913; weak break-in 125, anaphylaxis 129.
+- Trends: Voyager 1 back after 4 weeks silence, Hera autonomous burn, Roman telescope first images, Geminids peak Dec 13–14 (already SM ep027), auroras Dec 13–14; horror: pet-cam 'ghost takes dog collar' format.
+- Decision: horror stays on pets + night camera (Collar, Cat Mirror); SM Earth what-if + Venus cloud city; ch4 car fire + elevator stuck.
