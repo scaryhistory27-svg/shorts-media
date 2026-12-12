@@ -2758,7 +2758,7 @@
    "series": "strange-minute",
    "episode": 51,
    "title": "What If Earth Lost All Its Air For 5 Seconds? 🌍😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2788,12 +2788,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-12T19:02:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-12T19:03:19Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:01:58Z",
-   "updated": "2026-12-12T19:02:04Z"
+   "updated": "2026-12-12T19:03:19Z",
+   "metricool_id": 465499365,
+   "publish_time": "2026-12-12T16:00"
   },
   "2026-12-12T18:30-strange-minute-ep52": {
    "id": "2026-12-12T18:30-strange-minute-ep52",
@@ -2801,7 +2807,7 @@
    "series": "strange-minute",
    "episode": 52,
    "title": "Scientists Think You Could Live In The Clouds Of Venus ☁️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2823,12 +2829,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-12T19:02:04Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-12T19:02:10Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-12T19:02:10Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:02:04Z",
-   "updated": "2026-12-12T19:02:04Z"
+   "updated": "2026-12-12T19:02:10Z"
   }
  }
 }
