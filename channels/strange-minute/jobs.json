@@ -2807,7 +2807,7 @@
    "series": "strange-minute",
    "episode": 52,
    "title": "Scientists Think You Could Live In The Clouds Of Venus ☁️😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2837,12 +2837,18 @@
     {
      "stage": "scheduling",
      "at": "2026-12-12T19:02:10Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-12T19:03:21Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:02:04Z",
-   "updated": "2026-12-12T19:02:10Z"
+   "updated": "2026-12-12T19:03:21Z",
+   "metricool_id": 465499422,
+   "publish_time": "2026-12-12T18:30"
   }
  }
 }
