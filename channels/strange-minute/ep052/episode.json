@@ -1,0 +1,167 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 52,
+ "title": "STRANGE MINUTE #52",
+ "stamp": "VENUS · 55 KM UP",
+ "endTitle": "CLOUD CITY.",
+ "endSub": "Would you move?",
+ "cta": {
+  "text": "NEW WORLDS EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "A CITY",
+   "ON VENUS?"
+  ],
+  "sub": "55 KM ABOVE HELL"
+ },
+ "youtube": {
+  "title": "Scientists Think You Could Live In The Clouds Of Venus ☁️😳 #shorts",
+  "description": "The surface of Venus is 465 °C. But 55 km up, the air pressure is like Earth's and our air would float like a balloon. ☁️ Here's the city NASA sketched. 👇\n#space #venus #science #astronomy #whatif #shorts",
+  "tags": [
+   "living on venus clouds",
+   "cloud city venus",
+   "nasa havoc",
+   "venus atmosphere",
+   "could humans live on venus",
+   "floating city",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☁️ Cloud city on Venus or a dome on Mars — where would you live? 👇"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists say you could live in the clouds of Venus.",
+   "hl": {
+    "live": "y",
+    "Venus.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "venus",
+   "text": "Not on the ground. About 55 kilometers up.",
+   "hl": {
+    "ground.": "r",
+    "55": "y"
+   },
+   "say": "Not on the ground. About fifty-five kilometers up."
+  },
+  {
+   "scene": "surface",
+   "text": "Down on the surface it's 465 °C, and the air would crush you.",
+   "hl": {
+    "465": "r",
+    "crush": "r"
+   },
+   "say": "Down on the surface it's four hundred sixty-five degrees Celsius, and the air would crush you."
+  },
+  {
+   "scene": "room",
+   "text": "But up here, it's about as warm as a summer day.",
+   "hl": {
+    "summer": "y"
+   }
+  },
+  {
+   "scene": "pressure",
+   "text": "And the air pressure is almost exactly like Earth's at sea level.",
+   "hl": {
+    "pressure": "y",
+    "Earth's": "y"
+   }
+  },
+  {
+   "scene": "nosuit",
+   "text": "No pressure suit needed. Just an air mask and an acid-proof coat.",
+   "hl": {
+    "No": "y",
+    "acid-proof": "r"
+   }
+  },
+  {
+   "scene": "float",
+   "text": "Here's the wild part: the air we breathe would float here.",
+   "hl": {
+    "wild": "y",
+    "float": "y"
+   }
+  },
+  {
+   "scene": "why",
+   "text": "Venus air is heavy carbon dioxide. Ours is lighter, so a dome of it rises like a balloon.",
+   "hl": {
+    "heavy": "r",
+    "balloon.": "y"
+   }
+  },
+  {
+   "scene": "gravity",
+   "text": "Gravity is 90 percent of Earth's. You'd walk almost normally.",
+   "hl": {
+    "90": "y",
+    "normally.": "y"
+   },
+   "say": "Gravity is ninety percent of Earth's. You'd walk almost normally."
+  },
+  {
+   "scene": "wind",
+   "text": "And the winds would carry your city around the planet in about four days.",
+   "hl": {
+    "winds": "y",
+    "four": "y"
+   }
+  },
+  {
+   "scene": "havoc",
+   "text": "NASA even sketched a mission for it. They called it HAVOC.",
+   "hl": {
+    "NASA": "y",
+    "HAVOC.": "y"
+   },
+   "say": "NASA even sketched a mission for it. They called it Havoc."
+  },
+  {
+   "scene": "ask",
+   "text": "A city floating above the hottest planet. Would you move there?",
+   "hl": {
+    "floating": "y",
+    "move": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Venus surface ~465 °C and ~92 bar (NASA Venus facts)",
+  "At ~50–55 km altitude Venus' atmosphere has ~1 bar pressure and temperatures ~0–50 °C (Landis 2003, 'Colonization of Venus'; NASA Langley HAVOC study 2015)",
+  "N2/O2 breathing air is a lifting gas in Venus' CO2 atmosphere (molar mass ~29 vs 44 g/mol) — Landis 2003",
+  "Venus surface gravity is 0.9 g (NASA)",
+  "Upper-atmosphere super-rotation: cloud-top winds ~360 km/h circle the planet in ~4 Earth days (ESA Venus Express)",
+  "NASA Langley High Altitude Venus Operational Concept (HAVOC), 2014–2015"
+ ],
+ "signature": {
+  "t": 44.9,
+  "x": 150,
+  "y": 1150
+ }
+}
