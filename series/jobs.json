@@ -3004,7 +3004,7 @@
    "series": "fearfiles-catmirror",
    "episode": 1,
    "title": "Why Does My Cat Stare At The Mirror At 3 AM? 🐈😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3026,12 +3026,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-12T19:12:33Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-12T19:12:38Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-12T19:12:38Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-12T19:12:48Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:12:33Z",
-   "updated": "2026-12-12T19:12:33Z"
+   "updated": "2026-12-12T19:12:48Z",
+   "metricool_id": 465507530,
+   "publish_time": "2026-12-12T21:00"
   }
  }
 }
