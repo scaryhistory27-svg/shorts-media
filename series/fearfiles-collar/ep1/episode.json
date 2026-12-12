@@ -1,0 +1,174 @@
+{
+ "series": "FearFiles: The Collar",
+ "episode": 1,
+ "title": "FEARFILES: THE COLLAR",
+ "stamp": "KITCHEN · 7:04 AM",
+ "endTitle": "MY NAME WAS ON IT.",
+ "endSub": "What does your pet see at night?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "NOBODY",
+   "TOUCHED IT."
+  ],
+  "sub": "PET CAM · 3:12 AM"
+ },
+ "next_promise": "THE CAT IN THE MIRROR",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found my dog's collar on the floor. Buckled.",
+   "hl": {
+    "collar": "y",
+    "Buckled.": "r"
+   },
+   "speed": 1.35,
+   "gap": 0.35
+  },
+  {
+   "scene": "bare",
+   "text": "Biscuit was asleep. His neck was bare.",
+   "hl": {
+    "Biscuit": "y",
+    "bare.": "r"
+   }
+  },
+  {
+   "scene": "check",
+   "text": "So I checked the pet cam.",
+   "hl": {
+    "pet": "y",
+    "cam.": "y"
+   }
+  },
+  {
+   "scene": "lift",
+   "text": "3:12 AM. He's asleep. Then his head lifts.",
+   "hl": {
+    "3:12": "r",
+    "lifts.": "y"
+   },
+   "say": "Three twelve A.M. He's asleep. Then his head lifts.",
+   "stamp": "PET CAM · 3:12 AM"
+  },
+  {
+   "scene": "stare",
+   "text": "He stares at the empty air above him. Tail tucked.",
+   "hl": {
+    "empty": "r",
+    "tucked.": "y"
+   },
+   "stamp": "PET CAM · 3:12 AM"
+  },
+  {
+   "scene": "slide",
+   "text": "His collar starts sliding up over his ears. Slowly.",
+   "hl": {
+    "sliding": "r",
+    "Slowly.": "y"
+   },
+   "sfx": [
+    {
+     "word": "sliding",
+     "type": "creak"
+    }
+   ],
+   "stamp": "PET CAM · 3:12 AM"
+  },
+  {
+   "scene": "float",
+   "text": "Nobody's in the frame. It just floats there.",
+   "hl": {
+    "Nobody's": "r",
+    "floats": "r"
+   },
+   "sfx": [
+    {
+     "word": "floats",
+     "type": "sting"
+    }
+   ],
+   "stamp": "PET CAM · 3:13 AM"
+  },
+  {
+   "scene": "drop",
+   "text": "Then it drifts to the kitchen and drops.",
+   "hl": {
+    "kitchen": "y",
+    "drops.": "r"
+   },
+   "sfx": [
+    {
+     "word": "drops.",
+     "type": "thud"
+    }
+   ],
+   "stamp": "PET CAM · 3:13 AM"
+  },
+  {
+   "scene": "wag",
+   "text": "Biscuit doesn't bark. He wags. Like he knows it.",
+   "hl": {
+    "wags.": "y",
+    "knows": "r"
+   },
+   "stamp": "PET CAM · 3:13 AM"
+  },
+  {
+   "scene": "turn",
+   "text": "Then the camera turns on its own. Toward my bedroom.",
+   "hl": {
+    "turns": "r",
+    "bedroom.": "r"
+   },
+   "stamp": "PET CAM · 3:14 AM"
+  },
+  {
+   "scene": "door",
+   "text": "This morning, my door was open. I always lock it.",
+   "hl": {
+    "open.": "r",
+    "lock": "y"
+   },
+   "stamp": "BEDROOM · 7:06 AM"
+  },
+  {
+   "scene": "pillow",
+   "text": "On my pillow lay a second collar. With my name on it.",
+   "hl": {
+    "second": "r",
+    "name": "r"
+   },
+   "sfx": [
+    {
+     "word": "name",
+     "type": "sting"
+    }
+   ],
+   "stamp": "BEDROOM · 7:06 AM"
+  }
+ ],
+ "youtube": {
+  "title": "I Found My Dog's Collar On The Floor. Still Buckled 🐕😨 #shorts",
+  "description": "Biscuit was asleep with a bare neck. His collar lay on the kitchen floor, still buckled. So I checked the pet cam from 3:12 AM. 🐕\n#horrorstory #scary #creepy #creepystory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "pet cam",
+   "dog horror",
+   "scary pet story",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Who was Biscuit wagging at? 👇 Did you spot the Watcher? 👁"
+ },
+ "gap": 0.38
+}
