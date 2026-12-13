@@ -1,0 +1,170 @@
+{
+ "music_level": 0.12,
+ "gap": 0.38,
+ "series": "FearFiles: The Spare Key",
+ "episode": 1,
+ "title": "FEARFILES: THE SPARE KEY",
+ "stamp": "CAT BED · 7:12 AM",
+ "endTitle": "SHE LET IT IN.",
+ "endSub": "Who is Luna visiting?",
+ "cta": {
+  "text": "DON'T SLEEP YET. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 10,
+  "frac": 0.85,
+  "top": "FEARFILES",
+  "lines": [
+   "SOMEONE HAS",
+   "MY KEY."
+  ],
+  "sub": "HALL CAM · 2:42 AM"
+ },
+ "next_promise": "THE DRIVER KNEW MY NAME",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a house key in my cat's bed.",
+   "hl": {
+    "key": "y",
+    "cat's": "r"
+   },
+   "speed": 1.35,
+   "gap": 0.35
+  },
+  {
+   "scene": "ring",
+   "text": "My only key was still hanging by the door.",
+   "hl": {
+    "only": "r",
+    "still": "y"
+   },
+   "stamp": "HALLWAY · 7:15 AM"
+  },
+  {
+   "scene": "copy",
+   "text": "This one was a copy. Freshly cut. Still shiny.",
+   "hl": {
+    "copy.": "r",
+    "shiny.": "y"
+   },
+   "stamp": "HALLWAY · 7:16 AM"
+  },
+  {
+   "scene": "gifts",
+   "text": "Luna brings me gifts every night. Socks. Bottle caps.",
+   "hl": {
+    "Luna": "y",
+    "gifts": "y"
+   },
+   "stamp": "HALLWAY · 7:16 AM"
+  },
+  {
+   "scene": "camera",
+   "text": "So that night, I set a camera facing her cat flap.",
+   "hl": {
+    "camera": "y",
+    "flap.": "r"
+   },
+   "stamp": "HALLWAY · 11:30 PM"
+  },
+  {
+   "scene": "flap",
+   "text": "2:40 AM. Luna squeezes in through the flap.",
+   "hl": {
+    "2:40": "r",
+    "squeezes": "y"
+   },
+   "stamp": "HALL CAM · 2:40 AM",
+   "say": "Two forty A.M. Luna squeezes in through the flap."
+  },
+  {
+   "scene": "drop",
+   "text": "She drops something shiny on the rug.",
+   "hl": {
+    "shiny": "y",
+    "rug.": "y"
+   },
+   "stamp": "HALL CAM · 2:40 AM"
+  },
+  {
+   "scene": "tag",
+   "text": "A second key. With a paper tag.",
+   "hl": {
+    "second": "r",
+    "tag.": "y"
+   },
+   "stamp": "HALL CAM · 2:41 AM"
+  },
+  {
+   "scene": "address",
+   "text": "The tag says my address. In my handwriting.",
+   "hl": {
+    "address.": "r",
+    "handwriting.": "r"
+   },
+   "sfx": [
+    {
+     "word": "handwriting.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "HALL CAM · 2:41 AM"
+  },
+  {
+   "scene": "again",
+   "text": "Then the flap swings again. Luna is already inside.",
+   "hl": {
+    "swings": "r",
+    "inside.": "r"
+   },
+   "sfx": [
+    {
+     "word": "swings",
+     "type": "creak"
+    }
+   ],
+   "stamp": "HALL CAM · 2:42 AM"
+  },
+  {
+   "scene": "hand",
+   "text": "A pale hand slides through. Feeling for the lock.",
+   "hl": {
+    "hand": "r",
+    "lock.": "r"
+   },
+   "sfx": [
+    {
+     "word": "lock.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "HALL CAM · 2:42 AM"
+  },
+  {
+   "scene": "purr",
+   "text": "Luna walks up to it and purrs. So who has she been visiting?",
+   "hl": {
+    "purrs.": "y",
+    "who": "r"
+   },
+   "stamp": "HALL CAM · 2:43 AM"
+  }
+ ],
+ "youtube": {
+  "title": "I Found A Key In My Cat's Bed. It Opens My Door 🔑😨 #shorts",
+  "description": "Luna brings me little gifts every night. This morning it was a freshly cut copy of my house key. So I pointed a camera at her cat flap. 🔑\n#horrorstory #scary #creepy #catstory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "cat horror",
+   "cat flap camera",
+   "scary cat story",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Who wrote that tag? 👇 Did you spot the Watcher? 👁"
+ }
+}

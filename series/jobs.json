@@ -2955,8 +2955,8 @@
    "series": "fearfiles-collar",
    "episode": 1,
    "title": "I Found My Dog's Collar On The Floor. Still Buckled 🐕😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2989,14 +2989,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-12T19:08:53Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-13T18:42:09Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:08:39Z",
-   "updated": "2026-12-12T19:08:53Z",
+   "updated": "2026-12-13T18:42:09Z",
    "metricool_id": 465504493,
-   "publish_time": "2026-12-12T16:30"
+   "publish_time": "2026-12-12T16:30",
+   "youtube_id": "to12qcikzDY",
+   "youtube_url": "https://www.youtube.com/shorts/to12qcikzDY"
   },
   "2026-12-12T21:00-fearfiles-catmirror-ep1": {
    "id": "2026-12-12T21:00-fearfiles-catmirror-ep1",
@@ -3004,8 +3010,8 @@
    "series": "fearfiles-catmirror",
    "episode": 1,
    "title": "Why Does My Cat Stare At The Mirror At 3 AM? 🐈😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3038,14 +3044,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-12T19:12:48Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-13T18:42:09Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-12T19:12:33Z",
-   "updated": "2026-12-12T19:12:48Z",
+   "updated": "2026-12-13T18:42:09Z",
    "metricool_id": 465507530,
-   "publish_time": "2026-12-12T21:00"
+   "publish_time": "2026-12-12T21:00",
+   "youtube_id": "XmLFeXYRqzM",
+   "youtube_url": "https://www.youtube.com/shorts/XmLFeXYRqzM"
+  },
+  "2026-12-13T17:00-fearfiles-catkey-ep1": {
+   "id": "2026-12-13T17:00-fearfiles-catkey-ep1",
+   "slot": "2026-12-13T17:00",
+   "series": "fearfiles-catkey",
+   "episode": 1,
+   "title": "I Found A Key In My Cat's Bed. It Opens My Door 🔑😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-13T19:04:26Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-13T19:04:26Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-13T19:04:26Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-13T19:04:26Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-13T19:04:26Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-13T19:04:26Z",
+   "updated": "2026-12-13T19:04:26Z"
   }
  }
 }
