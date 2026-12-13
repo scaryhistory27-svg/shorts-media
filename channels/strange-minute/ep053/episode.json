@@ -1,0 +1,157 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 53,
+ "title": "STRANGE MINUTE #53",
+ "stamp": "EARTH · 58 MILLION KM",
+ "endTitle": "TOO CLOSE.",
+ "endSub": "Four birthdays a year?",
+ "cta": {
+  "text": "A NEW WHAT-IF EVERY DAY.",
+  "hl": "WHAT-IF"
+ },
+ "cover": {
+  "seg": 1,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH IN",
+   "MERCURY'S SPOT"
+  ],
+  "sub": "2.5× BIGGER SUN"
+ },
+ "youtube": {
+  "title": "What If Earth Moved Into Mercury's Orbit? ☀️😳 #shorts",
+  "description": "The Sun rises two and a half times wider, sunlight hits almost seven times harder, and your year shrinks to 88 days. ☀️ Here's what happens next. 👇\n#space #earth #whatif #science #mercury #shorts",
+  "tags": [
+   "what if earth moved to mercury's orbit",
+   "earth closer to the sun",
+   "runaway greenhouse",
+   "mercury orbit",
+   "goldilocks zone",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☀️ Four birthdays a year but no oceans — deal or no deal? 👇"
+ },
+ "sources": [
+  "Mercury's mean orbital distance ~0.39 AU (57.9 million km); year 88 days; surface ~430 °C day, ~-180 °C night (NASA Mercury facts)",
+  "Sunlight intensity scales as 1/d² → (1/0.387)² ≈ 6.7×; Sun's apparent diameter scales 1/d ≈ 2.6×",
+  "Runaway greenhouse is the leading explanation for Venus' loss of water (NASA / Kasting 1988)",
+  "Earth's equilibrium temperature at 0.39 AU ≈ 255 K/√0.387 ≈ 410 K (>100 °C) before extra greenhouse warming"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth moved into Mercury's orbit tonight?",
+   "hl": {
+    "Mercury's": "y",
+    "tonight?": "y"
+   },
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ],
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "sun",
+   "text": "At sunrise, the Sun looks two and a half times wider.",
+   "hl": {
+    "Sun": "y",
+    "wider.": "y"
+   }
+  },
+  {
+   "scene": "light",
+   "text": "Sunlight hits nearly seven times harder.",
+   "hl": {
+    "seven": "r",
+    "harder.": "r"
+   }
+  },
+  {
+   "scene": "hot",
+   "text": "By noon, the ground is hot enough to fry an egg.",
+   "hl": {
+    "noon,": "y",
+    "egg.": "r"
+   }
+  },
+  {
+   "scene": "ocean",
+   "text": "The oceans start evaporating faster and faster.",
+   "hl": {
+    "oceans": "y",
+    "faster.": "r"
+   }
+  },
+  {
+   "scene": "trap",
+   "text": "All that water vapor traps heat, so it gets even hotter.",
+   "hl": {
+    "traps": "r",
+    "hotter.": "r"
+   }
+  },
+  {
+   "scene": "venus",
+   "text": "Scientists call it a runaway greenhouse. It likely happened to Venus.",
+   "hl": {
+    "runaway": "r",
+    "Venus.": "y"
+   }
+  },
+  {
+   "scene": "year",
+   "text": "Your year would shrink to just 88 days.",
+   "hl": {
+    "88": "y"
+   },
+   "say": "Your year would shrink to just eighty-eight days."
+  },
+  {
+   "scene": "bday",
+   "text": "You'd have a birthday about four times a year.",
+   "hl": {
+    "four": "y"
+   }
+  },
+  {
+   "scene": "mercury",
+   "text": "Real Mercury swings from 430 °C by day to minus 180 at night.",
+   "hl": {
+    "430": "r",
+    "180": "y"
+   },
+   "say": "Real Mercury swings from four hundred thirty degrees Celsius by day to minus one hundred eighty at night."
+  },
+  {
+   "scene": "zone",
+   "text": "Earth sits in the Goldilocks zone. Not too hot, not too cold.",
+   "hl": {
+    "Goldilocks": "y",
+    "zone.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Four birthdays a year, but no oceans. Would you take that deal?",
+   "hl": {
+    "Four": "y",
+    "deal?": "y"
+   }
+  }
+ ]
+}
