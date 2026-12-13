@@ -1,3 +1,6 @@
+## 2026-12-13 (Sun) — autopilot run
+- Recovery: 6 Dec 12 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
+- Scheduled: SM53 16:30, SM54 19:00, Cat Key 17:00, ch4 tire 20:30. ch4 ceiling 17:30 (466599248), Early Ride 21:30 (466589529). Run complete 6/6.
 ## 2026-12-12 (Sat) — autopilot run
 - Recovery: 6 Dec 11 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
 - Scheduled: Collar 16:30, SM51 16:00, SM52 18:30, ch4 car fire 17:30; Cat Mirror 21:00 (465507530), ch4 elevator 20:30 (465516578). Run complete 6/6.

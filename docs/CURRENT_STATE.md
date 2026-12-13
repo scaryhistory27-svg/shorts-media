@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-12 ~11:15 LA (Saturday autopilot run)_
+_Updated: 2026-12-13 ~11:10 LA (Sunday autopilot run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
@@ -7,10 +7,10 @@ _Updated: 2026-12-12 ~11:15 LA (Saturday autopilot run)_
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.
 - **SLUG COLLISION LESSON (Dec 7):** before creating series/<slug>, check `grep '"slug"' series/log.json` + series/jobs.json — "fearfiles-doorbell" already existed (Nov 23) and got overwritten; restored from git, new episode moved to fearfiles-porchman.
 - **Winners (week Nov 30–Dec 6):** horror = something outside watching / getting closer (Wave Back 666); SM = Earth/Moon what-ifs (~1k); ch4 = HOME emergencies at 17:30 (Gas 1149, Choking 1011, Smoke 1004). Flops: holiday gimmicks, news hooks, outdoor cold.
-- **Dec 9 scheduled (LA):** horror Kiwi parrot 16:30 (461347968), Black Screen TV 20:45 (461337089); SM #45 tidally-locked Earth 17:45 (461336982), #46 rogue planet 20:00 (461337027); ch4 #23 earthquake-in-bed 17:30 (461497038), #24 charging dog 20:30 (461348013). 6/6 done. Dec 8 all published.
 - **Dec 10 scheduled (LA):** horror Vacuum 16:15 (462893326), Toothbrush 19:30 (462907145); SM #47 magnetic field off 17:00 (462898526), #48 half gravity 20:00 (462909205); ch4 #25 anaphylaxis 17:30 (462909885), #26 2 AM break-in 20:30 (462971281). 6/6 done. Dec 9 all published.
 - **Dec 11 scheduled (LA):** horror Goldfish 17:00 (464374968), 3:14 Photo 20:00 (464377863); SM #49 fall into Sun 16:30 (464377813), #50 Titan flight 19:30 (464375015); ch4 #27 garbage disposal 17:30 (464390354), #28 walk-in freezer 20:30 (464415291). 6/6 done. Dec 10 all published.
 - **Dec 12 scheduled (LA):** horror Collar 16:30 (465504493), Cat Mirror 21:00 (465507530); SM #51 no air 5 s 16:00 (465499365), #52 Venus clouds 18:30 (465499422); ch4 #29 car fire 17:30 (465489777), #30 elevator 20:30 (465516578). 6/6 done. Dec 11 all published.
+- **Dec 13 scheduled (LA):** horror Cat Key 17:00 (466585887), Early Ride (rideshare) 21:30 (466589529); SM #53 Earth in Mercury orbit 16:30 (466580015), #54 3I/ATLAS older than Sun 19:00 (466580305); ch4 #31 ceiling bulge 17:30 (466599248), #32 tire blowout 20:30 (466574629). Dec 12 all published.
 - **Winners Dec 5–12:** horror pets (Dog 995, Cat Miso 943); SM Earth/Moon/space extremes (~1k each); ch4 tornado 1044, chest 967, tree fire 953. Flops: horror household objects (Vacuum 23, Toothbrush 36, Intercom 48).
 - **Dec 11 lesson:** engine mid "+ SUBSCRIBE" badge sits ~y 380–520 at total/2−1.5 s → keep timers/labels away from that band at mid-video; ch4 Benny feet ≤ y 1290 so captions (~y 1350) don't cover him; preview times are SPACE-separated.
 - **Dec 10 lesson:** SM what-if topics repeat easily (Earth tilt = ep030) → grep ALL channels/strange-minute/ep*/episode.json titles+hooks before writing. Keep Tick/Watcher off the cover frame.
