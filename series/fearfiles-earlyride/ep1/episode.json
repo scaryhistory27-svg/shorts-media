@@ -1,0 +1,32 @@
+{
+ "music_level": 0.12,
+ "gap": 0.38,
+ "series": "FearFiles: The Early Ride",
+ "episode": 1,
+ "title": "FEARFILES: THE EARLY RIDE",
+ "stamp": "PICKUP · 1:04 AM",
+ "endTitle": "HE WAS EARLY.",
+ "endSub": "So who was the second driver?",
+ "cta": {"text": "NEVER RIDE ALONE. SUBSCRIBE.", "hl": "SUBSCRIBE."},
+ "cover": {"seg": 10, "frac": 0.6, "top": "FEARFILES", "lines": ["HE KNEW", "MY NAME."], "sub": "BACK SEAT · 1:11 AM"},
+ "lines": [
+  {"scene": "hook", "text": "Never get in a rideshare that arrives before you book it.", "hl": {"Never": "r", "before": "r"}, "speed": 1.3, "gap": 0.35},
+  {"scene": "curb", "text": "1 AM. Pouring rain. My app still said: finding driver.", "say": "One A.M. Pouring rain. My app still said: finding driver.", "hl": {"rain.": "y", "finding": "y"}, "stamp": "PICKUP · 1:04 AM"},
+  {"scene": "pullup", "text": "A grey sedan pulled up anyway. The window rolled down.", "hl": {"grey": "y", "anyway.": "r"}, "stamp": "PICKUP · 1:05 AM"},
+  {"scene": "name", "text": "\"Maya?\" he smiled. I never told anyone my name.", "say": "Maya? he smiled. I never told anyone my name.", "hl": {"\"Maya?\"": "r", "name.": "r"}, "stamp": "PICKUP · 1:05 AM"},
+  {"scene": "getin", "text": "I was soaked. So I got in.", "hl": {"soaked.": "y"}, "stamp": "PICKUP · 1:06 AM"},
+  {"scene": "drive", "text": "He never asked where. He just drove toward my street.", "hl": {"never": "r", "street.": "y"}, "stamp": "BACK SEAT · 1:07 AM"},
+  {"scene": "dash", "text": "Then I noticed a photo taped to his dashboard.", "hl": {"photo": "y"}, "stamp": "BACK SEAT · 1:08 AM"},
+  {"scene": "photo", "text": "It was me. Asleep. In my own bed.", "hl": {"me.": "r", "bed.": "r"}, "sfx": [{"word": "bed.", "type": "sting"}], "stamp": "BACK SEAT · 1:08 AM"},
+  {"scene": "app", "text": "My phone buzzed. Driver found. Arriving in two minutes.", "hl": {"found.": "y", "two": "r"}, "sfx": [{"word": "buzzed.", "type": "buzz"}], "stamp": "BACK SEAT · 1:09 AM"},
+  {"scene": "rear", "text": "Headlights flashed behind us. A second grey sedan.", "hl": {"Headlights": "y", "second": "r"}, "sfx": [{"word": "flashed", "type": "whoosh"}], "stamp": "BACK SEAT · 1:10 AM"},
+  {"scene": "mirror", "text": "My driver smiled at me in the mirror.", "hl": {"smiled": "r", "mirror.": "r"}, "sfx": [{"word": "mirror.", "type": "heart"}], "stamp": "BACK SEAT · 1:11 AM"},
+  {"scene": "early", "text": "\"Relax, Maya. I'm just the one who came early.\"", "say": "Relax, Maya. I'm just the one who came early.", "hl": {"early.\"": "r"}, "sfx": [{"word": "early.\"", "type": "sting"}], "stamp": "BACK SEAT · 1:11 AM"}
+ ],
+ "youtube": {
+  "title": "Never Get In A Rideshare That Arrives Early 🚗😨 #shorts",
+  "description": "My app was still searching for a driver when a grey sedan pulled up and the man inside said my name. 🚗 The photo on his dashboard was worse.\n#horrorstory #scary #creepy #ridesharehorror #fearfiles #shorts",
+  "tags": ["horror story", "scary", "creepy", "rideshare horror", "scary uber story", "creepy driver story", "scary story", "fearfiles"],
+  "first_comment": "New case every day 🕯 Which driver would YOU get in with? 👇"
+ }
+}
