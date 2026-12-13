@@ -1863,7 +1863,7 @@
    "series": "case-closed",
    "episode": 34,
    "title": "Your Ceiling Is Bulging With Water 😨💧 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1885,12 +1885,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-13T19:16:25Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-13T19:16:31Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-13T19:16:31Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-13T19:16:44Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:16:25Z",
-   "updated": "2026-12-13T19:16:25Z"
+   "updated": "2026-12-13T19:16:44Z",
+   "metricool_id": 466599248,
+   "publish_time": "2026-12-13T17:30"
   }
  }
 }
