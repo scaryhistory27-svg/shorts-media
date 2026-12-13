@@ -1,0 +1,187 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 34,
+ "title": "IT'S HAPPENING TO YOU · #31",
+ "stamp": "LIVING ROOM · 11:40 PM",
+ "endTitle": "THE CEILING HELD.",
+ "endSub": "Would you have pushed it up?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "IT'S",
+   "BULGING."
+  ],
+  "sub": "CEILING · 11:40 PM"
+ },
+ "youtube": {
+  "title": "Your Ceiling Is Bulging With Water 😨💧 #shorts",
+  "description": "11:40 PM. A brown bulge is sagging over your couch and it's dripping. 💧 Most people make one move that brings it down on their head.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #homesafety #science #shorts",
+  "tags": [
+   "ceiling bulging with water what to do",
+   "water leaking through ceiling",
+   "burst pipe",
+   "ceiling water damage",
+   "home emergency",
+   "survival pov",
+   "home safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have pushed it back up or grabbed a bucket first? 💧👇"
+ },
+ "sources": [
+  "One US gallon of water weighs about 8.34 lb (USGS Water Science School)",
+  "Insurer/plumber guidance for a water-filled ceiling: shut off the main water, cut power to the area at the breaker, keep people out from under it, place a bucket and make a small controlled hole at the lowest point, then call a plumber and document damage for the claim (e.g. State Farm / Allstate home water damage tips; Red Cross flood safety: water and electricity)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your ceiling is bulging. Water is dripping through.",
+   "hl": {
+    "bulging.": "r",
+    "dripping": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "stain",
+   "text": "11:40 PM. A brown stain spreads above your couch. It sags lower.",
+   "hl": {
+    "stain": "y",
+    "sags": "r"
+   },
+   "say": "Eleven forty P.M. A brown stain spreads above your couch. It sags lower."
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart hits 120. You can hear water sloshing up there.",
+   "hl": {
+    "120.": "r",
+    "sloshing": "y"
+   },
+   "sfx": [
+    {
+     "word": "120.",
+     "type": "heart"
+    }
+   ],
+   "say": "Your heart hits a hundred twenty. You can hear water sloshing up there."
+  },
+  {
+   "scene": "pipe",
+   "text": "A pipe upstairs just burst. The water is pooling on your drywall.",
+   "hl": {
+    "burst.": "r",
+    "pooling": "y"
+   }
+  },
+  {
+   "scene": "weight",
+   "text": "Water is heavy. Every gallon weighs over 8 pounds.",
+   "hl": {
+    "heavy.": "y",
+    "8": "r"
+   },
+   "say": "Water is heavy. Every gallon weighs over eight pounds."
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people stand under it and push it back up. That's the mistake.",
+   "hl": {
+    "push": "r",
+    "mistake.": "r"
+   }
+  },
+  {
+   "scene": "give",
+   "text": "Soaked drywall can give way all at once, right where you stand.",
+   "hl": {
+    "all": "r",
+    "once,": "r"
+   }
+  },
+  {
+   "scene": "valve",
+   "text": "Here's the move: shut off your main water valve.",
+   "hl": {
+    "move:": "y",
+    "valve.": "y"
+   }
+  },
+  {
+   "scene": "breaker",
+   "text": "Then flip the breaker for that room. Water and wiring don't mix.",
+   "hl": {
+    "breaker": "y",
+    "wiring": "r"
+   },
+   "sfx": [
+    {
+     "word": "breaker",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "bucket",
+   "text": "Clear the floor. Put a big bucket under the lowest point.",
+   "hl": {
+    "bucket": "y",
+    "lowest": "y"
+   }
+  },
+  {
+   "scene": "poke",
+   "text": "Stand to the side and poke a small hole with a screwdriver.",
+   "hl": {
+    "side": "y",
+    "small": "y"
+   }
+  },
+  {
+   "scene": "drain",
+   "text": "The water drains into the bucket, not onto you.",
+   "hl": {
+    "bucket,": "y",
+    "you.": "y"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Then call a plumber, and photograph the damage for insurance.",
+   "hl": {
+    "plumber,": "y",
+    "photograph": "y"
+   }
+  },
+  {
+   "scene": "calm",
+   "text": "Twenty minutes later, the bulge is flat and the floor is dry.",
+   "hl": {
+    "flat": "y",
+    "dry.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have pushed it back up?",
+   "hl": {
+    "pushed": "y",
+    "up?": "y"
+   }
+  }
+ ]
+}
