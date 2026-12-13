@@ -3107,6 +3107,41 @@
    "updated": "2026-12-13T19:04:43Z",
    "metricool_id": 466585887,
    "publish_time": "2026-12-13T17:00"
+  },
+  "2026-12-13T21:30-fearfiles-earlyride-ep1": {
+   "id": "2026-12-13T21:30-fearfiles-earlyride-ep1",
+   "slot": "2026-12-13T21:30",
+   "series": "fearfiles-earlyride",
+   "episode": 1,
+   "title": "Never Get In A Rideshare That Arrives Early 🚗😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-13T19:07:39Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-13T19:07:39Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-13T19:07:39Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-13T19:07:39Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-13T19:07:39Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-13T19:07:39Z",
+   "updated": "2026-12-13T19:07:39Z"
   }
  }
 }
