@@ -1,0 +1,179 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 35,
+ "title": "IT'S HAPPENING TO YOU · #32",
+ "stamp": "INTERSTATE · 2:15 PM",
+ "endTitle": "YOU KEPT IT STRAIGHT.",
+ "endSub": "Would you have hit the brakes?",
+ "cover": {
+  "seg": 1,
+  "frac": 0.5,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "TIRE BLOWN",
+   "AT 70 MPH."
+  ],
+  "sub": "INTERSTATE · 2:15 PM"
+ },
+ "youtube": {
+  "title": "Your Tire Just Exploded At 70 MPH 💥🚗 #shorts",
+  "description": "2:15 PM on the interstate. BANG. Your front tire is gone and the car is pulling hard to the left. 💥 Most drivers make one move that turns it into a spin.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #drivingsafety #science #shorts",
+  "tags": [
+   "tire blowout what to do",
+   "tire blowout at highway speed",
+   "car pulling after blowout",
+   "driving safety",
+   "highway emergency",
+   "survival pov",
+   "tire pressure",
+   "benny"
+  ],
+  "first_comment": "Would YOU have stomped the brake or eased off the gas? 💥👇"
+ },
+ "sources": [
+  "NHTSA Tire Safety: check tire pressure at least once a month; underinflation is a leading cause of tire failure",
+  "AAA / tire-maker blowout guidance (e.g. Michelin, Bridgestone): don't brake hard, hold the wheel firmly and steer straight, ease off the accelerator and let the car slow, brake gently once the car has slowed, turn on hazards and pull fully off the road"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're doing 70. Your tire just blew.",
+   "hl": {
+    "70.": "r",
+    "blew.": "r"
+   },
+   "say": "You're doing seventy. Your tire just blew.",
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "bang",
+   "text": "The car lurches left. The wheel fights your hands.",
+   "hl": {
+    "lurches": "r",
+    "fights": "y"
+   }
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart hits 140. Your foot wants to stomp the brake.",
+   "hl": {
+    "140.": "r",
+    "stomp": "r"
+   },
+   "sfx": [
+    {
+     "word": "140.",
+     "type": "heart"
+    }
+   ],
+   "say": "Your heart hits a hundred forty. Your foot wants to stomp the brake."
+  },
+  {
+   "scene": "stomp",
+   "text": "That's the mistake most drivers make.",
+   "hl": {
+    "mistake": "r"
+   }
+  },
+  {
+   "scene": "spin",
+   "text": "Slamming the brakes now can throw the car into a spin.",
+   "hl": {
+    "Slamming": "r",
+    "spin.": "r"
+   }
+  },
+  {
+   "scene": "drag",
+   "text": "The flat tire is already dragging you sideways.",
+   "hl": {
+    "flat": "y",
+    "sideways.": "r"
+   }
+  },
+  {
+   "scene": "grip",
+   "text": "Here's the move: grip the wheel with both hands.",
+   "hl": {
+    "move:": "y",
+    "both": "y"
+   }
+  },
+  {
+   "scene": "straight",
+   "text": "Keep it pointed straight. No sudden jerks.",
+   "hl": {
+    "straight.": "y",
+    "jerks.": "r"
+   }
+  },
+  {
+   "scene": "ease",
+   "text": "Ease off the gas. Let the car slow down by itself.",
+   "hl": {
+    "Ease": "y",
+    "itself.": "y"
+   }
+  },
+  {
+   "scene": "hazard",
+   "text": "Flick on your hazard lights.",
+   "hl": {
+    "hazard": "y"
+   }
+  },
+  {
+   "scene": "gentle",
+   "text": "Under about 30, brake gently.",
+   "hl": {
+    "30,": "y",
+    "gently.": "y"
+   },
+   "say": "Under about thirty, brake gently."
+  },
+  {
+   "scene": "shoulder",
+   "text": "Then roll onto the shoulder, as far from traffic as you can.",
+   "hl": {
+    "shoulder,": "y",
+    "traffic": "r"
+   }
+  },
+  {
+   "scene": "check",
+   "text": "Most blowouts start with low pressure. Check your tires every month.",
+   "hl": {
+    "low": "r",
+    "month.": "y"
+   }
+  },
+  {
+   "scene": "safe",
+   "text": "A minute later, you're parked. Shaking, but fine.",
+   "hl": {
+    "parked.": "y",
+    "fine.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have slammed the brakes?",
+   "hl": {
+    "slammed": "y",
+    "brakes?": "y"
+   }
+  }
+ ]
+}
