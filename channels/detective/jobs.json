@@ -1814,7 +1814,7 @@
    "series": "case-closed",
    "episode": 35,
    "title": "Your Tire Just Exploded At 70 MPH 💥🚗 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1836,12 +1836,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-13T18:54:58Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-13T18:55:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-13T18:55:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-13T18:55:13Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T18:54:58Z",
-   "updated": "2026-12-13T18:54:58Z"
+   "updated": "2026-12-13T18:55:13Z",
+   "metricool_id": 466574629,
+   "publish_time": "2026-12-13T20:30"
   }
  }
 }
