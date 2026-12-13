@@ -1,0 +1,160 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 54,
+ "title": "STRANGE MINUTE #54",
+ "stamp": "3I/ATLAS · 137,000 MPH",
+ "endTitle": "OLDER THAN US.",
+ "endSub": "Where is it going?",
+ "cta": {
+  "text": "SPACE GETS STRANGER DAILY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "OLDER THAN",
+   "OUR SUN?"
+  ],
+  "sub": "COMET 3I/ATLAS"
+ },
+ "youtube": {
+  "title": "Scientists Think This Comet Is Older Than Our Sun ☄️😳 #shorts",
+  "description": "3I/ATLAS came from another star, crossed our solar system at 137,000 mph, and a new study says it could be up to 12 billion years old. ☄️ Our Sun is 4.6. 👇\n#space #comet #3iatlas #science #astronomy #shorts",
+  "tags": [
+   "3i atlas",
+   "interstellar comet",
+   "comet older than the sun",
+   "3i atlas age",
+   "interstellar object",
+   "space news",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day ☄️ If it could talk, what would you ask a 12-billion-year-old comet? 👇"
+ },
+ "sources": [
+  "NASA Quick Facts about 3I/ATLAS: third interstellar object, discovered July 2025, ~137,000 mph at discovery, hyperbolic orbit leaving the solar system",
+  "Age: trajectory studies 3–11 Gyr (Taylor et al.); carbon-isotope study (Cordiner et al., Nature) up to ~12 Gyr — coverage by Scientific American / CBS / Smithsonian",
+  "Sun's age ~4.6 Gyr (NASA)",
+  "Continental US ~2,800 miles wide → ~1.2 min at 137,000 mph"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists think this comet is older than our Sun.",
+   "hl": {
+    "comet": "y",
+    "older": "r",
+    "Sun.": "y"
+   },
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ],
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "name",
+   "text": "It's called 3I/ATLAS, and it came from another star.",
+   "hl": {
+    "3I/ATLAS,": "y",
+    "another": "r"
+   },
+   "say": "It's called three-I Atlas, and it came from another star."
+  },
+  {
+   "scene": "third",
+   "text": "It's only the third visitor from another star system we've ever seen.",
+   "hl": {
+    "third": "y",
+    "ever": "y"
+   }
+  },
+  {
+   "scene": "speed",
+   "text": "It crossed our solar system at about 137,000 miles per hour.",
+   "hl": {
+    "137,000": "r"
+   },
+   "say": "It crossed our solar system at about one hundred thirty-seven thousand miles per hour."
+  },
+  {
+   "scene": "usa",
+   "text": "Fast enough to cross the whole US in under two minutes.",
+   "hl": {
+    "whole": "y",
+    "two": "r"
+   }
+  },
+  {
+   "scene": "oneway",
+   "text": "The Sun can't hold on to it. It's on a one-way trip.",
+   "hl": {
+    "can't": "r",
+    "one-way": "y"
+   }
+  },
+  {
+   "scene": "ice",
+   "text": "And its ice may hold a clue to how old it is.",
+   "hl": {
+    "ice": "y",
+    "old": "y"
+   }
+  },
+  {
+   "scene": "age",
+   "text": "A new study says it could be up to 12 billion years old.",
+   "hl": {
+    "12": "r",
+    "billion": "r"
+   },
+   "say": "A new study says it could be up to twelve billion years old."
+  },
+  {
+   "scene": "sun",
+   "text": "Our Sun is only about 4.6 billion.",
+   "hl": {
+    "4.6": "y"
+   },
+   "say": "Our Sun is only about four point six billion."
+  },
+  {
+   "scene": "before",
+   "text": "So it was drifting between the stars before Earth even existed.",
+   "hl": {
+    "before": "r",
+    "existed.": "y"
+   }
+  },
+  {
+   "scene": "leave",
+   "text": "Now it's leaving forever, back into the dark.",
+   "hl": {
+    "forever,": "y",
+    "dark.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "A messenger from before the Sun. Where do you think it's going next?",
+   "hl": {
+    "messenger": "y",
+    "next?": "y"
+   }
+  }
+ ]
+}
