@@ -3114,7 +3114,7 @@
    "series": "fearfiles-earlyride",
    "episode": 1,
    "title": "Never Get In A Rideshare That Arrives Early 🚗😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3136,12 +3136,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-13T19:07:39Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-13T19:07:43Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-13T19:07:44Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-13T19:07:53Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:07:39Z",
-   "updated": "2026-12-13T19:07:39Z"
+   "updated": "2026-12-13T19:07:53Z",
+   "metricool_id": 466589529,
+   "publish_time": "2026-12-13T21:30"
   }
  }
 }
