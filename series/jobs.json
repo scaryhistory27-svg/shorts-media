@@ -3065,7 +3065,7 @@
    "series": "fearfiles-catkey",
    "episode": 1,
    "title": "I Found A Key In My Cat's Bed. It Opens My Door 🔑😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3087,12 +3087,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-13T19:04:26Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-13T19:04:31Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-13T19:04:31Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-13T19:04:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:04:26Z",
-   "updated": "2026-12-13T19:04:26Z"
+   "updated": "2026-12-13T19:04:43Z",
+   "metricool_id": 466585887,
+   "publish_time": "2026-12-13T17:00"
   }
  }
 }
