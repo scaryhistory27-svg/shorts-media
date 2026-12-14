@@ -1,0 +1,166 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 55,
+ "title": "STRANGE MINUTE #55",
+ "stamp": "MOON · 24,000 MILES",
+ "endTitle": "TOO CLOSE TO SWIM.",
+ "endSub": "Would you still live by the sea?",
+ "cta": {
+  "text": "A NEW WHAT-IF EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.9,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "MOON 10×",
+   "CLOSER"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "What If The Moon Were 10 Times Closer? 🌕😳 #shorts",
+  "description": "The Moon fills a hundred times more sky, the tides get a thousand times stronger, and it starts rising in the west. 🌕 Here's what happens. 👇\n#space #moon #whatif #science #astronomy #shorts",
+  "tags": [
+   "what if the moon was closer",
+   "moon 10 times closer",
+   "moon closer to earth",
+   "roche limit",
+   "tides",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌕 Giant Moon in the sky but no beach days — would you take it? 👇"
+ },
+ "sources": [
+  "Average Earth–Moon distance ~384,400 km / ~238,900 mi (NASA) → 1/10 ≈ 23,900 mi",
+  "Apparent diameter ∝ 1/d → 10× wider, ~100× sky area and ~100× more moonlight",
+  "Tidal force ∝ 1/d³ → ~1,000× stronger",
+  "Kepler's third law: period ∝ d^1.5 → 27.3 d / 31.6 ≈ 0.86 d ≈ 21 h, shorter than Earth's 24 h day → Moon rises in the west (like Phobos on Mars)",
+  "Roche limit for a fluid Moon ~18,000 km (~11,000 mi) — closer, tidal forces would break it into rings"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if the Moon were ten times closer?",
+   "hl": {
+    "Moon": "y",
+    "ten": "r",
+    "closer?": "y"
+   },
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ],
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "miles",
+   "text": "It would hang just 24,000 miles away.",
+   "hl": {
+    "24,000": "y"
+   },
+   "say": "It would hang just twenty-four thousand miles away."
+  },
+  {
+   "scene": "wider",
+   "text": "Ten times wider. A hundred times more of the sky.",
+   "hl": {
+    "wider.": "y",
+    "hundred": "y"
+   }
+  },
+  {
+   "scene": "light",
+   "text": "Full moon nights would be a hundred times brighter.",
+   "hl": {
+    "hundred": "y",
+    "brighter.": "y"
+   }
+  },
+  {
+   "scene": "tides",
+   "text": "But the real problem is the tides.",
+   "hl": {
+    "tides.": "r"
+   }
+  },
+  {
+   "scene": "cube",
+   "text": "Tidal pull grows with distance cubed. So a thousand times stronger.",
+   "hl": {
+    "cubed.": "y",
+    "thousand": "r"
+   }
+  },
+  {
+   "scene": "flood",
+   "text": "Oceans would surge far inland, then pull back out.",
+   "hl": {
+    "inland,": "r"
+   }
+  },
+  {
+   "scene": "rock",
+   "text": "Even solid ground would stretch, rising and falling under your feet.",
+   "hl": {
+    "ground": "y",
+    "rising": "y"
+   }
+  },
+  {
+   "scene": "orbit",
+   "text": "And the Moon would race around Earth in about 21 hours.",
+   "hl": {
+    "21": "y"
+   },
+   "say": "And the Moon would race around Earth in about twenty-one hours."
+  },
+  {
+   "scene": "west",
+   "text": "That's faster than Earth spins. So it would rise in the west.",
+   "hl": {
+    "faster": "y",
+    "west.": "r"
+   }
+  },
+  {
+   "scene": "eclipse",
+   "text": "Total solar eclipses would become a regular thing.",
+   "hl": {
+    "eclipses": "y",
+    "regular": "y"
+   }
+  },
+  {
+   "scene": "ring",
+   "text": "Bring it within 11,000 miles, and it rips apart into rings.",
+   "hl": {
+    "11,000": "y",
+    "rings.": "r"
+   },
+   "say": "Bring it within eleven thousand miles, and it rips apart into rings."
+  },
+  {
+   "scene": "ask",
+   "text": "A giant Moon, but no safe beaches. Would you take that deal?",
+   "hl": {
+    "giant": "y",
+    "deal?": "y"
+   }
+  }
+ ]
+}

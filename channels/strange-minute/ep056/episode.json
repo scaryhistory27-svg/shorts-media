@@ -1,0 +1,164 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 56,
+ "title": "STRANGE MINUTE #56",
+ "stamp": "EARTH · 2,160 MILES WIDE",
+ "endTitle": "SMALL WORLD.",
+ "endSub": "Light as a backpack. Deal?",
+ "cta": {
+  "text": "STAY CURIOUS. HIT SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.95,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "EARTH THE SIZE",
+   "OF THE MOON"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "What If Earth Shrank To The Size Of The Moon? 🌍😳 #shorts",
+  "description": "You'd weigh a quarter of what you do, jump nearly four times higher, and the horizon would be a mile and a half away. 🌍 Then the air starts leaking. 👇\n#space #earth #whatif #science #moon #shorts",
+  "tags": [
+   "what if earth was the size of the moon",
+   "earth shrinks",
+   "smaller earth gravity",
+   "double planet",
+   "escape velocity",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌍 Quarter of your weight, but your planet slowly loses its air — deal or no deal? 👇"
+ },
+ "sources": [
+  "Moon diameter 3,475 km ≈ 2,160 mi; radius ratio Moon/Earth ≈ 0.27 (NASA fact sheets)",
+  "Same density: surface gravity ∝ radius → ~0.27 g; 150 lb → ~40 lb; jump height ×1/0.27 ≈ 3.7",
+  "Surface area ∝ R² → 0.27² ≈ 7%",
+  "Horizon distance ∝ √R: ~3 mi (4.7 km) today for eye height 1.7 m → ~1.6 mi",
+  "Escape velocity ∝ R at same density: 11.2 km/s × 0.27 ≈ 3.0 km/s ≈ 1.9 mi/s (Moon 2.4 km/s, Mars 5.0 km/s — small worlds lose atmosphere over long times)",
+  "Mass ∝ R³ → 0.27³ ≈ 0.0197 Earth masses; Moon = 0.0123 → Moon ≈ 62% of the shrunken Earth's mass"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if Earth shrank to the size of the Moon?",
+   "hl": {
+    "shrank": "r",
+    "Moon?": "y"
+   },
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ],
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "wide",
+   "text": "Our whole planet would be just 2,160 miles wide.",
+   "hl": {
+    "2,160": "y"
+   },
+   "say": "Our whole planet would be just twenty-one sixty miles wide."
+  },
+  {
+   "scene": "land",
+   "text": "Every country squeezed onto about seven percent of today's surface.",
+   "hl": {
+    "seven": "r",
+    "percent": "r"
+   }
+  },
+  {
+   "scene": "gravity",
+   "text": "With the same rock inside, gravity drops to about a quarter.",
+   "hl": {
+    "quarter.": "y"
+   }
+  },
+  {
+   "scene": "weigh",
+   "text": "A 150-pound person would weigh about 40.",
+   "hl": {
+    "40.": "y"
+   },
+   "say": "A hundred-fifty-pound person would weigh about forty."
+  },
+  {
+   "scene": "jump",
+   "text": "You could jump nearly four times higher.",
+   "hl": {
+    "four": "y",
+    "higher.": "y"
+   }
+  },
+  {
+   "scene": "horizon",
+   "text": "And the horizon would be only a mile and a half away.",
+   "hl": {
+    "horizon": "y",
+    "mile": "r"
+   }
+  },
+  {
+   "scene": "escape",
+   "text": "But escape speed falls to about two miles per second.",
+   "hl": {
+    "escape": "r",
+    "two": "y"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "Over millions of years, the air would slowly leak into space.",
+   "hl": {
+    "air": "r",
+    "leak": "r"
+   }
+  },
+  {
+   "scene": "oceans",
+   "text": "And without air, the oceans could slowly drift away too.",
+   "hl": {
+    "oceans": "y"
+   }
+  },
+  {
+   "scene": "mass",
+   "text": "The Moon would weigh more than half as much as Earth.",
+   "hl": {
+    "half": "y"
+   }
+  },
+  {
+   "scene": "twins",
+   "text": "Two near-twin worlds, circling each other. A double planet.",
+   "hl": {
+    "double": "y",
+    "planet.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "A quarter of your weight, on a planet losing its air. Deal?",
+   "hl": {
+    "quarter": "y",
+    "Deal?": "y"
+   }
+  }
+ ]
+}
