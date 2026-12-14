@@ -1,0 +1,181 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 36,
+ "title": "IT'S HAPPENING TO YOU · #33",
+ "stamp": "BEDROOM · 1:20 AM",
+ "endTitle": "THE ROOM IS SAFE.",
+ "endSub": "Would you have thrown the water?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "HEATER",
+   "TIPPED OVER."
+  ],
+  "sub": "BEDROOM · 1:20 AM"
+ },
+ "youtube": {
+  "title": "Your Space Heater Just Tipped Onto The Rug 🔥😨 #shorts",
+  "description": "1:20 AM. Your space heater fell over and the rug under it is smoking. 🔥 Most people grab the one thing that makes it worse.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #homesafety #science #shorts",
+  "tags": [
+   "space heater fire what to do",
+   "space heater tipped over",
+   "space heater safety",
+   "rug smoking heater",
+   "home fire safety",
+   "survival pov",
+   "winter safety",
+   "benny"
+  ],
+  "first_comment": "Would YOU have thrown the water or pulled the plug first? 🔥👇"
+ },
+ "sources": [
+  "NFPA: space heaters are involved in about one-third of home heating fires and about four in five home heating fire deaths (2017-2021 data)",
+  "NFPA / US Fire Administration: keep anything that can burn at least 3 feet from a heater; plug heaters directly into a wall outlet, never an extension cord or power strip",
+  "Fire safety guidance: never use water on an electrical fire while powered; cut power if safe, use an ABC extinguisher aimed at the base (PASS); if the fire is bigger than you or spreading, get out, close the door and call 911"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're half asleep. Your heater just tipped over.",
+   "hl": {
+    "heater": "r",
+    "tipped": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "smoke",
+   "text": "1:20 AM. The rug under it starts to smoke.",
+   "hl": {
+    "rug": "y",
+    "smoke.": "r"
+   },
+   "say": "One twenty A.M. The rug under it starts to smoke."
+  },
+  {
+   "scene": "heart",
+   "text": "Your heart hits 130. Your eyes start to sting.",
+   "hl": {
+    "130.": "r",
+    "sting.": "y"
+   },
+   "say": "Your heart hits a hundred thirty. Your eyes start to sting.",
+   "sfx": [
+    {
+     "word": "130.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "text": "Space heaters start about one in three home heating fires.",
+   "hl": {
+    "one": "y",
+    "three": "y"
+   }
+  },
+  {
+   "scene": "deaths",
+   "text": "And they're behind four in five of the deaths.",
+   "hl": {
+    "four": "r",
+    "five": "r"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people grab a glass of water and throw it.",
+   "hl": {
+    "water": "r",
+    "throw": "r"
+   }
+  },
+  {
+   "scene": "shock",
+   "text": "Water on a plugged-in heater can shock you.",
+   "hl": {
+    "plugged-in": "y",
+    "shock": "r"
+   }
+  },
+  {
+   "scene": "unplug",
+   "text": "Here's the move: pull the plug at the wall.",
+   "hl": {
+    "move:": "y",
+    "plug": "y"
+   }
+  },
+  {
+   "scene": "grille",
+   "text": "Don't touch the heater. That grille can burn your hand.",
+   "hl": {
+    "Don't": "r",
+    "burn": "r"
+   }
+  },
+  {
+   "scene": "spray",
+   "text": "Grab an extinguisher. Aim at the base. Sweep side to side.",
+   "hl": {
+    "extinguisher.": "y",
+    "base.": "y"
+   }
+  },
+  {
+   "scene": "grow",
+   "text": "If the fire grows taller than you, get out.",
+   "hl": {
+    "taller": "r",
+    "out.": "r"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "Close the door behind you. Call 911 from outside.",
+   "hl": {
+    "Close": "y",
+    "911": "y"
+   },
+   "say": "Close the door behind you. Call nine one one from outside."
+  },
+  {
+   "scene": "space",
+   "text": "Tomorrow: keep three feet of space around it.",
+   "hl": {
+    "three": "y",
+    "feet": "y"
+   }
+  },
+  {
+   "scene": "cord",
+   "text": "And plug it straight into the wall. Never a power strip.",
+   "hl": {
+    "wall.": "y",
+    "Never": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have thrown the water?",
+   "hl": {
+    "water?": "y"
+   }
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 37,
+ "title": "IT'S HAPPENING TO YOU · #34",
+ "stamp": "MOUNTAIN ROAD · 4:50 PM",
+ "endTitle": "YOU STOPPED IT.",
+ "endSub": "Would you have killed the engine?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NO BRAKES.",
+   "DOWNHILL."
+  ],
+  "sub": "MOUNTAIN ROAD · 4:50 PM"
+ },
+ "youtube": {
+  "title": "Your Brakes Just Failed. You're Going Downhill 🚗😨 #shorts",
+  "description": "4:50 PM on a mountain road. You press the brake and the pedal sinks to the floor. 🚗 Most drivers make one move that makes the car harder to steer.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #drivingsafety #science #shorts",
+  "tags": [
+   "brakes failed what to do",
+   "brake failure downhill",
+   "brake pedal goes to floor",
+   "runaway truck ramp",
+   "driving safety",
+   "survival pov",
+   "engine braking",
+   "benny"
+  ],
+  "first_comment": "Would YOU have turned the key off or pumped the pedal? 🚗👇"
+ },
+ "sources": [
+  "AAA / state DMV driver handbooks: if brakes fail, pump the brake pedal rapidly to build pressure, shift to a lower gear, apply the parking (emergency) brake gradually, turn on hazards, honk, steer to a safe area or runaway ramp",
+  "DMV guidance: do not turn the engine off while moving — power steering is lost and the steering column can lock",
+  "Applying the parking brake too hard at speed can lock the rear wheels and cause a skid or spin"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your brake is gone. You're heading downhill.",
+   "hl": {
+    "brake": "r",
+    "gone.": "r",
+    "downhill.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "sink",
+   "text": "The pedal sinks to the floor. 45 and climbing.",
+   "hl": {
+    "floor.": "r",
+    "climbing.": "r"
+   },
+   "say": "The pedal sinks to the floor. Forty-five and climbing."
+  },
+  {
+   "scene": "panic",
+   "text": "Your heart jumps to 150. Your hands lock on the wheel.",
+   "hl": {
+    "150.": "r",
+    "lock": "y"
+   },
+   "say": "Your heart jumps to a hundred fifty. Your hands lock on the wheel.",
+   "sfx": [
+    {
+     "word": "150.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "keyoff",
+   "text": "Most people panic and turn the engine off.",
+   "hl": {
+    "panic": "y",
+    "off.": "r"
+   }
+  },
+  {
+   "scene": "steer",
+   "text": "Big mistake. You lose power steering. The wheel can lock.",
+   "hl": {
+    "mistake.": "r",
+    "lock.": "r"
+   }
+  },
+  {
+   "scene": "pump",
+   "text": "Here's the move: pump the brake pedal. Hard and fast.",
+   "hl": {
+    "move:": "y",
+    "pump": "y"
+   }
+  },
+  {
+   "scene": "pressure",
+   "text": "That can build pressure back into the lines.",
+   "hl": {
+    "pressure": "y"
+   }
+  },
+  {
+   "scene": "shift",
+   "text": "Then shift down. One gear at a time.",
+   "hl": {
+    "shift": "y",
+    "down.": "y"
+   }
+  },
+  {
+   "scene": "engine",
+   "text": "Now the engine itself starts holding the car back.",
+   "hl": {
+    "engine": "y",
+    "back.": "y"
+   }
+  },
+  {
+   "scene": "parking",
+   "text": "Pull the parking brake slowly. Never all at once.",
+   "hl": {
+    "slowly.": "y",
+    "Never": "r"
+   }
+  },
+  {
+   "scene": "spin",
+   "text": "Yank it at speed and the rear wheels can spin you out.",
+   "hl": {
+    "Yank": "r",
+    "spin": "r"
+   }
+  },
+  {
+   "scene": "ramp",
+   "text": "Hazards on. Horn. Aim for an uphill exit or a runaway ramp.",
+   "hl": {
+    "Hazards": "y",
+    "ramp.": "y"
+   }
+  },
+  {
+   "scene": "stop",
+   "text": "The gravel grabs your tires. The car crawls to a stop.",
+   "hl": {
+    "gravel": "y",
+    "stop.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have turned the engine off?",
+   "hl": {
+    "off?": "y"
+   }
+  }
+ ]
+}
