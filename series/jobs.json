@@ -3224,7 +3224,7 @@
    "series": "fearfiles-fridge",
    "episode": 1,
    "title": "Something Keeps Adding Food To My Fridge List 🧊😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3246,12 +3246,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-14T19:18:58Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-14T19:19:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-14T19:19:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-14T19:19:14Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:18:58Z",
-   "updated": "2026-12-14T19:18:58Z"
+   "updated": "2026-12-14T19:19:14Z",
+   "metricool_id": 468285323,
+   "publish_time": "2026-12-14T20:45"
   }
  }
 }
