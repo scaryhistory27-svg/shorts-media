@@ -1924,7 +1924,7 @@
    "series": "case-closed",
    "episode": 37,
    "title": "Your Brakes Just Failed. You're Going Downhill 🚗😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1946,12 +1946,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-14T19:00:18Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-14T19:00:23Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-14T19:00:23Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-14T19:00:34Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:00:18Z",
-   "updated": "2026-12-14T19:00:18Z"
+   "updated": "2026-12-14T19:00:34Z",
+   "metricool_id": 468256388,
+   "publish_time": "2026-12-14T20:30"
   }
  }
 }
