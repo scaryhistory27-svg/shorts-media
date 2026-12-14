@@ -3175,7 +3175,7 @@
    "series": "fearfiles-slipper",
    "episode": 1,
    "title": "My Dog Keeps Bringing Me A Slipper That Isn't Mine 🐕😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3197,12 +3197,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-14T18:59:48Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-14T18:59:55Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-14T18:59:55Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-14T19:00:07Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T18:59:48Z",
-   "updated": "2026-12-14T18:59:48Z"
+   "updated": "2026-12-14T19:00:07Z",
+   "metricool_id": 468255743,
+   "publish_time": "2026-12-14T16:00"
   }
  }
 }
