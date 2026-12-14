@@ -1,3 +1,6 @@
+## 2026-12-14 (Mon) — autopilot run + weekly
+- Recovery: 6 Dec 13 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
+- Scheduled: Slipper 16:00, SM55 17:15, SM56 20:00, ch4 brakes 20:30; Fridge List 20:45 (468285323), ch4 heater 17:30 (468290850). Run complete 6/6. Weekly: xlsx, Claude Doc, RESEARCH_NOTES, hour plan Dec 15–21.
 ## 2026-12-13 (Sun) — autopilot run
 - Recovery: 6 Dec 12 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
 - Scheduled: SM53 16:30, SM54 19:00, Cat Key 17:00, ch4 tire 20:30. ch4 ceiling 17:30 (466599248), Early Ride 21:30 (466589529). Run complete 6/6.

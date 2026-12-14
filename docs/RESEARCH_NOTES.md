@@ -1,3 +1,19 @@
+## 2026-12-14 (Mon) — daily review + WEEKLY summary (Metricool; Windsor quota out, vidIQ 3 credits until Dec 17)
+- Week Dec 7–13 (Metricool views, data to ~Dec 11): 30 Shorts, 14,806 views. SM avg 770 (8/10 ≥ 500), ch4 avg 525 (4/10), horror avg 185 (1/10).
+- Horror: Cat won't enter bedroom 943, Idling car 290, Floodlight 219, TV 123, Doorbell 106; flops Streetlight 13, Vacuum 23, Footprints 25, Toothbrush 36.
+  → pets + "something is in/at the house" win; plain objects die. Today: dog brings a stranger's slipper from the attic (16:00) + smart fridge list / fridge cam (#TextHorror-style screen story, 20:30).
+- SM: Glass rain 1097, Earth 2x 1080, asteroid companion 1052, half gravity 1042, Moon year 999, rogue planet 914; flops two moons 57, magnetic shield 128.
+  → today Moon 10x closer (17:15) + Earth the size of the Moon (20:00).
+- ch4: tornado 1044, tree fire 953, dog 913, train 892; weak pan fire 1, break-in 125, anaphylaxis 129. → today space heater on the rug (17:30) + brake failure downhill (20:30).
+- Weekly trend scan (WebSearch extended; summary for Dec 15–21 topics):
+  · Space: Geminids peak Dec 13–14; Roman Space Telescope first-light images (Carina); BepiColombo at Mercury; Tianwen-2 at Kamo'oalewa; possible exomoons in Orion; "Jupiter standstill";
+    Starlink de-orbiting ~1,000 satellites (only bgr.com + a blog → unconfirmed, don't use as fact).
+    Sources: skyandtelescope.org, space.com, universetoday.com, phys.org, sciencedaily.com, astronomy.com, science.nasa.gov (What's Up Dec 2026), bgr.com.
+  · Horror Shorts: AI-narrated story Shorts, #TextHorror (chat/screen stories), #MirrorChallenge, deadpan delivery. Sources: anijam.ai, socialpilot.co, clipcreator.ai, fluxnote.io (vendor blogs = weak evidence).
+  · Plan: horror = pets / in-home presence / screen-text stories; SM = Earth/Moon/gravity what-ifs + 1 news-hook per week max; ch4 = home + road emergencies with one clear safe action.
+- Ops: disk filled up (raw.mp4 of old builds) → deleted old raw files; ch4 heater render was 5x slow (stars drawn inside a blur layer) → fixed.
+- hour_test extended Dec 15–21 for horror + SM (log.json); ch4 stays 17:30/20:30.
+
 
 ## 2026-12-11 (Fri) — daily review (Metricool; Windsor quota out, vidIQ 3 credits until Dec 17)
 - Horror (7 d): Dog 994, Miso cat 557, Nutcracker 536 vs flops Streetlight 51, Idling car 55, Frost 64, Doorbell 89, Footprints 90.
