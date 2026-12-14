@@ -2868,8 +2868,8 @@
    "series": "strange-minute",
    "episode": 53,
    "title": "What If Earth Moved Into Mercury's Orbit? ☀️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2902,14 +2902,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T19:00:00Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T18:59:45Z",
-   "updated": "2026-12-13T19:00:00Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466580015,
-   "publish_time": "2026-12-13T16:30"
+   "publish_time": "2026-12-13T16:30",
+   "youtube_id": "Kn-F-ZQbogk",
+   "youtube_url": "https://www.youtube.com/shorts/Kn-F-ZQbogk"
   },
   "2026-12-13T19:00-strange-minute-ep54": {
    "id": "2026-12-13T19:00-strange-minute-ep54",
@@ -2917,8 +2923,8 @@
    "series": "strange-minute",
    "episode": 54,
    "title": "Scientists Think This Comet Is Older Than Our Sun ☄️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2951,14 +2957,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T19:00:16Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:00:03Z",
-   "updated": "2026-12-13T19:00:16Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466580305,
-   "publish_time": "2026-12-13T19:00"
+   "publish_time": "2026-12-13T19:00",
+   "youtube_id": "0nGFXl1-X6g",
+   "youtube_url": "https://www.youtube.com/shorts/0nGFXl1-X6g"
+  },
+  "2026-12-14T17:30-strange-minute-ep55": {
+   "id": "2026-12-14T17:30-strange-minute-ep55",
+   "slot": "2026-12-14T17:30",
+   "series": "strange-minute",
+   "episode": 55,
+   "title": "What If The Moon Were 10 Times Closer? 🌕😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-14T19:08:35Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-14T19:08:35Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-14T19:08:35Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-14T19:08:35Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-14T19:08:35Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-14T19:08:35Z",
+   "updated": "2026-12-14T19:08:35Z"
   }
  }
 }
