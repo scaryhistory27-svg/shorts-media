@@ -3217,6 +3217,41 @@
    "updated": "2026-12-14T19:00:07Z",
    "metricool_id": 468255743,
    "publish_time": "2026-12-14T16:00"
+  },
+  "2026-12-14T20:30-fearfiles-fridge-ep1": {
+   "id": "2026-12-14T20:30-fearfiles-fridge-ep1",
+   "slot": "2026-12-14T20:30",
+   "series": "fearfiles-fridge",
+   "episode": 1,
+   "title": "Something Keeps Adding Food To My Fridge List 🧊😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-14T19:18:58Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-14T19:18:58Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-14T19:18:58Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-14T19:18:58Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-14T19:18:58Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-14T19:18:58Z",
+   "updated": "2026-12-14T19:18:58Z"
   }
  }
 }

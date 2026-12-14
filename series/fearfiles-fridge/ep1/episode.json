@@ -7,26 +7,178 @@
  "stamp": "KITCHEN · 7:40 AM",
  "endTitle": "NEXT ON THE LIST.",
  "endSub": "Who's been eating at 3 AM?",
- "cta": {"text": "LOCK YOUR FRIDGE. HIT SUBSCRIBE.", "hl": "SUBSCRIBE."},
- "cover": {"seg": 7, "frac": 0.7, "top": "FEARFILES", "lines": ["WHO OPENED", "MY FRIDGE?"], "sub": "KITCHEN · 3:14 AM"},
+ "cta": {
+  "text": "LOCK YOUR FRIDGE. HIT SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "WHO OPENED",
+   "MY FRIDGE?"
+  ],
+  "sub": "KITCHEN · 3:14 AM"
+ },
  "lines": [
-  {"scene": "hook", "text": "I found things on my grocery list I never added.", "hl": {"never": "r", "added.": "r"}, "speed": 1.3, "gap": 0.35},
-  {"scene": "screen", "text": "Milk. Eggs. Bread. Then, at the bottom: night snacks.", "hl": {"night": "r", "snacks.": "r"}, "stamp": "KITCHEN · 7:41 AM"},
-  {"scene": "alone", "text": "I live alone. I never eat at night.", "hl": {"alone.": "r", "never": "y"}, "stamp": "KITCHEN · 7:42 AM"},
-  {"scene": "empty", "text": "Next morning, half my fridge was empty.", "hl": {"empty.": "r"}, "stamp": "KITCHEN · 7:38 AM"},
-  {"scene": "app", "text": "So I checked the fridge camera. It snaps every door opening.", "hl": {"camera.": "y"}, "sfx": [{"word": "camera.", "type": "buzz"}], "stamp": "KITCHEN · 7:39 AM"},
-  {"scene": "shot1", "text": "3:12 AM. The door swings open. Nobody's there.", "hl": {"Nobody's": "r"}, "say": "Three twelve A.M. The door swings open. Nobody's there.", "stamp": "FRIDGE CAM · 3:12 AM"},
-  {"scene": "hand", "text": "3:13. A long gray hand reaches in. From the floor.", "hl": {"gray": "r", "floor.": "r"}, "say": "Three thirteen. A long gray hand reaches in. From the floor.", "sfx": [{"word": "floor.", "type": "creak"}], "stamp": "FRIDGE CAM · 3:13 AM"},
-  {"scene": "face", "text": "3:14. A face, pressed right up to the lens.", "hl": {"face,": "r", "lens.": "y"}, "say": "Three fourteen. A face, pressed right up to the lens.", "sfx": [{"word": "lens.", "type": "sting"}], "stamp": "FRIDGE CAM · 3:14 AM"},
-  {"scene": "smile", "text": "Smiling. Like it knew I'd look.", "hl": {"Smiling.": "r", "look.": "y"}, "stamp": "FRIDGE CAM · 3:14 AM"},
-  {"scene": "unplug", "text": "I pulled the plug. The screen stayed on.", "hl": {"plug.": "y", "on.": "r"}, "stamp": "KITCHEN · 9:58 PM"},
-  {"scene": "typing", "text": "And the list started typing. One more item.", "hl": {"typing.": "r"}, "sfx": [{"word": "item.", "type": "heart"}], "stamp": "KITCHEN · 9:59 PM"},
-  {"scene": "name", "text": "My name.", "hl": {"name.": "r"}, "sfx": [{"word": "name.", "type": "sting"}], "gap": 0.6, "stamp": "KITCHEN · 10:00 PM"}
+  {
+   "scene": "hook",
+   "text": "I found things on my grocery list I never added.",
+   "hl": {
+    "never": "r",
+    "added.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "screen",
+   "text": "Milk. Eggs. Bread. Then, at the bottom: night snacks.",
+   "hl": {
+    "night": "r",
+    "snacks.": "r"
+   },
+   "stamp": "KITCHEN · 7:41 AM"
+  },
+  {
+   "scene": "alone",
+   "text": "I live alone. I never eat at night.",
+   "hl": {
+    "alone.": "r",
+    "never": "y"
+   },
+   "stamp": "KITCHEN · 7:42 AM"
+  },
+  {
+   "scene": "empty",
+   "text": "Next morning, half my fridge was empty.",
+   "hl": {
+    "empty.": "r"
+   },
+   "stamp": "KITCHEN · 7:38 AM"
+  },
+  {
+   "scene": "app",
+   "text": "So I checked the fridge camera. It snaps every door opening.",
+   "hl": {
+    "camera.": "y"
+   },
+   "sfx": [
+    {
+     "word": "camera.",
+     "type": "buzz"
+    }
+   ],
+   "stamp": "KITCHEN · 7:39 AM"
+  },
+  {
+   "scene": "shot1",
+   "text": "3:12 AM. The door swings open. Nobody's there.",
+   "hl": {
+    "Nobody's": "r"
+   },
+   "say": "Three twelve A.M. The door swings open. Nobody's there.",
+   "stamp": "FRIDGE CAM · 3:12 AM"
+  },
+  {
+   "scene": "hand",
+   "text": "3:13. A long gray hand reaches in. From the floor.",
+   "hl": {
+    "gray": "r",
+    "floor.": "r"
+   },
+   "say": "Three thirteen. A long gray hand reaches in. From the floor.",
+   "sfx": [
+    {
+     "word": "floor.",
+     "type": "creak"
+    }
+   ],
+   "stamp": "FRIDGE CAM · 3:13 AM"
+  },
+  {
+   "scene": "face",
+   "text": "3:14. A face, pressed right up to the lens.",
+   "hl": {
+    "face,": "r",
+    "lens.": "y"
+   },
+   "say": "Three fourteen. A face, pressed right up to the lens.",
+   "sfx": [
+    {
+     "word": "lens.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "FRIDGE CAM · 3:14 AM"
+  },
+  {
+   "scene": "smile",
+   "text": "Smiling. Like it knew I'd look.",
+   "hl": {
+    "Smiling.": "r",
+    "look.": "y"
+   },
+   "stamp": "FRIDGE CAM · 3:14 AM"
+  },
+  {
+   "scene": "unplug",
+   "text": "I pulled the plug. The screen stayed on.",
+   "hl": {
+    "plug.": "y",
+    "on.": "r"
+   },
+   "stamp": "KITCHEN · 9:58 PM"
+  },
+  {
+   "scene": "typing",
+   "text": "And the list started typing. One more item.",
+   "hl": {
+    "typing.": "r"
+   },
+   "sfx": [
+    {
+     "word": "item.",
+     "type": "heart"
+    }
+   ],
+   "stamp": "KITCHEN · 9:59 PM"
+  },
+  {
+   "scene": "name",
+   "text": "My name.",
+   "hl": {
+    "name.": "r"
+   },
+   "sfx": [
+    {
+     "word": "name.",
+     "type": "sting"
+    }
+   ],
+   "gap": 0.6,
+   "stamp": "KITCHEN · 10:00 PM"
+  }
  ],
  "youtube": {
   "title": "Something Keeps Adding Food To My Fridge List 🧊😨 #shorts",
   "description": "My smart fridge keeps adding things to my grocery list. I live alone. So I checked the fridge camera from 3 AM. 🧊\n#horrorstory #scary #creepy #smarthome #fearfiles #shorts",
-  "tags": ["horror story", "scary", "creepy", "smart fridge horror", "smart home horror", "fridge camera", "scary story", "fearfiles"],
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "smart fridge horror",
+   "smart home horror",
+   "fridge camera",
+   "scary story",
+   "fearfiles"
+  ],
   "first_comment": "New case every day 🕯 What would YOU do if your name showed up on the list? 👇"
+ },
+ "signature": {
+  "t": 32.1,
+  "x": 965,
+  "y": 1150
  }
 }
