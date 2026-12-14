@@ -1966,6 +1966,41 @@
    "updated": "2026-12-14T19:00:34Z",
    "metricool_id": 468256388,
    "publish_time": "2026-12-14T20:30"
+  },
+  "2026-12-14T17:30-case-closed-ep36": {
+   "id": "2026-12-14T17:30-case-closed-ep36",
+   "slot": "2026-12-14T17:30",
+   "series": "case-closed",
+   "episode": 36,
+   "title": "Your Space Heater Just Tipped Onto The Rug 🔥😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-14T19:22:44Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-14T19:22:44Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-14T19:22:44Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-14T19:22:44Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-14T19:22:44Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-14T19:22:44Z",
+   "updated": "2026-12-14T19:22:44Z"
   }
  }
 }
