@@ -3065,8 +3065,8 @@
    "series": "fearfiles-catkey",
    "episode": 1,
    "title": "I Found A Key In My Cat's Bed. It Opens My Door 🔑😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3099,14 +3099,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T19:04:43Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:04:26Z",
-   "updated": "2026-12-13T19:04:43Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466585887,
-   "publish_time": "2026-12-13T17:00"
+   "publish_time": "2026-12-13T17:00",
+   "youtube_id": "QU0oy4RPx2o",
+   "youtube_url": "https://www.youtube.com/shorts/QU0oy4RPx2o"
   },
   "2026-12-13T21:30-fearfiles-earlyride-ep1": {
    "id": "2026-12-13T21:30-fearfiles-earlyride-ep1",
@@ -3114,8 +3120,8 @@
    "series": "fearfiles-earlyride",
    "episode": 1,
    "title": "Never Get In A Rideshare That Arrives Early 🚗😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3148,14 +3154,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T19:07:53Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:07:39Z",
-   "updated": "2026-12-13T19:07:53Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466589529,
-   "publish_time": "2026-12-13T21:30"
+   "publish_time": "2026-12-13T21:30",
+   "youtube_id": "ZVtaIsHyo-0",
+   "youtube_url": "https://www.youtube.com/shorts/ZVtaIsHyo-0"
+  },
+  "2026-12-14T16:00-fearfiles-slipper-ep1": {
+   "id": "2026-12-14T16:00-fearfiles-slipper-ep1",
+   "slot": "2026-12-14T16:00",
+   "series": "fearfiles-slipper",
+   "episode": 1,
+   "title": "My Dog Keeps Bringing Me A Slipper That Isn't Mine 🐕😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-14T18:59:48Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-14T18:59:48Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-14T18:59:48Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-14T18:59:48Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-14T18:59:48Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-14T18:59:48Z",
+   "updated": "2026-12-14T18:59:48Z"
   }
  }
 }

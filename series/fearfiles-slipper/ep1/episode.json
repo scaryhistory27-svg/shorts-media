@@ -1,0 +1,176 @@
+{
+ "music_level": 0.12,
+ "gap": 0.38,
+ "series": "FearFiles: The Slipper",
+ "episode": 1,
+ "title": "FEARFILES: THE SLIPPER",
+ "stamp": "BEDROOM · 7:05 AM",
+ "endTitle": "IT WAS STILL WARM.",
+ "endSub": "Who lives in the attic?",
+ "cta": {
+  "text": "SOME DOORS STAY SHUT. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.9,
+  "top": "FEARFILES",
+  "lines": [
+   "WHO GAVE",
+   "MY DOG THIS?"
+  ],
+  "sub": "HALLWAY · 2:04 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My dog keeps bringing me a slipper that isn't mine.",
+   "hl": {
+    "slipper": "y",
+    "isn't": "r"
+   },
+   "speed": 1.35,
+   "gap": 0.35
+  },
+  {
+   "scene": "warm",
+   "text": "Men's size twelve. Every morning. Still warm.",
+   "hl": {
+    "twelve.": "y",
+    "warm.": "r"
+   },
+   "say": "Men's size twelve. Every morning. Still warm.",
+   "stamp": "BEDROOM · 7:06 AM"
+  },
+  {
+   "scene": "alone",
+   "text": "I live alone. Biscuit never leaves the house.",
+   "hl": {
+    "alone.": "r",
+    "Biscuit": "y"
+   },
+   "stamp": "BEDROOM · 7:07 AM"
+  },
+  {
+   "scene": "follow",
+   "text": "So last night, I followed him.",
+   "hl": {
+    "followed": "y"
+   },
+   "stamp": "HALLWAY · 2:01 AM"
+  },
+  {
+   "scene": "trot",
+   "text": "2 AM. Biscuit trots down the hall, tail wagging.",
+   "hl": {
+    "wagging.": "y"
+   },
+   "say": "Two A.M. Biscuit trots down the hall, tail wagging.",
+   "stamp": "HALLWAY · 2:02 AM"
+  },
+  {
+   "scene": "hatch",
+   "text": "He sits under the attic hatch. And waits.",
+   "hl": {
+    "attic": "r",
+    "waits.": "y"
+   },
+   "stamp": "HALLWAY · 2:03 AM"
+  },
+  {
+   "scene": "opens",
+   "text": "The hatch slides open. By itself.",
+   "hl": {
+    "open.": "r",
+    "itself.": "r"
+   },
+   "sfx": [
+    {
+     "word": "itself.",
+     "type": "creak"
+    }
+   ],
+   "stamp": "HALLWAY · 2:03 AM"
+  },
+  {
+   "scene": "reach",
+   "text": "A long pale arm reaches down and pats his head.",
+   "hl": {
+    "pale": "r",
+    "pats": "y"
+   },
+   "sfx": [
+    {
+     "word": "head.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "HALLWAY · 2:04 AM"
+  },
+  {
+   "scene": "lick",
+   "text": "Biscuit licks the hand. Like he's known it for years.",
+   "hl": {
+    "licks": "y",
+    "years.": "r"
+   },
+   "stamp": "HALLWAY · 2:04 AM"
+  },
+  {
+   "scene": "drop",
+   "text": "Then it drops a slipper at his feet.",
+   "hl": {
+    "slipper": "y"
+   },
+   "stamp": "HALLWAY · 2:05 AM"
+  },
+  {
+   "scene": "voice",
+   "text": "And a man's voice whispers: \"Good boy. Take it to her.\"",
+   "hl": {
+    "whispers:": "r",
+    "her.\"": "r"
+   },
+   "say": "And a man's voice whispers: Good boy. Take it to her.",
+   "stamp": "HALLWAY · 2:05 AM"
+  },
+  {
+   "scene": "run",
+   "text": "I ran back to bed before Biscuit turned around.",
+   "hl": {
+    "ran": "y"
+   },
+   "stamp": "HALLWAY · 2:06 AM"
+  },
+  {
+   "scene": "pillow",
+   "text": "This morning, the slipper was on my pillow. Still warm.",
+   "hl": {
+    "pillow.": "r",
+    "warm.": "r"
+   },
+   "sfx": [
+    {
+     "word": "warm.",
+     "type": "sting"
+    }
+   ],
+   "stamp": "BEDROOM · 7:04 AM"
+  }
+ ],
+ "youtube": {
+  "title": "My Dog Keeps Bringing Me A Slipper That Isn't Mine 🐕😨 #shorts",
+  "description": "Every morning Biscuit drops a man's slipper on my bed. It's always warm. I live alone. So last night I followed him down the hall. 🐕\n#horrorstory #scary #creepy #dogstory #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "scary dog story",
+   "dog horror",
+   "attic horror",
+   "scary story",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Who's been living in the attic? 👇 Did you spot the Watcher? 👁"
+ }
+}
