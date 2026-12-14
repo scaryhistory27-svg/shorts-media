@@ -1814,8 +1814,8 @@
    "series": "case-closed",
    "episode": 35,
    "title": "Your Tire Just Exploded At 70 MPH 💥🚗 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1848,14 +1848,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T18:55:13Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T18:54:58Z",
-   "updated": "2026-12-13T18:55:13Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466574629,
-   "publish_time": "2026-12-13T20:30"
+   "publish_time": "2026-12-13T20:30",
+   "youtube_id": "cquT94ERjzU",
+   "youtube_url": "https://www.youtube.com/shorts/cquT94ERjzU"
   },
   "2026-12-13T17:30-case-closed-ep34": {
    "id": "2026-12-13T17:30-case-closed-ep34",
@@ -1863,8 +1869,8 @@
    "series": "case-closed",
    "episode": 34,
    "title": "Your Ceiling Is Bulging With Water 😨💧 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -1897,14 +1903,55 @@
     {
      "stage": "scheduled",
      "at": "2026-12-13T19:16:44Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-14T18:42:12Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-13T19:16:25Z",
-   "updated": "2026-12-13T19:16:44Z",
+   "updated": "2026-12-14T18:42:12Z",
    "metricool_id": 466599248,
-   "publish_time": "2026-12-13T17:30"
+   "publish_time": "2026-12-13T17:30",
+   "youtube_id": "U0xUXtSHB9k",
+   "youtube_url": "https://www.youtube.com/shorts/U0xUXtSHB9k"
+  },
+  "2026-12-14T20:30-case-closed-ep37": {
+   "id": "2026-12-14T20:30-case-closed-ep37",
+   "slot": "2026-12-14T20:30",
+   "series": "case-closed",
+   "episode": 37,
+   "title": "Your Brakes Just Failed. You're Going Downhill 🚗😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-14T19:00:18Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-14T19:00:18Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-14T19:00:18Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-14T19:00:18Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-14T19:00:18Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-14T19:00:18Z",
+   "updated": "2026-12-14T19:00:18Z"
   }
  }
 }
