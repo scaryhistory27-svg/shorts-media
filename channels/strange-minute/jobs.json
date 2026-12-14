@@ -2978,7 +2978,7 @@
    "series": "strange-minute",
    "episode": 55,
    "title": "What If The Moon Were 10 Times Closer? 🌕😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3000,12 +3000,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-14T19:08:35Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-14T19:08:40Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-14T19:08:40Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-14T19:08:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:08:35Z",
-   "updated": "2026-12-14T19:08:35Z"
+   "updated": "2026-12-14T19:08:51Z",
+   "metricool_id": 468269566,
+   "publish_time": "2026-12-14T17:15"
   }
  }
 }
