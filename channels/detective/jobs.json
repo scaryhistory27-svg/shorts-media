@@ -1973,7 +1973,7 @@
    "series": "case-closed",
    "episode": 36,
    "title": "Your Space Heater Just Tipped Onto The Rug 🔥😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -1995,12 +1995,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-14T19:22:44Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-14T19:22:50Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-14T19:22:50Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-14T19:23:06Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:22:44Z",
-   "updated": "2026-12-14T19:22:44Z"
+   "updated": "2026-12-14T19:23:06Z",
+   "metricool_id": 468290850,
+   "publish_time": "2026-12-14T17:30"
   }
  }
 }
