@@ -3334,7 +3334,7 @@
    "series": "fearfiles-wrongnumber",
    "episode": 1,
    "title": "Never Reply To A Wrong Number That Knows Your Name 📱😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3356,12 +3356,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T19:01:23Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T19:01:28Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T19:01:28Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T19:03:41Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T19:01:22Z",
-   "updated": "2026-12-17T19:01:23Z"
+   "updated": "2026-12-17T19:03:41Z",
+   "metricool_id": 473355407,
+   "publish_time": "2026-12-17T21:00"
   }
  }
 }
