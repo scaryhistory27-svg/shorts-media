@@ -2125,6 +2125,41 @@
    "updated": "2026-12-17T06:25:19Z",
    "metricool_id": 472333134,
    "publish_time": "2026-12-17T20:30"
+  },
+  "2026-12-18T17:30-its-happening-to-you-ep40": {
+   "id": "2026-12-18T17:30-its-happening-to-you-ep40",
+   "slot": "2026-12-18T17:30",
+   "series": "its-happening-to-you",
+   "episode": 40,
+   "title": "You're Locked In A Car Trunk. It's Pitch Black 😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T19:12:25Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T19:12:25Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T19:12:25Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T19:12:25Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T19:12:25Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T19:12:25Z",
+   "updated": "2026-12-17T19:12:25Z"
   }
  }
 }

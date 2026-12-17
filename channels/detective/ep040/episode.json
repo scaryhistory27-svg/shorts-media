@@ -1,0 +1,199 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 40,
+ "title": "IT'S HAPPENING TO YOU · #37",
+ "stamp": "DRIVEWAY · 6:15 PM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Would you have found it in the dark?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "LOCKED IN",
+   "THE TRUNK."
+  ],
+  "sub": "DRIVEWAY · 6:15 PM"
+ },
+ "youtube": {
+  "title": "You're Locked In A Car Trunk. It's Pitch Black 😨 #shorts",
+  "description": "6:15 PM. You lean in for a bag, the lid drops, and the latch clicks. 😨 Pitch black, no room to move — and most people waste their air on the wrong move.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #carsafety #science #shorts",
+  "tags": [
+   "locked in a car trunk",
+   "trunk release handle",
+   "glow in the dark trunk release",
+   "how to escape a trunk",
+   "car safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Did YOU know your car has a glowing handle in the trunk? 👀👇"
+ },
+ "sources": [
+  "NHTSA FMVSS No. 401 (effective Sept 1, 2001 / model year 2002): passenger cars with a trunk must have an interior trunk release that glows in the dark",
+  "Car trunks are not airtight; panic and hyperventilation raise oxygen use — slow breathing helps",
+  "Safety guidance (NHTSA / KidsAndCars): use the glowing release; in older cars look for the release cable under the carpet near the latch, try fold-down rear seats, or kick out a taillight and signal"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're locked in a car trunk. It's pitch black.",
+   "hl": {
+    "locked": "r",
+    "trunk.": "r",
+    "black.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "lid",
+   "text": "You leaned in for a bag. The lid dropped. Click.",
+   "hl": {
+    "lid": "y",
+    "dropped.": "r",
+    "Click.": "r"
+   }
+  },
+  {
+   "scene": "tight",
+   "text": "No light. No room. Your knees are at your chin.",
+   "hl": {
+    "No": "y",
+    "light.": "y",
+    "chin.": "r"
+   }
+  },
+  {
+   "scene": "panic",
+   "text": "Your heart jumps to 140. You're gulping air.",
+   "hl": {
+    "140.": "r",
+    "gulping": "y"
+   },
+   "say": "Your heart jumps to a hundred forty. You're gulping air.",
+   "sfx": [
+    {
+     "word": "140.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people scream and kick blindly. That burns oxygen fast.",
+   "hl": {
+    "scream": "r",
+    "kick": "r",
+    "oxygen": "y"
+   },
+   "sfx": [
+    {
+     "word": "kick",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "air",
+   "text": "But a trunk isn't airtight. You have time.",
+   "hl": {
+    "isn't": "y",
+    "airtight.": "y",
+    "time.": "y"
+   }
+  },
+  {
+   "scene": "breathe",
+   "text": "Here's the move: slow your breathing. Four seconds in. Four out.",
+   "hl": {
+    "move:": "y",
+    "slow": "y",
+    "Four": "y"
+   }
+  },
+  {
+   "scene": "glow",
+   "text": "Now look for a glow. Since 2002, US cars with trunks must have a release.",
+   "hl": {
+    "glow.": "y",
+    "2002,": "y",
+    "release.": "y"
+   },
+   "say": "Now look for a glow. Since two thousand two, US cars with trunks must have a release."
+  },
+  {
+   "scene": "handle",
+   "text": "It glows in the dark. Usually right next to the latch.",
+   "hl": {
+    "glows": "y",
+    "latch.": "y"
+   }
+  },
+  {
+   "scene": "cable",
+   "text": "Older car? Peel back the carpet. Feel for a release cable.",
+   "hl": {
+    "Older": "y",
+    "cable.": "y"
+   }
+  },
+  {
+   "scene": "seat",
+   "text": "No cable? Push on the back seats. Many fold down.",
+   "hl": {
+    "seats.": "y",
+    "fold": "y"
+   }
+  },
+  {
+   "scene": "taillight",
+   "text": "Last resort: kick out a taillight. Wave your hand outside.",
+   "hl": {
+    "taillight.": "r",
+    "Wave": "y"
+   },
+   "sfx": [
+    {
+     "word": "kick",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "open",
+   "text": "You find the glow. Pull. The lid swings open.",
+   "hl": {
+    "glow.": "y",
+    "Pull.": "y",
+    "open.": "y"
+   },
+   "sfx": [
+    {
+     "word": "Pull.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have found it in the dark?",
+   "hl": {
+    "found": "y",
+    "dark?": "y"
+   }
+  }
+ ]
+}
