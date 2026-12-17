@@ -2034,7 +2034,7 @@
    "series": "its-happening-to-you",
    "episode": 38,
    "title": "You're Locked Out On Your Balcony In The Snow 🥶 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2056,12 +2056,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T06:24:17Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T06:24:22Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T06:24:22Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T06:24:57Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T06:24:17Z",
-   "updated": "2026-12-17T06:24:17Z"
+   "updated": "2026-12-17T06:24:57Z",
+   "metricool_id": 472332898,
+   "publish_time": "2026-12-17T17:30"
   }
  }
 }
