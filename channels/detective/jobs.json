@@ -2175,6 +2175,41 @@
    "metricool_id": 473382928,
    "publish_time": "2026-12-18",
    "17:30": ""
+  },
+  "2026-12-18T20:30-its-happening-to-you-ep41": {
+   "id": "2026-12-18T20:30-its-happening-to-you-ep41",
+   "slot": "2026-12-18T20:30",
+   "series": "its-happening-to-you",
+   "episode": 41,
+   "title": "You're Knee-Deep In Mud. The Tide Just Turned 🌊😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T19:24:40Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T19:24:40Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T19:24:40Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T19:24:40Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T19:24:40Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T19:24:40Z",
+   "updated": "2026-12-17T19:24:40Z"
   }
  }
 }

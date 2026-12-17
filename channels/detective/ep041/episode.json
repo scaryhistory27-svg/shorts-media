@@ -1,0 +1,193 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 41,
+ "title": "IT'S HAPPENING TO YOU · #38",
+ "stamp": "MUDFLAT · 5:40 PM",
+ "endTitle": "SOLID GROUND.",
+ "endSub": "Would you have pulled straight up?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "STUCK IN MUD.",
+   "TIDE'S COMING."
+  ],
+  "sub": "MUDFLAT · 5:40 PM"
+ },
+ "youtube": {
+  "title": "You're Knee-Deep In Mud. The Tide Just Turned 🌊😨 #shorts",
+  "description": "5:40 PM on a tidal mudflat. Your boots won't move, and the water is coming back in. 🌊 The first thing everyone does makes the mud grip harder.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #beachsafety #science #shorts",
+  "tags": [
+   "stuck in mud tide coming in",
+   "mudflat safety",
+   "how to escape mud",
+   "quicksand escape",
+   "tidal flats danger",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Would YOU have pulled straight up or wiggled? 🌊👇"
+ },
+ "sources": [
+  "Coastguard / RNLI and Alaska (Turnagain Arm) mudflat warnings: tidal mud can trap legs and incoming tides cover flats quickly — call 911/coastguard immediately",
+  "Escape technique (RNLI, US park services): don't pull straight up (suction); wiggle legs side to side to let water in, lean back to spread weight, shed heavy gear, move on your back toward firm ground",
+  "Quicksand/mud physics (Bonn et al., Nature 2005): pulling a trapped foot straight out requires very large force; slow movement lets water loosen the grip",
+  "Quicksand/saturated mud density ≈ 1.6–2 g/cm³ vs human body ≈ 1 g/cm³ — a person cannot be pulled fully under; they float at about waist depth"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're knee-deep in mud. And the tide just turned.",
+   "hl": {
+    "knee-deep": "r",
+    "mud.": "r",
+    "tide": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "short",
+   "text": "You took a shortcut across the mudflat. Now your boots won't move.",
+   "hl": {
+    "shortcut": "y",
+    "won't": "r",
+    "move.": "r"
+   }
+  },
+  {
+   "scene": "water",
+   "text": "The water's a hundred yards out. And it's coming in.",
+   "hl": {
+    "hundred": "y",
+    "coming": "r",
+    "in.": "r"
+   },
+   "sfx": [
+    {
+     "word": "coming",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "panic",
+   "text": "Your heart races. You yank your leg straight up.",
+   "hl": {
+    "races.": "r",
+    "yank": "r"
+   },
+   "sfx": [
+    {
+     "word": "races.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "mistake",
+   "text": "Big mistake. Pulling up creates suction. The harder you pull, the tighter it grips.",
+   "hl": {
+    "mistake.": "r",
+    "suction.": "r",
+    "tighter": "r"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Here's the move: call 911 now. Rescuers need time to reach you.",
+   "hl": {
+    "move:": "y",
+    "911": "y",
+    "time": "y"
+   },
+   "say": "Here's the move: call nine one one now. Rescuers need time to reach you."
+  },
+  {
+   "scene": "wiggle",
+   "text": "Then wiggle one leg side to side. Slowly.",
+   "hl": {
+    "wiggle": "y",
+    "Slowly.": "y"
+   }
+  },
+  {
+   "scene": "seep",
+   "text": "That lets water seep around your leg and breaks the suction.",
+   "hl": {
+    "water": "y",
+    "breaks": "y",
+    "suction.": "y"
+   }
+  },
+  {
+   "scene": "lean",
+   "text": "Lean back. Spread your weight like you're floating.",
+   "hl": {
+    "Lean": "y",
+    "back.": "y",
+    "floating.": "y"
+   }
+  },
+  {
+   "scene": "float",
+   "text": "Good news: mud is denser than you. You won't sink all the way.",
+   "hl": {
+    "denser": "y",
+    "won't": "y"
+   }
+  },
+  {
+   "scene": "drop",
+   "text": "Drop the backpack. Every pound pushes you deeper.",
+   "hl": {
+    "Drop": "y",
+    "deeper.": "r"
+   }
+  },
+  {
+   "scene": "free",
+   "text": "One leg free. Then the other. Now crawl on your back to firm ground.",
+   "hl": {
+    "free.": "y",
+    "crawl": "y",
+    "firm": "y"
+   }
+  },
+  {
+   "scene": "rocks",
+   "text": "The water reaches your shoes just as you touch the rocks.",
+   "hl": {
+    "water": "r",
+    "rocks.": "y"
+   },
+   "sfx": [
+    {
+     "word": "water",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have pulled straight up?",
+   "hl": {
+    "pulled": "r",
+    "up?": "y"
+   }
+  }
+ ]
+}
