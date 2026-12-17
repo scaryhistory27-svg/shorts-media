@@ -3327,6 +3327,41 @@
    "updated": "2026-12-17T18:55:49Z",
    "metricool_id": 473345272,
    "publish_time": "2026-12-17T18:00"
+  },
+  "2026-12-17T21:00-fearfiles-wrongnumber-ep1": {
+   "id": "2026-12-17T21:00-fearfiles-wrongnumber-ep1",
+   "slot": "2026-12-17T21:00",
+   "series": "fearfiles-wrongnumber",
+   "episode": 1,
+   "title": "Never Reply To A Wrong Number That Knows Your Name 📱😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T19:01:22Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T19:01:23Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T19:01:23Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T19:01:23Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T19:01:23Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T19:01:22Z",
+   "updated": "2026-12-17T19:01:23Z"
   }
  }
 }

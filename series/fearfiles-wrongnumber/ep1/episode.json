@@ -1,0 +1,172 @@
+{
+ "music_level": 0.12,
+ "gap": 0.38,
+ "series": "FearFiles: Wrong Number",
+ "episode": 1,
+ "title": "FEARFILES: WRONG NUMBER",
+ "stamp": "BEDROOM · 11:52 PM",
+ "endTitle": "DON'T REPLY.",
+ "endSub": "Who was in the corner?",
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "cover": {
+  "seg": 9,
+  "frac": 0.75,
+  "top": "FEARFILES",
+  "lines": [
+   "IT KNOWS",
+   "MY NAME."
+  ],
+  "sub": "BEDROOM · 11:52 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never reply to a wrong number that knows your name.",
+   "hl": {
+    "Never": "r",
+    "wrong": "y",
+    "name.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "txt1",
+   "text": "Unknown number: \"Hey Sam, your lamp is on.\"",
+   "hl": {
+    "Unknown": "y",
+    "lamp": "r"
+   }
+  },
+  {
+   "scene": "room",
+   "text": "I typed \"Wrong number.\" But my lamp was on.",
+   "hl": {
+    "\"Wrong": "y",
+    "lamp": "r",
+    "on.": "r"
+   }
+  },
+  {
+   "scene": "txt2",
+   "text": "\"Wrong number? You're wearing the gray hoodie.\"",
+   "hl": {
+    "gray": "r",
+    "hoodie.\"": "r"
+   },
+   "sfx": [
+    {
+     "word": "number?",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "curtain",
+   "text": "I was. I closed the curtains. My hands were shaking.",
+   "hl": {
+    "curtains.": "y",
+    "shaking.": "r"
+   }
+  },
+  {
+   "scene": "txt3",
+   "text": "\"Thanks. The glare was bad.\"",
+   "hl": {
+    "Thanks.": "y",
+    "glare": "r"
+   }
+  },
+  {
+   "scene": "woods",
+   "text": "Glare? My window faces the woods. Nobody lives out there.",
+   "hl": {
+    "woods.": "y",
+    "Nobody": "r"
+   }
+  },
+  {
+   "scene": "dark",
+   "text": "So I turned off the lamp.",
+   "hl": {
+    "off": "y",
+    "lamp.": "y"
+   }
+  },
+  {
+   "scene": "txt4",
+   "text": "Buzz. \"Better. Now I can see the whole room.\"",
+   "hl": {
+    "Better.": "r",
+    "whole": "r",
+    "room.\"": "r"
+   },
+   "sfx": [
+    {
+     "word": "Buzz.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "mirror",
+   "text": "The screen lit my face. And the mirror behind me.",
+   "hl": {
+    "screen": "y",
+    "mirror": "r"
+   }
+  },
+  {
+   "scene": "corner",
+   "text": "Someone stood in the corner. Holding a phone.",
+   "hl": {
+    "corner.": "r",
+    "phone.": "r"
+   },
+   "sfx": [
+    {
+     "word": "corner.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "text": "Typing. Then my phone buzzed: \"Don't reply.\"",
+   "hl": {
+    "Typing.": "y",
+    "\"Don't": "r",
+    "reply.\"": "r"
+   },
+   "sfx": [
+    {
+     "word": "buzzed:",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Never Reply To A Wrong Number That Knows Your Name 📱😨 #shorts",
+  "description": "\"Hey Sam, your lamp is on.\" I told them it was the wrong number. Then they described my hoodie. 📱\n#horrorstory #scary #creepy #textmessage #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "wrong number horror",
+   "text message horror",
+   "scary story",
+   "stalker horror",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Would YOU have replied to the first text? 👀👇"
+ },
+ "signature": {
+  "t": 33.6,
+  "x": 300,
+  "y": 600
+ }
+}
