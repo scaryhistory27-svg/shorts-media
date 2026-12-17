@@ -2,6 +2,7 @@
 _Updated: 2026-12-17 ~11:05 LA (Dec 17 run, retried after missed Dec 15–16)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
+- **OWNER BLANKET PERMISSION (2026-12-17):** "don't ask me anything anymore, I give all permissions; Metricool is ready, do whatever is needed there" → never ask the owner; decide and act, just report.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
 - **Pending owner answer:** cut horror to 1/day + long videos OFF (proposed Nov 29). Until answered: 2/day stays.
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.
