@@ -3081,6 +3081,41 @@
    "publish_time": "2026-12-14T20:00",
    "youtube_id": "WjlaJltDDBc",
    "youtube_url": "https://www.youtube.com/shorts/WjlaJltDDBc"
+  },
+  "2026-12-17T18:30-strange-minute-ep58": {
+   "id": "2026-12-17T18:30-strange-minute-ep58",
+   "slot": "2026-12-17T18:30",
+   "series": "strange-minute",
+   "episode": 58,
+   "title": "What If Every Ocean Drained In One Second? 🌊😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T06:30:16Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T06:30:16Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T06:30:16Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T06:30:16Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T06:30:16Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T06:30:16Z",
+   "updated": "2026-12-17T06:30:16Z"
   }
  }
 }
