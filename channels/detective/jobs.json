@@ -2076,6 +2076,41 @@
    "updated": "2026-12-17T06:24:57Z",
    "metricool_id": 472332898,
    "publish_time": "2026-12-17T17:30"
+  },
+  "2026-12-17T20:30-case-closed-ep39": {
+   "id": "2026-12-17T20:30-case-closed-ep39",
+   "slot": "2026-12-17T20:30",
+   "series": "case-closed",
+   "episode": 39,
+   "title": "Your Ski Lift Just Stopped. It's Getting Dark 🚡😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T06:24:59Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T06:24:59Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T06:24:59Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T06:24:59Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T06:24:59Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T06:24:59Z",
+   "updated": "2026-12-17T06:24:59Z"
   }
  }
 }

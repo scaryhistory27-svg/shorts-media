@@ -1,0 +1,192 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 39,
+ "title": "IT'S HAPPENING TO YOU · #36",
+ "stamp": "CHAIRLIFT · 4:35 PM",
+ "endTitle": "BOOTS ON THE SNOW.",
+ "endSub": "Would you have jumped?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "LIFT STOPPED.",
+   "40 FT UP."
+  ],
+  "sub": "CHAIRLIFT · 4:35 PM"
+ },
+ "youtube": {
+  "title": "Your Ski Lift Just Stopped. It's Getting Dark 🚡😨 #shorts",
+  "description": "4:35 PM, 40 feet above the snow, and the chairlift stops dead. 🚡 The sun is going down and one idea pops into every rider's head. Don't.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #skiing #wintersafety #shorts",
+  "tags": [
+   "stuck on ski lift",
+   "chairlift stopped",
+   "ski lift evacuation",
+   "ski patrol rope rescue",
+   "winter safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Two hours in a frozen chair — could YOU wait it out? 🚡👇"
+ },
+ "sources": [
+  "Ski-area lift evacuation procedures (NSAA / resort safety pages): stay seated with the restraint bar down, do not jump; most lifts have an auxiliary/backup drive to unload chairs; if that fails, ski patrol performs a rope evacuation, lowering riders one chair at a time",
+  "Ski patrol guidance: hold on to poles and gear, follow patrollers' instructions, don't move until told",
+  "Cold-weather guidance (NWS): wind chill speeds heat loss; keep extremities moving, cover face and neck, tuck hands into armpits"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your chairlift is stuck. 40 feet above the snow.",
+   "hl": {
+    "stuck.": "r",
+    "40": "y",
+    "feet": "y"
+   },
+   "say": "Your chairlift is stuck. Forty feet above the snow.",
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "swing",
+   "text": "The chair swings. The sun drops behind the ridge. Nobody moves.",
+   "hl": {
+    "swings.": "y",
+    "sun": "y",
+    "Nobody": "r"
+   }
+  },
+  {
+   "scene": "cold",
+   "text": "Five below with the wind. Your toes go numb first.",
+   "hl": {
+    "Five": "r",
+    "below": "r",
+    "numb": "y"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "Some riders lift the safety bar and think about jumping.",
+   "hl": {
+    "safety": "y",
+    "bar": "y",
+    "jumping.": "r"
+   }
+  },
+  {
+   "scene": "why",
+   "text": "Even deep snow can't soften a fall from 40 feet.",
+   "hl": {
+    "can't": "r",
+    "40": "r",
+    "feet.": "r"
+   },
+   "say": "Even deep snow can't soften a fall from forty feet."
+  },
+  {
+   "scene": "move",
+   "text": "Here's the move: bar down. Back against the seat.",
+   "hl": {
+    "move:": "y",
+    "bar": "y",
+    "down.": "y"
+   }
+  },
+  {
+   "scene": "engine",
+   "text": "Most big lifts have a backup engine to bring chairs in.",
+   "hl": {
+    "backup": "y",
+    "engine": "y"
+   },
+   "sfx": [
+    {
+     "word": "engine",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "hold",
+   "text": "Grip your poles. Never lean out to grab a dropped glove.",
+   "hl": {
+    "Grip": "y",
+    "Never": "r",
+    "lean": "r"
+   }
+  },
+  {
+   "scene": "warm",
+   "text": "Wiggle your toes. Squeeze your fists. Keep blood moving.",
+   "hl": {
+    "Wiggle": "y",
+    "Squeeze": "y",
+    "blood": "y"
+   }
+  },
+  {
+   "scene": "huddle",
+   "text": "Gaiter over your face. Hands in your armpits.",
+   "hl": {
+    "face.": "y",
+    "armpits.": "y"
+   }
+  },
+  {
+   "scene": "rescue",
+   "text": "If it can't restart, ski patrol comes with ropes.",
+   "hl": {
+    "patrol": "y",
+    "ropes.": "y"
+   }
+  },
+  {
+   "scene": "rope",
+   "text": "They lower you on a rope seat. One chair at a time.",
+   "hl": {
+    "rope": "y",
+    "seat.": "y",
+    "One": "y"
+   }
+  },
+  {
+   "scene": "wait",
+   "text": "Don't move until a patroller tells you to.",
+   "hl": {
+    "Don't": "r",
+    "move": "r",
+    "patroller": "y"
+   }
+  },
+  {
+   "scene": "stop",
+   "text": "Ninety minutes later, your boots touch the snow.",
+   "hl": {
+    "Ninety": "y",
+    "boots": "y",
+    "snow.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have stayed in the chair?",
+   "hl": {
+    "stayed": "y",
+    "chair?": "y"
+   }
+  }
+ ]
+}
