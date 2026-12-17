@@ -3088,7 +3088,7 @@
    "series": "strange-minute",
    "episode": 58,
    "title": "What If Every Ocean Drained In One Second? 🌊😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3110,12 +3110,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T06:30:16Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T06:30:20Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T06:30:20Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T14:47:55Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T06:30:16Z",
-   "updated": "2026-12-17T06:30:16Z"
+   "updated": "2026-12-17T14:47:55Z",
+   "metricool_id": 472963767,
+   "publish_time": "2026-12-17T18:30"
   }
  }
 }
