@@ -1,5 +1,5 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-14 ~11:20 LA (Monday autopilot run + weekly tasks)_
+_Updated: 2026-12-17 ~11:05 LA (Dec 17 run, retried after missed Dec 15–16)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
@@ -7,6 +7,9 @@ _Updated: 2026-12-14 ~11:20 LA (Monday autopilot run + weekly tasks)_
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.
 - **SLUG COLLISION LESSON (Dec 7):** before creating series/<slug>, check `grep '"slug"' series/log.json` + series/jobs.json — "fearfiles-doorbell" already existed (Nov 23) and got overwritten; restored from git, new episode moved to fearfiles-porchman.
 - **Winners (week Nov 30–Dec 6):** horror = something outside watching / getting closer (Wave Back 666); SM = Earth/Moon what-ifs (~1k); ch4 = HOME emergencies at 17:30 (Gas 1149, Choking 1011, Smoke 1004). Flops: holiday gimmicks, news hooks, outdoor cold.
+- **Dec 15–16 runs MISSED** (trigger notifications arrived late, container replaced) — nothing published those days.
+- **Dec 17 scheduled (LA):** horror Upstairs 18:00 (473345272), Wrong Number 21:00 (473355407); SM #57 oxygen ×2 16:00 (473327038), #58 oceans drained 18:30 (472963767); ch4 #35 balcony 17:30 (472332898), #36 ski lift 20:30 (472333134). 6/6.
+- **Render lesson (Dec 17):** never use layer(...,blur) for full backgrounds — 10× slower; drop the blur arg.
 - **Dec 12 scheduled (LA):** horror Collar 16:30 (465504493), Cat Mirror 21:00 (465507530); SM #51 no air 5 s 16:00 (465499365), #52 Venus clouds 18:30 (465499422); ch4 #29 car fire 17:30 (465489777), #30 elevator 20:30 (465516578). 6/6 done. Dec 11 all published.
 - **Dec 13 scheduled (LA):** horror Cat Key 17:00 (466585887), Early Ride (rideshare) 21:30 (466589529); SM #53 Earth in Mercury orbit 16:30 (466580015), #54 3I/ATLAS older than Sun 19:00 (466580305); ch4 #31 ceiling bulge 17:30 (466599248), #32 tire blowout 20:30 (466574629). Dec 12 all published.
 - **Dec 14 scheduled (LA):** horror Slipper 16:00 (468255743), Fridge List 20:45 (468285323; moved off 20:30 = ch4 minute); SM #55 Moon 10x closer 17:15 (468269566), #56 Earth Moon-size 20:00 (468271269); ch4 #33 space heater 17:30 (468290850), #34 brakes 20:30 (468256388).

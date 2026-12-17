@@ -1,3 +1,6 @@
+## 2026-12-17 ~11:05 LA
+Dec 15–16 runs were missed (container restart). Dec 17: all 6 Shorts made, QA passed, scheduled (ids in CURRENT_STATE). Helper scripts up.sh/fin.sh/qa.sh recreated in the scratchpad. Not done this run: vidIQ comment replies (3 credits until renewal 19:42Z), Windsor/trend notes for Dec 17.
+
 ## 2026-12-17T06:08:14Z — auto checkpoint before context compaction
 
 ```
