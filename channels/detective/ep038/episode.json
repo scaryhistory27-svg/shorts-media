@@ -1,0 +1,195 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 38,
+ "title": "IT'S HAPPENING TO YOU · #35",
+ "stamp": "BALCONY · 11:40 PM",
+ "endTitle": "YOU MADE IT IN.",
+ "endSub": "Would you have climbed down?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "LOCKED OUT.",
+   "10°F."
+  ],
+  "sub": "BALCONY · 11:40 PM"
+ },
+ "youtube": {
+  "title": "You're Locked Out On Your Balcony In The Snow 🥶 #shorts",
+  "description": "11:40 PM. The balcony door clicks shut behind you and it's 10°F. 🥶 The move most people try is the one that turns a lockout into a fall.\nFor curiosity and safety awareness only.\n#survival #pov #imagine #hypothermia #wintersafety #shorts",
+  "tags": [
+   "locked out on balcony",
+   "locked out in the cold",
+   "hypothermia what to do",
+   "winter safety",
+   "cold weather survival",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Would YOU have tried the balcony below, or waited it out? 🥶👇"
+ },
+ "sources": [
+  "CDC / NWS cold-weather guidance: hypothermia begins when core body temperature drops below 95°F (35°C); shivering is the first sign; get out of the wind, insulate from the ground, cover the head",
+  "Red Cross: being trapped outside in freezing temperatures is an emergency — call 911",
+  "Fire departments advise never climbing between balconies: icy railings and numb hands cause falls; signal for help instead",
+  "Water conducts heat away from the body about 25 times faster than air at the same temperature (wet clothing = rapid heat loss)"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're locked out on your balcony. It's 10 degrees.",
+   "hl": {
+    "locked": "r",
+    "10": "y",
+    "degrees.": "y"
+   },
+   "say": "You're locked out on your balcony. It's ten degrees.",
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "scene": "door",
+   "text": "The door clicked shut behind you. It only opens from inside.",
+   "hl": {
+    "clicked": "y",
+    "inside.": "r"
+   }
+  },
+  {
+   "scene": "cold",
+   "text": "T-shirt. Socks. Your teeth start chattering in seconds.",
+   "hl": {
+    "T-shirt.": "y",
+    "chattering": "r"
+   }
+  },
+  {
+   "scene": "core",
+   "text": "Your body pulls blood from your fingers to keep your heart warm.",
+   "hl": {
+    "fingers": "y",
+    "heart": "r"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people try one thing: climb down to the balcony below.",
+   "hl": {
+    "climb": "r",
+    "below.": "r"
+   }
+  },
+  {
+   "scene": "why",
+   "text": "Icy railing. Numb fingers. That's how people fall.",
+   "hl": {
+    "Icy": "r",
+    "Numb": "r",
+    "fall.": "r"
+   }
+  },
+  {
+   "scene": "move",
+   "text": "Here's the move: stay put. Check your pockets first.",
+   "hl": {
+    "move:": "y",
+    "stay": "y",
+    "put.": "y"
+   }
+  },
+  {
+   "scene": "phone",
+   "text": "Phone? Call 911. Stuck outside in this cold is an emergency.",
+   "hl": {
+    "911.": "y",
+    "emergency.": "r"
+   },
+   "say": "Phone? Call nine one one. Stuck outside in this cold is an emergency."
+  },
+  {
+   "scene": "bang",
+   "text": "No phone? Make noise. Bang on the glass. Yell at lit windows.",
+   "hl": {
+    "noise.": "y",
+    "Bang": "y",
+    "lit": "y"
+   },
+   "sfx": [
+    {
+     "word": "Bang",
+     "type": "knockglass"
+    }
+   ]
+  },
+  {
+   "scene": "signal",
+   "text": "Wave something bright. You need one person to look up.",
+   "hl": {
+    "bright.": "y",
+    "look": "y",
+    "up.": "y"
+   }
+  },
+  {
+   "scene": "wind",
+   "text": "Then get out of the wind. Crouch in the corner.",
+   "hl": {
+    "wind.": "y",
+    "Crouch": "y"
+   },
+   "sfx": [
+    {
+     "word": "wind.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "heat",
+   "text": "Hands in your armpits. Shirt over your nose and mouth.",
+   "hl": {
+    "armpits.": "y",
+    "nose": "y"
+   }
+  },
+  {
+   "scene": "ground",
+   "text": "Never sit on bare snow. Wet clothes lose heat up to 25 times faster.",
+   "hl": {
+    "Never": "r",
+    "Wet": "y",
+    "25": "r"
+   },
+   "say": "Never sit on bare snow. Wet clothes lose heat up to twenty five times faster."
+  },
+  {
+   "scene": "stop",
+   "text": "A neighbor looks up. Six minutes later, your door slides open.",
+   "hl": {
+    "neighbor": "y",
+    "open.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have climbed down? Or waited?",
+   "hl": {
+    "climbed": "r",
+    "waited?": "y"
+   }
+  }
+ ]
+}

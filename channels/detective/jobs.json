@@ -2027,6 +2027,41 @@
    "publish_time": "2026-12-14T17:30",
    "youtube_id": "GDJMTtz237Q",
    "youtube_url": "https://www.youtube.com/shorts/GDJMTtz237Q"
+  },
+  "2026-12-17T17:30-its-happening-to-you-ep38": {
+   "id": "2026-12-17T17:30-its-happening-to-you-ep38",
+   "slot": "2026-12-17T17:30",
+   "series": "its-happening-to-you",
+   "episode": 38,
+   "title": "You're Locked Out On Your Balcony In The Snow 🥶 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T06:24:17Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T06:24:17Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T06:24:17Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T06:24:17Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T06:24:17Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T06:24:17Z",
+   "updated": "2026-12-17T06:24:17Z"
   }
  }
 }
