@@ -1,0 +1,179 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 57,
+ "title": "STRANGE MINUTE #57",
+ "stamp": "AIR · 42% OXYGEN",
+ "endTitle": "BREATHE EASY.",
+ "endSub": "Giant bugs. Endless fires. Deal?",
+ "cta": {
+  "text": "NEW WHAT-IF DAILY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "DOUBLE OXYGEN",
+   "= FIRE PLANET"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "What If Earth's Oxygen Suddenly Doubled? 🔥😳 #shorts",
+  "description": "Air is 21% oxygen. Double it and the first minute feels amazing. 🔥 Then someone lights a match — and Earth has done this before, 300 million years ago. 👇\n#science #whatif #earth #oxygen #prehistoric #shorts",
+  "tags": [
+   "what if oxygen doubled",
+   "more oxygen in the air",
+   "carboniferous giant insects",
+   "meganeura",
+   "oxygen and fire",
+   "what if",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "New strange minute every day 🌍 Double oxygen: superhuman lungs but a planet that won't stop burning — deal? 👇"
+ },
+ "sources": [
+  "Air is ~21% oxygen by volume (NOAA / NASA Earth fact sheet)",
+  "Hospital oxygen masks/nasal cannulas deliver ~24–60% O2; 40% is routine",
+  "Fire research (Belcher & McElwain 2008; Watson & Lovelock): above ~25% O2 even moist vegetation ignites and burns readily",
+  "Late Carboniferous–early Permian atmospheric O2 peaked around 30–35% (~300 million years ago) (Berner 1999)",
+  "Meganeura (griffinfly, dragonfly relative) wingspan ~65–70 cm (Natural History Museum)",
+  "Insects breathe through tracheae; higher O2 allowed larger body sizes (oxygen-limitation hypothesis)",
+  "At 1 atm, 42% O2 = 0.42 atm partial pressure, below the ~0.5 atm threshold for long-term pulmonary oxygen toxicity"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine the oxygen in every breath just doubled.",
+   "hl": {
+    "oxygen": "y",
+    "doubled.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "air",
+   "text": "Right now, air is 21 percent oxygen. Now it's 42.",
+   "hl": {
+    "21": "y",
+    "42.": "r"
+   },
+   "say": "Right now, air is twenty-one percent oxygen. Now it's forty-two."
+  },
+  {
+   "scene": "feel",
+   "text": "At first? You feel great. Hospitals give patients air like this.",
+   "hl": {
+    "great.": "y",
+    "Hospitals": "y"
+   }
+  },
+  {
+   "scene": "run",
+   "text": "Every breath carries twice the oxygen. Your body would be fine.",
+   "hl": {
+    "twice": "y",
+    "fine.": "y"
+   }
+  },
+  {
+   "scene": "match",
+   "text": "Then someone lights a match.",
+   "hl": {
+    "match.": "r"
+   },
+   "sfx": [
+    {
+     "word": "match.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "flame",
+   "text": "Fire feeds on oxygen. Above 25 percent, even wet plants can burn.",
+   "hl": {
+    "Fire": "r",
+    "25": "y",
+    "wet": "r"
+   },
+   "say": "Fire feeds on oxygen. Above twenty-five percent, even wet plants can burn."
+  },
+  {
+   "scene": "forest",
+   "text": "One lightning strike, and whole forests go up like paper.",
+   "hl": {
+    "lightning": "y",
+    "forests": "r"
+   }
+  },
+  {
+   "scene": "past",
+   "text": "And Earth has done this before. 300 million years ago.",
+   "hl": {
+    "before.": "y",
+    "300": "y"
+   },
+   "say": "And Earth has done this before. Three hundred million years ago."
+  },
+  {
+   "scene": "level",
+   "text": "Oxygen climbed to around 35 percent.",
+   "hl": {
+    "35": "r"
+   },
+   "say": "Oxygen climbed to around thirty-five percent."
+  },
+  {
+   "scene": "bugs",
+   "text": "Dragonfly cousins grew wings 70 centimeters wide.",
+   "hl": {
+    "Dragonfly": "y",
+    "70": "r"
+   },
+   "say": "Dragonfly cousins grew wings seventy centimeters wide."
+  },
+  {
+   "scene": "why",
+   "text": "Insects breathe through tiny tubes. More oxygen meant bigger bodies.",
+   "hl": {
+    "tubes.": "y",
+    "bigger": "r"
+   }
+  },
+  {
+   "scene": "planet",
+   "text": "So you'd breathe easy. The planet would be on fire.",
+   "hl": {
+    "easy.": "y",
+    "fire.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Giant bugs and endless fires. Would you take the deal?",
+   "hl": {
+    "Giant": "y",
+    "fires.": "r",
+    "deal?": "y"
+   }
+  }
+ ]
+}

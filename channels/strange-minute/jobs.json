@@ -3130,6 +3130,41 @@
    "updated": "2026-12-17T14:47:55Z",
    "metricool_id": 472963767,
    "publish_time": "2026-12-17T18:30"
+  },
+  "2026-12-17T16:00-strange-minute-ep57": {
+   "id": "2026-12-17T16:00-strange-minute-ep57",
+   "slot": "2026-12-17T16:00",
+   "series": "strange-minute",
+   "episode": 57,
+   "title": "What If Earth's Oxygen Suddenly Doubled? 🔥😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T14:47:58Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T14:47:58Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T14:47:58Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T14:47:58Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T14:47:58Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T14:47:58Z",
+   "updated": "2026-12-17T14:47:58Z"
   }
  }
 }
