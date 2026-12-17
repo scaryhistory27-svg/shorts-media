@@ -1,0 +1,175 @@
+{
+ "music_level": 0.12,
+ "gap": 0.38,
+ "series": "FearFiles: Upstairs",
+ "episode": 1,
+ "title": "FEARFILES: UPSTAIRS",
+ "stamp": "LIVING ROOM · 9:12 PM",
+ "endTitle": "WHICH ONE TEXTED?",
+ "endSub": "Couch… or stairs?",
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "cover": {
+  "seg": 9,
+  "frac": 0.75,
+  "top": "FEARFILES",
+  "lines": [
+   "SHE'S NEXT",
+   "TO ME."
+  ],
+  "sub": "LIVING ROOM · 9:12 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My sister texted me from upstairs.",
+   "hl": {
+    "sister": "y",
+    "upstairs.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "couch",
+   "text": "She's sitting right next to me. On the couch.",
+   "hl": {
+    "next": "r",
+    "couch.": "y"
+   }
+  },
+  {
+   "scene": "msg",
+   "text": "\"Bring me water? I'm sick in bed.\" From her number.",
+   "hl": {
+    "sick": "r",
+    "her": "y",
+    "number.": "y"
+   }
+  },
+  {
+   "scene": "show",
+   "text": "I show her. She checks her phone. Nothing sent.",
+   "hl": {
+    "Nothing": "r",
+    "sent.": "r"
+   }
+  },
+  {
+   "scene": "ceiling",
+   "text": "Then the ceiling creaks. Right above us. Her bedroom.",
+   "hl": {
+    "creaks.": "r",
+    "bedroom.": "y"
+   },
+   "sfx": [
+    {
+     "word": "creaks.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "msg2",
+   "text": "New text: \"Why is she on the couch?\"",
+   "hl": {
+    "Why": "r",
+    "couch?\"": "r"
+   },
+   "sfx": [
+    {
+     "word": "text:",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "grab",
+   "text": "My sister grabs my arm. Her hand is ice cold. She hasn't blinked.",
+   "hl": {
+    "grabs": "y",
+    "ice": "r",
+    "cold.": "r",
+    "blinked.": "r"
+   }
+  },
+  {
+   "scene": "stairs",
+   "text": "Upstairs, a door opens. Slow steps on the stairs.",
+   "hl": {
+    "door": "y",
+    "opens.": "r",
+    "steps": "y"
+   },
+   "sfx": [
+    {
+     "word": "steps",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "girl",
+   "text": "A girl in pajamas stops halfway down. My sister's face.",
+   "hl": {
+    "pajamas": "y",
+    "sister's": "r",
+    "face.": "r"
+   },
+   "sfx": [
+    {
+     "word": "face.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "whisper",
+   "text": "She whispers: \"Who's that next to you?\"",
+   "hl": {
+    "Who's": "r",
+    "you?\"": "r"
+   }
+  },
+  {
+   "scene": "both",
+   "text": "They both say my name. At the same time.",
+   "hl": {
+    "both": "r",
+    "same": "y",
+    "time.": "y"
+   }
+  },
+  {
+   "scene": "loop",
+   "text": "Then my phone buzzes again. From upstairs.",
+   "hl": {
+    "buzzes": "y",
+    "upstairs.": "r"
+   },
+   "sfx": [
+    {
+     "word": "buzzes",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "My Sister Texted Me From Upstairs. She's Next To Me 📱😨 #shorts",
+  "description": "My sister texted me from her bed upstairs, asking for water. She was sitting right next to me on the couch. 📱 Then the ceiling creaked.\n#horrorstory #scary #creepy #doppelganger #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "doppelganger story",
+   "text message horror",
+   "scary story",
+   "sister horror",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Which sister was real — couch or stairs? 👀👇"
+ }
+}

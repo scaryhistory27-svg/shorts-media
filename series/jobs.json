@@ -3278,6 +3278,41 @@
    "publish_time": "2026-12-14T20:45",
    "youtube_id": "XO2kl77Eo0k",
    "youtube_url": "https://www.youtube.com/shorts/XO2kl77Eo0k"
+  },
+  "2026-12-17T18:00-fearfiles-upstairs-ep1": {
+   "id": "2026-12-17T18:00-fearfiles-upstairs-ep1",
+   "slot": "2026-12-17T18:00",
+   "series": "fearfiles-upstairs",
+   "episode": 1,
+   "title": "My Sister Texted Me From Upstairs. She's Next To Me 📱😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T18:42:23Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T18:42:24Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T18:42:24Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T18:42:24Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T18:42:24Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T18:42:23Z",
+   "updated": "2026-12-17T18:42:24Z"
   }
  }
 }
