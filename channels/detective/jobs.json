@@ -2132,7 +2132,7 @@
    "series": "its-happening-to-you",
    "episode": 40,
    "title": "You're Locked In A Car Trunk. It's Pitch Black 😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2154,12 +2154,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T19:12:25Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T19:12:30Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T19:12:30Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T19:24:05Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T19:12:25Z",
-   "updated": "2026-12-17T19:12:25Z"
+   "updated": "2026-12-17T19:24:05Z",
+   "metricool_id": 473382928,
+   "publish_time": "2026-12-18",
+   "17:30": ""
   }
  }
 }
