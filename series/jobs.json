@@ -3285,7 +3285,7 @@
    "series": "fearfiles-upstairs",
    "episode": 1,
    "title": "My Sister Texted Me From Upstairs. She's Next To Me 📱😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3307,12 +3307,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T18:42:24Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T18:42:29Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T18:42:29Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T18:55:49Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T18:42:23Z",
-   "updated": "2026-12-17T18:42:24Z"
+   "updated": "2026-12-17T18:55:49Z",
+   "metricool_id": 473345272,
+   "publish_time": "2026-12-17T18:00"
   }
  }
 }
