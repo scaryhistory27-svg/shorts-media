@@ -2083,7 +2083,7 @@
    "series": "case-closed",
    "episode": 39,
    "title": "Your Ski Lift Just Stopped. It's Getting Dark 🚡😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2105,12 +2105,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T06:24:59Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T06:25:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T06:25:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T06:25:19Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T06:24:59Z",
-   "updated": "2026-12-17T06:24:59Z"
+   "updated": "2026-12-17T06:25:19Z",
+   "metricool_id": 472333134,
+   "publish_time": "2026-12-17T20:30"
   }
  }
 }
