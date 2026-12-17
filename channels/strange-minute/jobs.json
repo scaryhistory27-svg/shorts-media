@@ -3137,7 +3137,7 @@
    "series": "strange-minute",
    "episode": 57,
    "title": "What If Earth's Oxygen Suddenly Doubled? 🔥😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3159,12 +3159,26 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-17T14:47:58Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-17T14:48:04Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-17T14:48:04Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-17T18:42:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T14:47:58Z",
-   "updated": "2026-12-17T14:47:58Z"
+   "updated": "2026-12-17T18:42:16Z",
+   "metricool_id": 473327038,
+   "publish_time": "2026-12-17T16:00"
   }
  }
 }
