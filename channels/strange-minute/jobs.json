@@ -2978,8 +2978,8 @@
    "series": "strange-minute",
    "episode": 55,
    "title": "What If The Moon Were 10 Times Closer? 🌕😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3012,14 +3012,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-14T19:08:51Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-17T06:06:45Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:08:35Z",
-   "updated": "2026-12-14T19:08:51Z",
+   "updated": "2026-12-17T06:06:45Z",
    "metricool_id": 468269566,
-   "publish_time": "2026-12-14T17:15"
+   "publish_time": "2026-12-14T17:15",
+   "youtube_id": "ZRre5EVAtTk",
+   "youtube_url": "https://www.youtube.com/shorts/ZRre5EVAtTk"
   },
   "2026-12-14T20:00-strange-minute-ep56": {
    "id": "2026-12-14T20:00-strange-minute-ep56",
@@ -3027,8 +3033,8 @@
    "series": "strange-minute",
    "episode": 56,
    "title": "What If Earth Shrank To The Size Of The Moon? 🌍😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3061,14 +3067,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-14T19:09:56Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-17T06:06:45Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:09:40Z",
-   "updated": "2026-12-14T19:09:56Z",
+   "updated": "2026-12-17T06:06:45Z",
    "metricool_id": 468271269,
-   "publish_time": "2026-12-14T20:00"
+   "publish_time": "2026-12-14T20:00",
+   "youtube_id": "WjlaJltDDBc",
+   "youtube_url": "https://www.youtube.com/shorts/WjlaJltDDBc"
   }
  }
 }
