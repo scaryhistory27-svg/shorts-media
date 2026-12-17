@@ -3175,8 +3175,8 @@
    "series": "fearfiles-slipper",
    "episode": 1,
    "title": "My Dog Keeps Bringing Me A Slipper That Isn't Mine 🐕😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3209,14 +3209,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-14T19:00:07Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-17T06:06:45Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T18:59:48Z",
-   "updated": "2026-12-14T19:00:07Z",
+   "updated": "2026-12-17T06:06:45Z",
    "metricool_id": 468255743,
-   "publish_time": "2026-12-14T16:00"
+   "publish_time": "2026-12-14T16:00",
+   "youtube_id": "xacGxIwMImA",
+   "youtube_url": "https://www.youtube.com/shorts/xacGxIwMImA"
   },
   "2026-12-14T20:30-fearfiles-fridge-ep1": {
    "id": "2026-12-14T20:30-fearfiles-fridge-ep1",
@@ -3224,8 +3230,8 @@
    "series": "fearfiles-fridge",
    "episode": 1,
    "title": "Something Keeps Adding Food To My Fridge List 🧊😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3258,14 +3264,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-14T19:19:14Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-17T06:06:45Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-14T19:18:58Z",
-   "updated": "2026-12-14T19:19:14Z",
+   "updated": "2026-12-17T06:06:45Z",
    "metricool_id": 468285323,
-   "publish_time": "2026-12-14T20:45"
+   "publish_time": "2026-12-14T20:45",
+   "youtube_id": "XO2kl77Eo0k",
+   "youtube_url": "https://www.youtube.com/shorts/XO2kl77Eo0k"
   }
  }
 }

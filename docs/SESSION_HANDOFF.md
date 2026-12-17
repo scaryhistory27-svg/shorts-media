@@ -1,3 +1,15 @@
+## 2026-12-17T06:08:14Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 59 jobs
+  done/scheduled: 2026-12-13T21:30-fearfiles-earlyride-ep1  stage=published  title=Never Get In A Rideshare That Arrives Early 🚗😨 #shorts  url=https://www.youtube.com/shorts/ZVtaIsHyo-0
+  done/scheduled: 2026-12-14T16:00-fearfiles-slipper-ep1  stage=published  title=My Dog Keeps Bringing Me A Slipper That Isn't Mine 🐕😨 #shorts  url=https://www.youtube.com/shorts/xacGxIwMImA
+  done/scheduled: 2026-12-14T20:30-fearfiles-fridge-ep1  stage=published  title=Something Keeps Adding Food To My Fridge List 🧊😨 #shorts  url=https://www.youtube.com/shorts/XO2kl77Eo0k
+  no unfinished jobs
+nothing to resume
+HEAD: 0d89898 Dec 14 run: 6/6 scheduled, weekly report, hour plan Dec 15-21
+```
+
 ## 2026-12-14 (Mon) — autopilot run + weekly
 - Recovery: 6 Dec 13 posts published. Stats via Metricool (Windsor quota out, vidIQ 3 credits → no comment replies; long videos skipped).
 - Scheduled: Slipper 16:00, SM55 17:15, SM56 20:00, ch4 brakes 20:30; Fridge List 20:45 (468285323), ch4 heater 17:30 (468290850). Run complete 6/6. Weekly: xlsx, Claude Doc, RESEARCH_NOTES, hour plan Dec 15–21.
