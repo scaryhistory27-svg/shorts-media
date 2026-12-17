@@ -1,0 +1,166 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 59,
+ "title": "STRANGE MINUTE #59",
+ "stamp": "MOON · BLUE SKY",
+ "endTitle": "BLUE MOON.",
+ "endSub": "Blue sky, leaking air. Deal?",
+ "cta": {
+  "text": "STAY CURIOUS. HIT SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THE MOON",
+   "HAD AIR?"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "youtube": {
+  "title": "What If The Moon Never Lost Its Air? 🌙😳 #shorts",
+  "description": "Billions of years ago the Moon really had an atmosphere. 🌙 What if it never leaked away? Blue skies, gentler nights — and one big catch. 👇\n#space #moon #whatif #science #astronomy #shorts",
+  "tags": [
+   "what if the moon had an atmosphere",
+   "moon atmosphere",
+   "moon ancient atmosphere",
+   "moon blue sky",
+   "what if",
+   "space",
+   "science",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🌙 Would you move to a Moon with a blue sky? 👇"
+ },
+ "sources": [
+  "Needham & Kring 2017 (Earth and Planetary Science Letters; NASA/LPI): volcanic outgassing ~3.5 billion years ago gave the Moon a transient atmosphere that lasted ~70 million years",
+  "NASA: lunar equator surface temperature ≈ 250°F (121°C) in daytime, ≈ −208°F (−133°C) at night",
+  "Moon surface gravity ≈ 0.166 g (one-sixth of Earth)",
+  "Escape velocity: Moon 2.38 km/s vs Earth 11.2 km/s (~21%) — gases escape far more easily",
+  "Atmospheres scatter blue light (Rayleigh scattering) and burn up small meteoroids"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists say the Moon once had an atmosphere.",
+   "hl": {
+    "Moon": "y",
+    "atmosphere.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "volcano",
+   "text": "3.5 billion years ago, volcanoes filled its sky with gas.",
+   "hl": {
+    "3.5": "y",
+    "volcanoes": "r"
+   },
+   "say": "Three and a half billion years ago, volcanoes filled its sky with gas."
+  },
+  {
+   "scene": "leak",
+   "text": "It lasted about 70 million years. Then it leaked into space.",
+   "hl": {
+    "70": "y",
+    "leaked": "r"
+   },
+   "say": "It lasted about seventy million years. Then it leaked into space."
+  },
+  {
+   "scene": "stay",
+   "text": "So what if it never left?",
+   "hl": {
+    "never": "y",
+    "left?": "y"
+   }
+  },
+  {
+   "scene": "sky",
+   "text": "You step outside. The sky above the Moon is blue.",
+   "hl": {
+    "sky": "y",
+    "blue.": "y"
+   }
+  },
+  {
+   "scene": "temp",
+   "text": "Today its surface swings from 250 to minus 208 degrees Fahrenheit.",
+   "hl": {
+    "250": "r",
+    "minus": "y",
+    "208": "y"
+   },
+   "say": "Today its surface swings from two hundred fifty to minus two hundred eight degrees Fahrenheit."
+  },
+  {
+   "scene": "blanket",
+   "text": "Air works like a blanket. Days cool down. Nights warm up.",
+   "hl": {
+    "blanket.": "y",
+    "cool": "y",
+    "warm": "r"
+   }
+  },
+  {
+   "scene": "meteor",
+   "text": "Small meteors burn up in the sky instead of hitting the ground.",
+   "hl": {
+    "meteors": "y",
+    "burn": "r"
+   }
+  },
+  {
+   "scene": "jump",
+   "text": "And at one-sixth gravity, you'd jump about six times higher.",
+   "hl": {
+    "one-sixth": "y",
+    "six": "r",
+    "higher.": "y"
+   }
+  },
+  {
+   "scene": "catch",
+   "text": "But here's the catch. That weak gravity can't hold air for long.",
+   "hl": {
+    "catch.": "r",
+    "weak": "y"
+   }
+  },
+  {
+   "scene": "escape",
+   "text": "Its escape speed is only a fifth of Earth's. The air slowly drifts away.",
+   "hl": {
+    "fifth": "y",
+    "drifts": "r",
+    "away.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "A blue sky that's slowly leaking. Would you move there?",
+   "hl": {
+    "blue": "y",
+    "leaking.": "r",
+    "there?": "y"
+   }
+  }
+ ]
+}

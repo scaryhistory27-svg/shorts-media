@@ -3179,6 +3179,41 @@
    "updated": "2026-12-17T18:42:16Z",
    "metricool_id": 473327038,
    "publish_time": "2026-12-17T16:00"
+  },
+  "2026-12-18T17:00-strange-minute-ep59": {
+   "id": "2026-12-18T17:00-strange-minute-ep59",
+   "slot": "2026-12-18T17:00",
+   "series": "strange-minute",
+   "episode": 59,
+   "title": "What If The Moon Never Lost Its Air? 🌙😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-17T19:24:45Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-17T19:24:45Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-17T19:24:45Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-17T19:24:45Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-17T19:24:45Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-17T19:24:45Z",
+   "updated": "2026-12-17T19:24:45Z"
   }
  }
 }
