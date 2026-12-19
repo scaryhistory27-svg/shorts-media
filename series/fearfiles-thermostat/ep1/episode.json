@@ -1,0 +1,160 @@
+{
+ "music_level": 0.12,
+ "gap": 0.36,
+ "series": "FearFiles: Occupied",
+ "episode": 1,
+ "title": "FEARFILES: OCCUPIED",
+ "stamp": "HOME · 11:02 PM",
+ "endTitle": "WHO'S THE GUEST?",
+ "endSub": "Which one is still home?",
+ "cta": {
+  "text": "SOME STORIES FIND YOU. SUBSCRIBE FIRST.",
+  "hl": "SUBSCRIBE"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "2 PEOPLE",
+   "HOME."
+  ],
+  "sub": "I LIVE ALONE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My thermostat started saying two people are home.",
+   "hl": {
+    "thermostat": "y",
+    "two": "r",
+    "home.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "app",
+   "text": "I live alone. The app says: two occupants detected.",
+   "hl": {
+    "alone.": "y",
+    "two": "r",
+    "occupants": "r"
+   }
+  },
+  {
+   "scene": "bed",
+   "text": "I figured it was a glitch. Then the motion sensors lit up.",
+   "hl": {
+    "glitch.": "y",
+    "motion": "r",
+    "sensors": "r"
+   }
+  },
+  {
+   "scene": "plan",
+   "text": "Basement. 11:02 PM.",
+   "hl": {
+    "Basement.": "r"
+   },
+   "say": "Basement. Eleven oh two P.M."
+  },
+  {
+   "scene": "plan",
+   "text": "Kitchen. 11:04. Right below my bedroom.",
+   "hl": {
+    "Kitchen.": "r",
+    "below": "y"
+   },
+   "say": "Kitchen. Eleven oh four. Right below my bedroom."
+  },
+  {
+   "scene": "still",
+   "text": "I haven't moved. I'm in bed, holding my breath.",
+   "hl": {
+    "moved.": "y",
+    "breath.": "r"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "Hallway. 11:06. Right outside my door.",
+   "hl": {
+    "Hallway.": "r",
+    "door.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Hallway.",
+     "type": "creak"
+    }
+   ],
+   "say": "Hallway. Eleven oh six. Right outside my door."
+  },
+  {
+   "scene": "thermo",
+   "text": "The thermostat on my wall lights up by itself.",
+   "hl": {
+    "thermostat": "y",
+    "itself.": "r"
+   }
+  },
+  {
+   "scene": "guest",
+   "text": "On the app, my profile switches from Owner to Guest.",
+   "hl": {
+    "Owner": "y",
+    "Guest.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Guest.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "breath",
+   "text": "The heat clicks off. My breath turns white.",
+   "hl": {
+    "clicks": "y",
+    "white.": "r"
+   }
+  },
+  {
+   "scene": "one",
+   "text": "Now the app says one person is home. Which one?",
+   "hl": {
+    "one": "r",
+    "home.": "y",
+    "one?": "r"
+   },
+   "sfx": [
+    {
+     "word": "one?",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts",
+  "description": "My smart thermostat says two people are home. I live alone. 🌡️ Then the motion sensors started lighting up — one room at a time, getting closer.\n#horrorstory #scary #creepy #smarthome #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "smart home horror",
+   "thermostat horror",
+   "scary story",
+   "home alone horror",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 So who was the guest — and who was home? 🌡️👇"
+ },
+ "signature": {
+  "t": 31.5,
+  "x": 860,
+  "y": 1620
+ }
+}

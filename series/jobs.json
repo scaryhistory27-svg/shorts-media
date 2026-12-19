@@ -3376,6 +3376,41 @@
    "updated": "2026-12-17T19:03:41Z",
    "metricool_id": 473355407,
    "publish_time": "2026-12-17T21:00"
+  },
+  "2026-12-19T18:30-fearfiles-thermostat-ep1": {
+   "id": "2026-12-19T18:30-fearfiles-thermostat-ep1",
+   "slot": "2026-12-19T18:30",
+   "series": "fearfiles-thermostat",
+   "episode": 1,
+   "title": "My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-19T18:42:29Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-19T18:42:29Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-19T18:42:29Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-19T18:42:29Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-19T18:42:29Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-19T18:42:29Z",
+   "updated": "2026-12-19T18:42:29Z"
   }
  }
 }
