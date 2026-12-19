@@ -3229,6 +3229,41 @@
    "metricool_id": 473386209,
    "publish_time": "2026-12-18",
    "17:00": ""
+  },
+  "2026-12-19T16:00-strange-minute-ep60": {
+   "id": "2026-12-19T16:00-strange-minute-ep60",
+   "slot": "2026-12-19T16:00",
+   "series": "strange-minute",
+   "episode": 60,
+   "title": "What If Our Sun Were A Red Dwarf? 🔴😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-19T18:42:40Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-19T18:42:40Z",
+   "updated": "2026-12-19T18:42:40Z"
   }
  }
 }

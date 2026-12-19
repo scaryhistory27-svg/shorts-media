@@ -1,0 +1,166 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 60,
+ "title": "STRANGE MINUTE #60",
+ "stamp": "RED DWARF · 11-DAY YEAR",
+ "endTitle": "RED WORLD.",
+ "endSub": "Trillions of years. Red sky. Deal?",
+ "cta": {
+  "text": "NEW WHAT-IF DAILY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "RED SUN.",
+   "BLACK TREES?"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if our Sun were swapped for a red dwarf?",
+   "hl": {
+    "Sun": "y",
+    "red": "r",
+    "dwarf?": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "common",
+   "text": "Red dwarfs are the most common stars in our galaxy.",
+   "hl": {
+    "most": "y",
+    "common": "y"
+   }
+  },
+  {
+   "scene": "dim",
+   "text": "But they give off less than one percent of the Sun's light.",
+   "hl": {
+    "less": "r",
+    "percent": "r"
+   },
+   "say": "But they give off less than one percent of the Sun's light."
+  },
+  {
+   "scene": "freeze",
+   "text": "At our distance, Earth would freeze. Minus 350 degrees Fahrenheit.",
+   "hl": {
+    "freeze.": "r",
+    "350": "y"
+   },
+   "say": "At our distance, Earth would freeze. Minus three hundred fifty degrees Fahrenheit."
+  },
+  {
+   "scene": "closer",
+   "text": "To stay warm, we'd need to orbit about twenty times closer.",
+   "hl": {
+    "warm,": "y",
+    "twenty": "r",
+    "closer.": "y"
+   }
+  },
+  {
+   "scene": "year",
+   "text": "Then a whole year would last just eleven days.",
+   "hl": {
+    "year": "y",
+    "eleven": "r",
+    "days.": "y"
+   }
+  },
+  {
+   "scene": "sky",
+   "text": "Our new sun would look three times bigger. Blood orange.",
+   "hl": {
+    "three": "y",
+    "bigger.": "y",
+    "orange.": "r"
+   }
+  },
+  {
+   "scene": "plants",
+   "text": "Scientists think plants there might turn black to soak up the dim light.",
+   "hl": {
+    "black": "r",
+    "dim": "y"
+   }
+  },
+  {
+   "scene": "flare",
+   "text": "The catch? Red dwarfs throw violent flares that blast nearby planets.",
+   "hl": {
+    "catch?": "y",
+    "flares": "r"
+   }
+  },
+  {
+   "scene": "life",
+   "text": "The upside? A red dwarf can shine for trillions of years.",
+   "hl": {
+    "upside?": "y",
+    "trillions": "r"
+   }
+  },
+  {
+   "scene": "oursun",
+   "text": "Our Sun has about five billion left.",
+   "hl": {
+    "five": "y",
+    "billion": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Red skies, black forests, eleven-day years. Would you take that deal?",
+   "hl": {
+    "black": "r",
+    "eleven-day": "y",
+    "deal?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: red dwarfs (M dwarfs) are ~75% of Milky Way stars",
+  "Proxima Centauri luminosity ~0.17% of the Sun; Proxima b orbits at ~0.05 AU with an 11.2-day year (ESO 2016)",
+  "NASA/Kiang 2007: plants around M dwarfs could be dark/black",
+  "Red dwarf lifetimes up to trillions of years (Adams & Laughlin)",
+  "Sun ~5 billion years before leaving main sequence",
+  "Proxima Centauri flares (Howard 2018; MacGregor 2021)"
+ ],
+ "youtube": {
+  "title": "What If Our Sun Were A Red Dwarf? 🔴😳 #shorts",
+  "description": "Swap our Sun for the most common star in the galaxy. 🔴 Earth freezes, years last 11 days, and the forests might turn black. 👇\n#space #whatif #science #astronomy #reddwarf #shorts",
+  "tags": [
+   "what if our sun was a red dwarf",
+   "red dwarf star",
+   "proxima centauri",
+   "black plants",
+   "tidally locked planet",
+   "what if",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "A new strange minute every day 🔴 Red sun for trillions of years — would you trade? 👇"
+ }
+}
