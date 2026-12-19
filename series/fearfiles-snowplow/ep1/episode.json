@@ -1,0 +1,162 @@
+{
+ "music_level": 0.12,
+ "gap": 0.32,
+ "series": "FearFiles: The Plow",
+ "episode": 1,
+ "title": "FEARFILES: THE PLOW",
+ "stamp": "BLIZZARD · 2:04 AM",
+ "endTitle": "WHO'S KNOCKING?",
+ "endSub": "Would you open the door?",
+ "cta": {
+  "text": "SUBSCRIBE. THE NEXT ONE IS WORSE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "DON'T OPEN",
+   "THE DOOR."
+  ],
+  "sub": "BLIZZARD · 2:04 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Don't open the door for the snowplow driver.",
+   "hl": {
+    "snowplow": "y",
+    "driver.": "r"
+   },
+   "speed": 1.3,
+   "gap": 0.35
+  },
+  {
+   "scene": "storm",
+   "text": "Blizzard. Every road closed since six.",
+   "hl": {
+    "Blizzard.": "y",
+    "closed": "r"
+   }
+  },
+  {
+   "scene": "lights",
+   "text": "At 2 AM, orange lights sweep my bedroom wall.",
+   "hl": {
+    "orange": "y",
+    "bedroom": "r"
+   },
+   "say": "At two A.M., orange lights sweep my bedroom wall."
+  },
+  {
+   "scene": "plow",
+   "text": "A snowplow in my driveway. Engine running. Empty cab.",
+   "hl": {
+    "snowplow": "y",
+    "Empty": "r",
+    "cab.": "r"
+   }
+  },
+  {
+   "scene": "knock",
+   "text": "Then three slow knocks on my front door.",
+   "hl": {
+    "three": "y",
+    "knocks": "r"
+   },
+   "sfx": [
+    {
+     "word": "knocks",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "peep",
+   "text": "Through the peephole: a man in an orange vest. No face.",
+   "hl": {
+    "orange": "y",
+    "No": "r",
+    "face.": "r"
+   }
+  },
+  {
+   "scene": "voice",
+   "text": "\"Road's closing for good. Come with me.\"",
+   "hl": {
+    "closing": "r",
+    "good.": "r"
+   }
+  },
+  {
+   "scene": "radio",
+   "text": "The radio says every plow left the roads at midnight.",
+   "hl": {
+    "radio": "y",
+    "every": "r",
+    "midnight.": "r"
+   }
+  },
+  {
+   "scene": "snow",
+   "text": "Snow piles up on his shoulders. It doesn't melt.",
+   "hl": {
+    "shoulders.": "y",
+    "melt.": "r"
+   }
+  },
+  {
+   "scene": "path",
+   "text": "His plowed path doesn't come from the road. It comes from the woods.",
+   "hl": {
+    "road.": "y",
+    "woods.": "r"
+   },
+   "sfx": [
+    {
+     "word": "woods.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "wait",
+   "text": "I don't open. He leans close. \"Then I'll wait.\"",
+   "hl": {
+    "leans": "y",
+    "wait.\"": "r"
+   }
+  },
+  {
+   "scene": "loop",
+   "text": "Almost dawn. Lights still flashing. And he just knocked again.",
+   "hl": {
+    "flashing.": "y",
+    "knocked": "r",
+    "again.": "r"
+   },
+   "sfx": [
+    {
+     "word": "again.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Never Open The Door For The Snowplow Driver ❄️😨 #shorts",
+  "description": "Blizzard, roads closed, 2 AM — and a snowplow is idling in my driveway with nobody in the cab. ❄️ Then someone knocked.\n#horrorstory #scary #creepy #blizzard #fearfiles #shorts",
+  "tags": [
+   "horror story",
+   "scary",
+   "creepy",
+   "snowplow horror",
+   "blizzard horror",
+   "scary story",
+   "winter horror",
+   "fearfiles"
+  ],
+  "first_comment": "New case every day 🕯 Would YOU have opened the door? ❄️👇"
+ }
+}

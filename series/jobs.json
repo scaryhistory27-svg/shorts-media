@@ -3383,7 +3383,7 @@
    "series": "fearfiles-thermostat",
    "episode": 1,
    "title": "My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3405,12 +3405,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-19T18:42:29Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-19T18:42:35Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:29Z",
-   "updated": "2026-12-19T18:42:29Z"
+   "updated": "2026-12-19T18:42:35Z"
+  },
+  "2026-12-19T21:30-fearfiles-snowplow-ep1": {
+   "id": "2026-12-19T21:30-fearfiles-snowplow-ep1",
+   "slot": "2026-12-19T21:30",
+   "series": "fearfiles-snowplow",
+   "episode": 1,
+   "title": "Never Open The Door For The Snowplow Driver ❄️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-19T18:42:36Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-19T18:42:35Z",
+   "updated": "2026-12-19T18:42:36Z"
   }
  }
 }
