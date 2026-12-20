@@ -2282,7 +2282,7 @@
    "series": "its-happening-to-you",
    "episode": 43,
    "title": "A Power Line Just Fell On Your Car ⚡😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2304,12 +2304,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-20T18:51:22Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-20T18:51:27Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-20T18:51:27Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T18:51:58Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T18:51:22Z",
-   "updated": "2026-12-20T18:51:22Z"
+   "updated": "2026-12-20T18:51:58Z",
+   "metricool_id": 477357923,
+   "publish_time": "2026-12-20",
+   "20:30": ""
   }
  }
 }
