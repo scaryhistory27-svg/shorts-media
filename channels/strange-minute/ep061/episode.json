@@ -1,0 +1,180 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 61,
+ "title": "STRANGE MINUTE #61",
+ "stamp": "TILT 0° · DEC 21",
+ "endTitle": "NO TILT?",
+ "endSub": "Endless spring or real winters?",
+ "cta": {
+  "text": "A STRANGE MINUTE EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 7,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "NO TILT.",
+   "NO WINTER?"
+  ],
+  "sub": "WHAT IF?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "If Earth had no tilt, winter would vanish.",
+   "hl": {
+    "no": "r",
+    "tilt,": "r",
+    "winter": "y",
+    "vanish.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "lean",
+   "text": "Right now, Earth leans 23.4 degrees. That lean is why winter exists.",
+   "hl": {
+    "23.4": "y",
+    "winter": "r"
+   },
+   "say": "Right now, Earth leans twenty three point four degrees. That lean is why winter exists."
+  },
+  {
+   "scene": "straight",
+   "text": "Stand Earth up straight, and every day lasts twelve hours.",
+   "hl": {
+    "straight,": "y",
+    "twelve": "y"
+   }
+  },
+  {
+   "scene": "everywhere",
+   "text": "Alaska, Florida, Australia. Same sunrise, all year.",
+   "hl": {
+    "Australia.": "y",
+    "sunrise,": "y"
+   }
+  },
+  {
+   "scene": "oneseason",
+   "text": "No summer. No winter. Just one season, forever.",
+   "hl": {
+    "No": "r",
+    "forever.": "y"
+   }
+  },
+  {
+   "scene": "bands",
+   "text": "Your weather would be locked for life.",
+   "hl": {
+    "weather": "y",
+    "life.": "r"
+   }
+  },
+  {
+   "scene": "bands",
+   "text": "The equator bakes nonstop. The poles never get a summer.",
+   "hl": {
+    "bakes": "r",
+    "summer.": "y"
+   }
+  },
+  {
+   "scene": "pole",
+   "text": "At the North Pole, the Sun would just roll along the horizon.",
+   "hl": {
+    "roll": "y",
+    "horizon.": "y"
+   },
+   "sfx": [
+    {
+     "word": "roll",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "ice",
+   "text": "Ice up there might never melt again.",
+   "hl": {
+    "never": "r",
+    "melt": "y"
+   }
+  },
+  {
+   "scene": "birds",
+   "text": "Birds that migrate by the seasons would lose their calendar.",
+   "hl": {
+    "migrate": "y",
+    "calendar.": "r"
+   }
+  },
+  {
+   "scene": "moon",
+   "text": "Our Moon helps hold the tilt steady. Without it, it could drift.",
+   "hl": {
+    "Moon": "y",
+    "steady.": "y",
+    "drift.": "r"
+   }
+  },
+  {
+   "scene": "tomorrow",
+   "text": "Tomorrow, December 21st, is the longest night up north. Because Earth leans.",
+   "hl": {
+    "December": "y",
+    "21st,": "y",
+    "longest": "r",
+    "leans.": "y"
+   },
+   "say": "Tomorrow, December twenty-first, is the longest night up north. Because Earth leans."
+  },
+  {
+   "scene": "ask",
+   "text": "Endless spring, or real winters?",
+   "hl": {
+    "spring,": "y",
+    "winters?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: Earth's axial tilt (obliquity) is about 23.4° and causes the seasons",
+  "With zero obliquity, day and night are ~12 h everywhere all year (equinox conditions), no seasons",
+  "At 0° tilt the Sun stays on the horizon at the poles; poles get no summer warmth (NASA/NOAA climate primers)",
+  "Moon stabilizes Earth's obliquity (Laskar et al. 1993; Lissauer et al. 2012: without Moon variations larger but slower)",
+  "Dec 2026 solstice: Dec 21, 2026 (~20:50 UTC) — longest night of the year in the Northern Hemisphere",
+  "Many migratory birds time migration by day length (photoperiod)"
+ ],
+ "youtube": {
+  "title": "If Earth Had No Tilt, Winter Would Vanish 🌍❄️ #shorts",
+  "description": "Tomorrow is the longest night of the year — and it only happens because Earth leans 23.4°. 🌍 Stand it up straight and the seasons disappear. 👇\n#space #whatif #science #wintersolstice #earth #shorts",
+  "tags": [
+   "what if earth had no tilt",
+   "earth axial tilt",
+   "winter solstice 2026",
+   "why do we have seasons",
+   "shortest day of the year",
+   "what if",
+   "space",
+   "strange minute"
+  ],
+  "first_comment": "New strange minute every day 🌍 Endless spring forever, or keep real winters? 👇"
+ }
+}
