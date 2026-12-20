@@ -3433,7 +3433,7 @@
    "series": "fearfiles-snowplow",
    "episode": 1,
    "title": "Never Open The Door For The Snowplow Driver ❄️😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3463,12 +3463,19 @@
     {
      "stage": "scheduling",
      "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T06:49:02Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:35Z",
-   "updated": "2026-12-19T18:42:40Z"
+   "updated": "2026-12-20T06:49:02Z",
+   "metricool_id": 476689182,
+   "publish_time": "2026-12-20",
+   "19:30": ""
   }
  }
 }
