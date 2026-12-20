@@ -3236,7 +3236,7 @@
    "series": "strange-minute",
    "episode": 60,
    "title": "What If Our Sun Were A Red Dwarf? 🔴😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3258,12 +3258,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-19T18:42:44Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-19T18:42:44Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T06:49:04Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:40Z",
-   "updated": "2026-12-19T18:42:40Z"
+   "updated": "2026-12-20T06:49:04Z",
+   "metricool_id": 476689148,
+   "publish_time": "2026-12-20",
+   "16:00": ""
   }
  }
 }
