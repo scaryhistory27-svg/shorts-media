@@ -3286,7 +3286,7 @@
    "series": "strange-minute",
    "episode": 61,
    "title": "If Earth Had No Tilt, Winter Would Vanish 🌍❄️ #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3308,12 +3308,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-20T18:53:22Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-20T18:53:26Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-20T18:53:26Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T18:55:13Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T18:53:21Z",
-   "updated": "2026-12-20T18:53:22Z"
+   "updated": "2026-12-20T18:55:13Z",
+   "metricool_id": 477361643,
+   "publish_time": "2026-12-20",
+   "19:00": ""
   }
  }
 }
