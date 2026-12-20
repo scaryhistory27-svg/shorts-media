@@ -3383,7 +3383,7 @@
    "series": "fearfiles-thermostat",
    "episode": 1,
    "title": "My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3413,12 +3413,19 @@
     {
      "stage": "scheduling",
      "at": "2026-12-19T18:42:35Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T06:48:58Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:29Z",
-   "updated": "2026-12-19T18:42:35Z"
+   "updated": "2026-12-20T06:48:58Z",
+   "metricool_id": 476689071,
+   "publish_time": "2026-12-20",
+   "16:30": ""
   },
   "2026-12-19T21:30-fearfiles-snowplow-ep1": {
    "id": "2026-12-19T21:30-fearfiles-snowplow-ep1",
@@ -3426,7 +3433,7 @@
    "series": "fearfiles-snowplow",
    "episode": 1,
    "title": "Never Open The Door For The Snowplow Driver ❄️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3448,12 +3455,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-19T18:42:36Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-19T18:42:40Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-19T18:42:40Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:35Z",
-   "updated": "2026-12-19T18:42:36Z"
+   "updated": "2026-12-19T18:42:40Z"
   }
  }
 }
