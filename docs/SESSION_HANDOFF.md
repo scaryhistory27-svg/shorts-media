@@ -1,3 +1,8 @@
+## 2026-12-19 22:50 LA
+- Dec 18 published: SM #59 Moon air, ch4 #37 trunk, ch4 #38 mud. Dec 17: 5/6 (Wrong Number failed: YT upload quota).
+- Made + QA'd: horror Snowplow, horror Thermostat (Occupied), SM #60 red dwarf — missed Dec 18/19 slots (worker restarts) → scheduled Dec 20. Wrong Number → Dec 21 16:30.
+- Next run: Dec 20 SM 2nd slot + ch4 ×2 + Dec 21 slots; analytics/comments review not done Dec 18–19.
+
 ## 2026-12-17 ~11:05 LA
 Dec 15–16 runs were missed (container restart). Dec 17: all 6 Shorts made, QA passed, scheduled (ids in CURRENT_STATE). Helper scripts up.sh/fin.sh/qa.sh recreated in the scratchpad. Not done this run: vidIQ comment replies (3 credits until renewal 19:42Z), Windsor/trend notes for Dec 17.
 
