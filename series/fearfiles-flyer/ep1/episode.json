@@ -1,0 +1,157 @@
+{
+ "music_level": 0.12,
+ "gap": 0.36,
+ "series": "FearFiles: The Flyer",
+ "episode": 1,
+ "title": "FEARFILES · 3 AM STORIES",
+ "stamp": "POSTED · 3:12 AM",
+ "endTitle": "WHO'S MISSING?",
+ "endSub": "Who put up the poster?",
+ "cta": {
+  "text": "READ ONE MORE TOMORROW. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "MY CAT IS",
+   "MISSING?"
+  ],
+  "sub": "SHE'S ON MY LAP"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found a missing poster for my cat.",
+   "hl": {
+    "missing": "r",
+    "poster": "y",
+    "cat.": "y"
+   },
+   "speed": 0.92
+  },
+  {
+   "scene": "door",
+   "text": "She's asleep on my lap. The poster is in my handwriting.",
+   "hl": {
+    "asleep": "y",
+    "lap.": "y",
+    "handwriting.": "r"
+   }
+  },
+  {
+   "scene": "date",
+   "text": "Missing since December 22nd. That's in two days.",
+   "hl": {
+    "December": "y",
+    "22nd.": "y",
+    "two": "r",
+    "days.": "r"
+   },
+   "say": "Missing since December twenty-second. That's in two days."
+  },
+  {
+   "scene": "photo",
+   "text": "Her photo was taken from outside my window.",
+   "hl": {
+    "outside": "r",
+    "window.": "r"
+   }
+  },
+  {
+   "scene": "stare",
+   "text": "Now Pepper just stares at that window.",
+   "hl": {
+    "Pepper": "y",
+    "stares": "r"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "At 2:40 AM my phone rang. Unknown number.",
+   "hl": {
+    "2:40": "y",
+    "Unknown": "r"
+   },
+   "say": "At two forty A.M. my phone rang. Unknown number.",
+   "sfx": [
+    {
+     "word": "rang.",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "call",
+   "text": "A man asked, did you find her?",
+   "hl": {
+    "find": "y",
+    "her?": "r"
+   }
+  },
+  {
+   "scene": "printer",
+   "text": "I never made a poster. I don't own a printer.",
+   "hl": {
+    "never": "r",
+    "printer.": "y"
+   }
+  },
+  {
+   "scene": "outside",
+   "text": "He whispered, I can see her on your lap.",
+   "hl": {
+    "see": "r",
+    "lap.": "r"
+   },
+   "sfx": [
+    {
+     "word": "see",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "lapnow",
+   "text": "My curtains are closed. Pepper is growling.",
+   "hl": {
+    "closed.": "y",
+    "growling.": "r"
+   }
+  },
+  {
+   "scene": "last",
+   "text": "Someone added a line: last seen with her owner.",
+   "hl": {
+    "added": "y",
+    "last": "r",
+    "seen": "r",
+    "owner.": "r"
+   },
+   "sfx": [
+    {
+     "word": "owner.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "format": "forum-story (A/B test 2026-12-20, original fiction)",
+ "youtube": {
+  "title": "I Found A Missing Poster For My Cat. She's On My Lap 🐈‍⬛😨 #shorts",
+  "description": "Someone taped a lost-cat flyer for MY cat to my door — in my handwriting, dated two days from now. 🐈‍⬛ Then a stranger called about it at 2:40 AM.\nAll stories are original fiction.\n#horrorstory #scarystories #creepy #3amstories #catsofyoutube #shorts",
+  "tags": [
+   "scary stories",
+   "3am stories",
+   "creepy cat story",
+   "horror story",
+   "lost cat flyer",
+   "stalker story",
+   "scary story narration",
+   "fearfiles"
+  ],
+  "first_comment": "What did the new line on the flyer mean? 🐈‍⬛👇 New 3 AM story every day."
+ }
+}
