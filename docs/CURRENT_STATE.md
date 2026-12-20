@@ -6,6 +6,7 @@ _Updated: 2026-12-19 22:50 LA (Dec 18/19 runs, interrupted by worker restarts)_
 - **WORKER RESTARTS (Dec 18–19):** the session worker restarted mid-run twice → Dec 18 got only 3/6 posts, Dec 19 got 0. Lesson: schedule each finished video IMMEDIATELY after QA (don't batch), commit state after every post.
 - **METRICOOL YT QUOTA FAIL (Dec 17 21:00):** "Quota exceeded … Video Uploads per day" (Metricool's shared Google project) → Wrong Number not published; moved to Dec 21 16:30 (post 476689339). Prefer posting ≤ 20:30 LA.
 - **Pending Metricool (LA):** Dec 20 SM #60 red dwarf 16:00 (476689148), horror Thermostat 16:30 (476689071), Snowplow 19:30 (476689182); Dec 21 horror Wrong Number 16:30. Dec 20 still EMPTY: SM 2nd slot, ch4 ×2 (next run makes them).
+- **Dec 20 run (10:41 LA):** horror Dec 20 already covered (jobs have Dec-19 slot ids; ignore next-slots for horror Dec 20). TODO now: ch4 #39 17:30 + #40 20:30, SM #61 19:30 (Dec 20); then Dec 21: horror 1 more (Wrong Number covers 16:30), SM ×2, ch4 ×2.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
 - **Pending owner answer:** cut horror to 1/day + long videos OFF (proposed Nov 29). Until answered: 2/day stays.
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.
