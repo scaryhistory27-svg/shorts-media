@@ -1,0 +1,180 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 43,
+ "title": "IT'S HAPPENING TO YOU · #40",
+ "stamp": "ROUTE 12 · 7:48 PM",
+ "endTitle": "LINE IS DEAD.",
+ "endSub": "Would you have stayed in the car?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "LIVE WIRE.",
+   "ON YOUR CAR."
+  ],
+  "sub": "ROUTE 12 · 7:48 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car is under a live power line.",
+   "hl": {
+    "live": "r",
+    "power": "r",
+    "line.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.3
+  },
+  {
+   "scene": "pole",
+   "text": "The storm snapped a pole. Sparks are jumping on the wet road.",
+   "hl": {
+    "snapped": "y",
+    "Sparks": "r"
+   }
+  },
+  {
+   "scene": "instinct",
+   "text": "Your heart pounds. Every instinct screams: get out and run.",
+   "hl": {
+    "pounds.": "y",
+    "get": "r",
+    "run.": "r"
+   },
+   "sfx": [
+    {
+     "word": "pounds.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "ground",
+   "text": "That's the mistake. The ground around your car can be live.",
+   "hl": {
+    "mistake.": "r",
+    "live.": "r"
+   }
+  },
+  {
+   "scene": "path",
+   "text": "Step out, and your body becomes the path to the ground.",
+   "hl": {
+    "body": "y",
+    "path": "r"
+   }
+  },
+  {
+   "scene": "stay",
+   "text": "Here's the move. Stay inside. Keep your hands off the metal.",
+   "hl": {
+    "move.": "y",
+    "Stay": "r",
+    "inside.": "r"
+   }
+  },
+  {
+   "scene": "safer",
+   "text": "Right now, your car is safer than the ground.",
+   "hl": {
+    "safer": "y",
+    "ground.": "r"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Call 911. Tell them a line is down on your car.",
+   "hl": {
+    "911.": "r",
+    "down": "y"
+   },
+   "say": "Call nine one one. Tell them a line is down on your car."
+  },
+  {
+   "scene": "warn",
+   "text": "If someone runs over to help, yell at them to stay back.",
+   "hl": {
+    "yell": "y",
+    "stay": "r",
+    "back.": "r"
+   }
+  },
+  {
+   "scene": "wait",
+   "text": "Then wait for the utility crew to confirm the power is off.",
+   "hl": {
+    "crew": "y",
+    "off.": "r"
+   }
+  },
+  {
+   "scene": "fire",
+   "text": "Only if the car catches fire, jump clear. Never touch the car and the ground together.",
+   "hl": {
+    "fire,": "r",
+    "jump": "y",
+    "clear.": "y",
+    "Never": "r"
+   }
+  },
+  {
+   "scene": "hop",
+   "text": "Land with feet together. Shuffle away in tiny steps, at least 35 feet.",
+   "hl": {
+    "together.": "y",
+    "Shuffle": "r",
+    "35": "y"
+   },
+   "say": "Land with feet together. Shuffle away in tiny steps, at least thirty five feet."
+  },
+  {
+   "scene": "crew",
+   "text": "Forty minutes later, the crew waves you out.",
+   "hl": {
+    "crew": "y",
+    "out.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have stayed in the car?",
+   "hl": {
+    "stayed": "y",
+    "car?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "OSHA / utility safety guidance (e.g. PG&E, Duke Energy, ESFi): if a power line falls on your vehicle, stay inside, call 911, warn others to stay away, wait for the utility to de-energize the line",
+  "ESFi: only exit if the vehicle is on fire — jump clear without touching the vehicle and ground at the same time, land with feet together, shuffle away with small steps (at least 35 feet / ~10 m per many utilities)",
+  "Ground around a downed line can be energized (step potential)"
+ ],
+ "youtube": {
+  "title": "A Power Line Just Fell On Your Car ⚡😨 #shorts",
+  "description": "7:48 PM, a storm, and a live wire across your hood. ⚡ Every instinct says run — and that's exactly the mistake.\n#survival #pov #imagine #electricalsafety #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "power line fell on car",
+   "downed power line safety",
+   "what to do if power line falls on car",
+   "step potential",
+   "storm safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would YOU have jumped out and run? ⚡👇"
+ }
+}

@@ -2275,6 +2275,41 @@
    "metricool_id": 477354324,
    "publish_time": "2026-12-20",
    "17:30": ""
+  },
+  "2026-12-20T20:30-its-happening-to-you-ep43": {
+   "id": "2026-12-20T20:30-its-happening-to-you-ep43",
+   "slot": "2026-12-20T20:30",
+   "series": "its-happening-to-you",
+   "episode": 43,
+   "title": "A Power Line Just Fell On Your Car ⚡😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-20T18:51:22Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-20T18:51:22Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-20T18:51:22Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-20T18:51:22Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-20T18:51:22Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-20T18:51:22Z",
+   "updated": "2026-12-20T18:51:22Z"
   }
  }
 }
