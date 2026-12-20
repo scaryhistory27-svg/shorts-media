@@ -1,0 +1,185 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 42,
+ "title": "IT'S HAPPENING TO YOU · #39",
+ "stamp": "BEDROOM · 3:04 AM",
+ "endTitle": "FRESH AIR.",
+ "endSub": "Would you have pulled the battery?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "CO ALARM.",
+   "3 AM."
+  ],
+  "sub": "BEDROOM · 3:04 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're woken at 3 AM by a screaming alarm.",
+   "hl": {
+    "3": "y",
+    "screaming": "r",
+    "alarm.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.3,
+   "say": "You're woken at three A.M. by a screaming alarm."
+  },
+  {
+   "scene": "beep",
+   "text": "Your carbon monoxide detector. Four beeps. Again and again.",
+   "hl": {
+    "carbon": "r",
+    "monoxide": "r",
+    "Four": "y"
+   }
+  },
+  {
+   "scene": "head",
+   "text": "Your head is pounding. You feel sick, like the flu.",
+   "hl": {
+    "pounding.": "r",
+    "flu.": "y"
+   },
+   "sfx": [
+    {
+     "word": "pounding.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "invisible",
+   "text": "You can't see it. You can't smell it. That's the danger.",
+   "hl": {
+    "see": "y",
+    "smell": "y",
+    "danger.": "r"
+   }
+  },
+  {
+   "scene": "xray",
+   "text": "Carbon monoxide grabs your blood about 200 times harder than oxygen.",
+   "hl": {
+    "grabs": "r",
+    "200": "y",
+    "oxygen.": "y"
+   },
+   "say": "Carbon monoxide grabs your blood about two hundred times harder than oxygen."
+  },
+  {
+   "scene": "brain",
+   "text": "Your brain gets less oxygen. You get sleepy. Confused.",
+   "hl": {
+    "brain": "y",
+    "sleepy.": "r",
+    "Confused.": "r"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people think it's a low battery. They pull it out and go back to bed.",
+   "hl": {
+    "low": "y",
+    "battery.": "y",
+    "pull": "r"
+   }
+  },
+  {
+   "scene": "truth",
+   "text": "A low battery chirps once a minute. Four beeps is the real alarm.",
+   "hl": {
+    "once": "y",
+    "real": "r",
+    "alarm.": "r"
+   }
+  },
+  {
+   "scene": "step1",
+   "text": "Here's the move. Don't go looking for the source.",
+   "hl": {
+    "move.": "y",
+    "Don't": "r",
+    "source.": "r"
+   }
+  },
+  {
+   "scene": "wake",
+   "text": "Wake everyone up. Grab the dog. Get outside into fresh air.",
+   "hl": {
+    "everyone": "y",
+    "dog.": "y",
+    "outside": "r"
+   }
+  },
+  {
+   "scene": "door",
+   "text": "Take your phone on the way, and don't go back in.",
+   "hl": {
+    "phone": "y",
+    "don't": "r",
+    "back": "r"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "From outside, call 911. Firefighters will test the air.",
+   "hl": {
+    "911.": "r",
+    "test": "y"
+   },
+   "say": "From outside, call nine one one. Firefighters will test the air."
+  },
+  {
+   "scene": "fresh",
+   "text": "In the cold air, your headache starts to fade.",
+   "hl": {
+    "cold": "y",
+    "fade.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you have pulled the battery?",
+   "hl": {
+    "pulled": "y",
+    "battery?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "CDC: CO poisoning symptoms are flu-like (headache, dizziness, nausea, confusion); CO is colorless and odorless",
+  "CO binds hemoglobin ~200-250x more strongly than oxygen (CDC/ATSDR)",
+  "NFPA 720 / UL 2034: CO alarm temporal pattern = 4 beeps + pause; low battery = single chirp about once a minute",
+  "US Fire Administration/NFPA: if a CO alarm sounds, get to fresh air immediately and call 911 from outside; don't re-enter until responders say it's safe"
+ ],
+ "youtube": {
+  "title": "Your CO Alarm Is Going Off At 3 AM 🚨😨 #shorts",
+  "description": "3:04 AM. Four beeps, a pounding headache — and most people pull the battery and go back to sleep. 🚨\n#survival #pov #imagine #carbonmonoxide #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "carbon monoxide alarm",
+   "co detector beeping",
+   "carbon monoxide poisoning symptoms",
+   "what to do if co alarm goes off",
+   "home safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would YOU have pulled the battery? 🚨👇"
+ }
+}

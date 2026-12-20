@@ -2225,6 +2225,41 @@
    "metricool_id": 473386121,
    "publish_time": "2026-12-18",
    "20:30": ""
+  },
+  "2026-12-20T17:30-its-happening-to-you-ep42": {
+   "id": "2026-12-20T17:30-its-happening-to-you-ep42",
+   "slot": "2026-12-20T17:30",
+   "series": "its-happening-to-you",
+   "episode": 42,
+   "title": "Your CO Alarm Is Going Off At 3 AM 🚨😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-20T18:48:14Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-20T18:48:14Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-20T18:48:14Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-20T18:48:15Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-20T18:48:15Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-20T18:48:14Z",
+   "updated": "2026-12-20T18:48:15Z"
   }
  }
 }
