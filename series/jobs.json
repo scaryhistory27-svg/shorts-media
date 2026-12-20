@@ -3483,7 +3483,7 @@
    "series": "fearfiles-flyer",
    "episode": 1,
    "title": "I Found A Missing Poster For My Cat. She's On My Lap 🐈‍⬛😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3505,12 +3505,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-20T19:44:00Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-20T19:44:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-20T19:44:05Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-20T19:45:21Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T19:44:00Z",
-   "updated": "2026-12-20T19:44:00Z"
+   "updated": "2026-12-20T19:45:21Z",
+   "metricool_id": 477418129,
+   "publish_time": "2026-12-21",
+   "19:30": ""
   }
  }
 }
