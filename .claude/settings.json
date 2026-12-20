@@ -12,7 +12,19 @@
       "Bash(python3 pipeline/:*)",
       "Bash(node pipeline/:*)",
       "Bash(ffmpeg:*)",
-      "Bash(ffprobe:*)"
+      "Bash(ffprobe:*)",
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Metricool_Social_Media_Management__updateScheduledPost",
+      "mcp__Metricool_Social_Media_Management__getScheduledPosts",
+      "mcp__vidIQ",
+      "mcp__vidIQ__vidiq_reply_to_comment",
+      "mcp__vidIQ__vidiq_video_comments",
+      "mcp__vidIQ__vidiq_get_videos_by_ids",
+      "mcp__Windsor_ai_for_Social_Media__get_data",
+      "SendUserFile",
+      "PushNotification",
+      "Bash(bash /tmp/claude-0/:*)",
+      "Bash(git ls-remote:*)"
     ]
   },
   "hooks": {
