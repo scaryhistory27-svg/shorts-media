@@ -74,3 +74,7 @@ Web research: numbered series identity, mid-video subscribe prompt ~20 s, concre
 - 2026-11-27: Variety gate check_variety.py (owner: avoid repetitive-content demonetization). Rotate hook first word (max 2 in a row), new scenes, unique metadata, rotating CTA/end titles.
 - 2026-11-27: Detective channel pilot (60 Second Detective) — pseudo-3D toolkit channels/detective/lib.js loaded via render.js per-channel lib; waiting for owner to create channel + Metricool brand.
 - 2026-11-27: Owner — if the weekly limit is spent too fast, drop long videos of channels 1 and 2 first.
+
+## 2026-12-20 — FearFiles 1-month review → adjust + A/B test (owner approved)
+vidIQ: FearFiles 48 subs / 15.8k views / 62 Shorts (~255 per video, median ~100) vs Strange Minute ~650 per video. Owner: "Подстроить и тестировать".
+Dec 21–27: one horror slot/day = "3 AM forum story" Short (new template series/_forum), the other = animated with pet/home-object hooks, 40–48 s. Decide on Dec 28 (≥ +30 % → switch).

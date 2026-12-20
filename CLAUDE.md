@@ -26,6 +26,13 @@ due in the next 36 h (max 2) — make one full episode (job + QA + publish) per 
 exact hour for every video itself** (see "Posting time"), any hour 07:00–22:00 LA, ≥ 5 h between two videos of the same day.
 Everything is done end-to-end without asking the owner: story → 2D animation → English voice-over → upload → schedule in Metricool.
 
+**FEARFILES A/B TEST (owner approved 2026-12-20: "Подстроить и тестировать") — Dec 21–27:** every day ONE of the 2 horror Shorts = a "3 AM forum story" Short
+(template `series/_forum/forum.js` + `cat.js`; reference `series/fearfiles-flyer/ep1`): ORIGINAL first-person story read by the storyteller voice over a generic dark forum card
+("3AM STORIES", fictional u/username, flair) with an animated "attachment" per beat; header "FEARFILES · 3 AM STORIES"; description ends "All stories are original fiction."
+NEVER Reddit name/logo/UI, never copied posts. The OTHER daily horror Short stays animated but ADJUSTED: pets / home-object anomaly hooks (winners: dog 990, cat 947, nutcracker 712,
+wave-back 675 views), 40–48 s, the animal/object big in the first frame. Tag job notes "AB:forum" / "AB:anim". On Dec 28 compare avg views + subs per video (vidIQ):
+forum ≥ +30 % → both slots forum; else keep animation. Report the result to the owner.
+
 ## Style (match exactly — the owner likes it)
 - **LENGTH UPDATE (owner 2026-11-22 delegated: "decide the rest yourself"): horror target 45–50 s (11–13 lines)** — best retention was the 50-s 2 AM Knock (105 %). Overrides the 50–60 s below.
 - **LONG VIDEOS — 2 PER WEEK PER CHANNEL (owner 2026-11-23: "2 long videos a week for each channel, ~6-7 min, research the best options and decide everything yourself"):**
