@@ -2382,7 +2382,7 @@
    "series": "its-happening-to-you",
    "episode": 45,
    "title": "If The Road Is Underwater, Never Drive In 🌊🚗 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2404,12 +2404,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-21T19:00:28Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-21T19:00:33Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-21T19:00:33Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-21T19:01:05Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T19:00:28Z",
-   "updated": "2026-12-21T19:00:28Z"
+   "updated": "2026-12-21T19:01:05Z",
+   "metricool_id": 479122967,
+   "publish_time": "2026-12-21",
+   "20:30": ""
   }
  }
 }
