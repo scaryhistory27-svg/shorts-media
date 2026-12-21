@@ -3329,6 +3329,41 @@
    "metricool_id": 477361643,
    "publish_time": "2026-12-20",
    "19:00": ""
+  },
+  "2026-12-21T16:00-strange-minute-ep62": {
+   "id": "2026-12-21T16:00-strange-minute-ep62",
+   "slot": "2026-12-21T16:00",
+   "series": "strange-minute",
+   "episode": 62,
+   "title": "This Tiny Moon Is Falling Into Mars 🔴😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-21T18:52:57Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-21T18:52:57Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-21T18:52:57Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-21T18:52:57Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-21T18:52:57Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-21T18:52:57Z",
+   "updated": "2026-12-21T18:52:57Z"
   }
  }
 }

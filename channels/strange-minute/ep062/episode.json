@@ -1,0 +1,172 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 62,
+ "title": "STRANGE MINUTE #62",
+ "stamp": "PHOBOS · 6,000 KM",
+ "endTitle": "RING OR CRASH?",
+ "endSub": "Which would you watch?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 9,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THIS MOON",
+   "IS FALLING"
+  ],
+  "sub": "INTO MARS"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny moon is falling into Mars.",
+   "hl": {
+    "tiny": "y",
+    "falling": "r",
+    "Mars.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "size",
+   "text": "It's called Phobos, and it's only about 22 kilometers wide.",
+   "hl": {
+    "Phobos,": "y",
+    "22": "y"
+   },
+   "say": "It's called Phobos, and it's only about twenty-two kilometers wide."
+  },
+  {
+   "scene": "close",
+   "text": "It orbits just 6,000 kilometers above the ground. No known moon is closer.",
+   "hl": {
+    "6,000": "y",
+    "closer.": "r"
+   },
+   "say": "It orbits just six thousand kilometers above the ground. No known moon is closer."
+  },
+  {
+   "scene": "fast",
+   "text": "It's so close, it circles Mars three times a day.",
+   "hl": {
+    "three": "y",
+    "day.": "y"
+   }
+  },
+  {
+   "scene": "rise",
+   "text": "Stand on Mars, and you'd watch it rise in the west and set in the east.",
+   "hl": {
+    "west": "y",
+    "east.": "y"
+   }
+  },
+  {
+   "scene": "pull",
+   "text": "But Mars' gravity is slowly pulling it in.",
+   "hl": {
+    "gravity": "y",
+    "pulling": "r"
+   },
+   "say": "But Mars's gravity is slowly pulling it in.",
+   "sfx": [
+    {
+     "word": "pulling",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "inch",
+   "text": "Every hundred years, it drops about two meters closer.",
+   "hl": {
+    "hundred": "y",
+    "two": "r",
+    "meters": "r"
+   }
+  },
+  {
+   "scene": "grooves",
+   "text": "Long grooves already cover it. Scientists think they may be stretch marks.",
+   "hl": {
+    "grooves": "y",
+    "stretch": "r",
+    "marks.": "r"
+   }
+  },
+  {
+   "scene": "tear",
+   "text": "In 30 to 50 million years, Mars will likely tear it apart.",
+   "hl": {
+    "50": "y",
+    "million": "y",
+    "tear": "r"
+   },
+   "say": "In thirty to fifty million years, Mars will likely tear it apart."
+  },
+  {
+   "scene": "ring",
+   "text": "The pieces could spread into a ring, like a tiny Saturn.",
+   "hl": {
+    "ring,": "y",
+    "Saturn.": "y"
+   }
+  },
+  {
+   "scene": "crash",
+   "text": "Or they could rain down and smash into the surface.",
+   "hl": {
+    "rain": "r",
+    "smash": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Ring, or crash. Which would you rather watch?",
+   "hl": {
+    "Ring,": "y",
+    "crash.": "r"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: Phobos ~27x22x18 km, orbits ~6,000 km above Mars, 3 orbits per Martian day; closer to its planet than any other known moon",
+  "NASA: Phobos moves ~1.8 m closer to Mars every century; expected to be torn apart or crash in ~30-50 million years",
+  "NASA GSFC 2015: Phobos' grooves may be stretch marks from tidal forces",
+  "Seen from Mars, Phobos rises in the west and sets in the east (orbits faster than Mars rotates)",
+  "Black & Mittal 2015 (Nature Geoscience): debris may form a ring around Mars"
+ ],
+ "youtube": {
+  "title": "This Tiny Moon Is Falling Into Mars 🔴😳 #shorts",
+  "description": "Phobos circles Mars 3 times a day — and every century it drops about 2 meters closer. One day Mars will tear it apart. 🔴👇\n#space #mars #science #phobos #astronomy #shorts",
+  "tags": [
+   "phobos",
+   "mars moon falling",
+   "phobos falling into mars",
+   "mars ring",
+   "space facts",
+   "astronomy",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day 🔴 Ring around Mars or giant crash — which would you watch? 👇"
+ }
+}
