@@ -1,0 +1,158 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 44,
+ "title": "IT'S HAPPENING TO YOU · #41",
+ "stamp": "RIDGE TRAIL · 2:17 PM",
+ "endTitle": "STRUCK. NOT YOU.",
+ "endSub": "Would you have run for the tree?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "HAIR UP.",
+   "RUN?"
+  ],
+  "sub": "RIDGE TRAIL · 2:17 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imagine your hair just stood up on a mountain ridge.",
+   "hl": {
+    "hair": "r",
+    "stood": "r",
+    "ridge.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.3
+  },
+  {
+   "scene": "storm",
+   "text": "The storm rolled in faster than the forecast said.",
+   "hl": {
+    "storm": "y",
+    "faster": "r"
+   }
+  },
+  {
+   "scene": "charge",
+   "text": "That tingling means the air around you is charging. Lightning may be seconds away.",
+   "hl": {
+    "charging.": "r",
+    "seconds": "r"
+   }
+  },
+  {
+   "scene": "count",
+   "text": "Flash, then thunder five seconds later. That's about one mile.",
+   "hl": {
+    "five": "y",
+    "mile.": "r"
+   },
+   "sfx": [
+    {
+     "word": "thunder",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "mistake",
+   "text": "Most people run for the tallest tree. That's the worst spot.",
+   "hl": {
+    "tallest": "y",
+    "tree.": "y",
+    "worst": "r"
+   }
+  },
+  {
+   "scene": "flat",
+   "text": "Lying flat isn't safe either. The ground carries the current.",
+   "hl": {
+    "flat": "y",
+    "current.": "r"
+   }
+  },
+  {
+   "scene": "move",
+   "text": "Here's the move. Get off the ridge and head downhill. Now.",
+   "hl": {
+    "move.": "y",
+    "downhill.": "y",
+    "Now.": "r"
+   }
+  },
+  {
+   "scene": "shelter",
+   "text": "The only safe places: a building or a hard-top car.",
+   "hl": {
+    "building": "y",
+    "hard-top": "y",
+    "car.": "y"
+   }
+  },
+  {
+   "scene": "spread",
+   "text": "Hiking with friends? Spread out at least 50 feet apart.",
+   "hl": {
+    "Spread": "y",
+    "50": "r",
+    "feet": "r"
+   },
+   "say": "Hiking with friends? Spread out at least fifty feet apart."
+  },
+  {
+   "scene": "wait",
+   "text": "Inside, wait 30 minutes after the last thunder before going out.",
+   "hl": {
+    "30": "y",
+    "minutes": "y",
+    "last": "r"
+   },
+   "say": "Inside, wait thirty minutes after the last thunder before going out."
+  },
+  {
+   "scene": "ask",
+   "text": "The ridge took a strike four minutes later. Would you have run for the tree?",
+   "hl": {
+    "strike": "r",
+    "tree?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NOAA/NWS lightning safety: no place outside is safe; get off elevated areas (ridges, peaks), never shelter under an isolated tall tree, the only safe shelters are enclosed buildings or hard-topped metal vehicles",
+  "NWS: hair standing up / tingling skin = lightning may be about to strike; immediately move to safety",
+  "NWS: groups should spread out (≥ 50 ft) to reduce multiple casualties",
+  "NWS 30-minute rule: wait 30 minutes after the last thunder",
+  "Flash-to-bang: ~5 seconds ≈ 1 mile (speed of sound)",
+  "NWS: lying flat increases exposure to ground current"
+ ],
+ "youtube": {
+  "title": "Imagine Your Hair Stands Up On A Mountain Ridge ⚡😨 #shorts",
+  "description": "2:17 PM on a ridge trail — the storm came early and your hair just stood straight up. ⚡ Most people run for the tallest tree.\n#survival #pov #imagine #lightning #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "lightning safety",
+   "hair standing up lightning",
+   "what to do in a lightning storm hiking",
+   "lightning on a mountain",
+   "30 30 rule lightning",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Honestly — would YOU have run for the tree? ⚡👇"
+ }
+}
