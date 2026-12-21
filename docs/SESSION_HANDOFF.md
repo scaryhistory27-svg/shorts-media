@@ -1,5 +1,5 @@
 ## 2026-12-21 11:00 LA — Dec 21 run
-- Scheduled: ch4 #41 (479109123), SM #62 (479111176), SM #63 (479112519); ch4 #42 flood rendering → 20:30. Horror both already queued. Analytics/comments/Monday weekly skipped (context budget, slots first).
+- Scheduled: ch4 #41 (479109123), SM #62 (479111176), SM #63 (479112519); ch4 #42 flood 20:30 (479122967). Horror both already queued. Analytics/comments/Monday weekly skipped (context budget, slots first).
 
 ## 2026-12-21T18:44:02Z — auto checkpoint before context compaction
 
