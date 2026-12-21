@@ -3336,7 +3336,7 @@
    "series": "strange-minute",
    "episode": 62,
    "title": "This Tiny Moon Is Falling Into Mars 🔴😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3358,12 +3358,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-21T18:52:57Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-21T18:53:02Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-21T18:53:03Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-21T18:53:37Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T18:52:57Z",
-   "updated": "2026-12-21T18:52:57Z"
+   "updated": "2026-12-21T18:53:37Z",
+   "metricool_id": 479111176,
+   "publish_time": "2026-12-21",
+   "16:00": ""
   }
  }
 }
