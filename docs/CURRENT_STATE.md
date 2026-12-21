@@ -1,12 +1,12 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-20 11:00 LA (Dec 20 run)_
+_Updated: 2026-12-21 11:00 LA (Dec 21 run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **OWNER BLANKET PERMISSION (2026-12-17):** "don't ask me anything anymore, I give all permissions; Metricool is ready, do whatever is needed there" → never ask the owner; decide and act, just report.
 - **WORKER RESTARTS (Dec 18–19):** the session worker restarted mid-run twice → Dec 18 got only 3/6 posts, Dec 19 got 0. Lesson: schedule each finished video IMMEDIATELY after QA (don't batch), commit state after every post.
 - **METRICOOL YT QUOTA FAIL (Dec 17 21:00):** "Quota exceeded … Video Uploads per day" (Metricool's shared Google project) → Wrong Number not published; moved to Dec 21 16:30 (post 476689339). Prefer posting ≤ 20:30 LA.
-- **Pending Metricool (LA):** Dec 20: SM #60 red dwarf 16:00 (476689148), horror Thermostat 16:30 (476689071), ch4 #39 CO alarm 17:30 (477354324), SM #61 no-tilt 19:00 (477361643), horror Snowplow 19:30 (476689182), ch4 #40 power line 20:30 (477357923); Dec 21: horror Wrong Number 16:30 (476689339, AB:anim), horror forum-story Flyer 19:30 (477418129, AB:forum).
-- **Next run (Dec 21 10:41 LA):** make Dec 21: horror DONE (both), SM ×2 (16:00/19:00), ch4 ×2 (17:30/20:30). Then the analytics review + comment replies (skipped Dec 18–20 to save the slots). ch4 hook first words used: You're ×3, Your → next one: another opener.
+- **Pending Metricool (LA) Dec 21:** SM #62 Phobos 16:00 (479111176), horror Wrong Number 16:30 (476689339, AB:anim), ch4 #41 lightning ridge 17:30 (479109123), SM #63 taller in space 19:00 (479112519), horror forum Flyer 19:30 (477418129, AB:forum), ch4 #42 flash flood 20:30 (pending publish).
+- **Next run (Dec 22 10:41 LA):** make Dec 22: horror ×2 (one AB:forum via series/_forum, one AB:anim pet/home-object 40–48 s), SM ×2, ch4 ×2. Do the analytics review + comment replies (skipped Dec 18–21). ch4 openers used: You're, Your, Imagine, If → next: another. SM openers: What if, If Earth, This tiny, Here's what happens. Permission prompts: session is in Auto; owner should press "Always allow" on Metricool prompts.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
 - **Pending owner answer:** cut horror to 1/day + long videos OFF (proposed Nov 29). Until answered: 2/day stays.
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.
