@@ -1,0 +1,168 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 63,
+ "title": "STRANGE MINUTE #63",
+ "stamp": "ORBIT · DAY 1",
+ "endTitle": "2 EXTRA INCHES?",
+ "endSub": "Worth the trip?",
+ "cta": {
+  "text": "SUBSCRIBE FOR ONE STRANGE MINUTE A DAY.",
+  "hl": "SUBSCRIBE"
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "SPACE MAKES",
+   "YOU TALLER"
+  ],
+  "sub": "BUT..."
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens to your height in space.",
+   "hl": {
+    "height": "y",
+    "space.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "launch",
+   "text": "Day one in orbit. Nothing is pressing you down anymore.",
+   "hl": {
+    "orbit.": "y",
+    "Nothing": "r"
+   }
+  },
+  {
+   "scene": "spine",
+   "text": "Your spine is a stack of bones with soft discs in between.",
+   "hl": {
+    "spine": "y",
+    "discs": "y"
+   }
+  },
+  {
+   "scene": "discs",
+   "text": "On Earth, gravity squeezes those discs all day long.",
+   "hl": {
+    "squeezes": "r"
+   }
+  },
+  {
+   "scene": "expand",
+   "text": "Up there, they relax and spread apart.",
+   "hl": {
+    "spread": "y",
+    "apart.": "y"
+   },
+   "sfx": [
+    {
+     "word": "spread",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "taller",
+   "text": "You can grow up to three percent taller. That's about two inches.",
+   "hl": {
+    "three": "y",
+    "percent": "y",
+    "two": "r",
+    "inches.": "r"
+   }
+  },
+  {
+   "scene": "mission",
+   "text": "After a year in orbit, one astronaut measured two inches taller.",
+   "hl": {
+    "year": "y",
+    "two": "r",
+    "taller.": "y"
+   }
+  },
+  {
+   "scene": "face",
+   "text": "Fluid floats up too. Your face puffs up, and your legs get skinny.",
+   "hl": {
+    "face": "y",
+    "puffs": "r",
+    "skinny.": "y"
+   }
+  },
+  {
+   "scene": "ache",
+   "text": "But the stretch hurts. Back pain is common up there.",
+   "hl": {
+    "hurts.": "r",
+    "Back": "y",
+    "pain": "y"
+   }
+  },
+  {
+   "scene": "suit",
+   "text": "Spacesuits are even sized with room for you to grow.",
+   "hl": {
+    "room": "y",
+    "grow.": "y"
+   }
+  },
+  {
+   "scene": "home",
+   "text": "Back on Earth, gravity squeezes you down again within days.",
+   "hl": {
+    "squeezes": "r",
+    "days.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you go to space for two extra inches?",
+   "hl": {
+    "two": "y",
+    "inches?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: astronauts can grow up to 3% taller in microgravity as spinal discs expand (about 2 in for a 6-ft person)",
+  "NASA Twins Study: Scott Kelly measured ~2 inches taller after his ~1-year ISS mission; back to normal height shortly after landing",
+  "NASA: fluid shift in microgravity causes puffy face and 'bird legs'",
+  "NASA/HRP: back pain is common in astronauts due to spinal elongation",
+  "NASA spacesuit sizing accounts for spinal growth in microgravity"
+ ],
+ "youtube": {
+  "title": "Space Makes You 2 Inches Taller… But There's A Catch 🚀😳 #shorts",
+  "description": "In orbit, your spine stretches and you can grow up to 3% taller — about 2 inches. Here's the catch. 🚀👇\n#space #astronaut #science #nasa #spacefacts #shorts",
+  "tags": [
+   "do astronauts grow taller in space",
+   "space makes you taller",
+   "astronaut height",
+   "spine in space",
+   "space facts",
+   "science shorts",
+   "strange minute",
+   "nasa"
+  ],
+  "first_comment": "New strange minute every day 🚀 Would you take the back pain for 2 extra inches? 👇"
+ }
+}

@@ -3379,6 +3379,41 @@
    "metricool_id": 479111176,
    "publish_time": "2026-12-21",
    "16:00": ""
+  },
+  "2026-12-21T18:30-strange-minute-ep63": {
+   "id": "2026-12-21T18:30-strange-minute-ep63",
+   "slot": "2026-12-21T18:30",
+   "series": "strange-minute",
+   "episode": 63,
+   "title": "Space Makes You 2 Inches Taller… But There's A Catch 🚀😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-21T18:53:58Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-21T18:53:58Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-21T18:53:58Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-21T18:53:58Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-21T18:53:58Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-21T18:53:58Z",
+   "updated": "2026-12-21T18:53:58Z"
   }
  }
 }
