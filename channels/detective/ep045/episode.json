@@ -1,0 +1,161 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 45,
+ "title": "IT'S HAPPENING TO YOU · #42",
+ "stamp": "ROUTE 12 · 9:40 PM",
+ "endTitle": "TURN AROUND.",
+ "endSub": "Would you have driven through?",
+ "cover": {
+  "seg": 3,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "ONE FOOT.",
+   "CAR FLOATS."
+  ],
+  "sub": "ROUTE 12 · 9:40 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "If the road ahead is underwater, never drive in.",
+   "hl": {
+    "underwater,": "y",
+    "never": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "rain",
+   "text": "It's been pouring for an hour. Your headlights hit brown, moving water.",
+   "hl": {
+    "pouring": "y",
+    "brown,": "r",
+    "moving": "r"
+   }
+  },
+  {
+   "scene": "depth",
+   "text": "It looks shallow. Maybe a foot deep.",
+   "hl": {
+    "shallow.": "y",
+    "foot": "y"
+   }
+  },
+  {
+   "scene": "float",
+   "text": "But one foot of moving water can float most cars.",
+   "hl": {
+    "one": "y",
+    "foot": "y",
+    "float": "r"
+   },
+   "sfx": [
+    {
+     "word": "float",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "suv",
+   "text": "Two feet can sweep away even an SUV.",
+   "hl": {
+    "Two": "y",
+    "SUV.": "r"
+   }
+  },
+  {
+   "scene": "gone",
+   "text": "And under that water, the road itself might be gone.",
+   "hl": {
+    "road": "y",
+    "gone.": "r"
+   }
+  },
+  {
+   "scene": "stat",
+   "text": "Over half of flood drownings happen when someone drives into water like this.",
+   "hl": {
+    "half": "r",
+    "drives": "y"
+   }
+  },
+  {
+   "scene": "turn",
+   "text": "Here's the move. Stop. Turn around. Find another way.",
+   "hl": {
+    "Stop.": "y",
+    "Turn": "y",
+    "around.": "y"
+   }
+  },
+  {
+   "scene": "walk",
+   "text": "Don't wade in either. Six inches of fast water can knock you down.",
+   "hl": {
+    "wade": "r",
+    "Six": "y",
+    "down.": "r"
+   }
+  },
+  {
+   "scene": "roof",
+   "text": "Already trapped and the water's rising inside? Get out and onto the roof.",
+   "hl": {
+    "rising": "r",
+    "roof.": "y"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Then call 911 and wait for rescue.",
+   "hl": {
+    "911": "y",
+    "rescue.": "y"
+   },
+   "say": "Then call nine one one and wait for rescue."
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have tried to drive through?",
+   "hl": {
+    "honest.": "y",
+    "drive": "r",
+    "through?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "NWS 'Turn Around Don't Drown': 12 inches of rushing water can carry away most cars; 2 feet can carry away SUVs and trucks; 6 inches of fast water can knock an adult down",
+  "NWS: over half of flood-related drownings occur when a vehicle is driven into hazardous flood water",
+  "NWS/Ready.gov: floodwater may hide washed-out roads; if trapped and water rises inside the vehicle, get out and onto the roof, call 911"
+ ],
+ "youtube": {
+  "title": "If The Road Is Underwater, Never Drive In 🌊🚗 #shorts",
+  "description": "9:40 PM, Route 12. Your headlights hit brown, moving water. It looks like a foot deep — and that's exactly what makes it deadly. 🌊\n#survival #pov #flood #safety #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "flash flood driving",
+   "turn around dont drown",
+   "how deep water can float a car",
+   "flooded road what to do",
+   "car in flood water",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have tried to drive through? 🌊👇"
+ }
+}
