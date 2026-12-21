@@ -1,3 +1,19 @@
+## 2026-12-21T18:44:02Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 64 jobs
+  done/scheduled: 2026-12-19T18:30-fearfiles-thermostat-ep1  stage=scheduled  title=My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts  url=-
+  done/scheduled: 2026-12-19T21:30-fearfiles-snowplow-ep1  stage=scheduled  title=Never Open The Door For The Snowplow Driver ❄️😨 #shorts  url=-
+  done/scheduled: 2026-12-21T19:30-fearfiles-flyer-ep1  stage=scheduled  title=I Found A Missing Poster For My Cat. She's On My Lap 🐈‍⬛😨 #shorts  url=-
+  UNFINISHED: 2026-12-17T18:00-fearfiles-upstairs-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-17T21:00-fearfiles-wrongnumber-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-19T18:30-fearfiles-thermostat-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-19T21:30-fearfiles-snowplow-ep1  stage=scheduled  status=active  retries=0
+  UNFINISHED: 2026-12-21T19:30-fearfiles-flyer-ep1  stage=scheduled  status=active  retries=0
+2026-12-17T18:00-fearfiles-upstairs-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: cb24cb9 Memory: Dec 21 forum Short scheduled
+```
+
 ## 2026-12-19 22:50 LA
 - Dec 18 published: SM #59 Moon air, ch4 #37 trunk, ch4 #38 mud. Dec 17: 5/6 (Wrong Number failed: YT upload quota).
 - Made + QA'd: horror Snowplow, horror Thermostat (Occupied), SM #60 red dwarf — missed Dec 18/19 slots (worker restarts) → scheduled Dec 20. Wrong Number → Dec 21 16:30.
