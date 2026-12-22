@@ -2432,7 +2432,7 @@
    "series": "its-happening-to-you",
    "episode": 46,
    "title": "You've Broken Down In The Desert. It's 115° 🏜️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2454,12 +2454,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-22T18:48:43Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-22T18:49:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-22T18:49:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-22T18:49:44Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:48:43Z",
-   "updated": "2026-12-22T18:48:43Z"
+   "updated": "2026-12-22T18:49:44Z",
+   "metricool_id": 481044817,
+   "publish_time": "2026-12-22",
+   "17:30": ""
   }
  }
 }
