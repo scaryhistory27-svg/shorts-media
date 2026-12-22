@@ -3436,7 +3436,7 @@
    "series": "strange-minute",
    "episode": 64,
    "title": "On Venus, One Day Is Longer Than A Year ☀️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3458,12 +3458,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-22T18:57:41Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-22T18:57:46Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-22T18:57:46Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:57:40Z",
-   "updated": "2026-12-22T18:57:41Z"
+   "updated": "2026-12-22T18:57:46Z"
+  },
+  "2026-12-22T18:30-strange-minute-ep65": {
+   "id": "2026-12-22T18:30-strange-minute-ep65",
+   "slot": "2026-12-22T18:30",
+   "series": "strange-minute",
+   "episode": 65,
+   "title": "This Volcano On Mars Is 3x Taller Than Everest 🌋😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-22T18:57:46Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-22T18:57:46Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-22T18:57:46Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-22T18:57:46Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-22T18:57:46Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-22T18:57:46Z",
+   "updated": "2026-12-22T18:57:46Z"
   }
  }
 }

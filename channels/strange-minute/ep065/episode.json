@@ -1,0 +1,171 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 65,
+ "title": "STRANGE MINUTE #65",
+ "stamp": "MARS · OLYMPUS MONS",
+ "endTitle": "CLIMB IT?",
+ "endSub": "Would you try?",
+ "cta": {
+  "text": "A STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.85,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "3× TALLER",
+   "THAN EVEREST"
+  ],
+  "sub": "ON MARS"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never seen a volcano this big.",
+   "hl": {
+    "never": "y",
+    "volcano": "r",
+    "big.": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "height",
+   "text": "Olympus Mons, on Mars, rises about 25 kilometers high.",
+   "hl": {
+    "Olympus": "y",
+    "Mons,": "y",
+    "25": "r"
+   },
+   "say": "Olympus Mons, on Mars, rises about twenty-five kilometers high."
+  },
+  {
+   "scene": "everest",
+   "text": "That's nearly three times taller than Mount Everest.",
+   "hl": {
+    "three": "r",
+    "Everest.": "y"
+   }
+  },
+  {
+   "scene": "base",
+   "text": "Its base is about as wide as the state of Arizona.",
+   "hl": {
+    "wide": "y",
+    "Arizona.": "r"
+   }
+  },
+  {
+   "scene": "slope",
+   "text": "But the slope is so gentle, you might not feel you're climbing.",
+   "hl": {
+    "gentle,": "y",
+    "climbing.": "y"
+   }
+  },
+  {
+   "scene": "horizon",
+   "text": "From the top, its edge would hide past the horizon.",
+   "hl": {
+    "edge": "y",
+    "horizon.": "r"
+   }
+  },
+  {
+   "scene": "thin",
+   "text": "The summit pokes above most of Mars' thin air.",
+   "hl": {
+    "summit": "y",
+    "thin": "r",
+    "air.": "r"
+   },
+   "say": "The summit pokes above most of Mars's thin air."
+  },
+  {
+   "scene": "crater",
+   "text": "The craters on top stretch about 80 kilometers.",
+   "hl": {
+    "craters": "y",
+    "80": "r"
+   },
+   "say": "The craters on top stretch about eighty kilometers.",
+   "sfx": [
+    {
+     "word": "stretch",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "cliff",
+   "text": "And around its edge, cliffs drop kilometers straight down.",
+   "hl": {
+    "cliffs": "r",
+    "straight": "y",
+    "down.": "y"
+   }
+  },
+  {
+   "scene": "plates",
+   "text": "Why so huge? Mars has no moving plates.",
+   "hl": {
+    "huge?": "y",
+    "plates.": "r"
+   }
+  },
+  {
+   "scene": "hotspot",
+   "text": "So one hot spot kept piling lava in the same place for ages.",
+   "hl": {
+    "hot": "r",
+    "spot": "r",
+    "same": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you try to climb it?",
+   "hl": {
+    "climb": "y",
+    "it?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: Olympus Mons ~25 km (16 mi) high, nearly three times Mount Everest (8.85 km); base ~600 km wide, about the size of Arizona",
+  "Shield volcano with gentle slopes (~5%); summit rises above most of the Martian atmosphere; edge beyond the horizon from the summit (Mars curvature)",
+  "Summit caldera complex ~80 x 60 km; basal escarpment cliffs several km high (up to ~6-8 km)",
+  "No plate tectonics on Mars: crust stays over the hotspot, so lava builds one giant volcano (NASA / USGS)"
+ ],
+ "youtube": {
+  "title": "This Volcano On Mars Is 3x Taller Than Everest 🌋😳 #shorts",
+  "description": "Olympus Mons on Mars is nearly 3× taller than Everest and as wide as Arizona — and you might not even notice you're climbing it. 🌋👇\n#space #mars #science #olympusmons #astronomy #shorts",
+  "tags": [
+   "olympus mons",
+   "biggest volcano in the solar system",
+   "mars volcano",
+   "olympus mons vs everest",
+   "space facts",
+   "astronomy",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day 🌋 Would you try to climb a volcano 3× taller than Everest? 👇"
+ }
+}
