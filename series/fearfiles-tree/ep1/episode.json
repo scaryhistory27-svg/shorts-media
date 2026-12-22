@@ -1,0 +1,163 @@
+{
+ "series": "FearFiles: The Tree",
+ "episode": 1,
+ "title": "FEARFILES: THE TREE",
+ "stamp": "DEC 22 · 3:12 AM",
+ "endTitle": "WHICH ME?",
+ "endSub": "Who was under the tree?",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "My Dog Won't Stop Watching Our Christmas Tree 🎄🐕 #shorts",
+  "description": "Every night he sits facing the tree until sunrise. Last night I looked into the ornaments. 🎄\n#horrorstory #scary #creepy #christmashorror #dogs #shorts",
+  "tags": [
+   "christmas horror story",
+   "dog horror story",
+   "scary christmas tree",
+   "creepy dog",
+   "scary stories",
+   "horror shorts",
+   "animated horror",
+   "fearfiles"
+  ],
+  "first_comment": "Which one was really me — the one in bed or the one in the ornaments? 🎄👀 New case every day."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.75,
+  "top": "FEARFILES",
+  "lines": [
+   "LOOK AT",
+   "THE ORNAMENT"
+  ],
+  "sub": "3:12 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My dog started guarding our Christmas tree at night.",
+   "hl": {
+    "dog": "y",
+    "guarding": "r",
+    "tree": "y"
+   },
+   "speed": 1.15
+  },
+  {
+   "scene": "stare",
+   "text": "He sits facing it until sunrise.",
+   "hl": {
+    "facing": "y",
+    "sunrise.": "r"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "walk",
+   "text": "Last night I finally saw what he was watching.",
+   "hl": {
+    "watching.": "y"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "orn",
+   "text": "Every ornament reflects the whole living room.",
+   "hl": {
+    "ornament": "y"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "behind",
+   "text": "And in every one, someone was standing behind me.",
+   "hl": {
+    "someone": "r",
+    "behind": "r",
+    "me.": "r"
+   },
+   "sfx": [
+    {
+     "word": "someone",
+     "type": "sting"
+    }
+   ],
+   "speed": 0.9
+  },
+  {
+   "scene": "turn",
+   "text": "I turned around. The room was empty.",
+   "hl": {
+    "empty.": "y"
+   },
+   "sfx": [
+    {
+     "word": "turned",
+     "type": "whoosh"
+    }
+   ],
+   "speed": 0.9
+  },
+  {
+   "scene": "count",
+   "text": "So I counted the gifts under the tree.",
+   "hl": {
+    "counted": "y"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "extra",
+   "text": "Five. We only bought four.",
+   "hl": {
+    "Five.": "r",
+    "four.": "y"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "tag",
+   "text": "The tag said my name. In my handwriting.",
+   "hl": {
+    "name.": "y",
+    "handwriting.": "r"
+   },
+   "speed": 0.9
+  },
+  {
+   "scene": "photo",
+   "text": "Inside was a photo of me sleeping. Taken last night.",
+   "hl": {
+    "sleeping.": "r",
+    "last": "y",
+    "night.": "y"
+   },
+   "sfx": [
+    {
+     "word": "photo",
+     "type": "heart"
+    }
+   ],
+   "speed": 0.9
+  },
+  {
+   "scene": "bedroom",
+   "text": "Tonight he's guarding my bed. And growling at me.",
+   "hl": {
+    "bed.": "y",
+    "growling": "r",
+    "me.": "r"
+   },
+   "sfx": [
+    {
+     "word": "growling",
+     "type": "sting"
+    }
+   ],
+   "speed": 0.9
+  }
+ ]
+}
