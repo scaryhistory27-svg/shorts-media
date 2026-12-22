@@ -1,0 +1,155 @@
+{
+ "music_level": 0.12,
+ "gap": 0.3,
+ "series": "FearFiles: Door 26",
+ "episode": 1,
+ "title": "FEARFILES · 3 AM STORIES",
+ "stamp": "POSTED · 3:04 AM",
+ "endTitle": "DOOR 27?",
+ "endSub": "What's behind it?",
+ "cta": {
+  "text": "ONE NEW 3 AM STORY A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 3,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "DOOR 26",
+   "WASN'T EMPTY"
+  ],
+  "sub": "3 AM STORIES"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found door 26 on my advent calendar.",
+   "hl": {
+    "26": "r",
+    "advent": "y"
+   },
+   "speed": 1.3,
+   "say": "I found door twenty-six on my advent calendar."
+  },
+  {
+   "scene": "cheap",
+   "text": "Twenty-four tiny doors. I count them every year.",
+   "hl": {
+    "Twenty-four": "y",
+    "count": "y"
+   }
+  },
+  {
+   "scene": "hidden",
+   "text": "This one was hiding under 24. Number 26.",
+   "hl": {
+    "hiding": "y",
+    "26.": "r"
+   },
+   "say": "This one was hiding under twenty-four. Number twenty-six."
+  },
+  {
+   "scene": "house",
+   "text": "Inside wasn't chocolate. It was a tiny photo of my house. At night.",
+   "hl": {
+    "chocolate.": "y",
+    "photo": "r",
+    "house.": "r"
+   }
+  },
+  {
+   "scene": "house",
+   "text": "My kitchen light is on. Someone is standing at the window, looking out.",
+   "hl": {
+    "window,": "r",
+    "out.": "y"
+   },
+   "sfx": [
+    {
+     "word": "window,",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "door25",
+   "text": "Tonight I checked again. Door 25 was already open.",
+   "hl": {
+    "25": "r",
+    "open.": "r"
+   },
+   "say": "Tonight I checked again. Door twenty-five was already open.",
+   "sfx": [
+    {
+     "word": "open.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "couch",
+   "text": "Inside, a photo of me on my couch. From behind.",
+   "hl": {
+    "me": "y",
+    "couch.": "y",
+    "behind.": "r"
+   }
+  },
+  {
+   "scene": "hall",
+   "text": "The flash in that photo came from my hallway.",
+   "hl": {
+    "flash": "y",
+    "hallway.": "r"
+   },
+   "sfx": [
+    {
+     "word": "hallway.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "typing",
+   "text": "I live alone. I'm typing this with every light on.",
+   "hl": {
+    "alone.": "r",
+    "light": "y"
+   }
+  },
+  {
+   "scene": "last",
+   "text": "And there's a new door on the calendar now. Number 27.",
+   "hl": {
+    "new": "y",
+    "door": "y",
+    "27.": "r"
+   },
+   "say": "And there's a new door on the calendar now. Number twenty-seven.",
+   "sfx": [
+    {
+     "word": "27.",
+     "type": "sting"
+    }
+   ]
+  }
+ ],
+ "format": "forum-story (A/B test 2026-12-20, original fiction)",
+ "youtube": {
+  "title": "I Found A 26th Door On My Advent Calendar 🎄😨 #shorts",
+  "description": "Every advent calendar has 24 doors. Mine has a 26th — and there was a photo of my house behind it. 🎄 Tonight door 25 was already open.\nAll stories are original fiction.\n#horrorstory #scarystories #creepy #3amstories #christmashorror #shorts",
+  "tags": [
+   "scary stories",
+   "3am stories",
+   "christmas horror story",
+   "advent calendar horror",
+   "creepy christmas",
+   "scary story narration",
+   "horror story",
+   "fearfiles"
+  ],
+  "first_comment": "What's behind door 27? 🎄👇 New 3 AM story every day."
+ },
+ "sources": []
+}
