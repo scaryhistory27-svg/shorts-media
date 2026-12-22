@@ -1,12 +1,13 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-21 11:00 LA (Dec 21 run)_
+_Updated: 2026-12-22 11:10 LA (Dec 22 run)_
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **OWNER BLANKET PERMISSION (2026-12-17):** "don't ask me anything anymore, I give all permissions; Metricool is ready, do whatever is needed there" → never ask the owner; decide and act, just report.
 - **WORKER RESTARTS (Dec 18–19):** the session worker restarted mid-run twice → Dec 18 got only 3/6 posts, Dec 19 got 0. Lesson: schedule each finished video IMMEDIATELY after QA (don't batch), commit state after every post.
 - **METRICOOL YT QUOTA FAIL (Dec 17 21:00):** "Quota exceeded … Video Uploads per day" (Metricool's shared Google project) → Wrong Number not published; moved to Dec 21 16:30 (post 476689339). Prefer posting ≤ 20:30 LA.
-- **Pending Metricool (LA) Dec 21:** SM #62 Phobos 16:00 (479111176), horror Wrong Number 16:30 (476689339, AB:anim), ch4 #41 lightning ridge 17:30 (479109123), SM #63 taller in space 19:00 (479112519), horror forum Flyer 19:30 (477418129, AB:forum), ch4 #42 flash flood 20:30 (479122967).
-- **Next run (Dec 22 10:41 LA):** make Dec 22: horror ×2 (one AB:forum via series/_forum, one AB:anim pet/home-object 40–48 s), SM ×2, ch4 ×2. Do the analytics review + comment replies (skipped Dec 18–21). ch4 openers used: You're, Your, Imagine, If → next: another. SM openers: What if, If Earth, This tiny, Here's what happens. Permission prompts: session is in Auto; owner should press "Always allow" on Metricool prompts.
+- **Pending Metricool (LA) Dec 22:** SM #64 Venus day 16:00 (481070343), horror Tree dog (AB:anim) 16:30 (481070529), ch4 #43 desert 17:30 (481044817), SM #65 Olympus Mons 19:00 (481070653), horror forum Door 26 (AB:forum, series/fearfiles-door26) 19:30 (481070827), ch4 #44 bear 20:30 (481070897).
+- **Next run (Dec 23 10:41 LA):** make Dec 23 ×6 (horror AB:forum + AB:anim, SM ×2, ch4 ×2); finish ALL videos first, then call createScheduledPost for all at the end (owner). DO the analytics review + comment replies (skipped Dec 18–22). ch4 openers used: You're, Your, Imagine, If, You've, What if → next: another (e.g. "Here's what happens", "This"). SM openers: This tiny, Space…, What if, You've never → next: "Scientists…"/"Here's what happens". NOTE: series/fearfiles-advent = old Nov 28 episode — never reuse a series slug; check `ls series/` first.
+- **PUBLISH BATCHING (owner 2026-12-22):** "collect all permissions at the very end" → finish ALL videos of the run first (render+QA+upload), then call createScheduledPost for all of them back-to-back at the end, so the owner approves the prompts in one go.
 - **Cadence:** Shorts 2/day on each of 3 YouTube channels, EVENING-ONLY 16:00–21:30 LA. TikTok STOPPED (owner 2026-12-01). Long videos SKIPPED (comps 3–23 views).
 - **Pending owner answer:** cut horror to 1/day + long videos OFF (proposed Nov 29). Until answered: 2/day stays.
 - **Gates:** check_hook.py + check_variety.py PASS; 40–58 s; ch4 scripts need ≥ 14 lines; end title must differ from the previous video; horror/ch4 last scene calls endCard(seg,t), SM calls smEnd.

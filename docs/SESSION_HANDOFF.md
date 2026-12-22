@@ -1,3 +1,8 @@
+## 2026-12-22 11:10 LA — Dec 22 run
+- 6/6 Shorts scheduled (ids in CURRENT_STATE). Owner asked to batch all Metricool calls at the end of a run (one approval burst) — done for 5 posts.
+- Fixed: new forum story was first built in series/fearfiles-advent (old published Nov 28 episode) → moved to series/fearfiles-door26, old files restored. fin.sh now quotes publish_time and stores notes (AB:anim/AB:forum).
+- Skipped (time/context): analytics review, comment replies, trend check — do them next run.
+
 ## 2026-12-21 11:00 LA — Dec 21 run
 - Scheduled: ch4 #41 (479109123), SM #62 (479111176), SM #63 (479112519); ch4 #42 flood 20:30 (479122967). Horror both already queued. Analytics/comments/Monday weekly skipped (context budget, slots first).
 
