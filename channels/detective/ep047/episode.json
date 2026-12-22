@@ -1,0 +1,164 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 0.98,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 47,
+ "title": "IT'S HAPPENING TO YOU · #44",
+ "stamp": "TRAIL · 6:40 PM",
+ "endTitle": "YOU MADE IT.",
+ "endSub": "Would you have run?",
+ "cover": {
+  "seg": 1,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "30 FEET.",
+   "DON'T RUN."
+  ],
+  "sub": "TRAIL · 6:40 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if a bear stepped onto your trail right now?",
+   "hl": {
+    "bear": "r",
+    "trail": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "stand",
+   "text": "Thirty feet away. It stands up and sniffs the air.",
+   "hl": {
+    "Thirty": "y",
+    "stands": "r"
+   },
+   "say": "Thirty feet away. It stands up, and sniffs the air."
+  },
+  {
+   "scene": "run",
+   "text": "Every nerve in your body screams: run.",
+   "hl": {
+    "run.": "r"
+   }
+  },
+  {
+   "scene": "horse",
+   "text": "Don't. A bear can run as fast as a racehorse.",
+   "hl": {
+    "Don't.": "r",
+    "racehorse.": "y"
+   },
+   "sfx": [
+    {
+     "word": "Don't.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "chase",
+   "text": "And running can make it chase you, like prey.",
+   "hl": {
+    "chase": "r",
+    "prey.": "r"
+   }
+  },
+  {
+   "scene": "curious",
+   "text": "Good news: standing up isn't an attack. It's curious.",
+   "hl": {
+    "isn't": "y",
+    "curious.": "y"
+   }
+  },
+  {
+   "scene": "talk",
+   "text": "So talk to it. Calm, low voice. Let it know you're human.",
+   "hl": {
+    "talk": "y",
+    "low": "y",
+    "human.": "y"
+   }
+  },
+  {
+   "scene": "big",
+   "text": "Raise your arms slowly. Look big.",
+   "hl": {
+    "Look": "y",
+    "big.": "y"
+   }
+  },
+  {
+   "scene": "back",
+   "text": "Then back away sideways. Slowly. Keep it in sight.",
+   "hl": {
+    "sideways.": "y",
+    "Slowly.": "y"
+   }
+  },
+  {
+   "scene": "tree",
+   "text": "Don't climb a tree. Bears climb better than you.",
+   "hl": {
+    "climb": "r",
+    "better": "r"
+   }
+  },
+  {
+   "scene": "charge",
+   "text": "If it charges, stand your ground and spray. Most charges stop short.",
+   "hl": {
+    "stand": "y",
+    "ground": "y",
+    "spray.": "y",
+    "short.": "y"
+   },
+   "sfx": [
+    {
+     "word": "charges,",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have run?",
+   "hl": {
+    "run?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What If A Bear Stepped Onto Your Trail Right Now? 🐻😨 #shorts",
+  "description": "Thirty feet away, it stands up and sniffs the air — and every nerve in your body says run. Don't. 🐻\n#survival #pov #bear #hiking #imagine #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "what to do if you see a bear",
+   "bear encounter",
+   "bear safety",
+   "don't run from a bear",
+   "hiking safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have run? 🐻👇"
+ },
+ "sources": [
+  "NPS Staying Safe Around Bears: don't run, bears can run as fast as a racehorse; running may trigger a chase",
+  "NPS: identify yourself by talking calmly so the bear knows you are human; a standing bear is usually curious, not threatening",
+  "NPS: wave arms slowly, look large; move away slowly and sideways to keep an eye on the bear; don't climb a tree (bears climb)",
+  "NPS: if a bear charges, stand your ground — many charges are bluffs; carry and know how to use bear spray"
+ ]
+}

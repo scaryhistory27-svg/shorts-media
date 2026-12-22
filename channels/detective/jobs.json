@@ -2475,6 +2475,41 @@
    "metricool_id": 481044817,
    "publish_time": "2026-12-22",
    "17:30": ""
+  },
+  "2026-12-22T20:30-its-happening-to-you-ep47": {
+   "id": "2026-12-22T20:30-its-happening-to-you-ep47",
+   "slot": "2026-12-22T20:30",
+   "series": "its-happening-to-you",
+   "episode": 47,
+   "title": "What If A Bear Stepped Onto Your Trail Right Now? 🐻😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-22T19:04:58Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-22T19:04:58Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-22T19:04:58Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-22T19:04:58Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-22T19:04:58Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-22T19:04:58Z",
+   "updated": "2026-12-22T19:04:58Z"
   }
  }
 }
