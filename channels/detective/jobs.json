@@ -2425,6 +2425,41 @@
    "metricool_id": 479122967,
    "publish_time": "2026-12-21",
    "20:30": ""
+  },
+  "2026-12-22T17:30-its-happening-to-you-ep46": {
+   "id": "2026-12-22T17:30-its-happening-to-you-ep46",
+   "slot": "2026-12-22T17:30",
+   "series": "its-happening-to-you",
+   "episode": 46,
+   "title": "You've Broken Down In The Desert. It's 115° 🏜️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-22T18:48:43Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-22T18:48:43Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-22T18:48:43Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-22T18:48:43Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-22T18:48:43Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-22T18:48:43Z",
+   "updated": "2026-12-22T18:48:43Z"
   }
  }
 }

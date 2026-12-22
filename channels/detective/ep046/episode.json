@@ -1,0 +1,163 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.06,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 46,
+ "title": "IT'S HAPPENING TO YOU · #43",
+ "stamp": "MOJAVE · 1:40 PM",
+ "endTitle": "YOU SURVIVED.",
+ "endSub": "Would you have saved that water?",
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "ONE BOTTLE.",
+   "115°F."
+  ],
+  "sub": "MOJAVE · 1:40 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've just broken down in the desert.",
+   "hl": {
+    "broken": "r",
+    "desert.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "signal",
+   "text": "It's 115 degrees. No signal. One bottle of water.",
+   "hl": {
+    "115": "r",
+    "degrees.": "r",
+    "One": "y",
+    "bottle": "y"
+   },
+   "say": "It's a hundred and fifteen degrees. No signal. One bottle of water."
+  },
+  {
+   "scene": "sweat",
+   "text": "In this heat, your body can sweat out about a liter every hour.",
+   "hl": {
+    "liter": "y",
+    "hour.": "r"
+   }
+  },
+  {
+   "scene": "sip",
+   "text": "Your first instinct? Save that water. Tiny sips only.",
+   "hl": {
+    "Save": "y",
+    "Tiny": "y",
+    "sips": "y"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "That's the mistake. Survival experts say: ration your sweat, not your water.",
+   "hl": {
+    "mistake.": "r",
+    "sweat,": "y",
+    "water.": "r"
+   },
+   "sfx": [
+    {
+     "word": "mistake.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "drink",
+   "text": "Drink when you're thirsty. Water in the bottle can't cool you down.",
+   "hl": {
+    "thirsty.": "y",
+    "cool": "y"
+   }
+  },
+  {
+   "scene": "stay",
+   "text": "Step one. Stay with the car. It's far easier to spot than you are.",
+   "hl": {
+    "Stay": "y",
+    "car.": "y",
+    "spot": "y"
+   }
+  },
+  {
+   "scene": "shade",
+   "text": "Step two. Sit in its shade. Not inside, where it's an oven.",
+   "hl": {
+    "shade.": "y",
+    "oven.": "r"
+   }
+  },
+  {
+   "scene": "cover",
+   "text": "Keep your shirt and hat on. Covered skin loses less water.",
+   "hl": {
+    "shirt": "y",
+    "hat": "y",
+    "less": "y"
+   }
+  },
+  {
+   "scene": "night",
+   "text": "If you must walk, wait for night. Never in the midday sun.",
+   "hl": {
+    "night.": "y",
+    "midday": "r"
+   }
+  },
+  {
+   "scene": "signalUp",
+   "text": "Raise the hood. Flash a mirror at any car or plane.",
+   "hl": {
+    "hood.": "y",
+    "mirror": "y",
+    "plane.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have saved that water?",
+   "hl": {
+    "honest.": "y",
+    "saved": "r"
+   }
+  }
+ ],
+ "sources": [
+  "US Army Survival (FM 21-76) / NPS desert safety: in hot conditions sweat loss can reach ~1 L/h or more; 'ration sweat, not water' — drink water rather than rationing it",
+  "NPS/BLM desert safety: stay with your vehicle (easier to find), rest in shade, avoid travel in midday heat; parked car interiors become far hotter than outside air",
+  "Keep skin covered (clothing reduces sweat evaporation loss); raise the hood as a distress signal; signal mirror for aircraft"
+ ],
+ "youtube": {
+  "title": "You've Broken Down In The Desert. It's 115° 🏜️😨 #shorts",
+  "description": "Mojave, 1:40 PM. No signal, one bottle of water — and your first instinct is exactly the wrong one. 🏜️\n#survival #pov #desert #imagine #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "desert survival",
+   "broken down in the desert",
+   "ration sweat not water",
+   "what to do if stranded in the desert",
+   "heat survival",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have saved that water? 🏜️👇"
+ }
+}
