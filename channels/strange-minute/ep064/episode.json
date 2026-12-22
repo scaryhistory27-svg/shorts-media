@@ -1,0 +1,165 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 64,
+ "title": "STRANGE MINUTE #64",
+ "stamp": "VENUS · DAY 1 OF 117",
+ "endTitle": "2-MONTH DAY?",
+ "endSub": "Worth the heat?",
+ "cta": {
+  "text": "A STRANGE MINUTE EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "1 DAY",
+   "> 1 YEAR"
+  ],
+  "sub": "ON VENUS"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if one day lasted longer than a whole year?",
+   "hl": {
+    "day": "y",
+    "longer": "r",
+    "year?": "y"
+   },
+   "speed": 1.15,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "venus",
+   "text": "On Venus, it does.",
+   "hl": {
+    "Venus,": "y"
+   }
+  },
+  {
+   "scene": "rotate",
+   "text": "Venus takes 243 Earth days to spin around just once.",
+   "hl": {
+    "243": "y",
+    "once.": "y"
+   },
+   "say": "Venus takes two hundred forty-three Earth days to spin around just once."
+  },
+  {
+   "scene": "orbit",
+   "text": "But it circles the Sun in only 225.",
+   "hl": {
+    "Sun": "y",
+    "225.": "r"
+   },
+   "say": "But it circles the Sun in only two hundred twenty-five."
+  },
+  {
+   "scene": "longer",
+   "text": "So one spin of Venus takes longer than its whole year.",
+   "hl": {
+    "longer": "r",
+    "year.": "y"
+   }
+  },
+  {
+   "scene": "backward",
+   "text": "And it spins backwards. The Sun rises in the west.",
+   "hl": {
+    "backwards.": "r",
+    "west.": "y"
+   },
+   "sfx": [
+    {
+     "word": "backwards.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "solar",
+   "text": "From one sunrise to the next takes about 117 Earth days.",
+   "hl": {
+    "sunrise": "y",
+    "117": "r"
+   },
+   "say": "From one sunrise to the next takes about a hundred seventeen Earth days."
+  },
+  {
+   "scene": "daylight",
+   "text": "That's nearly two months of daylight in a row.",
+   "hl": {
+    "two": "y",
+    "months": "y"
+   }
+  },
+  {
+   "scene": "night",
+   "text": "Then almost two months of night.",
+   "hl": {
+    "night.": "r"
+   }
+  },
+  {
+   "scene": "heat",
+   "text": "But you wouldn't enjoy it. The ground is about 900 degrees.",
+   "hl": {
+    "900": "r",
+    "degrees.": "r"
+   },
+   "say": "But you wouldn't enjoy it. The ground is about nine hundred degrees."
+  },
+  {
+   "scene": "lead",
+   "text": "That's hot enough to melt lead.",
+   "hl": {
+    "melt": "r",
+    "lead.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you trade a two-month day for that heat?",
+   "hl": {
+    "two-month": "y",
+    "heat?": "r"
+   }
+  }
+ ],
+ "sources": [
+  "NASA: Venus rotates once every 243 Earth days (retrograde) and orbits the Sun in 225 Earth days",
+  "NASA: because of the retrograde spin the Sun rises in the west; a Venus solar day (sunrise to sunrise) lasts ~117 Earth days",
+  "NASA: Venus surface ~900°F (465°C), hot enough to melt lead (lead melts at 621°F / 327°C)"
+ ],
+ "youtube": {
+  "title": "On Venus, One Day Is Longer Than A Year ☀️😳 #shorts",
+  "description": "Venus spins so slowly that one turn takes longer than its whole orbit — and the Sun rises in the west. ☀️👇\n#space #venus #science #astronomy #spacefacts #shorts",
+  "tags": [
+   "venus day longer than year",
+   "venus facts",
+   "sun rises in the west on venus",
+   "venus rotation",
+   "space facts",
+   "astronomy",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day ☀️ Would you take a 2-month day if it meant 900° heat? 👇"
+ }
+}

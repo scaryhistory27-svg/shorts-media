@@ -3429,6 +3429,41 @@
    "metricool_id": 479112519,
    "publish_time": "2026-12-21",
    "19:00": ""
+  },
+  "2026-12-22T14:30-strange-minute-ep64": {
+   "id": "2026-12-22T14:30-strange-minute-ep64",
+   "slot": "2026-12-22T14:30",
+   "series": "strange-minute",
+   "episode": 64,
+   "title": "On Venus, One Day Is Longer Than A Year ☀️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-22T18:57:40Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-22T18:57:41Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-22T18:57:41Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-22T18:57:41Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-22T18:57:41Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-22T18:57:40Z",
+   "updated": "2026-12-22T18:57:41Z"
   }
  }
 }
