@@ -1,0 +1,173 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 48,
+ "title": "IT'S HAPPENING TO YOU · #45",
+ "stamp": "HALLWAY · 2:07 AM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Would you have grabbed it?",
+ "cover": {
+  "seg": 2,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "IT'S HISSING.",
+   "2:07 AM."
+  ],
+  "sub": "HALLWAY · 2:07 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This small battery just started hissing in your hallway.",
+   "hl": {
+    "battery": "r",
+    "hissing": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "charging",
+   "text": "It's 2 AM. Your e-bike has been charging by the front door.",
+   "hl": {
+    "e-bike": "y",
+    "door.": "y"
+   },
+   "say": "It's two A.M. Your e-bike has been charging by the front door."
+  },
+  {
+   "scene": "swell",
+   "text": "The pack is swelling. It smells like burning plastic.",
+   "hl": {
+    "swelling.": "r",
+    "burning": "r"
+   }
+  },
+  {
+   "scene": "grab",
+   "text": "Your instinct? Grab it and throw it outside.",
+   "hl": {
+    "Grab": "y",
+    "outside.": "y"
+   }
+  },
+  {
+   "scene": "dont",
+   "text": "Don't. It's going into thermal runaway.",
+   "hl": {
+    "Don't.": "r",
+    "thermal": "r",
+    "runaway.": "r"
+   },
+   "sfx": [
+    {
+     "word": "Don't.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "domino",
+   "text": "One cell heats the next, like dominoes.",
+   "hl": {
+    "dominoes.": "y"
+   }
+  },
+  {
+   "scene": "flames",
+   "text": "In seconds, it can shoot out flames and toxic smoke.",
+   "hl": {
+    "flames": "r",
+    "toxic": "r"
+   },
+   "sfx": [
+    {
+     "word": "flames",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "blocked",
+   "text": "And it's sitting right by your only way out.",
+   "hl": {
+    "only": "r",
+    "out.": "r"
+   }
+  },
+  {
+   "scene": "out",
+   "text": "So go the other way. Wake everyone. Get out.",
+   "hl": {
+    "Wake": "y",
+    "Get": "y",
+    "out.": "y"
+   }
+  },
+  {
+   "scene": "close",
+   "text": "Close every door behind you. It slows the smoke.",
+   "hl": {
+    "Close": "y",
+    "door": "y",
+    "slows": "y"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Once you're outside, call 911.",
+   "hl": {
+    "outside,": "y",
+    "911.": "y"
+   },
+   "say": "Once you're outside, call nine-one-one."
+  },
+  {
+   "scene": "never",
+   "text": "And next time, never charge it overnight, or by your exit.",
+   "hl": {
+    "overnight,": "r",
+    "exit.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have grabbed it?",
+   "hl": {
+    "grabbed": "r",
+    "it?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "This Battery Just Started Hissing In Your Hallway 🔋😨 #shorts",
+  "description": "2:07 AM. Your e-bike has been charging by the front door all night — and now the pack is swelling. 🔋\n#survival #pov #imagine #firesafety #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "e-bike battery fire",
+   "lithium ion battery fire",
+   "thermal runaway",
+   "what to do if a battery catches fire",
+   "close before you doze",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have grabbed it? 🔋👇"
+ },
+ "sources": [
+  "FDNY / NYC 'Take Charge' lithium-ion safety: warning signs (heat, swelling, odd smell, hissing/popping, smoke); if a battery overheats or smokes, leave immediately, close the door and call 911; don't charge overnight or block exits",
+  "UL FSRI / NFPA: lithium-ion thermal runaway spreads cell to cell, can release flammable and toxic gases and jet flames within seconds",
+  "UL FSRI 'Close Before You Doze': a closed door slows fire and smoke spread"
+ ]
+}
