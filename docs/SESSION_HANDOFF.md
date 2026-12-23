@@ -1,3 +1,6 @@
+## 2026-12-23 (Dec 23 run)
+- Rescheduled 2 quota-failed posts (Door26, Bear) and made 4 new Shorts (SM #66 Christmas star, SM #67 Santa physics, horror Rabbit thump, ch4 #45 e-bike battery); all Metricool writes batched at the end (owner request). All posts before 19:00 LA because of the evening quota failures. Next run: verify the 6 Dec 23 posts published; ch4 ep40/41 (Dec 18) still unverified.
+
 ## 2026-12-23T18:42:52Z — auto checkpoint before context compaction
 
 ```

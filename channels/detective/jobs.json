@@ -2546,14 +2546,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T19:06:13Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-23T18:58:33Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T19:04:58Z",
-   "updated": "2026-12-22T19:06:13Z",
-   "metricool_id": 481070897,
-   "publish_time": "2026-12-22 20:30"
+   "updated": "2026-12-23T18:58:33Z",
+   "metricool_id": 482971237,
+   "publish_time": "2026-12-23 16:20",
+   "notes": "quota-failed Dec 22 20:30, rescheduled"
   },
   "2026-12-23T17:30-its-happening-to-you-ep48": {
    "id": "2026-12-23T17:30-its-happening-to-you-ep48",

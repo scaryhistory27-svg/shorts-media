@@ -3597,15 +3597,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T19:06:11Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-23T18:58:33Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:58:35Z",
-   "updated": "2026-12-22T19:06:11Z",
-   "metricool_id": 481070827,
-   "publish_time": "2026-12-22 19:30",
-   "notes": "AB:forum"
+   "updated": "2026-12-23T18:58:33Z",
+   "metricool_id": 482971186,
+   "publish_time": "2026-12-23 16:10",
+   "notes": "AB:forum; quota-failed Dec 22 19:30, rescheduled"
   },
   "2026-12-22T15:30-fearfiles-tree-ep1": {
    "id": "2026-12-22T15:30-fearfiles-tree-ep1",
