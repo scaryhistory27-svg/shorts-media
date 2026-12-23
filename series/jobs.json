@@ -3662,6 +3662,41 @@
    "notes": "AB:anim",
    "youtube_id": "ZE8rVuji1Fw",
    "youtube_url": "https://www.youtube.com/shorts/ZE8rVuji1Fw"
+  },
+  "2026-12-23T15:30-fearfiles-thump-ep1": {
+   "id": "2026-12-23T15:30-fearfiles-thump-ep1",
+   "slot": "2026-12-23T15:30",
+   "series": "fearfiles-thump",
+   "episode": 1,
+   "title": "My Rabbit Only Thumps When There's Danger. He's Facing Me 🐇😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-23T18:52:33Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-23T18:52:33Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-23T18:52:33Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-23T18:52:33Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-23T18:52:33Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-23T18:52:33Z",
+   "updated": "2026-12-23T18:52:33Z"
   }
  }
 }
