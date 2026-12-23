@@ -3575,6 +3575,41 @@
    "publish_time": "2026-12-22 19:00",
    "youtube_id": "FVQrR0m-QcQ",
    "youtube_url": "https://www.youtube.com/shorts/FVQrR0m-QcQ"
+  },
+  "2026-12-23T14:30-strange-minute-ep66": {
+   "id": "2026-12-23T14:30-strange-minute-ep66",
+   "slot": "2026-12-23T14:30",
+   "series": "strange-minute",
+   "episode": 66,
+   "title": "Scientists Think The Christmas Star Was Two Planets ⭐😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-23T18:55:45Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-23T18:55:45Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-23T18:55:45Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-23T18:55:46Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-23T18:55:46Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-23T18:55:45Z",
+   "updated": "2026-12-23T18:55:46Z"
   }
  }
 }

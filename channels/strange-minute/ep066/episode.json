@@ -1,0 +1,169 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 66,
+ "title": "STRANGE MINUTE #66",
+ "stamp": "NIGHT SKY · DEC 23",
+ "endTitle": "WAIT FOR 2080?",
+ "endSub": "Would you?",
+ "cta": {
+  "text": "SUBSCRIBE. A STRANGE MINUTE EVERY DAY.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 5,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THE CHRISTMAS STAR",
+   "WAS 2 PLANETS?"
+  ],
+  "sub": "JUPITER + SATURN"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists think the Christmas star was two planets.",
+   "hl": {
+    "Christmas": "y",
+    "star": "y",
+    "two": "r",
+    "planets.": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "loops",
+   "text": "Around 7 BC, Jupiter and Saturn met in the sky three times in one year.",
+   "hl": {
+    "Jupiter": "y",
+    "Saturn": "y",
+    "three": "r"
+   },
+   "say": "Around seven B.C., Jupiter and Saturn met in the sky three times in one year."
+  },
+  {
+   "scene": "kepler",
+   "text": "Johannes Kepler suggested this idea over 400 years ago.",
+   "hl": {
+    "Kepler": "y",
+    "400": "r"
+   },
+   "say": "Johannes Kepler suggested this idea over four hundred years ago."
+  },
+  {
+   "scene": "merge",
+   "text": "From Earth, two planets can line up and look like one bright light.",
+   "hl": {
+    "one": "y",
+    "bright": "y",
+    "light.": "y"
+   }
+  },
+  {
+   "scene": "y2020",
+   "text": "And we saw it happen in December 2020.",
+   "hl": {
+    "December": "y",
+    "2020.": "r"
+   },
+   "say": "And we saw it happen in December twenty-twenty."
+  },
+  {
+   "scene": "closest",
+   "text": "Jupiter and Saturn looked closer than they had in almost 400 years.",
+   "hl": {
+    "closer": "r",
+    "400": "y"
+   },
+   "say": "Jupiter and Saturn looked closer than they had in almost four hundred years.",
+   "sfx": [
+    {
+     "word": "closer",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "nick",
+   "text": "People called it the Christmas Star.",
+   "hl": {
+    "Christmas": "y",
+    "Star.": "y"
+   }
+  },
+  {
+   "scene": "suspects",
+   "text": "But the planets have rivals.",
+   "hl": {
+    "rivals.": "r"
+   }
+  },
+  {
+   "scene": "others",
+   "text": "A comet. An exploding star. Or Venus and Jupiter almost touching in 2 BC.",
+   "hl": {
+    "comet.": "y",
+    "exploding": "r",
+    "Venus": "y"
+   },
+   "say": "A comet. An exploding star. Or Venus and Jupiter almost touching in two B.C."
+  },
+  {
+   "scene": "unknown",
+   "text": "Nobody knows for sure.",
+   "hl": {
+    "Nobody": "r"
+   }
+  },
+  {
+   "scene": "y2080",
+   "text": "The next time Jupiter and Saturn get that close? 2080.",
+   "hl": {
+    "2080.": "r"
+   },
+   "say": "The next time Jupiter and Saturn get that close? Twenty-eighty."
+  },
+  {
+   "scene": "ask",
+   "text": "Would you wait that long to see it?",
+   "hl": {
+    "wait": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Kepler (1614) proposed the 7 BC triple conjunction of Jupiter and Saturn in Pisces as the Star of Bethlehem",
+  "NASA / EarthSky: 21 Dec 2020 great conjunction, 0.1° apart, closest since 1623, nicknamed the 'Christmas Star'; next similarly close conjunction 15 March 2080",
+  "Other proposed explanations: a comet, a nova/supernova, and the very close Venus–Jupiter conjunction of 17 June 2 BC"
+ ],
+ "youtube": {
+  "title": "Scientists Think The Christmas Star Was Two Planets ⭐😳 #shorts",
+  "description": "Around 7 BC, Jupiter and Saturn met three times in one year — and in 2020 they looked like a single star again. ⭐👇\n#space #christmasstar #science #astronomy #jupiter #shorts",
+  "tags": [
+   "christmas star",
+   "star of bethlehem science",
+   "jupiter saturn conjunction",
+   "great conjunction 2080",
+   "space facts",
+   "astronomy",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day ⭐ Planets, comet or exploding star — what's your guess? 👇"
+ }
+}
