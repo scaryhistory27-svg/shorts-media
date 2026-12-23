@@ -3669,7 +3669,7 @@
    "series": "fearfiles-thump",
    "episode": 1,
    "title": "My Rabbit Only Thumps When There's Danger. He's Facing Me 🐇😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3691,12 +3691,27 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-23T18:52:33Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-23T18:52:39Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-23T18:52:40Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-23T18:58:28Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:52:33Z",
-   "updated": "2026-12-23T18:52:33Z"
+   "updated": "2026-12-23T18:58:28Z",
+   "metricool_id": 482971446,
+   "publish_time": "2026-12-23 18:40",
+   "notes": "AB:anim"
   }
  }
 }
