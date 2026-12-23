@@ -1,3 +1,15 @@
+## 2026-12-23T18:42:52Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 66 jobs
+  done/scheduled: 2026-12-21T19:30-fearfiles-flyer-ep1  stage=published  title=I Found A Missing Poster For My Cat. She's On My Lap 🐈‍⬛😨 #shorts  url=https://www.youtube.com/shorts/s4x8LhHGnP0
+  done/scheduled: 2026-12-22T07:00-fearfiles-door26-ep1  stage=scheduled  title=I Found A 26th Door On My Advent Calendar 🎄😨 #shorts  url=-
+  done/scheduled: 2026-12-22T15:30-fearfiles-tree-ep1  stage=published  title=My Dog Won't Stop Watching Our Christmas Tree 🎄🐕 #shorts  url=https://www.youtube.com/shorts/ZE8rVuji1Fw
+  UNFINISHED: 2026-12-22T07:00-fearfiles-door26-ep1  stage=scheduled  status=active  retries=0
+2026-12-22T07:00-fearfiles-door26-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: 0b129f9 Dec 22 run: 6 Shorts scheduled, memory update
+```
+
 ## 2026-12-22 11:10 LA — Dec 22 run
 - 6/6 Shorts scheduled (ids in CURRENT_STATE). Owner asked to batch all Metricool calls at the end of a run (one approval burst) — done for 5 posts.
 - Fixed: new forum story was first built in series/fearfiles-advent (old published Nov 28 episode) → moved to series/fearfiles-door26, old files restored. fin.sh now quotes publish_time and stores notes (AB:anim/AB:forum).

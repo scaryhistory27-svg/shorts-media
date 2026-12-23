@@ -3285,8 +3285,8 @@
    "series": "fearfiles-upstairs",
    "episode": 1,
    "title": "My Sister Texted Me From Upstairs. She's Next To Me 📱😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3319,14 +3319,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-17T18:55:49Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:31Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T18:42:23Z",
-   "updated": "2026-12-17T18:55:49Z",
+   "updated": "2026-12-23T18:42:31Z",
    "metricool_id": 473345272,
-   "publish_time": "2026-12-17T18:00"
+   "publish_time": "2026-12-17T18:00",
+   "youtube_id": "Vxuf4Vf7uJE",
+   "youtube_url": "https://www.youtube.com/shorts/Vxuf4Vf7uJE"
   },
   "2026-12-17T21:00-fearfiles-wrongnumber-ep1": {
    "id": "2026-12-17T21:00-fearfiles-wrongnumber-ep1",
@@ -3334,8 +3340,8 @@
    "series": "fearfiles-wrongnumber",
    "episode": 1,
    "title": "Never Reply To A Wrong Number That Knows Your Name 📱😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3368,14 +3374,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-17T19:03:41Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T19:01:22Z",
-   "updated": "2026-12-17T19:03:41Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 473355407,
-   "publish_time": "2026-12-17T21:00"
+   "publish_time": "2026-12-17T21:00",
+   "youtube_id": "HoNWUyxubaE",
+   "youtube_url": "https://www.youtube.com/shorts/HoNWUyxubaE"
   },
   "2026-12-19T18:30-fearfiles-thermostat-ep1": {
    "id": "2026-12-19T18:30-fearfiles-thermostat-ep1",
@@ -3383,8 +3395,8 @@
    "series": "fearfiles-thermostat",
    "episode": 1,
    "title": "My Thermostat Says 2 People Are Home. I Live Alone 🌡️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3417,15 +3429,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T06:48:58Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:29Z",
-   "updated": "2026-12-20T06:48:58Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 476689071,
    "publish_time": "2026-12-20",
-   "16:30": ""
+   "16:30": "",
+   "youtube_id": "N04gIttLmnk",
+   "youtube_url": "https://www.youtube.com/shorts/N04gIttLmnk"
   },
   "2026-12-19T21:30-fearfiles-snowplow-ep1": {
    "id": "2026-12-19T21:30-fearfiles-snowplow-ep1",
@@ -3433,8 +3451,8 @@
    "series": "fearfiles-snowplow",
    "episode": 1,
    "title": "Never Open The Door For The Snowplow Driver ❄️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3467,15 +3485,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T06:49:02Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:35Z",
-   "updated": "2026-12-20T06:49:02Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 476689182,
    "publish_time": "2026-12-20",
-   "19:30": ""
+   "19:30": "",
+   "youtube_id": "HmfWFfE6WV0",
+   "youtube_url": "https://www.youtube.com/shorts/HmfWFfE6WV0"
   },
   "2026-12-21T19:30-fearfiles-flyer-ep1": {
    "id": "2026-12-21T19:30-fearfiles-flyer-ep1",
@@ -3483,8 +3507,8 @@
    "series": "fearfiles-flyer",
    "episode": 1,
    "title": "I Found A Missing Poster For My Cat. She's On My Lap 🐈‍⬛😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3517,15 +3541,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T19:45:21Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T19:44:00Z",
-   "updated": "2026-12-20T19:45:21Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 477418129,
    "publish_time": "2026-12-21",
-   "19:30": ""
+   "19:30": "",
+   "youtube_id": "s4x8LhHGnP0",
+   "youtube_url": "https://www.youtube.com/shorts/s4x8LhHGnP0"
   },
   "2026-12-22T07:00-fearfiles-door26-ep1": {
    "id": "2026-12-22T07:00-fearfiles-door26-ep1",
@@ -3583,8 +3613,8 @@
    "series": "fearfiles-tree",
    "episode": 1,
    "title": "My Dog Won't Stop Watching Our Christmas Tree 🎄🐕 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3617,15 +3647,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T19:06:06Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T19:01:34Z",
-   "updated": "2026-12-22T19:06:06Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 481070529,
    "publish_time": "2026-12-22 16:30",
-   "notes": "AB:anim"
+   "notes": "AB:anim",
+   "youtube_id": "ZE8rVuji1Fw",
+   "youtube_url": "https://www.youtube.com/shorts/ZE8rVuji1Fw"
   }
  }
 }
