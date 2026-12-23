@@ -2232,8 +2232,8 @@
    "series": "its-happening-to-you",
    "episode": 42,
    "title": "Your CO Alarm Is Going Off At 3 AM 🚨😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2266,15 +2266,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T18:48:48Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T18:48:14Z",
-   "updated": "2026-12-20T18:48:48Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 477354324,
    "publish_time": "2026-12-20",
-   "17:30": ""
+   "17:30": "",
+   "youtube_id": "1vj4yNSXe58",
+   "youtube_url": "https://www.youtube.com/shorts/1vj4yNSXe58"
   },
   "2026-12-20T20:30-its-happening-to-you-ep43": {
    "id": "2026-12-20T20:30-its-happening-to-you-ep43",
@@ -2282,8 +2288,8 @@
    "series": "its-happening-to-you",
    "episode": 43,
    "title": "A Power Line Just Fell On Your Car ⚡😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2316,15 +2322,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T18:51:58Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T18:51:22Z",
-   "updated": "2026-12-20T18:51:58Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 477357923,
    "publish_time": "2026-12-20",
-   "20:30": ""
+   "20:30": "",
+   "youtube_id": "vakDjJlIB7w",
+   "youtube_url": "https://www.youtube.com/shorts/vakDjJlIB7w"
   },
   "2026-12-21T17:30-its-happening-to-you-ep44": {
    "id": "2026-12-21T17:30-its-happening-to-you-ep44",
@@ -2332,8 +2344,8 @@
    "series": "its-happening-to-you",
    "episode": 44,
    "title": "Imagine Your Hair Stands Up On A Mountain Ridge ⚡😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2366,15 +2378,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-21T18:52:23Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T18:51:49Z",
-   "updated": "2026-12-21T18:52:23Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 479109123,
    "publish_time": "2026-12-21",
-   "17:30": ""
+   "17:30": "",
+   "youtube_id": "Eb1C8_8G9MY",
+   "youtube_url": "https://www.youtube.com/shorts/Eb1C8_8G9MY"
   },
   "2026-12-21T20:30-its-happening-to-you-ep45": {
    "id": "2026-12-21T20:30-its-happening-to-you-ep45",
@@ -2382,8 +2400,8 @@
    "series": "its-happening-to-you",
    "episode": 45,
    "title": "If The Road Is Underwater, Never Drive In 🌊🚗 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2416,15 +2434,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-21T19:01:05Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T19:00:28Z",
-   "updated": "2026-12-21T19:01:05Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 479122967,
    "publish_time": "2026-12-21",
-   "20:30": ""
+   "20:30": "",
+   "youtube_id": "2xKOoXfpSEs",
+   "youtube_url": "https://www.youtube.com/shorts/2xKOoXfpSEs"
   },
   "2026-12-22T17:30-its-happening-to-you-ep46": {
    "id": "2026-12-22T17:30-its-happening-to-you-ep46",
@@ -2432,8 +2456,8 @@
    "series": "its-happening-to-you",
    "episode": 46,
    "title": "You've Broken Down In The Desert. It's 115° 🏜️😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2466,15 +2490,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T18:49:44Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:48:43Z",
-   "updated": "2026-12-22T18:49:44Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 481044817,
    "publish_time": "2026-12-22",
-   "17:30": ""
+   "17:30": "",
+   "youtube_id": "71UX9L4Fisw",
+   "youtube_url": "https://www.youtube.com/shorts/71UX9L4Fisw"
   },
   "2026-12-22T20:30-its-happening-to-you-ep47": {
    "id": "2026-12-22T20:30-its-happening-to-you-ep47",

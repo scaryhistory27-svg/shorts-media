@@ -3137,8 +3137,8 @@
    "series": "strange-minute",
    "episode": 57,
    "title": "What If Earth's Oxygen Suddenly Doubled? 🔥😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3171,14 +3171,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-17T18:42:16Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T14:47:58Z",
-   "updated": "2026-12-17T18:42:16Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 473327038,
-   "publish_time": "2026-12-17T16:00"
+   "publish_time": "2026-12-17T16:00",
+   "youtube_id": "lOFOOmWhnek",
+   "youtube_url": "https://www.youtube.com/shorts/lOFOOmWhnek"
   },
   "2026-12-18T17:00-strange-minute-ep59": {
    "id": "2026-12-18T17:00-strange-minute-ep59",
@@ -3186,8 +3192,8 @@
    "series": "strange-minute",
    "episode": 59,
    "title": "What If The Moon Never Lost Its Air? 🌙😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3220,15 +3226,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-17T19:26:49Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-17T19:24:45Z",
-   "updated": "2026-12-17T19:26:49Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 473386209,
    "publish_time": "2026-12-18",
-   "17:00": ""
+   "17:00": "",
+   "youtube_id": "zqPW0wasne4",
+   "youtube_url": "https://www.youtube.com/shorts/zqPW0wasne4"
   },
   "2026-12-19T16:00-strange-minute-ep60": {
    "id": "2026-12-19T16:00-strange-minute-ep60",
@@ -3236,8 +3248,8 @@
    "series": "strange-minute",
    "episode": 60,
    "title": "What If Our Sun Were A Red Dwarf? 🔴😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3270,15 +3282,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T06:49:04Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-19T18:42:40Z",
-   "updated": "2026-12-20T06:49:04Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 476689148,
    "publish_time": "2026-12-20",
-   "16:00": ""
+   "16:00": "",
+   "youtube_id": "fbzHmO6G3rw",
+   "youtube_url": "https://www.youtube.com/shorts/fbzHmO6G3rw"
   },
   "2026-12-20T19:30-strange-minute-ep61": {
    "id": "2026-12-20T19:30-strange-minute-ep61",
@@ -3286,8 +3304,8 @@
    "series": "strange-minute",
    "episode": 61,
    "title": "If Earth Had No Tilt, Winter Would Vanish 🌍❄️ #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3320,15 +3338,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-20T18:55:13Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-20T18:53:21Z",
-   "updated": "2026-12-20T18:55:13Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 477361643,
    "publish_time": "2026-12-20",
-   "19:00": ""
+   "19:00": "",
+   "youtube_id": "KRgQ_OBXu9s",
+   "youtube_url": "https://www.youtube.com/shorts/KRgQ_OBXu9s"
   },
   "2026-12-21T16:00-strange-minute-ep62": {
    "id": "2026-12-21T16:00-strange-minute-ep62",
@@ -3336,8 +3360,8 @@
    "series": "strange-minute",
    "episode": 62,
    "title": "This Tiny Moon Is Falling Into Mars 🔴😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3370,15 +3394,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-21T18:53:37Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T18:52:57Z",
-   "updated": "2026-12-21T18:53:37Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 479111176,
    "publish_time": "2026-12-21",
-   "16:00": ""
+   "16:00": "",
+   "youtube_id": "tvHKqfyNrGE",
+   "youtube_url": "https://www.youtube.com/shorts/tvHKqfyNrGE"
   },
   "2026-12-21T18:30-strange-minute-ep63": {
    "id": "2026-12-21T18:30-strange-minute-ep63",
@@ -3386,8 +3416,8 @@
    "series": "strange-minute",
    "episode": 63,
    "title": "Space Makes You 2 Inches Taller… But There's A Catch 🚀😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3420,15 +3450,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-21T18:54:29Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-21T18:53:58Z",
-   "updated": "2026-12-21T18:54:29Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 479112519,
    "publish_time": "2026-12-21",
-   "19:00": ""
+   "19:00": "",
+   "youtube_id": "Spjo06NH1g4",
+   "youtube_url": "https://www.youtube.com/shorts/Spjo06NH1g4"
   },
   "2026-12-22T14:30-strange-minute-ep64": {
    "id": "2026-12-22T14:30-strange-minute-ep64",
@@ -3436,8 +3472,8 @@
    "series": "strange-minute",
    "episode": 64,
    "title": "On Venus, One Day Is Longer Than A Year ☀️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3470,14 +3506,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T19:06:04Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:57:40Z",
-   "updated": "2026-12-22T19:06:04Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 481070343,
-   "publish_time": "2026-12-22 16:00"
+   "publish_time": "2026-12-22 16:00",
+   "youtube_id": "0iSN5OmjMlQ",
+   "youtube_url": "https://www.youtube.com/shorts/0iSN5OmjMlQ"
   },
   "2026-12-22T18:30-strange-minute-ep65": {
    "id": "2026-12-22T18:30-strange-minute-ep65",
@@ -3485,8 +3527,8 @@
    "series": "strange-minute",
    "episode": 65,
    "title": "This Volcano On Mars Is 3x Taller Than Everest 🌋😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3519,14 +3561,20 @@
     {
      "stage": "scheduled",
      "at": "2026-12-22T19:06:09Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-23T18:42:32Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:57:46Z",
-   "updated": "2026-12-22T19:06:09Z",
+   "updated": "2026-12-23T18:42:32Z",
    "metricool_id": 481070653,
-   "publish_time": "2026-12-22 19:00"
+   "publish_time": "2026-12-22 19:00",
+   "youtube_id": "FVQrR0m-QcQ",
+   "youtube_url": "https://www.youtube.com/shorts/FVQrR0m-QcQ"
   }
  }
 }
