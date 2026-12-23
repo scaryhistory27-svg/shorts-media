@@ -3582,7 +3582,7 @@
    "series": "strange-minute",
    "episode": 66,
    "title": "Scientists Think The Christmas Star Was Two Planets ⭐😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3604,12 +3604,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-23T18:55:46Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-23T18:55:51Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-23T18:55:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:55:45Z",
-   "updated": "2026-12-23T18:55:46Z"
+   "updated": "2026-12-23T18:55:51Z"
+  },
+  "2026-12-23T18:30-strange-minute-ep67": {
+   "id": "2026-12-23T18:30-strange-minute-ep67",
+   "slot": "2026-12-23T18:30",
+   "series": "strange-minute",
+   "episode": 67,
+   "title": "Santa Would Need To Fly 13,000x The Speed Of Sound 🎅😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-23T18:57:18Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-23T18:57:18Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-23T18:57:18Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-23T18:57:18Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-23T18:57:18Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-23T18:57:18Z",
+   "updated": "2026-12-23T18:57:18Z"
   }
  }
 }

@@ -1,0 +1,174 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 67,
+ "title": "STRANGE MINUTE #67",
+ "stamp": "DEC 24 · 31 HOURS",
+ "endTitle": "HOW DOES HE DO IT?",
+ "endSub": "Your theory?",
+ "cta": {
+  "text": "A STRANGE MINUTE EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "4,000 KM",
+   "PER SECOND"
+  ],
+  "sub": "SANTA'S REAL SPEED"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what happens if Santa delivers in one night.",
+   "hl": {
+    "Santa": "y",
+    "one": "r",
+    "night.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "homes",
+   "text": "Say he visits 500 million homes.",
+   "hl": {
+    "500": "y",
+    "million": "y"
+   },
+   "say": "Say he visits five hundred million homes."
+  },
+  {
+   "scene": "zones",
+   "text": "Thanks to time zones, he gets about 31 hours of night.",
+   "hl": {
+    "time": "y",
+    "zones,": "y",
+    "31": "r"
+   },
+   "say": "Thanks to time zones, he gets about thirty-one hours of night."
+  },
+  {
+   "scene": "persec",
+   "text": "That's over 4,000 homes every second.",
+   "hl": {
+    "4,000": "r",
+    "second.": "y"
+   },
+   "say": "That's over four thousand homes every second."
+  },
+  {
+   "scene": "speed",
+   "text": "Homes are far apart. He'd fly about 4,000 kilometers per second.",
+   "hl": {
+    "4,000": "r",
+    "kilometers": "y"
+   },
+   "say": "Homes are far apart. He'd fly about four thousand kilometers per second.",
+   "sfx": [
+    {
+     "word": "fly",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "sound",
+   "text": "More than 13,000 times the speed of sound.",
+   "hl": {
+    "13,000": "r",
+    "sound.": "y"
+   },
+   "say": "More than thirteen thousand times the speed of sound."
+  },
+  {
+   "scene": "boom",
+   "text": "Every rooftop would get a sonic boom.",
+   "hl": {
+    "sonic": "r",
+    "boom.": "r"
+   },
+   "sfx": [
+    {
+     "word": "boom.",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "plasma",
+   "text": "And the air in front would get so hot, it turns into glowing plasma.",
+   "hl": {
+    "hot,": "r",
+    "plasma.": "y"
+   }
+  },
+  {
+   "scene": "plasma",
+   "text": "Even the reindeer would burn up in a fraction of a second.",
+   "hl": {
+    "burn": "r",
+    "fraction": "y"
+   }
+  },
+  {
+   "scene": "stop",
+   "text": "He'd get about a quarter of a millisecond per house.",
+   "hl": {
+    "quarter": "y",
+    "millisecond": "r"
+   }
+  },
+  {
+   "scene": "cookies",
+   "text": "Milk and cookies? Not a chance.",
+   "hl": {
+    "cookies?": "y",
+    "Not": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So how do you think he really does it?",
+   "hl": {
+    "really": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Assumption stated on screen: 500 million homes; Earth's rotation + time zones give ~31 hours of darkness on Dec 24–25 (classic estimate)",
+  "500e6 / (31 h × 3600 s) ≈ 4,480 homes per second → ~0.22 ms per home",
+  "Assuming ~1 km between stops: ~4,000–4,500 km/s ≈ 13,000× the speed of sound (343 m/s); objects at only ~8 km/s (re-entry) already heat air into glowing plasma"
+ ],
+ "youtube": {
+  "title": "Santa Would Need To Fly 13,000x The Speed Of Sound 🎅😳 #shorts",
+  "description": "500 million homes, about 31 hours of night — here's the real math of one Christmas Eve. 🎅👇\n#christmas #santa #science #physics #whatif #shorts",
+  "tags": [
+   "how fast does santa fly",
+   "santa physics",
+   "santa speed",
+   "christmas science",
+   "sonic boom",
+   "physics",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day 🎅 Magic, time freeze or a million helpers — what's your theory? 👇"
+ }
+}
