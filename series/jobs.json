@@ -3601,15 +3601,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-23T18:58:33Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-24T22:10:40Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:58:35Z",
-   "updated": "2026-12-23T18:58:33Z",
-   "metricool_id": 482971186,
-   "publish_time": "2026-12-23 16:10",
-   "notes": "AB:forum; quota-failed Dec 22 19:30, rescheduled"
+   "updated": "2026-12-24T22:10:40Z",
+   "metricool_id": 484867785,
+   "publish_time": "2026-12-24 17:10",
+   "notes": "AB:forum; quota-failed Dec 22+23, moved"
   },
   "2026-12-22T15:30-fearfiles-tree-ep1": {
    "id": "2026-12-22T15:30-fearfiles-tree-ep1",
@@ -3707,15 +3711,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-23T18:58:28Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-24T22:10:39Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:52:33Z",
-   "updated": "2026-12-23T18:58:28Z",
-   "metricool_id": 482971446,
-   "publish_time": "2026-12-23 18:40",
-   "notes": "AB:anim"
+   "updated": "2026-12-24T22:10:39Z",
+   "metricool_id": 484867633,
+   "publish_time": "2026-12-24 14:40",
+   "notes": "AB:anim; quota-failed Dec 23, moved"
   }
  }
 }

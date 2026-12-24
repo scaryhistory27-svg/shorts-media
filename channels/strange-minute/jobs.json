@@ -3616,14 +3616,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-23T18:58:23Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-24T22:10:40Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:55:45Z",
-   "updated": "2026-12-23T18:58:23Z",
-   "metricool_id": 482971311,
-   "publish_time": "2026-12-23 16:00"
+   "updated": "2026-12-24T22:10:40Z",
+   "metricool_id": 484867749,
+   "publish_time": "2026-12-24 17:00",
+   "notes": "quota-failed Dec 23, moved"
   },
   "2026-12-23T18:30-strange-minute-ep67": {
    "id": "2026-12-23T18:30-strange-minute-ep67",
@@ -3665,14 +3670,19 @@
     {
      "stage": "scheduled",
      "at": "2026-12-23T18:58:25Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-24T22:10:40Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:57:18Z",
-   "updated": "2026-12-23T18:58:25Z",
-   "metricool_id": 482971377,
-   "publish_time": "2026-12-23 18:30"
+   "updated": "2026-12-24T22:10:40Z",
+   "metricool_id": 484867514,
+   "publish_time": "2026-12-24 14:30",
+   "notes": "quota-failed Dec 23, moved"
   }
  }
 }

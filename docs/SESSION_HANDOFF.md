@@ -1,3 +1,6 @@
+## 2026-12-24 (Dec 24 run)
+- All 6 Dec 23 posts failed with Metricool YouTube quota (even 16:00). Worker restart cost 3.5 h. Rescheduled the 6 finished videos to Dec 24 14:30–17:20 LA; no new production today. Slots of Dec 24 filled by these reposts.
+
 ## 2026-12-23 (Dec 23 run)
 - Rescheduled 2 quota-failed posts (Door26, Bear) and made 4 new Shorts (SM #66 Christmas star, SM #67 Santa physics, horror Rabbit thump, ch4 #45 e-bike battery); all Metricool writes batched at the end (owner request). All posts before 19:00 LA because of the evening quota failures. Next run: verify the 6 Dec 23 posts published; ch4 ep40/41 (Dec 18) still unverified.
 
