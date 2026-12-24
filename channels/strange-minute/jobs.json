@@ -3636,8 +3636,8 @@
    "series": "strange-minute",
    "episode": 67,
    "title": "Santa Would Need To Fly 13,000x The Speed Of Sound 🎅😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3674,15 +3674,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-24T22:10:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-24T22:33:59Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:57:18Z",
-   "updated": "2026-12-24T22:10:40Z",
+   "updated": "2026-12-24T22:33:59Z",
    "metricool_id": 484867514,
    "publish_time": "2026-12-24 14:30",
-   "notes": "quota-failed Dec 23, moved"
+   "notes": "quota-failed Dec 23, moved",
+   "youtube_id": "GxpbEeH0nz4",
+   "youtube_url": "https://www.youtube.com/shorts/GxpbEeH0nz4"
   }
  }
 }
