@@ -1,0 +1,166 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 50,
+ "title": "IT'S HAPPENING TO YOU · #47",
+ "stamp": "ROOM 1214 · 3:12 AM",
+ "endTitle": "YOU GOT OUT.",
+ "endSub": "Hot door — would you have opened it?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "SMOKE UNDER",
+   "YOUR DOOR."
+  ],
+  "sub": "ROOM 1214 · 3:12 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your room is filling with smoke. In a hotel.",
+   "hl": {
+    "smoke.": "r",
+    "hotel.": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "alarm",
+   "text": "It's 3 AM. The alarm is screaming in the hallway.",
+   "hl": {
+    "3": "r",
+    "alarm": "y",
+    "hallway.": "r"
+   },
+   "say": "It's three A.M. The alarm is screaming in the hallway."
+  },
+  {
+   "scene": "panic",
+   "text": "Your instinct is to throw the door open and run.",
+   "hl": {
+    "throw": "r",
+    "run.": "r"
+   },
+   "sfx": [
+    {
+     "word": "run.",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "hand",
+   "text": "First, touch the door with the back of your hand.",
+   "hl": {
+    "back": "y",
+    "hand.": "y"
+   }
+  },
+  {
+   "scene": "hot",
+   "text": "If it's hot, fire is right outside. Stay in.",
+   "hl": {
+    "hot,": "r",
+    "Stay": "y",
+    "in.": "y"
+   },
+   "sfx": [
+    {
+     "word": "hot,",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "seal",
+   "text": "Stuff wet towels under the door to block the smoke.",
+   "hl": {
+    "wet": "y",
+    "towels": "y"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 and tell them your room number.",
+   "hl": {
+    "911": "y",
+    "room": "y",
+    "number.": "y"
+   },
+   "say": "Call nine-one-one and tell them your room number."
+  },
+  {
+   "scene": "window",
+   "text": "Then signal from the window so firefighters see you.",
+   "hl": {
+    "signal": "y",
+    "window": "y"
+   }
+  },
+  {
+   "scene": "cool",
+   "text": "If the door is cool, go out low, under the smoke.",
+   "hl": {
+    "cool,": "y",
+    "low,": "y"
+   }
+  },
+  {
+   "scene": "stairs",
+   "text": "Take the stairs. Never the elevator.",
+   "hl": {
+    "stairs.": "y",
+    "Never": "r",
+    "elevator.": "r"
+   }
+  },
+  {
+   "scene": "count",
+   "text": "That's why you count the doors to the exit when you check in.",
+   "hl": {
+    "count": "y",
+    "exit": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, hot door. Would you have opened it?",
+   "hl": {
+    "opened": "r",
+    "it?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your Hotel Room Is Filling With Smoke At 3 AM 🏨😨 #shorts",
+  "description": "3:12 AM. The alarm is screaming and smoke is pouring under your hotel door. Most people make the deadly move first. 🏨\n#survival #pov #imagine #firesafety #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "hotel fire safety",
+   "what to do in a hotel fire",
+   "smoke under door",
+   "touch the door with back of hand",
+   "fire escape tips",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have opened that door? 🏨👇"
+ },
+ "sources": [
+  "NFPA / U.S. Fire Administration hotel fire safety: feel the door with the back of your hand; if hot, stay in the room, put wet towels under the door, call 911/front desk with your room number, signal from the window",
+  "If the door is cool, open slowly, stay low under smoke, use the stairs — never the elevator; count doors to the nearest exit when you check in (USFA)"
+ ]
+}
