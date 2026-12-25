@@ -3702,7 +3702,7 @@
    "series": "strange-minute",
    "episode": 68,
    "title": "You're Closer To The Sun Right Now Than In July ☀️😳 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3732,12 +3732,21 @@
     {
      "stage": "scheduling",
      "at": "2026-12-25T18:54:46Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-25T19:59:02Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:42Z",
-   "updated": "2026-12-25T18:54:46Z"
+   "updated": "2026-12-25T19:59:02Z",
+   "metricool_id": 485918125,
+   "publish_time": "2026-12-25 13:00 LA",
+   "notes": "uploaded",
+   "early": "",
+   "(quota)": ""
   },
   "2026-12-25T18:30-strange-minute-ep69": {
    "id": "2026-12-25T18:30-strange-minute-ep69",
@@ -3745,7 +3754,7 @@
    "series": "strange-minute",
    "episode": 69,
    "title": "Why Every Snowflake Has Exactly Six Arms ❄️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3767,12 +3776,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-25T18:59:01Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-25T18:59:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-25T18:59:05Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:59:00Z",
-   "updated": "2026-12-25T18:59:01Z"
+   "updated": "2026-12-25T18:59:05Z"
   }
  }
 }
