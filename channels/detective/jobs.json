@@ -2648,7 +2648,7 @@
    "series": "its-happening-to-you",
    "episode": 49,
    "title": "You're Choking On Dinner. Nobody Else Is Home 😨🍽️ #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2678,12 +2678,21 @@
     {
      "stage": "scheduling",
      "at": "2026-12-25T18:50:20Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-25T19:59:04Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:50:15Z",
-   "updated": "2026-12-25T18:50:20Z"
+   "updated": "2026-12-25T19:59:04Z",
+   "metricool_id": 485948795,
+   "publish_time": "2026-12-25 13:10 LA",
+   "notes": "uploaded",
+   "early": "",
+   "(quota)": ""
   },
   "2026-12-25T20:30-its-happening-to-you-ep50": {
    "id": "2026-12-25T20:30-its-happening-to-you-ep50",
@@ -2691,7 +2700,7 @@
    "series": "its-happening-to-you",
    "episode": 50,
    "title": "Your Hotel Room Is Filling With Smoke At 3 AM 🏨😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -2713,12 +2722,20 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-25T18:54:04Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-25T18:54:08Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-25T18:54:08Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:04Z",
-   "updated": "2026-12-25T18:54:04Z"
+   "updated": "2026-12-25T18:54:08Z"
   }
  }
 }
