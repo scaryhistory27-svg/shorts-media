@@ -1,0 +1,175 @@
+{
+ "series": "FearFiles: Pip's Wheel",
+ "episode": 1,
+ "title": "FEARFILES: PIP'S WHEEL",
+ "stamp": "BEDROOM · 3:04 AM",
+ "endTitle": "WHO RAN?",
+ "endSub": "It stepped off.",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts",
+  "description": "Every night at 3:04 his wheel spins — while he's asleep in his bedding. Last night I sprinkled flour. 🐹\n#horrorstory #scary #creepy #hamster #petsofyoutube #shorts",
+  "tags": [
+   "hamster horror",
+   "creepy pet story",
+   "scary stories",
+   "horror story",
+   "animated horror",
+   "3am horror",
+   "hamster wheel",
+   "fearfiles"
+  ],
+  "first_comment": "What stepped off the wheel? 🐹👀 New case every day."
+ },
+ "cover": {
+  "seg": 3,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "THE WHEEL SPINS.",
+   "HE'S ASLEEP."
+  ],
+  "sub": "3:04 AM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never ignore a hamster wheel spinning at 3 AM.",
+   "hl": {
+    "Never": "r",
+    "wheel": "y",
+    "3": "r",
+    "AM.": "r"
+   },
+   "speed": 1.35,
+   "say": "Never ignore a hamster wheel spinning at three A.M.",
+   "sfx": []
+  },
+  {
+   "scene": "pip",
+   "text": "My hamster Pip is tiny. He sleeps all night in his bedding.",
+   "hl": {
+    "Pip": "y",
+    "sleeps": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "night",
+   "text": "But every night at 3:04, his wheel starts spinning.",
+   "hl": {
+    "3:04,": "r",
+    "spinning.": "r"
+   },
+   "speed": 0.9,
+   "say": "But every night at three-oh-four, his wheel starts spinning.",
+   "sfx": []
+  },
+  {
+   "scene": "asleep",
+   "text": "Fast. Squeaking. While Pip is curled up asleep.",
+   "hl": {
+    "Fast.": "r",
+    "asleep.": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "Squeaking.",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "camera",
+   "text": "So I set up a night camera on the cage.",
+   "hl": {
+    "camera": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "footage",
+   "text": "The wheel spins for ten minutes. It's empty.",
+   "hl": {
+    "empty.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "flour",
+   "text": "Last night, I sprinkled flour around the cage.",
+   "hl": {
+    "flour": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "prints",
+   "text": "This morning there were tiny footprints. Leading out.",
+   "hl": {
+    "footprints.": "r",
+    "out.": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "footprints.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "bed",
+   "text": "Across the floor. Up my blanket.",
+   "hl": {
+    "blanket.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "pillow",
+   "text": "They stopped on my pillow, in a circle.",
+   "hl": {
+    "pillow,": "r",
+    "circle.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "tonight",
+   "text": "Tonight, Pip is wide awake, staring at the wheel.",
+   "hl": {
+    "awake,": "y",
+    "staring": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "stop",
+   "text": "And it just stopped spinning.",
+   "hl": {
+    "stopped": "r",
+    "spinning.": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "stopped",
+     "type": "sting"
+    }
+   ]
+  }
+ ]
+}

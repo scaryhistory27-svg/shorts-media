@@ -3734,6 +3734,41 @@
    "notes": "AB:anim; quota-failed Dec 23, moved",
    "youtube_id": "l7wDNS8Qw_U",
    "youtube_url": "https://www.youtube.com/shorts/l7wDNS8Qw_U"
+  },
+  "2026-12-25T15:30-fearfiles-hamster-ep1": {
+   "id": "2026-12-25T15:30-fearfiles-hamster-ep1",
+   "slot": "2026-12-25T15:30",
+   "series": "fearfiles-hamster",
+   "episode": 1,
+   "title": "Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-25T18:57:51Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-25T18:57:51Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-25T18:57:51Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-25T18:57:51Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-25T18:57:51Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-25T18:57:51Z",
+   "updated": "2026-12-25T18:57:51Z"
   }
  }
 }
