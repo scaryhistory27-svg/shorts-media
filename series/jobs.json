@@ -3563,8 +3563,8 @@
    "series": "fearfiles-door26",
    "episode": 1,
    "title": "I Found A 26th Door On My Advent Calendar 🎄😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3609,15 +3609,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T18:42:56Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-25T19:59:06Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T18:58:35Z",
-   "updated": "2026-12-25T18:42:56Z",
+   "updated": "2026-12-25T19:59:06Z",
    "metricool_id": 485864374,
    "publish_time": "2026-12-25 11:20",
-   "notes": "AB:forum; quota-failed Dec 22+23, moved"
+   "notes": "AB:forum; quota-failed Dec 22+23, moved",
+   "youtube_id": "0_BJ1OjkDOQ",
+   "youtube_url": "https://www.youtube.com/shorts/0_BJ1OjkDOQ"
   },
   "2026-12-22T15:30-fearfiles-tree-ep1": {
    "id": "2026-12-22T15:30-fearfiles-tree-ep1",
@@ -3741,7 +3747,7 @@
    "series": "fearfiles-hamster",
    "episode": 1,
    "title": "Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3763,12 +3769,29 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-25T18:57:51Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-25T18:57:56Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-25T18:57:56Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-25T20:00:14Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:57:51Z",
-   "updated": "2026-12-25T18:57:51Z"
+   "updated": "2026-12-25T20:00:14Z",
+   "metricool_id": 485949544,
+   "publish_time": "2026-12-25 14:00 LA",
+   "notes": "AB:anim;",
+   "early": "",
+   "(quota)": ""
   }
  }
 }
