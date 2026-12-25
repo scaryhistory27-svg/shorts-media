@@ -1,3 +1,15 @@
+## 2026-12-25T18:43:32Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 67 jobs
+  done/scheduled: 2026-12-22T07:00-fearfiles-door26-ep1  stage=scheduled  title=I Found A 26th Door On My Advent Calendar 🎄😨 #shorts  url=-
+  done/scheduled: 2026-12-22T15:30-fearfiles-tree-ep1  stage=published  title=My Dog Won't Stop Watching Our Christmas Tree 🎄🐕 #shorts  url=https://www.youtube.com/shorts/ZE8rVuji1Fw
+  done/scheduled: 2026-12-23T15:30-fearfiles-thump-ep1  stage=published  title=My Rabbit Only Thumps When There's Danger. He's Facing Me 🐇😨 #shorts  url=https://www.youtube.com/shorts/l7wDNS8Qw_U
+  UNFINISHED: 2026-12-22T07:00-fearfiles-door26-ep1  stage=scheduled  status=active  retries=0
+2026-12-22T07:00-fearfiles-door26-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: d969e0e Dec 25 plan
+```
+
 ## 2026-12-24 (Dec 24 run)
 - All 6 Dec 23 posts failed with Metricool YouTube quota (even 16:00). Worker restart cost 3.5 h. Rescheduled the 6 finished videos to Dec 24 14:30–17:20 LA; no new production today. Slots of Dec 24 filled by these reposts.
 
