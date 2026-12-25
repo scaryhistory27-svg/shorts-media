@@ -1,0 +1,176 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 49,
+ "title": "IT'S HAPPENING TO YOU · #46",
+ "stamp": "DINNER · 8:42 PM",
+ "endTitle": "YOU CAN BREATHE.",
+ "endSub": "Did you know this move?",
+ "cover": {
+  "seg": 3,
+  "frac": 0.6,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "NO AIR.",
+   "NO ONE HOME."
+  ],
+  "sub": "DINNER · 8:42 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're choking on dinner, and nobody else is home.",
+   "hl": {
+    "choking": "r",
+    "nobody": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "alone",
+   "text": "One bite of steak went down the wrong way.",
+   "hl": {
+    "wrong": "y",
+    "way.": "y"
+   }
+  },
+  {
+   "scene": "stuck",
+   "text": "It's blocking your windpipe. Air can't get in.",
+   "hl": {
+    "windpipe.": "r",
+    "can't": "r"
+   }
+  },
+  {
+   "scene": "nosound",
+   "text": "You try to cough. No sound comes out.",
+   "hl": {
+    "No": "r",
+    "sound": "r"
+   },
+   "sfx": [
+    {
+     "word": "cough.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "clock",
+   "text": "Without air, you can pass out in a few minutes.",
+   "hl": {
+    "pass": "r",
+    "out": "r",
+    "minutes.": "y"
+   }
+  },
+  {
+   "scene": "mistake",
+   "text": "The big mistake? Hiding in the bathroom out of embarrassment.",
+   "hl": {
+    "mistake?": "r",
+    "Hiding": "r"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 right away and leave the phone on, even if you can't talk.",
+   "hl": {
+    "911": "y",
+    "on,": "y"
+   },
+   "say": "Call nine-one-one right away and leave the phone on, even if you can't talk."
+  },
+  {
+   "scene": "fist",
+   "text": "Make a fist and put it just above your belly button.",
+   "hl": {
+    "fist": "y",
+    "belly": "y",
+    "button.": "y"
+   }
+  },
+  {
+   "scene": "thrust",
+   "text": "Grab it with your other hand and push hard, in and up.",
+   "hl": {
+    "in": "y",
+    "up.": "y"
+   },
+   "sfx": [
+    {
+     "word": "push",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "chairbk",
+   "text": "Or lean over the back of a chair and push your belly into it.",
+   "hl": {
+    "chair": "y",
+    "belly": "y"
+   }
+  },
+  {
+   "scene": "out",
+   "text": "Keep going until the food pops out.",
+   "hl": {
+    "pops": "y",
+    "out.": "y"
+   },
+   "sfx": [
+    {
+     "word": "pops",
+     "type": "hit"
+    }
+   ]
+  },
+  {
+   "scene": "er",
+   "text": "Then still get checked by a doctor.",
+   "hl": {
+    "doctor.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know you could do this to yourself?",
+   "hl": {
+    "yourself?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "You're Choking On Dinner. Nobody Else Is Home 😨🍽️ #shorts",
+  "description": "8:42 PM. One bite went the wrong way, you can't make a sound — and there's nobody to help. 🍽️\n#survival #pov #imagine #firstaid #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "how to save yourself from choking",
+   "self heimlich",
+   "choking alone",
+   "abdominal thrusts",
+   "first aid",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — did you know you could do this alone? 🍽️👇"
+ },
+ "sources": [
+  "American Red Cross / Mayo Clinic: if alone and choking, call 911, then give yourself abdominal thrusts (fist slightly above the navel, grasp with other hand, quick upward thrusts) or lean over a chair back/countertop",
+  "Choking victims often cannot speak or cough; brain damage can begin within ~4 minutes without oxygen (MedlinePlus)",
+  "Seek medical care after abdominal thrusts (possible internal injury) — Mayo Clinic first aid"
+ ]
+}

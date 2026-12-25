@@ -2641,6 +2641,41 @@
    "notes": "quota-failed Dec 23, moved",
    "youtube_id": "oQspowFM1eE",
    "youtube_url": "https://www.youtube.com/shorts/oQspowFM1eE"
+  },
+  "2026-12-25T17:30-its-happening-to-you-ep49": {
+   "id": "2026-12-25T17:30-its-happening-to-you-ep49",
+   "slot": "2026-12-25T17:30",
+   "series": "its-happening-to-you",
+   "episode": 49,
+   "title": "You're Choking On Dinner. Nobody Else Is Home 😨🍽️ #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-25T18:50:15Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-25T18:50:15Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-25T18:50:15Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-25T18:50:15Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-25T18:50:15Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-25T18:50:15Z",
+   "updated": "2026-12-25T18:50:15Z"
   }
  }
 }
