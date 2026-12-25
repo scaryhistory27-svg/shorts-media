@@ -3582,8 +3582,8 @@
    "series": "strange-minute",
    "episode": 66,
    "title": "Scientists Think The Christmas Star Was Two Planets ⭐😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3620,15 +3620,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-24T22:10:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-25T18:42:56Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:55:45Z",
-   "updated": "2026-12-24T22:10:40Z",
+   "updated": "2026-12-25T18:42:56Z",
    "metricool_id": 484867749,
    "publish_time": "2026-12-24 17:00",
-   "notes": "quota-failed Dec 23, moved"
+   "notes": "quota-failed Dec 23, moved",
+   "youtube_id": "e5MT3_LRDj0",
+   "youtube_url": "https://www.youtube.com/shorts/e5MT3_LRDj0"
   },
   "2026-12-23T18:30-strange-minute-ep67": {
    "id": "2026-12-23T18:30-strange-minute-ep67",

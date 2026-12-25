@@ -2524,8 +2524,8 @@
    "series": "its-happening-to-you",
    "episode": 47,
    "title": "What If A Bear Stepped Onto Your Trail Right Now? 🐻😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2566,15 +2566,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-24T22:10:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-25T18:42:56Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-22T19:04:58Z",
-   "updated": "2026-12-24T22:10:40Z",
+   "updated": "2026-12-25T18:42:56Z",
    "metricool_id": 484867849,
    "publish_time": "2026-12-24 17:20",
-   "notes": "quota-failed Dec 22+23, moved"
+   "notes": "quota-failed Dec 22+23, moved",
+   "youtube_id": "T2irnTJllK0",
+   "youtube_url": "https://www.youtube.com/shorts/T2irnTJllK0"
   },
   "2026-12-23T17:30-its-happening-to-you-ep48": {
    "id": "2026-12-23T17:30-its-happening-to-you-ep48",
@@ -2582,8 +2588,8 @@
    "series": "its-happening-to-you",
    "episode": 48,
    "title": "This Battery Just Started Hissing In Your Hallway 🔋😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2620,15 +2626,21 @@
     {
      "stage": "scheduled",
      "at": "2026-12-24T22:10:40Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-25T18:42:56Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-23T18:55:40Z",
-   "updated": "2026-12-24T22:10:40Z",
+   "updated": "2026-12-25T18:42:56Z",
    "metricool_id": 484867673,
    "publish_time": "2026-12-24 14:50",
-   "notes": "quota-failed Dec 23, moved"
+   "notes": "quota-failed Dec 23, moved",
+   "youtube_id": "oQspowFM1eE",
+   "youtube_url": "https://www.youtube.com/shorts/oQspowFM1eE"
   }
  }
 }
