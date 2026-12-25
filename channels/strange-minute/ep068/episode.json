@@ -1,0 +1,165 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 68,
+ "title": "STRANGE MINUTE #68",
+ "stamp": "EARTH · PERIHELION",
+ "endTitle": "CLOSER = COLDER?",
+ "endSub": "Did you know?",
+ "cta": {
+  "text": "ONE STRANGE MINUTE A DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 2,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "SUN IS CLOSER",
+   "IN WINTER?"
+  ],
+  "sub": "EARLY JANUARY"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're closer to the Sun right now than in July.",
+   "hl": {
+    "closer": "y",
+    "Sun": "y",
+    "July.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "winter",
+   "text": "Yes, even while it's freezing outside.",
+   "hl": {
+    "freezing": "r"
+   }
+  },
+  {
+   "scene": "dist",
+   "text": "In early January, Earth is about 147 million kilometers from the Sun.",
+   "hl": {
+    "January,": "y",
+    "147": "y"
+   },
+   "say": "In early January, Earth is about a hundred forty-seven million kilometers from the Sun."
+  },
+  {
+   "scene": "july",
+   "text": "In early July, it's about 152 million.",
+   "hl": {
+    "July,": "y",
+    "152": "y"
+   },
+   "say": "In early July, it's about a hundred fifty-two million."
+  },
+  {
+   "scene": "gap",
+   "text": "That's a gap of 5 million kilometers.",
+   "hl": {
+    "5": "r",
+    "million": "r"
+   },
+   "say": "That's a gap of five million kilometers.",
+   "sfx": [
+    {
+     "word": "gap",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "stronger",
+   "text": "So in January, the whole planet gets about 7% more sunlight.",
+   "hl": {
+    "7%": "r",
+    "sunlight.": "y"
+   },
+   "say": "So in January, the whole planet gets about seven percent more sunlight."
+  },
+  {
+   "scene": "why",
+   "text": "So why is it cold? The tilt.",
+   "hl": {
+    "cold?": "r",
+    "tilt.": "y"
+   }
+  },
+  {
+   "scene": "away",
+   "text": "Right now, the north leans away from the Sun.",
+   "hl": {
+    "north": "y",
+    "away": "r"
+   }
+  },
+  {
+   "scene": "south",
+   "text": "That's why it's summer in Australia.",
+   "hl": {
+    "summer": "y",
+    "Australia.": "y"
+   }
+  },
+  {
+   "scene": "fast",
+   "text": "And closer to the Sun, Earth moves faster.",
+   "hl": {
+    "faster.": "r"
+   }
+  },
+  {
+   "scene": "shorter",
+   "text": "So northern winter is about 5 days shorter than summer.",
+   "hl": {
+    "5": "r",
+    "shorter": "y"
+   },
+   "say": "So northern winter is about five days shorter than summer."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know winter is when we're closest?",
+   "hl": {
+    "closest?": "y"
+   }
+  }
+ ],
+ "sources": [
+  "NASA / timeanddate: perihelion in early January (~147.1 million km), aphelion in early July (~152.1 million km)",
+  "Sunlight at perihelion is ~6.9% stronger than at aphelion (inverse-square law; NASA Earth Fact Sheet)",
+  "Seasons are caused by the 23.4° axial tilt; Earth's orbital speed is highest at perihelion (~30.3 km/s), making northern winter ~4.7 days shorter than northern summer (Kepler's 2nd law; astronomical season lengths)"
+ ],
+ "youtube": {
+  "title": "You're Closer To The Sun Right Now Than In July ☀️😳 #shorts",
+  "description": "It's freezing — and Earth is about to be the closest it gets to the Sun all year. Here's why. ☀️👇\n#space #earth #science #sun #astronomy #shorts",
+  "tags": [
+   "perihelion 2027",
+   "earth closest to the sun",
+   "why is winter cold",
+   "earth tilt seasons",
+   "space facts",
+   "astronomy",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day ☀️ Did you think winter meant we're farther from the Sun? 👇"
+ }
+}

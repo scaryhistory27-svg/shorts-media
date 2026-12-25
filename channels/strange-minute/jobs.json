@@ -3695,6 +3695,41 @@
    "notes": "quota-failed Dec 23, moved",
    "youtube_id": "GxpbEeH0nz4",
    "youtube_url": "https://www.youtube.com/shorts/GxpbEeH0nz4"
+  },
+  "2026-12-25T14:30-strange-minute-ep68": {
+   "id": "2026-12-25T14:30-strange-minute-ep68",
+   "slot": "2026-12-25T14:30",
+   "series": "strange-minute",
+   "episode": 68,
+   "title": "You're Closer To The Sun Right Now Than In July ☀️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-25T18:54:42Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-25T18:54:42Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-25T18:54:42Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-25T18:54:42Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-25T18:54:42Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-25T18:54:42Z",
+   "updated": "2026-12-25T18:54:42Z"
   }
  }
 }
