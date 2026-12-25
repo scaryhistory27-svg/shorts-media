@@ -2700,7 +2700,7 @@
    "series": "its-happening-to-you",
    "episode": 50,
    "title": "Your Hotel Room Is Filling With Smoke At 3 AM 🏨😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2730,12 +2730,20 @@
     {
      "stage": "scheduling",
      "at": "2026-12-25T18:54:08Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-25T20:00:18Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:04Z",
-   "updated": "2026-12-25T18:54:08Z"
+   "updated": "2026-12-25T20:00:18Z",
+   "metricool_id": 485949898,
+   "publish_time": "2026-12-25 15:50 LA",
+   "notes": "early",
+   "(quota)": ""
   }
  }
 }
