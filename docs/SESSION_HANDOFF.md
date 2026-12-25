@@ -1,3 +1,6 @@
+## 2026-12-25 12:00 LA
+- 5 new Shorts made+QA'd+scheduled 13:00–15:50 LA (quota-safe). Door26 finally published. Trend search + comment replies skipped (time/restarts). Parallel Metricool calls got lost on worker restarts → do them sequentially.
+
 ## 2026-12-25T18:43:32Z — auto checkpoint before context compaction
 
 ```
