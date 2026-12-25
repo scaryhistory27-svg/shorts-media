@@ -1,0 +1,152 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 69,
+ "title": "STRANGE MINUTE #69",
+ "stamp": "CLOUD · −15 °C",
+ "endTitle": "ALWAYS SIX.",
+ "endSub": "Count the arms next time it snows.",
+ "cta": {
+  "text": "SUBSCRIBE FOR TOMORROW'S STRANGE MINUTE.",
+  "hl": "SUBSCRIBE"
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.9,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "WHY ALWAYS",
+   "SIX ARMS?"
+  ],
+  "sub": "SNOWFLAKE SCIENCE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny snowflake can only ever have six arms.",
+   "hl": {
+    "six": "y",
+    "arms.": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "count",
+   "text": "Count them on any snowflake. One, two, three, four, five, six.",
+   "hl": {
+    "six.": "y"
+   }
+  },
+  {
+   "scene": "never",
+   "text": "You'll never find a real one with five, or seven, or eight.",
+   "hl": {
+    "never": "r"
+   }
+  },
+  {
+   "scene": "rain",
+   "text": "The reason is hidden inside every drop of water.",
+   "hl": {
+    "hidden": "y",
+    "water.": "y"
+   }
+  },
+  {
+   "scene": "angle",
+   "text": "A water molecule is bent, at an angle of about 104.5 degrees.",
+   "hl": {
+    "bent,": "y",
+    "104.5": "y"
+   },
+   "say": "A water molecule is bent, at an angle of about a hundred and four point five degrees."
+  },
+  {
+   "scene": "lock",
+   "text": "When it freezes, those molecules lock into a hexagon.",
+   "hl": {
+    "freezes,": "y",
+    "hexagon.": "r"
+   },
+   "sfx": [
+    {
+     "word": "lock",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "seed",
+   "text": "So every snowflake starts as a tiny six-sided crystal.",
+   "hl": {
+    "six-sided": "y"
+   }
+  },
+  {
+   "scene": "corners",
+   "text": "Vapor sticks fastest to the six corners, so six arms grow out.",
+   "hl": {
+    "six": "y",
+    "corners,": "y",
+    "arms": "y"
+   }
+  },
+  {
+   "scene": "same",
+   "text": "All six arms fall through the same air, so they grow almost alike.",
+   "hl": {
+    "same": "y",
+    "alike.": "y"
+   }
+  },
+  {
+   "scene": "unique",
+   "text": "But every flake takes a different path, so each one is unique.",
+   "hl": {
+    "different": "r",
+    "unique.": "r"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Next time it snows, count the arms.",
+   "hl": {
+    "count": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Kenneth Libbrecht (Caltech), SnowCrystals.com: snow crystals are six-fold because ordinary ice (Ih) has a hexagonal lattice; branches sprout from the six corners where vapor deposits fastest; arms look alike because they grow under the same conditions",
+  "Water molecule H-O-H bond angle ≈104.5° (standard chemistry; hydrogen bonding forms hexagonal ice)",
+  "NOAA / Libbrecht: 'no two alike' because each crystal follows a unique path through changing humidity and temperature"
+ ],
+ "youtube": {
+  "title": "Why Every Snowflake Has Exactly Six Arms ❄️😳 #shorts",
+  "description": "Five or seven arms? Never. The reason is hidden inside every drop of water. ❄️\n#snowflake #science #physics #winter #nature #shorts",
+  "tags": [
+   "why do snowflakes have six sides",
+   "snowflake science",
+   "hexagonal ice",
+   "water molecule",
+   "winter science",
+   "physics facts",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day ❄️ Have you ever actually counted the arms? 👇"
+ }
+}

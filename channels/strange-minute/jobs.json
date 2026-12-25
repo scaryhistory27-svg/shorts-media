@@ -3702,7 +3702,7 @@
    "series": "strange-minute",
    "episode": 68,
    "title": "You're Closer To The Sun Right Now Than In July ☀️😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduling",
    "status": "active",
    "history": [
     {
@@ -3724,12 +3724,55 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-25T18:54:42Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-25T18:54:46Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-25T18:54:46Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:42Z",
-   "updated": "2026-12-25T18:54:42Z"
+   "updated": "2026-12-25T18:54:46Z"
+  },
+  "2026-12-25T18:30-strange-minute-ep69": {
+   "id": "2026-12-25T18:30-strange-minute-ep69",
+   "slot": "2026-12-25T18:30",
+   "series": "strange-minute",
+   "episode": 69,
+   "title": "Why Every Snowflake Has Exactly Six Arms ❄️😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-25T18:59:00Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-25T18:59:01Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-25T18:59:01Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-25T18:59:01Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-25T18:59:01Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-25T18:59:00Z",
+   "updated": "2026-12-25T18:59:01Z"
   }
  }
 }
