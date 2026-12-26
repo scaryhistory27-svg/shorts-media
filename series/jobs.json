@@ -3747,8 +3747,8 @@
    "series": "fearfiles-hamster",
    "episode": 1,
    "title": "Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3781,17 +3781,23 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T20:00:14Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-26T18:41:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:57:51Z",
-   "updated": "2026-12-25T20:00:14Z",
+   "updated": "2026-12-26T18:41:51Z",
    "metricool_id": 485949544,
    "publish_time": "2026-12-25 14:00 LA",
    "notes": "AB:anim;",
    "early": "",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "bdQI4IBfUgE",
+   "youtube_url": "https://www.youtube.com/shorts/bdQI4IBfUgE"
   }
  }
 }

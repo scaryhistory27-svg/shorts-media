@@ -1,3 +1,15 @@
+## 2026-12-26T18:55:56Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 68 jobs
+  done/scheduled: 2026-12-22T15:30-fearfiles-tree-ep1  stage=published  title=My Dog Won't Stop Watching Our Christmas Tree 🎄🐕 #shorts  url=https://www.youtube.com/shorts/ZE8rVuji1Fw
+  done/scheduled: 2026-12-23T15:30-fearfiles-thump-ep1  stage=published  title=My Rabbit Only Thumps When There's Danger. He's Facing Me 🐇😨 #shorts  url=https://www.youtube.com/shorts/l7wDNS8Qw_U
+  done/scheduled: 2026-12-25T15:30-fearfiles-hamster-ep1  stage=published  title=Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts  url=https://www.youtube.com/shorts/bdQI4IBfUgE
+  no unfinished jobs
+nothing to resume
+HEAD: dc0127c Scheduled its-happening-ep51
+```
+
 ## 2026-12-25 12:00 LA
 - 5 new Shorts made+QA'd+scheduled 13:00–15:50 LA (quota-safe). Door26 finally published. Trend search + comment replies skipped (time/restarts). Parallel Metricool calls got lost on worker restarts → do them sequentially.
 
