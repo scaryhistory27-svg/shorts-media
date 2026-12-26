@@ -2648,8 +2648,8 @@
    "series": "its-happening-to-you",
    "episode": 49,
    "title": "You're Choking On Dinner. Nobody Else Is Home 😨🍽️ #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2682,17 +2682,23 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T19:59:04Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-26T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:50:15Z",
-   "updated": "2026-12-25T19:59:04Z",
+   "updated": "2026-12-26T18:41:52Z",
    "metricool_id": 485948795,
    "publish_time": "2026-12-25 13:10 LA",
    "notes": "uploaded",
    "early": "",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "K7OJe6_BdpM",
+   "youtube_url": "https://www.youtube.com/shorts/K7OJe6_BdpM"
   },
   "2026-12-25T20:30-its-happening-to-you-ep50": {
    "id": "2026-12-25T20:30-its-happening-to-you-ep50",
@@ -2700,8 +2706,8 @@
    "series": "its-happening-to-you",
    "episode": 50,
    "title": "Your Hotel Room Is Filling With Smoke At 3 AM 🏨😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2734,16 +2740,57 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T20:00:18Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-26T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:04Z",
-   "updated": "2026-12-25T20:00:18Z",
+   "updated": "2026-12-26T18:41:52Z",
    "metricool_id": 485949898,
    "publish_time": "2026-12-25 15:50 LA",
    "notes": "early",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "nFUqtzc2OMQ",
+   "youtube_url": "https://www.youtube.com/shorts/nFUqtzc2OMQ"
+  },
+  "2026-12-26T17:30-its-happening-to-you-ep51": {
+   "id": "2026-12-26T17:30-its-happening-to-you-ep51",
+   "slot": "2026-12-26T17:30",
+   "series": "its-happening-to-you",
+   "episode": 51,
+   "title": "A Firework Didn't Go Off. You're Walking Toward It 🎆😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-26T18:48:17Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-26T18:48:18Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-26T18:48:18Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-26T18:48:18Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-26T18:48:18Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-26T18:48:17Z",
+   "updated": "2026-12-26T18:48:18Z"
   }
  }
 }

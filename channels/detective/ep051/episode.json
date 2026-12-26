@@ -1,0 +1,173 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 51,
+ "title": "IT'S HAPPENING TO YOU · #48",
+ "stamp": "NEW YEAR'S EVE · 11:58 PM",
+ "endTitle": "YOU WAITED.",
+ "endSub": "Would you have walked up to it?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "IT DIDN'T",
+   "GO OFF."
+  ],
+  "sub": "11:58 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're walking toward a firework that didn't go off.",
+   "hl": {
+    "firework": "r",
+    "didn't": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "party",
+   "text": "It's almost midnight, and the whole street is lighting the sky.",
+   "hl": {
+    "midnight,": "y"
+   }
+  },
+  {
+   "scene": "dud",
+   "text": "You lit yours. It hissed, smoked, and then nothing.",
+   "hl": {
+    "nothing.": "r"
+   }
+  },
+  {
+   "scene": "instinct",
+   "text": "So you walk up to look inside the tube.",
+   "hl": {
+    "look": "r",
+    "inside": "r"
+   }
+  },
+  {
+   "scene": "fuse",
+   "text": "But the fuse can still be burning inside, where you can't see it.",
+   "hl": {
+    "still": "r",
+    "burning": "r"
+   },
+   "sfx": [
+    {
+     "word": "burning",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "fuse",
+   "text": "A few quiet seconds don't mean it's safe.",
+   "hl": {
+    "safe.": "r"
+   }
+  },
+  {
+   "scene": "relight",
+   "text": "The other mistake? Trying to light it again.",
+   "hl": {
+    "mistake?": "r",
+    "again.": "r"
+   }
+  },
+  {
+   "scene": "relight",
+   "text": "And never lean over it or pick it up.",
+   "hl": {
+    "never": "r",
+    "pick": "r"
+   }
+  },
+  {
+   "scene": "back",
+   "text": "Instead, stay back and keep everyone away from it.",
+   "hl": {
+    "stay": "y",
+    "back": "y"
+   }
+  },
+  {
+   "scene": "wait",
+   "text": "Wait at least 20 minutes.",
+   "hl": {
+    "20": "y",
+    "minutes.": "y"
+   },
+   "say": "Wait at least twenty minutes."
+  },
+  {
+   "scene": "soak",
+   "text": "Then soak it in a bucket of water.",
+   "hl": {
+    "soak": "y",
+    "water.": "y"
+   },
+   "sfx": [
+    {
+     "word": "bucket",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "overnight",
+   "text": "Leave it there overnight before you throw it away.",
+   "hl": {
+    "overnight": "y"
+   }
+  },
+  {
+   "scene": "overnight",
+   "text": "Next time, set the bucket out before you light anything.",
+   "hl": {
+    "bucket": "y",
+    "before": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So, would you have walked up to it?",
+   "hl": {
+    "walked": "r",
+    "it?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Firework Didn't Go Off. You're Walking Toward It 🎆😨 #shorts",
+  "description": "11:58 PM on New Year's Eve. You lit it, it hissed — then nothing. Most people walk straight up to look. 🎆\n#survival #pov #imagine #newyearseve #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "firework didn't go off what to do",
+   "dud firework",
+   "firework safety",
+   "new years eve safety",
+   "never relight fireworks",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have walked up to look? 🎆👇"
+ },
+ "sources": [
+  "CPSC / NFPA consumer fireworks safety: never try to relight or pick up fireworks that have not ignited fully; keep a bucket of water nearby; soak used or malfunctioning fireworks before discarding",
+  "Common guidance (fire departments, e.g. CPSC & National Council on Fireworks Safety): wait 15–20 minutes before approaching a dud, then soak it in water (overnight) before throwing it away; never put any part of your body over a firework"
+ ]
+}
