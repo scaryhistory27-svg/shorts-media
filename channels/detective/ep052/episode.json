@@ -1,0 +1,166 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 52,
+ "title": "IT'S HAPPENING TO YOU · #49",
+ "stamp": "TRAIL · 4:20 PM · −25°F",
+ "endTitle": "YOU KEPT THEM.",
+ "endSub": "Would you have rubbed them with snow?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "WHITE.",
+   "NUMB."
+  ],
+  "sub": "WIND CHILL −25°F"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You just lost all feeling in your fingers.",
+   "hl": {
+    "feeling": "r",
+    "fingers.": "r"
+   },
+   "speed": 1.2,
+   "gap": 0.35
+  },
+  {
+   "scene": "hike",
+   "text": "You've been hiking in the wind for hours without good gloves.",
+   "hl": {
+    "wind": "y",
+    "gloves.": "y"
+   }
+  },
+  {
+   "scene": "numb",
+   "text": "They've turned white. The skin looks waxy and feels hard.",
+   "hl": {
+    "white.": "r",
+    "waxy": "r"
+   }
+  },
+  {
+   "scene": "inside",
+   "text": "Your body pulled warm blood away from your fingers to protect your core.",
+   "hl": {
+    "blood": "y",
+    "core.": "y"
+   },
+   "sfx": [
+    {
+     "word": "core.",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "rub",
+   "text": "Your first instinct is to rub them hard.",
+   "hl": {
+    "rub": "r"
+   }
+  },
+  {
+   "scene": "rub",
+   "text": "Don't. Rubbing can damage the frozen tissue even more.",
+   "hl": {
+    "Don't.": "r",
+    "damage": "r"
+   }
+  },
+  {
+   "scene": "snow",
+   "text": "And never rub them with snow. That's a myth.",
+   "hl": {
+    "snow.": "r",
+    "myth.": "r"
+   }
+  },
+  {
+   "scene": "fire",
+   "text": "Don't hold them over a fire or a heater. Numb skin burns easily.",
+   "hl": {
+    "fire": "r",
+    "burns": "r"
+   }
+  },
+  {
+   "scene": "shelter",
+   "text": "Get somewhere warm first, and take off anything wet.",
+   "hl": {
+    "warm": "y",
+    "wet.": "y"
+   },
+   "sfx": [
+    {
+     "word": "warm",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "water",
+   "text": "Then soak them in warm water, not hot. Like a comfortable bath.",
+   "hl": {
+    "warm": "y",
+    "not": "r",
+    "hot.": "r"
+   }
+  },
+  {
+   "scene": "pain",
+   "text": "If they start to burn and tingle, that's blood coming back.",
+   "hl": {
+    "tingle,": "y",
+    "back.": "y"
+   }
+  },
+  {
+   "scene": "doctor",
+   "text": "Then get them checked by a doctor.",
+   "hl": {
+    "doctor.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest, would you have rubbed them with snow?",
+   "hl": {
+    "snow?": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your Fingers Just Went White. You Can't Feel Them 🥶😨 #shorts",
+  "description": "4:20 PM on the trail, wind chill −25°F. Your fingers are white, waxy and numb — and most people make it worse in the first minute. 🥶\n#survival #pov #imagine #frostbite #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "frostbite first aid",
+   "frostbite signs",
+   "fingers white and numb",
+   "don't rub frostbite with snow",
+   "winter hiking safety",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have rubbed them with snow? 🥶👇"
+ },
+ "sources": [
+  "CDC (Winter Weather — frostbite): signs are white or grayish-yellow skin, skin that feels unusually firm or waxy, numbness; get into a warm room, immerse in warm (not hot) water, do not rub or massage, do not use heating pads, heat lamps, fireplace or radiator because numb areas burn easily",
+  "Mayo Clinic frostbite first aid: don't rub with snow; rewarm in warm water about 37–39 °C (99–104 °F); expect tingling/burning as blood flow returns; seek medical care; don't rewarm if there's a chance of refreezing"
+ ]
+}

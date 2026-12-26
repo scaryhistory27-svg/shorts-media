@@ -2807,6 +2807,41 @@
    "publish_time": "2026-12-26 13:20 LA",
    "notes": "early",
    "(quota)": ""
+  },
+  "2026-12-26T20:30-its-happening-to-you-ep52": {
+   "id": "2026-12-26T20:30-its-happening-to-you-ep52",
+   "slot": "2026-12-26T20:30",
+   "series": "its-happening-to-you",
+   "episode": 52,
+   "title": "Your Fingers Just Went White. You Can't Feel Them 🥶😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-26T18:56:06Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-26T18:56:06Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-26T18:56:06Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-26T18:56:06Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-26T18:56:06Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-26T18:56:06Z",
+   "updated": "2026-12-26T18:56:06Z"
   }
  }
 }
