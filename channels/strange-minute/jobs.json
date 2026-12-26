@@ -3702,8 +3702,8 @@
    "series": "strange-minute",
    "episode": 68,
    "title": "You're Closer To The Sun Right Now Than In July ☀️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3736,17 +3736,23 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T19:59:02Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-26T18:41:51Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:54:42Z",
-   "updated": "2026-12-25T19:59:02Z",
+   "updated": "2026-12-26T18:41:51Z",
    "metricool_id": 485918125,
    "publish_time": "2026-12-25 13:00 LA",
    "notes": "uploaded",
    "early": "",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "sDjCL3C0gLQ",
+   "youtube_url": "https://www.youtube.com/shorts/sDjCL3C0gLQ"
   },
   "2026-12-25T18:30-strange-minute-ep69": {
    "id": "2026-12-25T18:30-strange-minute-ep69",
@@ -3754,8 +3760,8 @@
    "series": "strange-minute",
    "episode": 69,
    "title": "Why Every Snowflake Has Exactly Six Arms ❄️😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3788,16 +3794,57 @@
     {
      "stage": "scheduled",
      "at": "2026-12-25T20:00:16Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-26T18:41:52Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-25T18:59:00Z",
-   "updated": "2026-12-25T20:00:16Z",
+   "updated": "2026-12-26T18:41:52Z",
    "metricool_id": 485949683,
    "publish_time": "2026-12-25 15:40 LA",
    "notes": "early",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "IygV1D4zT0s",
+   "youtube_url": "https://www.youtube.com/shorts/IygV1D4zT0s"
+  },
+  "2026-12-26T14:30-strange-minute-ep70": {
+   "id": "2026-12-26T14:30-strange-minute-ep70",
+   "slot": "2026-12-26T14:30",
+   "series": "strange-minute",
+   "episode": 70,
+   "title": "This Tiny Island Gets The New Year 14 Hours Early 🎆😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-26T18:56:01Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-26T18:56:01Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-26T18:56:01Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-26T18:56:01Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-26T18:56:01Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-26T18:56:01Z",
+   "updated": "2026-12-26T18:56:01Z"
   }
  }
 }

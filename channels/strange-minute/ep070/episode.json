@@ -1,0 +1,156 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 70,
+ "title": "STRANGE MINUTE #70",
+ "stamp": "KIRITIMATI · UTC +14",
+ "endTitle": "26 HOURS OF NEW YEAR",
+ "endSub": "Where will YOU be at midnight?",
+ "cta": {
+  "text": "A STRANGE MINUTE EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.6,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "THIS ISLAND",
+   "GETS 2027 FIRST"
+  ],
+  "sub": "14 HOURS AHEAD OF LONDON"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This tiny island sees the new year before anyone else.",
+   "hl": {
+    "tiny": "y",
+    "first": "y",
+    "before": "y"
+   },
+   "speed": 1.25,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "first",
+   "text": "It's called Kiritimati, or Christmas Island.",
+   "hl": {
+    "Kiritimati,": "y"
+   },
+   "say": "It's called Kiritimati, or Christmas Island."
+  },
+  {
+   "scene": "where",
+   "text": "It sits in the middle of the Pacific, part of the country Kiribati.",
+   "hl": {
+    "Pacific,": "y",
+    "Kiribati.": "y"
+   },
+   "say": "It sits in the middle of the Pacific, part of the country Kiribas."
+  },
+  {
+   "scene": "ahead",
+   "text": "Its clocks are 14 hours ahead of London.",
+   "hl": {
+    "14": "y",
+    "ahead": "y"
+   },
+   "say": "Its clocks are fourteen hours ahead of London."
+  },
+  {
+   "scene": "skip",
+   "text": "In 1994, Kiribati simply skipped a day, December 31st.",
+   "hl": {
+    "skipped": "r",
+    "day,": "r"
+   },
+   "say": "In nineteen ninety-four, Kiribati simply skipped a day, December thirty-first.",
+   "sfx": [
+    {
+     "word": "skipped",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "why",
+   "text": "Its islands had been split across two different dates.",
+   "hl": {
+    "two": "y",
+    "dates.": "y"
+   }
+  },
+  {
+   "scene": "sunrise",
+   "text": "So now, when it's still the morning of New Year's Eve in London, Kiritimati is already in January.",
+   "hl": {
+    "January.": "y"
+   },
+   "say": "So now, when it's still the morning of New Year's Eve in London, Kiritimati is already in January."
+  },
+  {
+   "scene": "wave",
+   "text": "Then midnight sweeps west around the planet, one time zone after another.",
+   "hl": {
+    "west": "y"
+   }
+  },
+  {
+   "scene": "last",
+   "text": "The very last place is Baker Island, and nobody lives there.",
+   "hl": {
+    "last": "r",
+    "nobody": "r"
+   }
+  },
+  {
+   "scene": "total",
+   "text": "From the first new year to the last takes 26 hours.",
+   "hl": {
+    "26": "y",
+    "hours.": "y"
+   },
+   "say": "From the first new year to the last takes twenty-six hours."
+  },
+  {
+   "scene": "ask",
+   "text": "So which hour will you be in?",
+   "hl": {
+    "you": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Kiribati moved its Line Islands to UTC+14 effective 1 Jan 1995 (31 Dec 1994 was skipped) so the whole country shares one date; Kiritimati (Christmas Island) is the first inhabited place to reach New Year (timeanddate.com, Kiribati government)",
+  "Baker and Howland Islands (uninhabited US territories) are in UTC−12, the last time zone to reach New Year; spread from UTC+14 to UTC−12 = 26 hours (timeanddate.com)"
+ ],
+ "youtube": {
+  "title": "This Tiny Island Gets The New Year 14 Hours Early 🎆😳 #shorts",
+  "description": "When it's still the morning of New Year's Eve in London, one Pacific island is already in January. And a whole country once skipped a day to make it happen. 🎆👇\n#newyear #science #geography #timezones #space #shorts",
+  "tags": [
+   "first place to celebrate new year",
+   "kiritimati",
+   "kiribati time zone",
+   "utc+14",
+   "new year 2027",
+   "international date line",
+   "strange minute",
+   "science shorts"
+  ],
+  "first_comment": "New strange minute every day 🎆 Where will YOU be when 2027 hits? 👇"
+ }
+}
