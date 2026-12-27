@@ -3798,6 +3798,41 @@
    "(quota)": "",
    "youtube_id": "bdQI4IBfUgE",
    "youtube_url": "https://www.youtube.com/shorts/bdQI4IBfUgE"
+  },
+  "2026-12-27T15:30-fearfiles-horse-ep1": {
+   "id": "2026-12-27T15:30-fearfiles-horse-ep1",
+   "slot": "2026-12-27T15:30",
+   "series": "fearfiles-horse",
+   "episode": 1,
+   "title": "My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-27T19:01:54Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-27T19:01:54Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-27T19:01:54Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-27T19:01:54Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-27T19:01:54Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-27T19:01:54Z",
+   "updated": "2026-12-27T19:01:54Z"
   }
  }
 }
