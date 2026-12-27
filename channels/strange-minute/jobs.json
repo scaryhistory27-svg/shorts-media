@@ -3817,7 +3817,7 @@
    "series": "strange-minute",
    "episode": 70,
    "title": "This Tiny Island Gets The New Year 14 Hours Early 🎆😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3839,12 +3839,34 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-26T18:56:01Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-26T18:56:05Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-26T18:56:05Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-27T05:21:16Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-26T18:56:01Z",
-   "updated": "2026-12-26T18:56:01Z"
+   "updated": "2026-12-27T05:21:16Z",
+   "metricool_id": 487738128,
+   "publish_time": "2026-12-27 11:00 LA",
+   "notes": "moved",
+   "to": "",
+   "Dec": "",
+   "27": "",
+   "after": "",
+   "10h": "",
+   "worker": "",
+   "outage": ""
   }
  }
 }
