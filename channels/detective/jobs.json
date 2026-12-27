@@ -2763,8 +2763,8 @@
    "series": "its-happening-to-you",
    "episode": 51,
    "title": "A Firework Didn't Go Off. You're Walking Toward It 🎆😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2797,16 +2797,22 @@
     {
      "stage": "scheduled",
      "at": "2026-12-26T18:55:32Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-27T05:21:30Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-26T18:48:17Z",
-   "updated": "2026-12-26T18:55:32Z",
+   "updated": "2026-12-27T05:21:30Z",
    "metricool_id": 487159290,
    "publish_time": "2026-12-26 13:20 LA",
    "notes": "early",
-   "(quota)": ""
+   "(quota)": "",
+   "youtube_id": "JVGZmahaD4I",
+   "youtube_url": "https://www.youtube.com/shorts/JVGZmahaD4I"
   },
   "2026-12-26T20:30-its-happening-to-you-ep52": {
    "id": "2026-12-26T20:30-its-happening-to-you-ep52",
