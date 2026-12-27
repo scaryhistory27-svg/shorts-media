@@ -192,3 +192,9 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Decisions: horror stays pets/home + one rideshare test (trend #RideshareHorror); SM = space news hooks tied to Earth/Sun (Mercury orbit what-if, 3I/ATLAS age study); ch4 = home emergency (ceiling bulge) + car (tire blowout).
 - Trends: space — Roman telescope Carina panorama, BepiColombo separation Dec 9–10, Artemis III SLS rollout from Dec 28, Tianwen-2 at Kamo'oalewa, 3I/ATLAS age study, Geminids Dec 13–14 (Starlust, phys.org, sciencedaily). Horror — AI-narrated micro-horror, rideshare horror, Christmas frights (hooked.so, fluxnote, reactormag).
 - 3I/ATLAS facts: ~137,000 mph; Cordiner et al. (Nature) up to ~12 billion years; NASA quick facts / Planetary Society / SciAm.
+
+## 2026-12-26 — run review (vidIQ, 48 videos)
+- Horror: pet/home-object animation wins (Rabbit 437 views in 2 days, outlier 5.5; Hamster 88 in <1 day, vph 4.4). Forum "3 AM stories" flop (Door26 18, Missing poster 7). DECISION: A/B ended early (data decisive) → both horror slots = animated pet / home-object hooks.
+- Strange Minute: calendar-tied topics win (Christmas star 698, perihelion 272 + snowflake 269 in ~18 h, Santa 197). DECISION: keep date hooks (New Year, Quadrantids Jan 3–4, perihelion Jan 3).
+- Ch4: CO alarm 775, bear 281, choking 203 (vph 9.7); hotel smoke 20. Note: Dec 25 choking repeated an earlier topic ("You're Choking And You're Home Alone") — check the full title list before writing.
+- Posting 13:00–15:50 LA: 0 quota failures on Dec 25 (vs 6 failures at 16:00+ on Dec 23). Keep early-afternoon posting.
