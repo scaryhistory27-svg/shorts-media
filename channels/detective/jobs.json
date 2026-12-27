@@ -2814,7 +2814,7 @@
    "series": "its-happening-to-you",
    "episode": 52,
    "title": "Your Fingers Just Went White. You Can't Feel Them 🥶😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2836,12 +2836,34 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-26T18:56:06Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-26T18:56:10Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-26T18:56:10Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-27T05:21:18Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-26T18:56:06Z",
-   "updated": "2026-12-26T18:56:06Z"
+   "updated": "2026-12-27T05:21:18Z",
+   "metricool_id": 487738333,
+   "publish_time": "2026-12-27 11:10 LA",
+   "notes": "moved",
+   "to": "",
+   "Dec": "",
+   "27": "",
+   "after": "",
+   "10h": "",
+   "worker": "",
+   "outage": ""
   }
  }
 }
