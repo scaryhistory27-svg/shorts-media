@@ -3859,7 +3859,7 @@
    "series": "fearfiles-tortoise",
    "episode": 1,
    "title": "I Found My Tortoise In A Photo From 1946 🐢😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3881,12 +3881,31 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-30T18:47:47Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-30T18:47:51Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-30T18:47:52Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-30T18:48:45Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-30T18:47:46Z",
-   "updated": "2026-12-30T18:47:47Z"
+   "updated": "2026-12-30T18:48:45Z",
+   "metricool_id": 494724023,
+   "publish_time": "2026-12-30 15:00 LA",
+   "notes": "AB:anim;",
+   "delayed": "",
+   "by": "",
+   "unanswered": "",
+   "approvals": ""
   }
  }
 }
