@@ -3867,6 +3867,41 @@
    "10h": "",
    "worker": "",
    "outage": ""
+  },
+  "2026-12-27T18:30-strange-minute-ep71": {
+   "id": "2026-12-27T18:30-strange-minute-ep71",
+   "slot": "2026-12-27T18:30",
+   "series": "strange-minute",
+   "episode": 71,
+   "title": "This Meteor Shower Comes From A Constellation That's Gone 🌠😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-30T18:47:33Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-30T18:47:33Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-30T18:47:33Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-30T18:47:33Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-30T18:47:34Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-30T18:47:33Z",
+   "updated": "2026-12-30T18:47:34Z"
   }
  }
 }
