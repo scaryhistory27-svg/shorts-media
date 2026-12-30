@@ -3805,7 +3805,7 @@
    "series": "fearfiles-horse",
    "episode": 1,
    "title": "My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts",
-   "stage": "scheduling",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3835,12 +3835,23 @@
     {
      "stage": "scheduling",
      "at": "2026-12-27T19:02:00Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-30T18:47:31Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-27T19:01:54Z",
-   "updated": "2026-12-27T19:02:00Z"
+   "updated": "2026-12-30T18:47:31Z",
+   "metricool_id": 494722121,
+   "publish_time": "2026-12-30 11:30 LA",
+   "notes": "AB:anim;",
+   "delayed": "",
+   "by": "",
+   "unanswered": "",
+   "approvals": ""
   }
  }
 }
