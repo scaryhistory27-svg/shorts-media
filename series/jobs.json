@@ -3852,6 +3852,41 @@
    "by": "",
    "unanswered": "",
    "approvals": ""
+  },
+  "2026-12-28T07:00-fearfiles-tortoise-ep1": {
+   "id": "2026-12-28T07:00-fearfiles-tortoise-ep1",
+   "slot": "2026-12-28T07:00",
+   "series": "fearfiles-tortoise",
+   "episode": 1,
+   "title": "I Found My Tortoise In A Photo From 1946 🐢😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-30T18:47:46Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-30T18:47:46Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-30T18:47:47Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-30T18:47:47Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-30T18:47:47Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-30T18:47:46Z",
+   "updated": "2026-12-30T18:47:47Z"
   }
  }
 }
