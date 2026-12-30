@@ -3874,7 +3874,7 @@
    "series": "strange-minute",
    "episode": 71,
    "title": "This Meteor Shower Comes From A Constellation That's Gone 🌠😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3896,12 +3896,30 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-30T18:47:34Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-30T18:48:41Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-30T18:47:33Z",
-   "updated": "2026-12-30T18:47:34Z"
+   "updated": "2026-12-30T18:48:41Z",
+   "metricool_id": 494723189,
+   "publish_time": "2026-12-30 11:40 LA",
+   "notes": "delayed",
+   "by": "",
+   "unanswered": "",
+   "approvals": ""
   }
  }
 }
