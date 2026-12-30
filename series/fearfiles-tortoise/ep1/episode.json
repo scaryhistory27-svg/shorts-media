@@ -1,0 +1,163 @@
+{
+ "series": "FearFiles: Old Pebble",
+ "episode": 1,
+ "title": "FEARFILES: OLD PEBBLE",
+ "stamp": "LIVING ROOM · 4:30 PM",
+ "endTitle": "SAME MAN.",
+ "endSub": "Neither did Pebble.",
+ "music_level": 0.12,
+ "cta": {
+  "text": "A NEW NIGHTMARE EVERY DAY.",
+  "hl": "NIGHTMARE"
+ },
+ "youtube": {
+  "title": "I Found My Tortoise In A Photo From 1946 🐢😨 #shorts",
+  "description": "Pebble is in every family photo back to 1946 — and so is the same man in a black hat, who never gets older. Today I took a new one. 🐢\n#horrorstory #scary #creepy #tortoise #petsofyoutube #shorts",
+  "tags": [
+   "tortoise horror",
+   "creepy pet story",
+   "old photo horror",
+   "animated horror",
+   "scary stories",
+   "family photo mystery",
+   "horror story",
+   "fearfiles"
+  ],
+  "first_comment": "Who is the man in the black hat? 🐢👀 New case every day."
+ },
+ "cover": {
+  "seg": 4,
+  "frac": 0.7,
+  "top": "FEARFILES",
+  "lines": [
+   "SAME MAN.",
+   "SINCE 1946."
+  ],
+  "sub": "OLD PEBBLE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I found my tortoise in a 1946 photo.",
+   "hl": {
+    "tortoise": "y",
+    "1946": "r"
+   },
+   "speed": 1.4,
+   "sfx": [],
+   "say": "I found my tortoise in a nineteen forty-six photo."
+  },
+  {
+   "scene": "pebble",
+   "text": "Pebble has lived in our family longer than anyone can remember.",
+   "hl": {
+    "Pebble": "y",
+    "longer": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "grandpa",
+   "text": "Grandpa said he came with the house.",
+   "hl": {
+    "house.": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "album",
+   "text": "So I went through every family album.",
+   "hl": {
+    "every": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "album",
+   "text": "1946. 1968. 1983. 2004. Pebble is in all of them.",
+   "hl": {
+    "all": "r"
+   },
+   "speed": 0.9,
+   "sfx": [],
+   "say": "Nineteen forty-six. Nineteen sixty-eight. Nineteen eighty-three. Two thousand four. Pebble is in all of them."
+  },
+  {
+   "scene": "man",
+   "text": "And next to him, every time, the same man in a black hat.",
+   "hl": {
+    "same": "r",
+    "hat.": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "same",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "same",
+   "text": "He never gets older.",
+   "hl": {
+    "never": "r",
+    "older.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "nobody",
+   "text": "Nobody in my family knows who he is.",
+   "hl": {
+    "Nobody": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "today",
+   "text": "Today I took a new photo of Pebble on my phone.",
+   "hl": {
+    "new": "y",
+    "phone.": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "newpic",
+   "text": "He's in it, standing right next to Pebble.",
+   "hl": {
+    "He's": "r",
+    "next": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "standing",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "turn",
+   "text": "And Pebble keeps looking at the same empty spot.",
+   "hl": {
+    "empty": "r",
+    "spot.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  }
+ ],
+ "signature": {
+  "t": 31.0,
+  "x": 900,
+  "y": 420
+ }
+}
