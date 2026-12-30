@@ -1,0 +1,164 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 53,
+ "title": "IT'S HAPPENING TO YOU · #50",
+ "stamp": "DESERT TRAIL · 2:40 PM",
+ "endTitle": "YOU MADE IT OUT.",
+ "endSub": "Would you have tried to kill the snake?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "IT BIT",
+   "YOU."
+  ],
+  "sub": "8 MILES FROM THE CAR"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You just got bitten by a rattlesnake.",
+   "hl": {
+    "bitten": "r",
+    "rattlesnake.": "r"
+   },
+   "speed": 1.15,
+   "gap": 0.35
+  },
+  {
+   "scene": "hike",
+   "text": "You're eight miles from your car, on a desert trail.",
+   "hl": {
+    "eight": "y",
+    "miles": "y"
+   }
+  },
+  {
+   "scene": "rattle",
+   "text": "That buzzing you heard a second too late? The rattle.",
+   "hl": {
+    "rattle.": "r"
+   },
+   "sfx": [
+    {
+     "word": "buzzing",
+     "type": "buzz"
+    }
+   ]
+  },
+  {
+   "scene": "inside",
+   "text": "Your heart is pounding, and that pumps venom faster.",
+   "hl": {
+    "pounding,": "r",
+    "faster.": "r"
+   },
+   "sfx": [
+    {
+     "word": "pounding,",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "panic",
+   "text": "Most people's first move? Kill the snake. Don't.",
+   "hl": {
+    "Don't.": "r"
+   }
+  },
+  {
+   "scene": "panic",
+   "text": "Lots of bites happen to people trying to catch or kill one.",
+   "hl": {
+    "catch": "r",
+    "kill": "r"
+   }
+  },
+  {
+   "scene": "away",
+   "text": "Back away, out of striking range.",
+   "hl": {
+    "away,": "y"
+   }
+  },
+  {
+   "scene": "call",
+   "text": "Call 911 right away. Every minute counts.",
+   "hl": {
+    "911": "y",
+    "minute": "y"
+   },
+   "say": "Call nine one one right away. Every minute counts."
+  },
+  {
+   "scene": "rings",
+   "text": "Take off rings, your watch, anything tight. It's going to swell.",
+   "hl": {
+    "rings,": "y",
+    "swell.": "r"
+   }
+  },
+  {
+   "scene": "still",
+   "text": "Keep still and keep the bite at about heart level.",
+   "hl": {
+    "still": "y",
+    "heart": "y"
+   }
+  },
+  {
+   "scene": "myths",
+   "text": "No tourniquet. No cutting. No sucking out venom. No ice.",
+   "hl": {
+    "No": "r"
+   }
+  },
+  {
+   "scene": "odds",
+   "text": "With fast care, almost everyone survives.",
+   "hl": {
+    "almost": "y",
+    "survives.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Would you have stayed calm enough to back away?",
+   "hl": {
+    "calm": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Rattlesnake Just Bit You. Your Car Is 8 Miles Away 🐍😨 #shorts",
+  "description": "2:40 PM on a desert trail. That buzz was the rattle — and the first thing most people do makes it worse. 🐍\n#survival #pov #imagine #snakebite #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "rattlesnake bite what to do",
+   "snake bite first aid",
+   "don't suck snake venom",
+   "hiking safety",
+   "desert survival",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have tried to kill the snake? 🐍👇"
+ },
+ "sources": [
+  "CDC/NIOSH Venomous Snakes: ~7,000–8,000 venomous snakebites/yr in the US, ~5 deaths; first aid: stay calm, call 911, keep still, remove rings/tight clothing before swelling, keep the bite at about heart level; do NOT use a tourniquet, cut the wound, suck out venom, apply ice, or try to catch/kill the snake",
+  "Mayo Clinic Snakebites first aid: move beyond striking distance, remove jewelry, position so the bite is at or below heart level, no tourniquet/ice/cutting/suction"
+ ]
+}

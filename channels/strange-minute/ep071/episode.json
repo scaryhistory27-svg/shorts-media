@@ -1,0 +1,158 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 71,
+ "title": "STRANGE MINUTE #71",
+ "stamp": "JAN 3–4 · AFTER MIDNIGHT",
+ "endTitle": "A SHOWER FROM NOWHERE",
+ "endSub": "Will you look up on Jan 3?",
+ "cta": {
+  "text": "NEW STRANGE MINUTE EVERY DAY.",
+  "hl": "EVERY DAY."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.7,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "A METEOR SHOWER",
+   "FROM A DEAD SKY"
+  ],
+  "sub": "JAN 3–4"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You've never seen the stars this shower is named after.",
+   "hl": {
+    "never": "y",
+    "named": "y"
+   },
+   "speed": 1.35,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "text": "It's called the Quadrantids.",
+   "hl": {
+    "Quadrantids.": "y"
+   }
+  },
+  {
+   "scene": "map",
+   "text": "In 1795, a French astronomer drew a new constellation:",
+   "hl": {
+    "1795,": "y"
+   }
+  },
+  {
+   "scene": "map",
+   "text": "a wall quadrant, an old tool for measuring stars.",
+   "hl": {
+    "quadrant,": "y"
+   }
+  },
+  {
+   "scene": "iau",
+   "text": "But in 1922, astronomers picked the official 88 constellations.",
+   "hl": {
+    "1922,": "y",
+    "88": "y"
+   }
+  },
+  {
+   "scene": "gone",
+   "text": "His didn't make the list. It simply vanished from the sky.",
+   "hl": {
+    "vanished": "y"
+   }
+  },
+  {
+   "scene": "kept",
+   "text": "The meteor shower kept the dead constellation's name.",
+   "hl": {
+    "dead": "y"
+   }
+  },
+  {
+   "scene": "rock",
+   "text": "The meteors come from a strange rock called 2003 EH1,",
+   "hl": {
+    "2003": "y",
+    "EH1,": "y"
+   },
+   "say": "The meteors come from a strange rock called two thousand three E H one,"
+  },
+  {
+   "scene": "dust",
+   "text": "and every January, Earth flies through its dust.",
+   "hl": {
+    "January,": "y",
+    "dust.": "y"
+   }
+  },
+  {
+   "scene": "rate",
+   "text": "Under a perfect dark sky, that's up to 120 meteors an hour.",
+   "hl": {
+    "120": "y"
+   },
+   "say": "Under a perfect dark sky, that's up to a hundred and twenty meteors an hour."
+  },
+  {
+   "scene": "short",
+   "text": "But the peak lasts only a few hours, on the night of January 3rd.",
+   "hl": {
+    "few": "y",
+    "3rd.": "y"
+   }
+  },
+  {
+   "scene": "watch",
+   "text": "Go out after midnight and look north-east.",
+   "hl": {
+    "midnight": "y",
+    "north-east.": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Will you be out there when the sky falls?",
+   "hl": {
+    "you": "y"
+   }
+  }
+ ],
+ "sources": [
+  "Quadrantids: radiant in Boötes, named after the obsolete constellation Quadrans Muralis (created by Lalande 1795, not in the IAU's 88 constellations adopted 1922); peak night Jan 3–4, very short peak (~6 h), ZHR up to ~120 under ideal skies (IMO, NASA, Royal Museums Greenwich, Star Walk 2027)",
+  "Parent body: asteroid 2003 EH1, possibly an extinct comet (NASA)"
+ ],
+ "youtube": {
+  "title": "This Meteor Shower Comes From A Constellation That's Gone 🌠😳 #shorts",
+  "description": "The first big meteor shower of 2027 is named after stars that were erased from the official sky in 1922. Peak: night of Jan 3–4, only a few hours. 🌠\n#meteorshower #quadrantids #space #astronomy #science #shorts",
+  "tags": [
+   "quadrantids 2027",
+   "quadrantid meteor shower",
+   "meteor shower january 2027",
+   "quadrans muralis",
+   "lost constellation",
+   "2003 EH1",
+   "strange minute",
+   "space shorts"
+  ],
+  "first_comment": "New strange minute every day 🌠 Will you go out on Jan 3 to watch? 👇"
+ }
+}
