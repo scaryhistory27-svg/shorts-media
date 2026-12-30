@@ -2870,6 +2870,41 @@
    "10h": "",
    "worker": "",
    "outage": ""
+  },
+  "2026-12-27T20:30-its-happening-to-you-ep53": {
+   "id": "2026-12-27T20:30-its-happening-to-you-ep53",
+   "slot": "2026-12-27T20:30",
+   "series": "its-happening-to-you",
+   "episode": 53,
+   "title": "A Rattlesnake Just Bit You. Your Car Is 8 Miles Away 🐍😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-30T18:47:39Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-30T18:47:39Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-30T18:47:39Z",
+   "updated": "2026-12-30T18:47:39Z"
   }
  }
 }
