@@ -3939,7 +3939,7 @@
    "series": "strange-minute",
    "episode": 72,
    "title": "Your Calendar Is Lying To You About September 📅😳 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3961,12 +3961,30 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-31T18:50:46Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-31T18:50:46Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-31T23:30:02Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-31T18:50:42Z",
-   "updated": "2026-12-31T18:50:42Z"
+   "updated": "2026-12-31T23:30:02Z",
+   "metricool_id": 497003794,
+   "publish_time": "2026-12-31T15:50",
+   "notes": "posted",
+   "late:": "",
+   "worker": "",
+   "restart": ""
   }
  }
 }
