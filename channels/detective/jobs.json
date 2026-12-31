@@ -2942,7 +2942,7 @@
    "series": "detective",
    "episode": 54,
    "title": "A Deer Just Froze In Your Headlights. Don't Swerve 🦌😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -2964,12 +2964,29 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-31T18:52:57Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-31T18:53:01Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-31T18:53:01Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-31T23:30:06Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-31T18:52:56Z",
-   "updated": "2026-12-31T18:52:57Z"
+   "updated": "2026-12-31T23:30:06Z",
+   "metricool_id": 497003935,
+   "publish_time": "2026-12-31T16:10",
+   "notes": "deer",
+   "don't": "",
+   "swerve": ""
   }
  }
 }
