@@ -3925,7 +3925,7 @@
    "series": "fearfiles-clock13",
    "episode": 1,
    "title": "At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts",
-   "stage": "qa_passed",
+   "stage": "scheduled",
    "status": "active",
    "history": [
     {
@@ -3947,12 +3947,29 @@
     {
      "stage": "qa_passed",
      "at": "2026-12-31T18:50:37Z"
+    },
+    {
+     "stage": "uploaded",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "scheduling",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "scheduled",
+     "at": "2026-12-31T23:30:04Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-31T18:50:37Z",
-   "updated": "2026-12-31T18:50:37Z"
+   "updated": "2026-12-31T23:30:04Z",
+   "metricool_id": 497003865,
+   "publish_time": "2026-12-31T16:00",
+   "notes": "AB:anim;",
+   "NYE": "",
+   "clock+cat": ""
   }
  }
 }
