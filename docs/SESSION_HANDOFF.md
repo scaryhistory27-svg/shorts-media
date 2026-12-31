@@ -1,3 +1,15 @@
+## 2026-12-31T18:41:52Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 70 jobs
+  done/scheduled: 2026-12-25T15:30-fearfiles-hamster-ep1  stage=published  title=Never Ignore A Hamster Wheel Spinning At 3 AM 🐹😨 #shorts  url=https://www.youtube.com/shorts/bdQI4IBfUgE
+  done/scheduled: 2026-12-27T15:30-fearfiles-horse-ep1  stage=published  title=My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts  url=https://www.youtube.com/shorts/XQ69i1PyJjc
+  done/scheduled: 2026-12-28T07:00-fearfiles-tortoise-ep1  stage=published  title=I Found My Tortoise In A Photo From 1946 🐢😨 #shorts  url=https://www.youtube.com/shorts/1bsu0Q08P8I
+  no unfinished jobs
+nothing to resume
+HEAD: 875eb65 Dec 30: 4 ready Shorts scheduled; publish-at-end rule
+```
+
 ## 2026-12-26 21:25 LA
 - Run started 10:41; worker restarted and stalled ~10 h. Done: review (vidIQ), ch4 #48 firework posted 13:20; SM #70 + ch4 #49 rendered, QA'd, scheduled Dec 27 11:00/11:10. Horror slots not made. A/B test ended early (anim wins).
 

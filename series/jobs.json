@@ -3805,8 +3805,8 @@
    "series": "fearfiles-horse",
    "episode": 1,
    "title": "My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3839,19 +3839,25 @@
     {
      "stage": "scheduled",
      "at": "2026-12-30T18:47:31Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-27T19:01:54Z",
-   "updated": "2026-12-30T18:47:31Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 494722121,
    "publish_time": "2026-12-30 11:30 LA",
    "notes": "AB:anim;",
    "delayed": "",
    "by": "",
    "unanswered": "",
-   "approvals": ""
+   "approvals": "",
+   "youtube_id": "XQ69i1PyJjc",
+   "youtube_url": "https://www.youtube.com/shorts/XQ69i1PyJjc"
   },
   "2026-12-28T07:00-fearfiles-tortoise-ep1": {
    "id": "2026-12-28T07:00-fearfiles-tortoise-ep1",
@@ -3859,8 +3865,8 @@
    "series": "fearfiles-tortoise",
    "episode": 1,
    "title": "I Found My Tortoise In A Photo From 1946 🐢😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3893,19 +3899,25 @@
     {
      "stage": "scheduled",
      "at": "2026-12-30T18:48:45Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-30T18:47:46Z",
-   "updated": "2026-12-30T18:48:45Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 494724023,
    "publish_time": "2026-12-30 15:00 LA",
    "notes": "AB:anim;",
    "delayed": "",
    "by": "",
    "unanswered": "",
-   "approvals": ""
+   "approvals": "",
+   "youtube_id": "1bsu0Q08P8I",
+   "youtube_url": "https://www.youtube.com/shorts/1bsu0Q08P8I"
   }
  }
 }
