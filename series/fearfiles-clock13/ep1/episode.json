@@ -1,0 +1,170 @@
+{
+ "series": "FearFiles: Thirteen",
+ "episode": 1,
+ "title": "FEARFILES: THIRTEEN",
+ "stamp": "DEC 31 · 11:59 PM",
+ "endTitle": "THIRTEEN.",
+ "endSub": "Something wanted out at midnight.",
+ "music_level": 0.12,
+ "cta": {
+  "text": "SUBSCRIBE… OR MISS WHAT HAPPENS NEXT.",
+  "hl": "SUBSCRIBE…"
+ },
+ "youtube": {
+  "title": "At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts",
+  "description": "Grandpa had one rule: never wind the clock on New Year's Eve. I forgot. At midnight I counted the chimes. 🕰️\n#horrorstory #scary #creepy #newyearseve #catsofyoutube #shorts",
+  "tags": [
+   "new years eve horror",
+   "grandfather clock horror",
+   "clock struck thirteen",
+   "creepy cat story",
+   "animated horror",
+   "scary stories",
+   "horror story",
+   "fearfiles"
+  ],
+  "first_comment": "How many chimes did YOU hear at midnight? 🕰️👀 Happy New Year from FearFiles."
+ },
+ "cover": {
+  "seg": 6,
+  "frac": 0.6,
+  "top": "FEARFILES",
+  "lines": [
+   "IT STRUCK",
+   "THIRTEEN."
+  ],
+  "sub": "NEW YEAR'S EVE"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "I heard my clock strike thirteen at midnight.",
+   "hl": {
+    "thirteen": "r",
+    "midnight.": "y"
+   },
+   "speed": 1.25,
+   "sfx": []
+  },
+  {
+   "scene": "grandpa",
+   "text": "It was Grandpa's clock. He had one rule about it.",
+   "hl": {
+    "rule": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "rule",
+   "text": "Never wind it on New Year's Eve.",
+   "hl": {
+    "Never": "r",
+    "wind": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "wound",
+   "text": "This year, I forgot. I wound it at eleven.",
+   "hl": {
+    "forgot.": "r",
+    "eleven.": "y"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "wound",
+     "type": "creak"
+    }
+   ]
+  },
+  {
+   "scene": "cat",
+   "text": "Our cat sat in front of it and wouldn't move.",
+   "hl": {
+    "wouldn't": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "cat",
+   "text": "Ears flat. Staring at the little door at the bottom.",
+   "hl": {
+    "door": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "count",
+   "text": "Midnight. Fireworks outside. I counted every chime.",
+   "hl": {
+    "counted": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "thirteen",
+   "text": "Twelve. And then one more.",
+   "hl": {
+    "one": "r",
+    "more.": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "more.",
+     "type": "sting"
+    }
+   ]
+  },
+  {
+   "scene": "silent",
+   "text": "The pendulum stopped dead.",
+   "hl": {
+    "stopped": "r",
+    "dead.": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "knock",
+   "text": "Then something knocked. From inside the clock.",
+   "hl": {
+    "knocked.": "r",
+    "inside": "r"
+   },
+   "speed": 0.9,
+   "sfx": [
+    {
+     "word": "knocked.",
+     "type": "knock"
+    }
+   ]
+  },
+  {
+   "scene": "hand",
+   "text": "The little door is open now. The cat won't come back inside.",
+   "hl": {
+    "open": "r",
+    "won't": "r"
+   },
+   "speed": 0.9,
+   "sfx": []
+  },
+  {
+   "scene": "ask",
+   "text": "Did you count the chimes at midnight?",
+   "hl": {
+    "count": "y"
+   },
+   "speed": 0.9,
+   "sfx": []
+  }
+ ]
+}

@@ -3918,6 +3918,41 @@
    "approvals": "",
    "youtube_id": "1bsu0Q08P8I",
    "youtube_url": "https://www.youtube.com/shorts/1bsu0Q08P8I"
+  },
+  "2026-12-31T15:30-fearfiles-clock13-ep1": {
+   "id": "2026-12-31T15:30-fearfiles-clock13-ep1",
+   "slot": "2026-12-31T15:30",
+   "series": "fearfiles-clock13",
+   "episode": 1,
+   "title": "At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-31T18:50:37Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-31T18:50:37Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-31T18:50:37Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-31T18:50:37Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-31T18:50:37Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-31T18:50:37Z",
+   "updated": "2026-12-31T18:50:37Z"
   }
  }
 }
