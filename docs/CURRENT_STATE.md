@@ -1,5 +1,7 @@
 # CURRENT STATE (keep short — loaded at every session start)
-_Updated: 2026-12-30 10:50 LA_
+_Updated: 2026-12-31 15:35 LA_
+
+- **DEC 31:** worker restarted 11:00→15:29 LA again (before Metricool calls) → only 3 posts: SM #72 September/calendar 15:50 (497003794), horror Thirteen clock 16:00 (497003865), ch4 #51 deer 16:10 (497003935). Other 3 Dec 31 slots skipped. Jan 1 run: normal 6. Dec 30 views ~24 h: horse 21, tortoise 6 (weak), Quadrantids 71, rattlesnake 33. Winners still date-tied SM (snowflake 384, perihelion 278) + ch4 choking 294/firework 193.
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
 - **OWNER BLANKET PERMISSION (2026-12-17):** "don't ask me anything anymore, I give all permissions; Metricool is ready, do whatever is needed there" → never ask the owner; decide and act, just report.

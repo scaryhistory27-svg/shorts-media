@@ -1,3 +1,6 @@
+## 2026-12-31 15:35 LA
+- Made+QA'd 3 Shorts (clock13 horror, SM #72 calendar, ch4 #51 deer); worker restart delayed posting to 15:50/16:00/16:10. Lesson stands: schedule right after QA when possible.
+
 ## 2026-12-31T18:41:52Z — auto checkpoint before context compaction
 
 ```
