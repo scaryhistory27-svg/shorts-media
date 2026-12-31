@@ -1,0 +1,157 @@
+{
+ "series": "It's Happening To You",
+ "style": "dark",
+ "voice": "am_puck:0.45,am_onyx:0.35,am_eric:0.2",
+ "lang": "en-us",
+ "voice_fx": "lively",
+ "speed": 1.02,
+ "gap": 0.22,
+ "signature": false,
+ "sig_voice": false,
+ "bed": "light",
+ "music_level": 0.08,
+ "sfx_level": 0.24,
+ "episode": 54,
+ "title": "IT'S HAPPENING TO YOU · #51",
+ "stamp": "COUNTRY ROAD · 6:12 PM",
+ "endTitle": "YOU BRAKED.",
+ "endSub": "Would you have swerved?",
+ "cover": {
+  "seg": 0,
+  "frac": 0.9,
+  "top": "IT'S HAPPENING TO YOU",
+  "lines": [
+   "DON'T",
+   "SWERVE?"
+  ],
+  "sub": "55 MPH · 6:12 PM"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never swerve when a deer freezes in your headlights.",
+   "hl": {
+    "Never": "r",
+    "deer": "r"
+   },
+   "speed": 1.25,
+   "gap": 0.35
+  },
+  {
+   "scene": "drive",
+   "text": "Country road, 55 miles an hour, just after dark.",
+   "hl": {
+    "55": "y",
+    "dark.": "y"
+   },
+   "say": "Country road, fifty-five miles an hour, just after dark."
+  },
+  {
+   "scene": "freeze",
+   "text": "A deer is standing dead center in your lane. Frozen.",
+   "hl": {
+    "deer": "r",
+    "Frozen.": "r"
+   }
+  },
+  {
+   "scene": "inside",
+   "text": "Adrenaline floods you. Every instinct says: yank the wheel.",
+   "hl": {
+    "Adrenaline": "r",
+    "yank": "r"
+   },
+   "sfx": [
+    {
+     "word": "Adrenaline",
+     "type": "heart"
+    }
+   ]
+  },
+  {
+   "scene": "swerve",
+   "text": "Don't. Swerving is how a deer crash becomes a deadly one.",
+   "hl": {
+    "Don't.": "r",
+    "deadly": "r"
+   }
+  },
+  {
+   "scene": "why",
+   "text": "You can hit a tree, oncoming traffic, or roll the car.",
+   "hl": {
+    "tree,": "r",
+    "roll": "r"
+   }
+  },
+  {
+   "scene": "brake",
+   "text": "Grip the wheel with both hands and brake hard.",
+   "hl": {
+    "brake": "y",
+    "hard.": "y"
+   },
+   "sfx": [
+    {
+     "word": "brake",
+     "type": "whoosh"
+    }
+   ]
+  },
+  {
+   "scene": "lane",
+   "text": "Stay in your lane, even if you can't stop in time.",
+   "hl": {
+    "lane,": "y"
+   }
+  },
+  {
+   "scene": "horn",
+   "text": "Give one long honk. That can scare it off the road.",
+   "hl": {
+    "honk.": "y"
+   }
+  },
+  {
+   "scene": "more",
+   "text": "And slow down. Where there's one deer, there are usually more.",
+   "hl": {
+    "more.": "y"
+   }
+  },
+  {
+   "scene": "after",
+   "text": "If you do hit one, pull over, hazards on, and stay away from the deer.",
+   "hl": {
+    "hazards": "y",
+    "away": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "Be honest. Would you have swerved?",
+   "hl": {
+    "swerved?": "y"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Deer Just Froze In Your Headlights. Don't Swerve 🦌😨 #shorts",
+  "description": "6:12 PM, 55 mph, a dark country road. Two eyes in the headlights — and the move that feels right is the dangerous one. 🦌\n#survival #pov #imagine #driving #science #shorts\nFor curiosity and safety awareness only.",
+  "tags": [
+   "deer in road what to do",
+   "don't swerve for deer",
+   "deer collision",
+   "winter driving safety",
+   "night driving tips",
+   "survival pov",
+   "what would you do",
+   "benny"
+  ],
+  "first_comment": "Be honest — would you have swerved? 🦌👇"
+ },
+ "sources": [
+  "IIHS: deer-vehicle crashes peak Oct–Dec, mostly dusk/dawn; swerving to avoid an animal can lead to hitting another vehicle or object or leaving the road — brake firmly and stay in your lane",
+  "State Farm / NHTSA & state DOT guidance: where there is one deer there are often more; one long horn blast may scare it off; after a hit, pull over safely, turn on hazards, do not approach the injured animal, call police"
+ ]
+}

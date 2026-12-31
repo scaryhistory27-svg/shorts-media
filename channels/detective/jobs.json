@@ -2820,8 +2820,8 @@
    "series": "its-happening-to-you",
    "episode": 52,
    "title": "Your Fingers Just Went White. You Can't Feel Them 🥶😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2854,12 +2854,16 @@
     {
      "stage": "scheduled",
      "at": "2026-12-27T05:21:18Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-26T18:56:06Z",
-   "updated": "2026-12-27T05:21:18Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 487738333,
    "publish_time": "2026-12-27 11:10 LA",
    "notes": "moved",
@@ -2869,7 +2873,9 @@
    "after": "",
    "10h": "",
    "worker": "",
-   "outage": ""
+   "outage": "",
+   "youtube_id": "fOO1dx095e4",
+   "youtube_url": "https://www.youtube.com/shorts/fOO1dx095e4"
   },
   "2026-12-27T20:30-its-happening-to-you-ep53": {
    "id": "2026-12-27T20:30-its-happening-to-you-ep53",
@@ -2877,8 +2883,8 @@
    "series": "its-happening-to-you",
    "episode": 53,
    "title": "A Rattlesnake Just Bit You. Your Car Is 8 Miles Away 🐍😨 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -2911,18 +2917,59 @@
     {
      "stage": "scheduled",
      "at": "2026-12-30T18:48:43Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-30T18:47:39Z",
-   "updated": "2026-12-30T18:48:43Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 494723783,
    "publish_time": "2026-12-30 11:50 LA",
    "notes": "delayed",
    "by": "",
    "unanswered": "",
-   "approvals": ""
+   "approvals": "",
+   "youtube_id": "lNRJLSnh1Pk",
+   "youtube_url": "https://www.youtube.com/shorts/lNRJLSnh1Pk"
+  },
+  "2026-12-31T17:30-detective-ep54": {
+   "id": "2026-12-31T17:30-detective-ep54",
+   "slot": "2026-12-31T17:30",
+   "series": "detective",
+   "episode": 54,
+   "title": "A Deer Just Froze In Your Headlights. Don't Swerve 🦌😨 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-31T18:52:56Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-31T18:52:56Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-31T18:52:56Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-31T18:52:56Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-31T18:52:57Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-31T18:52:56Z",
+   "updated": "2026-12-31T18:52:57Z"
   }
  }
 }
