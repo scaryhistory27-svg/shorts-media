@@ -3817,8 +3817,8 @@
    "series": "strange-minute",
    "episode": 70,
    "title": "This Tiny Island Gets The New Year 14 Hours Early 🎆😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3851,12 +3851,16 @@
     {
      "stage": "scheduled",
      "at": "2026-12-27T05:21:16Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-26T18:56:01Z",
-   "updated": "2026-12-27T05:21:16Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 487738128,
    "publish_time": "2026-12-27 11:00 LA",
    "notes": "moved",
@@ -3866,7 +3870,9 @@
    "after": "",
    "10h": "",
    "worker": "",
-   "outage": ""
+   "outage": "",
+   "youtube_id": "EIqLEctwnno",
+   "youtube_url": "https://www.youtube.com/shorts/EIqLEctwnno"
   },
   "2026-12-27T18:30-strange-minute-ep71": {
    "id": "2026-12-27T18:30-strange-minute-ep71",
@@ -3874,8 +3880,8 @@
    "series": "strange-minute",
    "episode": 71,
    "title": "This Meteor Shower Comes From A Constellation That's Gone 🌠😳 #shorts",
-   "stage": "scheduled",
-   "status": "active",
+   "stage": "published",
+   "status": "done",
    "history": [
     {
      "stage": "planned",
@@ -3908,18 +3914,59 @@
     {
      "stage": "scheduled",
      "at": "2026-12-30T18:48:41Z"
+    },
+    {
+     "stage": "published",
+     "at": "2026-12-31T18:41:43Z"
     }
    ],
    "retries": 0,
    "errors": [],
    "created": "2026-12-30T18:47:33Z",
-   "updated": "2026-12-30T18:48:41Z",
+   "updated": "2026-12-31T18:41:43Z",
    "metricool_id": 494723189,
    "publish_time": "2026-12-30 11:40 LA",
    "notes": "delayed",
    "by": "",
    "unanswered": "",
-   "approvals": ""
+   "approvals": "",
+   "youtube_id": "THR2spBNJUA",
+   "youtube_url": "https://www.youtube.com/shorts/THR2spBNJUA"
+  },
+  "2026-12-31T14:30-strange-minute-ep72": {
+   "id": "2026-12-31T14:30-strange-minute-ep72",
+   "slot": "2026-12-31T14:30",
+   "series": "strange-minute",
+   "episode": 72,
+   "title": "Your Calendar Is Lying To You About September 📅😳 #shorts",
+   "stage": "qa_passed",
+   "status": "active",
+   "history": [
+    {
+     "stage": "planned",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "scripted",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "voiced",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "rendered",
+     "at": "2026-12-31T18:50:42Z"
+    },
+    {
+     "stage": "qa_passed",
+     "at": "2026-12-31T18:50:42Z"
+    }
+   ],
+   "retries": 0,
+   "errors": [],
+   "created": "2026-12-31T18:50:42Z",
+   "updated": "2026-12-31T18:50:42Z"
   }
  }
 }

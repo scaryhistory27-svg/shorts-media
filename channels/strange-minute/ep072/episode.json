@@ -1,0 +1,154 @@
+{
+ "series": "Strange Minute",
+ "style": "light",
+ "bed": "light",
+ "voice": "am_fenrir",
+ "lang": "en-us",
+ "voice_fx": "explainer",
+ "speed": 1.0,
+ "gap": 0.25,
+ "music_level": 0.12,
+ "episode": 72,
+ "title": "STRANGE MINUTE #72",
+ "stamp": "DEC 31 · CALENDAR CHECK",
+ "endTitle": "SEPTEMBER = SEVEN",
+ "endSub": "Which month name should we fix first?",
+ "cta": {
+  "text": "A STRANGE MINUTE EVERY DAY. SUBSCRIBE.",
+  "hl": "SUBSCRIBE."
+ },
+ "cover": {
+  "seg": 0,
+  "frac": 0.8,
+  "top": "STRANGE MINUTE",
+  "lines": [
+   "SEPTEMBER",
+   "ISN'T MONTH 9"
+  ],
+  "sub": "YOUR CALENDAR LIES"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your calendar is lying to you about September.",
+   "hl": {
+    "lying": "y",
+    "September.": "y"
+   },
+   "speed": 1.2,
+   "gap": 0.35,
+   "sfx": [
+    {
+     "at": "end",
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "scene": "septem",
+   "text": "In Latin, septem means seven. Not nine.",
+   "hl": {
+    "septem": "y",
+    "seven.": "y"
+   }
+  },
+  {
+   "scene": "octo",
+   "text": "October means eight. November, nine. December, ten.",
+   "hl": {
+    "eight.": "y",
+    "nine.": "y",
+    "ten.": "y"
+   }
+  },
+  {
+   "scene": "rome",
+   "text": "Because Rome's oldest calendar started the year in March.",
+   "hl": {
+    "March.": "y"
+   }
+  },
+  {
+   "scene": "ten",
+   "text": "Ten months, and September was number seven.",
+   "hl": {
+    "Ten": "y",
+    "seven.": "y"
+   }
+  },
+  {
+   "scene": "added",
+   "text": "January and February were squeezed in later.",
+   "hl": {
+    "later.": "y"
+   }
+  },
+  {
+   "scene": "jan",
+   "text": "By 153 BC, Rome's new year started on January 1st.",
+   "hl": {
+    "153": "y",
+    "1st.": "y"
+   },
+   "say": "By one fifty-three B.C., Rome's new year started on January first."
+  },
+  {
+   "scene": "britain",
+   "text": "But Britain kept starting its year in late March until 1752.",
+   "hl": {
+    "March": "y",
+    "1752.": "y"
+   },
+   "say": "But Britain kept starting its year in late March until seventeen fifty-two."
+  },
+  {
+   "scene": "skip",
+   "text": "That same September, Britain jumped from the 2nd straight to the 14th.",
+   "hl": {
+    "2nd": "y",
+    "14th.": "y"
+   },
+   "say": "That same September, Britain jumped from the second straight to the fourteenth."
+  },
+  {
+   "scene": "gone",
+   "text": "Eleven days just never happened.",
+   "hl": {
+    "Eleven": "y",
+    "never": "y"
+   }
+  },
+  {
+   "scene": "ask",
+   "text": "So when your clock hits midnight tonight, whose new year is it?",
+   "hl": {
+    "midnight": "y"
+   }
+  }
+ ],
+ "sources": [
+  "September/October/November/December from Latin septem/octo/novem/decem (7–10); Rome's earliest (traditional 'Romulan') calendar had 10 months starting with Martius; Ianuarius and Februarius were added later (tradition credits King Numa) — Britannica, 'Roman calendar'",
+  "Roman consuls took office on 1 January from 153 BC, making it the civil new year — Britannica",
+  "England/Britain began the legal year on 25 March until the Calendar (New Style) Act 1750 moved it to 1 January from 1752; in September 1752 Britain and its colonies dropped 11 days (2 Sept was followed by 14 Sept) — UK Parliament / Royal Museums Greenwich"
+ ],
+ "youtube": {
+  "title": "Your Calendar Is Lying To You About September 📅😳 #shorts",
+  "description": "September means 'seventh'. So why is it month nine? The answer starts in ancient Rome and ends with 11 days that never happened. 📅\n#calendar #history #newyear #science #facts #shorts",
+  "tags": [
+   "why is september the 9th month",
+   "september means seven",
+   "roman calendar",
+   "1752 missing days",
+   "calendar act 1750",
+   "new year history",
+   "strange minute",
+   "history shorts"
+  ],
+  "first_comment": "Happy New Year from Strange Minute 📅 Which month name should we fix first? 👇"
+ },
+ "signature": {
+  "t": 30.5,
+  "x": 900,
+  "y": 1550
+ }
+}
