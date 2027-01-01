@@ -1,3 +1,15 @@
+## 2027-01-01T19:11:06Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 71 jobs
+  done/scheduled: 2026-12-27T15:30-fearfiles-horse-ep1  stage=published  title=My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts  url=https://www.youtube.com/shorts/XQ69i1PyJjc
+  done/scheduled: 2026-12-28T07:00-fearfiles-tortoise-ep1  stage=published  title=I Found My Tortoise In A Photo From 1946 🐢😨 #shorts  url=https://www.youtube.com/shorts/1bsu0Q08P8I
+  done/scheduled: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  title=At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts  url=-
+  UNFINISHED: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  status=active  retries=0
+2026-12-31T15:30-fearfiles-clock13-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: 3508cab Born Somewhere Else: own character style sketch
+```
+
 ## 2026-12-31 15:35 LA
 - Made+QA'd 3 Shorts (clock13 horror, SM #72 calendar, ch4 #51 deer); worker restart delayed posting to 15:50/16:00/16:10. Lesson stands: schedule right after QA when possible.
 
