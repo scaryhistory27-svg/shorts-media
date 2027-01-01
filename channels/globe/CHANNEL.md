@@ -15,9 +15,9 @@ Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange
 - Length, videos per day, ending format,
   publishing route (Metricool failed on YouTube quota; manual upload by the owner is the fallback), first story (suggested: Boston molasses flood, 1919).
 
-## Character style (owner 2027-01-01: "a bit different from the reference videos — no copy-paste")
-Sketch: style/characters.jpg (style/chars.html). NOT the references' grey faces with huge ringed eyes.
-- Paper-CUTOUT look: flat coloured paper shapes with a soft drop shadow under each layer (diorama), visible paper grain.
-- Big round head, small body; warm natural skin tones (varied by place), small almond eyes with one light glint, eyebrows carry the emotion, rosy cheeks.
-- Signature: "you" ALWAYS wears a RED SCARF (matches the red globe pin) — viewers recognise "you" in every story.
-- Each story gets its own era palette (sepia port for Boston 1919, ochre for Pompeii, smog grey for London 1952), serif place·year labels.
+## Character style v2 (owner 2027-01-01: v1 paper-cutout rejected — "make it similar to my references, but not a 1:1 copy")
+Sample: style/boston_frame.png (style/chars2.html).
+- Hand-drawn INK look like the references: thick wobbly black outlines, muted desaturated palette, paper grain, hatching, detailed era backgrounds.
+- Faces: pale warm-grey skin (not the references' flat grey), big eyes with COLOURED irises + glint, soft tired shadows instead of black eye rings,
+  freckles, expressive brows; slightly elongated oval heads, visible ears.
+- Signature: "you" always wears a RED SCARF (matches the red globe pin). Serif place·year labels, white serif captions.

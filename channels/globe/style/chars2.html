@@ -1,0 +1,70 @@
+<html><body style="margin:0"><canvas id="c" width="1080" height="1920"></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d');const INK='#1b1714';
+function rnd(s){return()=>{s=(s*16807)%2147483647;return s/2147483647}}
+let R=rnd(5);
+// wobbly ink path helper: draws polyline of points with jitter, thick outline
+function wob(pts,close=true,j=2.2){x.beginPath();pts.forEach(([a,b],i)=>{const p=[a+(R()-.5)*j,b+(R()-.5)*j];i?x.lineTo(...p):x.moveTo(...p)});if(close)x.closePath()}
+function ellPts(cx,cy,rx,ry,n=40,a0=0,a1=Math.PI*2){const o=[];for(let i=0;i<=n;i++){const a=a0+(a1-a0)*i/n;o.push([cx+Math.cos(a)*rx,cy+Math.sin(a)*ry])}return o}
+function ink(fill,lw=7){if(fill){x.fillStyle=fill;x.fill()}x.lineJoin='round';x.lineCap='round';x.lineWidth=lw;x.strokeStyle=INK;x.stroke()}
+function grain(a=0.08){const r=rnd(9);for(let i=0;i<60000;i++){x.fillStyle=`rgba(${r()<.5?'255,245,225':'20,12,8'},${r()*a})`;x.fillRect(r()*1080,r()*1920,1+r()*2,1+r()*2)}}
+function hatch(x0,y0,w,h,col,step=14){x.save();x.beginPath();x.rect(x0,y0,w,h);x.clip();x.strokeStyle=col;x.lineWidth=2;for(let i=-h;i<w;i+=step){x.beginPath();x.moveTo(x0+i,y0+h);x.lineTo(x0+i+h*0.6,y0);x.stroke()}x.restore()}
+function bg(){ // Boston harbor street 1919, muted sepia-teal
+ x.fillStyle='#b9b09a';x.fillRect(0,0,1080,1920);
+ // sky haze
+ const g=x.createLinearGradient(0,0,0,900);g.addColorStop(0,'#8e9a97');g.addColorStop(1,'#c9bfa5');x.fillStyle=g;x.fillRect(0,0,1080,1000);
+ // giant tank in background
+ wob([[560,980],[560,420],[590,380],[1040,380],[1070,420],[1070,980]]);ink('#6f7b78',8);
+ for(let i=0;i<6;i++){wob([[560,470+i*85],[1070,470+i*85]],false,1.5);ink(null,3)}
+ for(let i=0;i<5;i++){wob([[600+i*100,400],[600+i*100,980]],false,1.5);ink(null,2)}
+ // dark drip on tank (ominous sweat)
+ for(const [dx,l] of [[700,160],[760,90],[900,220]]){wob([[dx,560],[dx+8,560],[dx+10,560+l],[dx,560+l+14],[dx-4,560+l]]);ink('#3a2a1a',3)}
+ // brick building left
+ wob([[-20,1000],[-20,300],[420,260],[440,1000]]);ink('#8a5a45',8);
+ x.save();wob([[-20,1000],[-20,300],[420,260],[440,1000]]);x.clip();for(let r=0;r<15;r++)for(let k=0;k<7;k++){x.strokeStyle='rgba(27,23,20,0.35)';x.lineWidth=2;x.strokeRect(-40+k*75+(r%2)*36,280+r*48,70,44)}x.restore();
+ wob([[120,520],[260,510],[260,680],[120,690]]);ink('#2b3336',6);
+ // street
+ wob([[-20,1000],[1100,1000],[1100,1940],[-20,1940]]);ink('#a39176',0);
+ hatch(0,1000,1080,920,'rgba(27,23,20,0.12)',18);
+ // elevated rail
+ wob([[-20,900],[1100,860],[1100,900],[-20,940]]);ink('#4a4440',6);
+ for(let i=0;i<6;i++){wob([[i*200+40,930],[i*200+60,930],[i*200+60,1010],[i*200+40,1010]]);ink('#4a4440',5)}
+}
+function boy(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);
+ // coat
+ wob([[-120,60],[-150,520],[150,520],[120,60],[60,30],[-60,30]]);ink('#4f5d6b',8);
+ wob([[0,60],[0,500]],false);ink(null,4);
+ for(const by of[150,260,370]){wob(ellPts(22,by,9,9,12));ink('#c9b07a',4)}
+ // arms
+ wob([[-120,80],[-175,330],[-140,345],[-95,140]]);ink('#4f5d6b',8);
+ wob([[120,80],[175,330],[140,345],[95,140]]);ink('#4f5d6b',8);
+ wob(ellPts(-160,355,26,24,16));ink('#b8b2a0',6);wob(ellPts(160,355,26,24,16));ink('#b8b2a0',6);
+ // legs
+ wob([[-90,520],[-85,700],[-25,700],[-20,520]]);ink('#2f2c2a',7);wob([[20,520],[25,700],[85,700],[90,520]]);ink('#2f2c2a',7);
+ wob([[-100,690],[-10,690],[-5,730],[-105,730]]);ink('#1f1c1a',6);wob([[10,690],[100,690],[105,730],[5,730]]);ink('#1f1c1a',6);
+ // red scarf
+ wob([[-95,30],[95,30],[100,80],[-100,80]]);ink('#b3302a',6);wob([[40,70],[80,230],[40,240],[15,80]]);ink('#b3302a',6);
+ // head: slightly elongated oval, desaturated warm-grey skin (NOT pure grey)
+ wob(ellPts(0,-170,150,175,48));ink('#b8b2a0',9);
+ // ears
+ wob(ellPts(-150,-160,26,40,14));ink('#b8b2a0',7);wob(ellPts(150,-160,26,40,14));ink('#b8b2a0',7);
+ // soft tired shadows under eyes (lighter than black rings)
+ for(const ex of[-62,62]){x.fillStyle='rgba(60,50,45,0.22)';x.beginPath();x.ellipse(ex,-150,62,58,0,0,7);x.fill()}
+ // big eyes: white + COLOURED iris (hazel) + pupil + glint
+ for(const ex of[-62,62]){wob(ellPts(ex,-160,48,50,30));ink('#f1ead8',7);
+   x.fillStyle='#6b8a5a';x.beginPath();x.arc(ex+6,-155,25,0,7);x.fill();x.fillStyle=INK;x.beginPath();x.arc(ex+6,-155,12,0,7);x.fill();
+   x.fillStyle='#fff';x.beginPath();x.arc(ex+14,-165,6,0,7);x.fill()}
+ // brows worried
+ wob([[-110,-235],[-30,-225]],false);ink(null,8);wob([[110,-235],[30,-225]],false);ink(null,8);
+ // nose + small mouth
+ wob([[0,-120],[-12,-85],[8,-82]],false);ink(null,5);wob([[-30,-40],[0,-48],[30,-40]],false);ink(null,6);
+ // freckles
+ x.fillStyle='rgba(90,60,45,0.55)';for(const [a,b] of[[-95,-95],[-80,-88],[-105,-82],[95,-95],[80,-88],[105,-82]]){x.beginPath();x.arc(a,b,3.5,0,7);x.fill()}
+ // flat cap + messy hair
+ for(let i=0;i<9;i++){wob([[-130+i*32,-270],[-140+i*32,-225],[-118+i*32,-262]]);ink('#4a3425',4)}
+ wob([[-160,-270],[-150,-330],[-60,-365],[90,-360],[165,-300],[175,-262],[-160,-262]]);ink('#5b4a3a',8);
+ wob([[-175,-270],[195,-270],[200,-250],[-170,-248]]);ink('#4a3b2e',7);
+ x.restore()}
+bg();boy(400,1120,0.95);grain();
+x.font='900 66px Georgia, serif';x.textAlign='center';x.lineWidth=12;x.strokeStyle=INK;x.strokeText('BOSTON · 1919',540,200);x.fillStyle='#efe3c4';x.fillText('BOSTON · 1919',540,200);
+x.font='900 60px Georgia, serif';x.strokeText("You're seven.",540,1800);x.fillStyle='#fff';x.fillText("You're seven.",540,1800);
+</script></body></html>
