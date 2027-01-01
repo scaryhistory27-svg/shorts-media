@@ -34,10 +34,10 @@ for s in segs:
     a,e,d,c=s['s'],s['e'],s['e']-s['s'],s['scene'];w=s['words'][-1]['s']
     if c=='globe':
         ambient('nature_park_birds',s,.35)
-        for i in range(4):put(v('foley_cloth_sweep',2),a+d*i/4,.16,1.5);put(f'foley_spring-0{1+i%2}',a+d*(i+.72)/4,.28,1.25+.1*i);
+        put('nature_miguel_wind',0,.34,1.5,1400,dur=e+.62,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
     elif c=='land':
         if BU:
-            put('nature_park_birds',a,.35,dur=TB-a,bus=amb);put('foley_cloth_sweep-01',a,.25,1.3);put('foley_mallet-01',a+.5,.6,.9);put('foley_spring-02',a+.5,.3)
+            put('nature_park_birds',a,.35,dur=TB-a,bus=amb);put('foley_cloth_sweep-01',a+.32,.3,1.6);put('foley_mallet-01',a+.62,.7,.9);put('foley_deep_hit-02',a+.62,.5)
             put('boom-02',TB,.9,.7);put('foley_deep_hit-03',TB,.7,.6);put('arcana_implosion-01',TB-.12,.5,.6);put('nature_winter_wind',TB,.5,dur=e-TB,bus=amb,fi=.4,lp=2500)
     elif c=='you':ambient('city_munich_night',s,.3);steps('foley_rock_walk',a+.05,a+1.15,.33,.5);put('fauna_old_dog-02',a+1.5,.10,.9,1500)
     elif c=='sister':ambient('city_munich_night',s,.25);steps('foley_rock_run',a,e-.1,.285,.42);[put('foley_hinge-02',a+k*.57,.09,1.7) for k in range(int(d/.57))]

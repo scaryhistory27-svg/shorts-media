@@ -52,3 +52,4 @@ Roles carry over to every story: YOU, family, someone who helps, someone who kne
   Vary instruments, tune and foley per episode. Needs: apt fluidsynth fluid-soundfont-gm, pip mido.
 - demo_cast/ = character animation reel in the real story scenes (scenes2.js: sister, dad, mom, office, paint, rescue, home). Still to draw for ep001: tank, inside, kids, hidden, noon, shake, train,
   nottrain, wave, firehouse, stairs, thick, count, bomb, court, knew, search, again.
+- PLANET (owner approved "Вот так бомба"): cartoon Earth with real coastlines (earth3.js + earth_tex.js); ONE continuous spin, brakes and stops only on the story's place (`PLACE` in scenes.js). Never stop anywhere else, no "EGYPT?" stops.
