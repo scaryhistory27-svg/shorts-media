@@ -25,3 +25,9 @@ Sample: style/boston_frame_v3.png (style/chars3.html) — v3 adds form shading f
   Lighting recipe: night multiply gradient (#66788f / #a6a9b2 / #85879a) -> warm lamp + window as `overlay` glow (keeps blacks black) + small `screen` core ->
   soft warm side light clipped to the figure on the lamp side -> glints in the eyes -> long soft shadow away from the lamp -> light vignette (0.42).
   Keep it gloomy but never darker than this frame; 1-2 warm light sources against cold blue-grey in every scene.
+
+## Cast — Boston 1919 (drawn 2027-01-01): style/cast_boston.png (style/cast.html = reusable parametric characters)
+YOU (red scarf) · SISTER (pigtails, pail for dripping molasses) · MOM (shawl, worried) · DAD (docker, moustache, cargo hook) · FIREMAN (Engine 31, lantern) ·
+COMPANY MAN (top hat, glasses, brown paint bucket). All are composite/fictional people, no real names or likenesses; the facts behind them (children collected
+leaking molasses, the leaks were hidden with brown paint, the Engine 31 firehouse was hit) must be source-checked when the script is written.
+Roles carry over to every story: YOU, family, someone who helps, someone who knew and kept silent. Only YOU ever wears red scarf.
