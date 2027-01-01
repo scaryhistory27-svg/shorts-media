@@ -16,7 +16,7 @@ Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange
   publishing route (Metricool failed on YouTube quota; manual upload by the owner is the fallback), first story (suggested: Boston molasses flood, 1919).
 
 ## Character style v2 (owner 2027-01-01: v1 paper-cutout rejected — "make it similar to my references, but not a 1:1 copy")
-Sample: style/boston_frame.png (style/chars2.html).
+Sample: style/boston_frame_v3.png (style/chars3.html) — v3 adds form shading from the upper right, cast shadows, AO, rim light, vignette, dust, and small details (knee patch, laces, button shine, pigeon, window glow, poster, laundry, newspaper, cold breath).
 - Hand-drawn INK look like the references: thick wobbly black outlines, muted desaturated palette, paper grain, hatching, detailed era backgrounds.
 - Faces: pale warm-grey skin (not the references' flat grey), big eyes with COLOURED irises + glint, soft tired shadows instead of black eye rings,
   freckles, expressive brows; slightly elongated oval heads, visible ears.
