@@ -14,3 +14,10 @@ Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange
 ## Open (to confirm with the owner)
 - Length, videos per day, ending format,
   publishing route (Metricool failed on YouTube quota; manual upload by the owner is the fallback), first story (suggested: Boston molasses flood, 1919).
+
+## Character style (owner 2027-01-01: "a bit different from the reference videos — no copy-paste")
+Sketch: style/characters.jpg (style/chars.html). NOT the references' grey faces with huge ringed eyes.
+- Paper-CUTOUT look: flat coloured paper shapes with a soft drop shadow under each layer (diorama), visible paper grain.
+- Big round head, small body; warm natural skin tones (varied by place), small almond eyes with one light glint, eyebrows carry the emotion, rosy cheeks.
+- Signature: "you" ALWAYS wears a RED SCARF (matches the red globe pin) — viewers recognise "you" in every story.
+- Each story gets its own era palette (sepia port for Boston 1919, ochre for Pompeii, smog grey for London 1952), serif place·year labels.
