@@ -21,3 +21,7 @@ Sample: style/boston_frame_v3.png (style/chars3.html) — v3 adds form shading f
 - Faces: pale warm-grey skin (not the references' flat grey), big eyes with COLOURED irises + glint, soft tired shadows instead of black eye rings,
   freckles, expressive brows; slightly elongated oval heads, visible ears.
 - Signature: "you" always wears a RED SCARF (matches the red globe pin). Serif place·year labels, white serif captions.
+- **APPROVED LOOK = v4** (owner 2027-01-01: "bomb, just slightly lighter"; lightened after that): style/boston_frame_v4.png (style/chars4.html, render with style/shot.js).
+  Lighting recipe: night multiply gradient (#66788f / #a6a9b2 / #85879a) -> warm lamp + window as `overlay` glow (keeps blacks black) + small `screen` core ->
+  soft warm side light clipped to the figure on the lamp side -> glints in the eyes -> long soft shadow away from the lamp -> light vignette (0.42).
+  Keep it gloomy but never darker than this frame; 1-2 warm light sources against cold blue-grey in every scene.

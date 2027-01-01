@@ -1,0 +1,2 @@
+// node shot.js <html> <out.png>
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/'+process.argv[2]);await p.waitForTimeout(400);await (await p.$('#c')).screenshot({path:__dirname+'/'+process.argv[3]});await b.close()})();
