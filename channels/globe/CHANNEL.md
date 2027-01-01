@@ -68,3 +68,7 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Scarf, braids, pails, coat hems hang on `G.chain()` (gravity + inertia). Debris flies by `G.ball()` (gravity, bounces). Drips use `G.drop()`.
 - render.js replays ~1 s before any still / worker start so that the physics state is right. QA on moving frames, not only stills.
 - ep001 script: two unconfirmed claims replaced ("A worker warned", "search all night") with wording the sources support.
+
+## Opening and ending standard (owner 2027-01-01)
+- Opening: "Where will you be born this time?" -> globe passes 3 other cities while the voice calls them ("Tokyo? Mumbai? Rome?", new cities every video, `CITIES` in scenes.js, one `city` line each) -> brakes and stops ONLY on the story's place. The pin is ALWAYS visible and hops city to city.
+- Ending: "So... where will you be born next? Subscribe to find out." + button that gets pressed + "DON'T LOSE THIS CHANNEL"; the spin loops into the first frame.

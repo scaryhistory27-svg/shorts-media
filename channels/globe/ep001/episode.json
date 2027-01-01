@@ -24,7 +24,31 @@
   {
    "scene": "globe",
    "text": "Where will you be born this time?",
-   "gap": 1.5
+   "gap": 0.25
+  },
+  {
+   "scene": "city",
+   "text": "Tokyo?",
+   "gap": 0.3,
+   "hl": {
+    "Tokyo?": "y"
+   }
+  },
+  {
+   "scene": "city",
+   "text": "Mumbai?",
+   "gap": 0.3,
+   "hl": {
+    "Mumbai?": "y"
+   }
+  },
+  {
+   "scene": "city",
+   "text": "Rome?",
+   "gap": 0.3,
+   "hl": {
+    "Rome?": "y"
+   }
   },
   {
    "scene": "land",
@@ -294,7 +318,15 @@
   {
    "scene": "again",
    "text": "So... where will you be born next?",
-   "gap": 0.2
+   "gap": 0.15
+  },
+  {
+   "scene": "sub",
+   "text": "Subscribe to find out.",
+   "gap": 0.1,
+   "hl": {
+    "Subscribe": "r"
+   }
   }
  ],
  "youtube": {
@@ -313,7 +345,7 @@
   "first_comment": "Where should the globe land next? 🌍👇"
  },
  "bright_until": [
-  1,
+  4,
   1.02
  ]
 }

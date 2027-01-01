@@ -11,17 +11,22 @@ function happy(t){const by=430+Math.sin(t*2)*18;x.save();x.translate(945,by-170)
  const a=t*1.5+2.6,px=540+Math.cos(a)*500,py=880+Math.sin(a)*470;x.save();x.translate(px,py);x.rotate(Math.atan2(Math.cos(a)*470,-Math.sin(a)*500));for(let i=1;i<7;i++)dot(-60-i*34,Math.sin(i+t*6)*3,13-i*1.5,`rgba(255,255,255,${.9-i*.12})`);D([[-54,-10],[-74,-42],[-50,-42],[-26,-16],[40,-16],[62,0],[40,15],[-46,15]],'#fff',{lw:6,sh:0,warm:0});D([[-8,2],[-34,46],[-8,46],[24,2]],'#ff4d5e',{lw:5,sh:0,warm:0});for(let i=0;i<4;i++)dot(-18+i*17,-5,4,'#1e9bff');x.restore();
  const r=rnd(21);for(let i=0;i<34;i++){const c=['#ff4d5e','#ffd23f','#5fd35a','#b66bff','#fff','#ff9f43'][i%6],u=r()*1080,v=((r()*2000+t*(120+r()*160))%2000+2000)%2000-40;x.save();x.translate(u+Math.sin(t*3+i)*24,v);x.rotate(t*3+i);x.fillStyle=c;x.fillRect(-9,-5,18,10);x.restore()}}
 const tag=(s,y,k,c)=>{x.save();x.translate(540,y);x.scale(k,k);T(s,0,0,92,c);x.restore()};
-// ONE continuous spin: constant speed, brakes smoothly and stops exactly on the story's place (owner 2027-01-01: never stops anywhere else)
-const PLACE={lon:-71.06,lat:42.36},STOP=.62,W=170,BR=1.9; // stop time inside "land" (s), deg/s, braking time
-const spinLon=r=>PLACE.lon+(r<=0?0:r<BR?W*r*r/(2*BR):W*(r-BR/2));
-const spin=r=>[spinLon(r),lerp(33,14,ease(r/3.2))];
-const earth=(r,dark,t)=>{const[lo,la]=spin(r);return EARTH3.draw(540,880,400,lo,la,{dark,cl:t*1.2})};
-S.globe={vig:0,cam:[[0,[540,960,1],[540,960,1]]],still:1,draw({rem,t}){sunny(t);earth(rem+STOP,0,t);happy(t)}};
+// ONE continuous spin that never stops before the story's place: passes under the ALWAYS visible pin over a few cities (owner 2027-01-01), then brakes on PLACE
+const PLACE={lon:-71.06,lat:42.36},CITIES=[[139.69,35.68],[72.88,19.08],[12.5,41.9]],STOP=.62,W=170,PY=815,OFF=9.35; // PY = screen y of the pin tip, OFF = tilt that puts a place under it
+let KEYS=null;const keys=()=>{if(KEYS)return KEYS;const s=TLJ.segs,c=s.filter(q=>q.scene==='city').map((q,i)=>({t:q.s+.22,lo:CITIES[i][0],la:CITIES[i][1],v:-34})),l=s.find(q=>q.scene==='land');c.push({t:l.s+STOP,lo:PLACE.lon,la:PLACE.lat,v:0});const a=c[0];c.unshift({t:a.t-1,lo:a.lo+104,la:24,v:-W});return KEYS=c};
+const spin=t=>{const K=keys(),n=K.length-1;if(t<=K[0].t)return[K[0].lo-W*(t-K[0].t),K[0].la-OFF];if(t>=K[n].t)return[K[n].lo,K[n].la-OFF];let i=0;while(t>K[i+1].t)i++;const a=K[i],b=K[i+1],h=b.t-a.t,u=(t-a.t)/h,u2=u*u,u3=u2*u;return[(2*u3-3*u2+1)*a.lo+(u3-2*u2+u)*h*a.v+(3*u2-2*u3)*b.lo+(u3-u2)*h*b.v,lerp(a.la,b.la,u*u*(3-2*u))-OFF]};
+const earth=(tt,dark,t)=>{const[lo,la]=spin(tt);return EARTH3.draw(540,880,400,lo,la,{dark,cl:t*1.2})};
+// pin: hovers while the globe races, hops city to city, lands hard on the story's place
+function marker(t,sc=1.3){const K=keys(),n=K.length-1;let y=-46+Math.sin(t*7)*8;if(t>=K[n].t)y=0;else if(t>K[1].t){let i=1;while(t>K[i+1].t)i++;const u=(t-K[i].t)/(K[i+1].t-K[i].t);y=-(i===n-1?190:80)*4*u*(1-u)}else if(t>K[0].t+.55)y*=1-Math.pow((t-K[0].t-.55)/.45,2);
+ for(let i=1;i<n;i++){const k=(t-K[i].t)/.45;if(k>0&&k<1){x.strokeStyle=`rgba(255,255,255,${1-k})`;x.lineWidth=7;x.beginPath();x.ellipse(540,PY,14+k*85,6+k*32,0,0,TAU);x.stroke()}}pin(540,PY,sc,y)}
+function cityDots(pr){for(const[lo,la]of CITIES){const q=pr(lo,la);if(q[2]>.12){dot(q[0],q[1],11,INK);dot(q[0],q[1],7,'#ffd23f')}}}
+const world=t=>{sunny(t);cityDots(earth(t,0,t));happy(t);marker(t)};
+S.globe={vig:0,cam:[[0,[540,960,1],[540,960,1]]],still:1,draw({t}){world(t)}};S.city=S.globe;
 const DR=1.02; // seconds into "land" when the colour dies (on the word 1919)
-S.land={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]],[.3,[540,960,1],[540,812,2.5]]],draw({lt,t}){const r=STOP-lt,drop=-460*(1-ease((lt-STOP+.24)/.24));
- const ring=(pr,c)=>{const q=pr(PLACE.lon,PLACE.lat);if(lt>STOP-.24)pin(q[0],q[1],lerp(1.3,.62,ease((lt-1)/1.5)),drop);const k=clamp((lt-STOP)/.5);if(k>0&&k<1){x.strokeStyle=`rgba(${c},${1-k})`;x.lineWidth=9;x.beginPath();x.ellipse(q[0],q[1],20+k*150,8+k*54,0,0,TAU);x.stroke()}return q};
- sunny(t);const q=ring(earth(r,0,t),'255,255,255');happy(t);
- if(lt>DR){const k=Math.pow(clamp((lt-DR)/.75),1.6),R=k*1500+8,n=46,p=[];for(let i=0;i<n;i++){const a=i/n*TAU;p.push([q[0]+Math.cos(a)*R*(1+.10*Math.sin(a*7+lt*9)+.05*Math.sin(a*13-lt*12)),q[1]+Math.sin(a)*R*(1+.10*Math.sin(a*5-lt*8)+.05*Math.sin(a*17))])}const path=P(p,true,10);x.save();x.clip(path);space();ring(earth(r,1,t),'255,90,70');x.restore();if(k<1){x.strokeStyle='#0d0d12';x.lineWidth=16;x.stroke(path)}}}};
+S.land={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]],[.3,[540,960,1],[540,812,2.5]]],draw({lt,t}){
+ const ring=(pr,c)=>{const q=pr(PLACE.lon,PLACE.lat);marker(t,lerp(1.3,.62,ease((lt-1)/1.5)));const k=clamp((lt-STOP)/.5);if(k>0&&k<1){x.strokeStyle=`rgba(${c},${1-k})`;x.lineWidth=9;x.beginPath();x.ellipse(q[0],q[1],20+k*150,8+k*54,0,0,TAU);x.stroke()}return q};
+ sunny(t);const e0=earth(t,0,t);happy(t);const q=ring(e0,'255,255,255');
+ if(lt>DR){const k=Math.pow(clamp((lt-DR)/.75),1.6),R=k*1500+8,n=46,p=[];for(let i=0;i<n;i++){const a=i/n*TAU;p.push([q[0]+Math.cos(a)*R*(1+.10*Math.sin(a*7+lt*9)+.05*Math.sin(a*13-lt*12)),q[1]+Math.sin(a)*R*(1+.10*Math.sin(a*5-lt*8)+.05*Math.sin(a*17))])}const path=P(p,true,10);x.save();x.clip(path);space();ring(earth(t,1,t),'255,90,70');x.restore();if(k<1){x.strokeStyle='#0d0d12';x.lineWidth=16;x.stroke(path)}}}};
 // ---- street with tank ----
 function street(o={}){sky(o.day?'#8fa0a0':'#5f7078',o.day?'#e0cda4':'#c0a987');for(const a of[-60,1120]){x.fillStyle='rgba(60,70,72,.45)';x.fillRect(a,420,14,600);x.fillRect(a-70,420,190,12)}
  if(!o.noTank)tank(480,330,650,680,o.tank);bricks([[-500,1010],[-500,250],[330,210],[350,1010]],'#8a5a45');win(-180,470,130,170);win(90,455,130,170);win(90,730,130,170,0);win(-180,730,130,170,1);
@@ -50,7 +55,7 @@ function crest(front,t){// wave comes from the left toward the right; front = le
  for(let i=0;i<16;i++){const f=(t*1.6+r())%1,a=front+20+f*150*r(),b=760+r()*760+f*f*190-60*f;D(E(a,b,5+r()*13,5+r()*11,9),'#2a1a0e',{lw:3,sh:0,warm:.3})}}
 S.run={shake:()=>7,cam:[[0,[560,960,1],[540,960,1.05]],[.5,[680,1240,1.65],[700,1230,1.8]]],draw({t,lt,u}){const off=-(lt*900)%1100;sky('#8fa0a0','#e0cda4');for(let k=-1;k<4;k++){const a=off+k*1100;bricks([[a,1060],[a,230],[a+520,230],[a+520,1060]],'#8a5a45',3);win(a+80,400,130,170);win(a+310,400,130,170,0);win(a+80,700,130,170,0);win(a+310,700,130,170);bricks([[a+520,1060],[a+520,360],[a+1100,360],[a+1100,1060]],'#75604c',8);win(a+620,500,130,170,0);win(a+850,500,130,170);D(rect(a+720,790,170,270),'#3a2c22')}cobbles(1050);x.save();x.globalAlpha=.5;for(let i=0;i<9;i++){const a=((i*260-lt*1900)%2300+2300)%2300-500;L([[a,1180+i*57],[a+170,1180+i*57]],5,'rgba(30,22,16,.55)')}x.restore();
  const ph=lt*13;crest(360+u*110,t);at(880,1600,1.0,sister,{walk:ph+1,pail:0,open:1,mouth:0,look:-.9,brow:-14,armL:[-112,-235],armR:[110,-250],e:1.15,iris2:.4,rot:.07,w:80});at(660,1620,1.02,you,{walk:ph,open:1.1,brow:-14,look:-.8,e:1.15,iris2:.4,armR:[150,-250],armL:[-130,-260],rot:.09});grade(...NOON);glow(1150,300,1200,'255,200,130',.7,'overlay')}};
-window.GLOBE={earth,sunny,happy,crest,STOP,street};
+window.GLOBE={earth,world,sunny,happy,crest,STOP,street};
 })();
 // faster cutting for the "dynamic" variant
 SCENES.leak.camB=[[0,[560,760,1.7],[560,820,1.7]],[.22,[540,960,1],[540,960,1]],[.48,[330,1180,2.1],[330,1180,2.1]],[.74,[620,1130,1.45],[620,1130,1.45]]];

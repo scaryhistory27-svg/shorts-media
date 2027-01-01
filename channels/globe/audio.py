@@ -29,12 +29,14 @@ def steps(n,t0,t1,iv,g=.35,k=4,rate=1.):
     t=t0
     while t<t1:put(v(n,k),t,g*rng.uniform(.8,1.1),rate*rng.uniform(.94,1.06));t+=iv
 def ambient(n,s,g,lp=None,rate=1.):put(n,s['s']-.15,g,rate,lp,s['e']-s['s']+.3,.25,amb,.2)
-MOOD=dict(you='calm',dad='calm',tank='calm',inside='calm',leak='uneasy',kids='calm',sister='calm',mom='uneasy',office='uneasy',paint='uneasy',hidden='uneasy',noon='calm',shake='tense',train='tense',nottrain='tense',burst='chaos',wave='chaos',firehouse='chaos',run='chaos',stairs='tense',thick='sad',rescue='sad',home='sad',count='sad',bomb='uneasy',court='uneasy',knew='uneasy',search='sad',again='calm',globe='bright',land='bright')
+MOOD=dict(you='calm',dad='calm',tank='calm',inside='calm',leak='uneasy',kids='calm',sister='calm',mom='uneasy',office='uneasy',paint='uneasy',hidden='uneasy',noon='calm',shake='tense',train='tense',nottrain='tense',burst='chaos',wave='chaos',firehouse='chaos',run='chaos',stairs='tense',thick='sad',rescue='sad',home='sad',count='sad',bomb='uneasy',court='uneasy',knew='uneasy',search='sad',again='calm',globe='bright',city='bright',sub='bright',land='bright')
 for s in segs:
     a,e,d,c=s['s'],s['e'],s['e']-s['s'],s['scene'];w=s['words'][-1]['s']
     if c=='globe':
         ambient('nature_park_birds',s,.35)
-        put('nature_miguel_wind',0,.34,1.5,1400,dur=e+.62,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
+        put('nature_miguel_wind',0,.34,1.5,1400,dur=next(q['s'] for q in segs if q['scene']=='land')+.62,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
+    elif c=='city':ambient('nature_park_birds',s,.35);put(v('foley_wood_drop'),a+.22,.3,1.7);put('foley_cloth_sweep-02',a+.3,.16,1.8)   # pin hops city to city
+    elif c=='sub':ambient('nature_park_birds',s,.35);put('nature_miguel_wind',a,.3,1.5,1400,dur=d,bus=amb);put('foley_cloth_sweep-01',a,.3,1.7);put('foley_mallet-02',a+1.05,.55,1.3);put('foley_spring-01',a+1.07,.35,1.4)
     elif c=='land':
         if BU:
             put('nature_park_birds',a,.35,dur=TB-a,bus=amb);put('foley_cloth_sweep-01',a+.32,.3,1.6);put('foley_mallet-01',a+.62,.7,.9);put('foley_deep_hit-02',a+.62,.5)
@@ -89,7 +91,7 @@ def midi(notes,progs,name,gain):
     for t,_,q in ev:tr.append(q.copy(time=t-l));l=t
     m.save(f'{B}/{name}.mid');subprocess.run(['fluidsynth','-ni','-q','-g',str(gain),'-r',str(SR),'-R','1','-F',f'{B}/{name}.wav','/usr/share/sounds/sf2/FluidR3_GM.sf2',f'{B}/{name}.mid'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     a,_=sf.read(f'{B}/{name}.wav');a=a.mean(1);a=np.pad(a,(0,max(0,N-len(a))))[:N];return a/(np.abs(a).max()+1e-9)
-mus=np.zeros(N);TE=segs[-1]['s'] if segs[-1]['scene']=='again' else TOT+9
+mus=np.zeros(N);TE=next((q['s'] for q in segs if q['scene']=='again'),TOT+9)
 if BU: # sunny travel tune: plucked guitar strum, marimba, whistle, pizzicato bass, claps
     n=[];bt=60/126;ch=[(60,64,67),(65,69,72),(67,71,74),(60,64,67)];mel=[79,76,79,84,81,79,77,81,83,79,74,79,84,83,79,76];k=0
     for t,Z in((.0,TB),(TE+.15,TOT)):
