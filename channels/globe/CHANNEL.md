@@ -8,9 +8,8 @@ Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange
 - Story in 2nd person ("You're seven…"): a REAL, verifiable event (people can google it), scary but interesting, told as if it happens to you.
 - Look: hand-drawn feel like the owner's 2 reference videos (grey characters with big eyes, muted colours, paper texture,
   2–3-word captions, a new image every 1–2 s) — our OWN characters and art, never copied.
-- Voice: sample A = Kokoro `am_michael`, speed 0.9, voice_fx "none" (calm mid baritone; references measured ~105–130 Hz male),
-  quiet tense music under it.
+- Name: the owner picked "the first option" — most likely "Born Somewhere Else" (to confirm).
 
 ## Open (to confirm with the owner)
-- Channel name (suggested: Born Somewhere Else / Spin The Globe), length, videos per day, ending format,
+- Voice: samples A–D in voice_samples/ (A = am_michael 0.9 calm baritone, closest to the references ~105–130 Hz male) — NOT chosen yet. Length, videos per day, ending format,
   publishing route (Metricool failed on YouTube quota; manual upload by the owner is the fallback), first story (suggested: Boston molasses flood, 1919).
