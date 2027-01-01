@@ -1,0 +1,33 @@
+<html><body style="margin:0;background:#000"><canvas id="c"></canvas><script>
+function rnd(s){return()=>{s=(s*16807)%2147483647;return s/2147483647}}
+const INK='#15161c',PAPER='#2a2f3d';
+function paper(ctx,w,h,base){ctx.fillStyle=base;ctx.fillRect(0,0,w,h);const r=rnd(7);for(let i=0;i<w*h/60;i++){const a=r()*0.08;ctx.fillStyle=r()<.5?`rgba(255,255,255,${a})`:`rgba(0,0,0,${a*1.4})`;ctx.fillRect(r()*w,r()*h,1+r()*2,1+r()*2)}
+  const g=ctx.createRadialGradient(w/2,h/2,Math.min(w,h)*0.2,w/2,h/2,Math.max(w,h)*0.75);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,0.55)');ctx.fillStyle=g;ctx.fillRect(0,0,w,h)}
+function blob(ctx,pts,cx,cy,R,seed){const r=rnd(seed);const P=pts.map(([x,y])=>[cx+x*R+(r()-.5)*R*0.03,cy+y*R+(r()-.5)*R*0.03]);ctx.beginPath();
+  for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length];const m=[(a[0]+b[0])/2,(a[1]+b[1])/2];if(i===0)ctx.moveTo(m[0],m[1]);else ctx.quadraticCurveTo(a[0],a[1],m[0],m[1])}
+  const a=P[0],b=P[1];ctx.quadraticCurveTo(a[0],a[1],(a[0]+b[0])/2,(a[1]+b[1])/2);ctx.closePath()}
+const LAND=[[[-.78,-.55],[-.5,-.72],[-.22,-.66],[-.1,-.48],[-.22,-.3],[-.33,-.14],[-.46,-.02],[-.6,-.18],[-.82,-.32]],
+ [[-.36,.04],[-.16,.1],[-.04,.3],[-.14,.55],[-.26,.82],[-.34,.56],[-.44,.24]],
+ [[.12,-.62],[.44,-.68],[.58,-.48],[.38,-.36],[.16,-.42]],
+ [[.08,-.27],[.44,-.31],[.66,-.08],[.58,.28],[.42,.62],[.3,.46],[.22,.12],[.04,.0]]];
+function globe(ctx,cx,cy,R){ctx.save();ctx.fillStyle='rgba(120,200,255,0.10)';ctx.beginPath();ctx.arc(cx,cy,R*1.18,0,7);ctx.fill();
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle='#3d6f96';ctx.fill();ctx.save();ctx.clip();
+  ctx.strokeStyle='rgba(255,255,255,0.12)';ctx.lineWidth=R*0.012;for(let i=-3;i<=3;i++){ctx.beginPath();ctx.ellipse(cx,cy,Math.abs(i)/3.2*R+R*0.02,R,0,0,7);ctx.stroke();ctx.beginPath();ctx.moveTo(cx-R,cy+i*R/3.5);ctx.lineTo(cx+R,cy+i*R/3.5);ctx.stroke()}
+  LAND.forEach((p,i)=>{blob(ctx,p,cx,cy,R,11+i);ctx.fillStyle='#8aa86a';ctx.fill();ctx.lineWidth=R*0.025;ctx.strokeStyle=INK;ctx.stroke()});
+  const sh=ctx.createLinearGradient(cx-R,cy-R,cx+R,cy+R);sh.addColorStop(0,'rgba(255,255,255,0.18)');sh.addColorStop(.5,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(0,0,20,0.55)');ctx.fillStyle=sh;ctx.fillRect(cx-R,cy-R,2*R,2*R);ctx.restore();
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.lineWidth=R*0.05;ctx.strokeStyle=INK;ctx.stroke();ctx.restore()}
+function pin(ctx,x,y,s){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle='rgba(0,0,0,0.35)';ctx.beginPath();ctx.ellipse(6,4,22,8,0,0,7);ctx.fill();
+  ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(-10,-40,-46,-62,-46,-100);ctx.arc(0,-100,46,Math.PI,0);ctx.bezierCurveTo(46,-62,10,-40,0,0);ctx.closePath();ctx.fillStyle='#d8362f';ctx.fill();ctx.lineWidth=9;ctx.strokeStyle=INK;ctx.stroke();
+  ctx.beginPath();ctx.arc(0,-100,17,0,7);ctx.fillStyle='#f4ecd8';ctx.fill();ctx.lineWidth=7;ctx.stroke();ctx.restore()}
+function txt(ctx,s,x,y,size,col,align='center'){ctx.font=`900 ${size}px Inter, Arial Black, sans-serif`;ctx.textAlign=align;ctx.lineJoin='round';ctx.lineWidth=size*0.16;ctx.strokeStyle=INK;ctx.strokeText(s,x,y);ctx.fillStyle=col;ctx.fillText(s,x,y)}
+function render(kind){const c=document.getElementById('c'),ctx=c.getContext('2d');
+  if(kind==='logo'){c.width=c.height=800;paper(ctx,800,800,'#1f2a3c');globe(ctx,400,430,270);pin(ctx,470,330,1.45)}
+  else{c.width=2560;c.height=1440;paper(ctx,2560,1440,'#1c2434');
+    // safe area 1546x423 centred (507..2053, 508..931)
+    globe(ctx,680,730,160);pin(ctx,720,668,0.9);
+    txt(ctx,'BORN SOMEWHERE ELSE',880,730,92,'#f4ecd8','left');
+    txt(ctx,'Spin the globe. Live a real story.',880,815,48,'#e0b04a','left');
+    const tags=['POMPEII · 79 AD','BOSTON · 1919','LONDON · 1952'];ctx.font='800 34px Inter, Arial, sans-serif';
+    tags.forEach((t,i)=>{const x=880+i*330;ctx.save();ctx.translate(x,895);ctx.rotate((i-1)*0.03);ctx.fillStyle='#f4ecd8';ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.rect(0,-34,300,52);ctx.fill();ctx.stroke();ctx.fillStyle='#15161c';ctx.textAlign='center';ctx.fillText(t,150,4);ctx.restore()});
+    txt(ctx,'NEW STORY EVERY DAY',880,620,38,'#d8362f','left')}}
+</script></body></html>

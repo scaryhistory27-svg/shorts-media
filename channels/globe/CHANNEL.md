@@ -3,7 +3,7 @@
 Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange Minute, It's Happening To You) are closed.
 
 ## Confirmed by the owner
-- Language: English. Audience: YouTube Shorts.
+- Language: English. **Market: USA** (owner 2027-01-01) — country United States, US English, US evening posting, US-relevant hooks. Branding + setup: branding/SETUP.md.
 - Opening: "Where will you be born this time?" — a spinning globe, a marker jumps across countries, then stops on PLACE · YEAR.
 - Story in 2nd person ("You're seven…"): a REAL, verifiable event (people can google it), scary but interesting, told as if it happens to you.
 - Look: hand-drawn feel like the owner's 2 reference videos (grey characters with big eyes, muted colours, paper texture,
