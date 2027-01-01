@@ -1,5 +1,10 @@
 # Horror Shorts autopilot (YouTube channel of the owner)
 
+## ACTIVE PROJECT: "Born Somewhere Else" (owner 2027-01-01)
+- The 3 old channels below are STOPPED. Current work = `channels/globe`; its rules are in `channels/globe/CHANNEL.md` and win over everything below.
+- Permanent owner rule: realistic animation and physics in every episode (CHANNEL.md → "Realistic body standard").
+- Permanent owner rule: check EVERY finished video and fix the errors before sending it (CHANNEL.md → "Check every video").
+
 ## Memory & recovery (read first)
 - Startup state: `docs/CURRENT_STATE.md` + `docs/SESSION_HANDOFF.md` (printed by the SessionStart hook). Details on demand: docs/PROJECT_MEMORY.md,
   WORKFLOW.md, DECISIONS.md, CREATIVE_RULES.md, RECOVERY_GUIDE.md, AUTOMATION_STATUS.md, SESSION_HISTORY.md (sanitized history).

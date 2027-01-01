@@ -78,3 +78,6 @@ Web research: numbered series identity, mid-video subscribe prompt ~20 s, concre
 ## 2026-12-20 — FearFiles 1-month review → adjust + A/B test (owner approved)
 vidIQ: FearFiles 48 subs / 15.8k views / 62 Shorts (~255 per video, median ~100) vs Strange Minute ~650 per video. Owner: "Подстроить и тестировать".
 Dec 21–27: one horror slot/day = "3 AM forum story" Short (new template series/_forum), the other = animated with pet/home-object hooks, 40–48 s. Decide on Dec 28 (≥ +30 % → switch).
+
+## 2027-01-01 — Born Somewhere Else: realistic bodies
+Owner: "Сделай анимации и физику реалистичней и запомни это". New body model (bending spine, fixed-length arms, spring hands/head, real grips, staged falls) is mandatory for all globe episodes; details in channels/globe/CHANNEL.md.
