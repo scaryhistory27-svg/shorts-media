@@ -312,6 +312,11 @@ if SIGV:
 venv=np.convolve(np.abs(vtrack),np.ones(int(0.25*SR))/(0.25*SR),mode="same"); venv/=venv.max()+1e-9
 duck=1-0.55*np.clip(venv*3,0,1)
 mus=music_bed(N,__import__("zlib").crc32((ep.get("series","")+str(ep.get("episode",0))).encode())%10000)
+BR=ep.get("bright_until")   # Born Somewhere Else: cheerful music until [segment, offset s], then it cuts out and the dark bed takes over
+if BR:
+    _tb=segs[BR[0]]["s"]+BR[1]; _hi=np.clip((_tb-ts)/0.06,0,1); _lo=np.clip((ts-_tb-0.25)/1.2,0,1)
+    mix*=_lo   # drone/wind only after the drop (voices and sfx are added below)
+    mus=music_light(N,5)*_hi*1.7+mus*_lo
 m0=(segs[0]["s"]+segs[0]["d"]) if LIGHT else 0   # light style: music starts only after the hook question
 mix+=ep.get("music_level",0.11 if (LIGHT and ep.get("music_style","pulse")=="pulse") else 0.11)*mus*duck*np.clip((ts-m0)/1.5,0,1)*np.clip((total-ts)/1.5,0,1)
 sfx_duck=1-0.6*np.clip(venv*3,0,1)
