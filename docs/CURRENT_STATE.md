@@ -1,6 +1,7 @@
 # CURRENT STATE (keep short — loaded at every session start)
 _Updated: 2026-12-31 15:35 LA_
 
+- **DEC 31 QUOTA FAIL:** Metricool YT 'Video Uploads per day' quota exceeded (Metricool's shared Google project) → SM #72 (497003794) ERROR, horror clock13 stuck PUBLISHING, ch4 deer PENDING. Owner (Jan 1): "accounts don't work, we'll change them tomorrow" → owner will switch the upload method/accounts. Jan 1 run: first reconcile these 3 (re-post failed ones early in the LA morning right after the quota reset at 00:00 PT, videos still in videos/ or static.metricool.com), keep making videos, and follow whatever the owner set up.
 - **DEC 31:** worker restarted 11:00→15:29 LA again (before Metricool calls) → only 3 posts: SM #72 September/calendar 15:50 (497003794), horror Thirteen clock 16:00 (497003865), ch4 #51 deer 16:10 (497003935). Other 3 Dec 31 slots skipped. Jan 1 run: normal 6. Dec 30 views ~24 h: horse 21, tortoise 6 (weak), Quadrantids 71, rattlesnake 33. Winners still date-tied SM (snowflake 384, perihelion 278) + ch4 choking 294/firework 193.
 
 - **Owner** talks Russian (Yerevan, UTC+4). ONE persistent chat; daily task trig_019AGWEVNZ2pSkvrmwq8VS2V 10:41 LA fires here. Auto-compaction only.
