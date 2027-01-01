@@ -1,0 +1,108 @@
+{
+ "series": "Born Somewhere Else",
+ "episode": 1,
+ "style": "dark",
+ "voice": "am_michael",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.3,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "title": "CAST",
+ "stamp": "",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "BOSTON",
+   "1919"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "you",
+   "text": "You're seven years old.",
+   "gap": 1.2
+  },
+  {
+   "scene": "sister",
+   "text": "Your sister never misses a day.",
+   "gap": 1
+  },
+  {
+   "scene": "dad",
+   "text": "Your dad loads ships at the harbor.",
+   "gap": 1
+  },
+  {
+   "scene": "mom",
+   "text": "But at night, your mom hears the tank groan.",
+   "gap": 1.4,
+   "hl": {
+    "groan.": "r"
+   },
+   "sfx": [
+    {
+     "at": "end",
+     "type": "groan",
+     "offset": -0.6
+    }
+   ]
+  },
+  {
+   "scene": "office",
+   "text": "A worker warned the company.",
+   "gap": 1.2
+  },
+  {
+   "scene": "paint",
+   "text": "They didn't fix it. They painted it brown.",
+   "gap": 1,
+   "hl": {
+    "brown.": "y"
+   }
+  },
+  {
+   "scene": "rescue",
+   "text": "Firefighters search all night. Every step sticks.",
+   "gap": 0.9
+  },
+  {
+   "scene": "home",
+   "text": "Long after midnight, your dad comes home. Brown from head to toe.",
+   "gap": 0.6
+  },
+  {
+   "scene": "run",
+   "text": "You grab your sister's hand. You run.",
+   "gap": 0.8,
+   "hl": {
+    "run.": "r"
+   },
+   "sfx": [
+    {
+     "at": "start",
+     "type": "heart",
+     "offset": 0.2
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "You're 7. Boston, 1919. And The Tank Is Leaking 🌍😨 #shorts",
+  "description": "Spin the globe. Today you're born in Boston, 1919, on the street with the giant tank.\nSearch it: Great Molasses Flood\n\nYour family in this story is fictional. The disaster is real.\n\n#history #truestory #boston #shorts #scary",
+  "tags": [
+   "history",
+   "true story",
+   "boston",
+   "great molasses flood",
+   "1919",
+   "scary history",
+   "disaster",
+   "born somewhere else"
+  ],
+  "first_comment": "Where should the globe land next? 🌍👇"
+ }
+}

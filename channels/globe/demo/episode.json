@@ -11,7 +11,7 @@
  "mid_cta": false,
  "music_level": 0.13,
  "sfx_level": 0.3,
- "title": "BOSTON \u00b7 1919",
+ "title": "BOSTON · 1919",
  "stamp": "",
  "cover": {
   "t": 0,
@@ -24,28 +24,33 @@
   {
    "scene": "globe",
    "text": "Where will you be born this time?",
-   "gap": 0.9
+   "gap": 1.5
   },
   {
    "scene": "land",
    "text": "Boston. 1919.",
-   "gap": 0.5,
+   "gap": 0.9,
    "say": "Boston. Nineteen nineteen.",
    "sfx": [
     {
      "at": "start",
-     "type": "tick",
-     "offset": -1.6
+     "type": "pop",
+     "offset": -1.7
     },
     {
      "at": "start",
-     "type": "tick",
+     "type": "pop",
      "offset": -0.9
     },
     {
      "at": "start",
-     "type": "thud",
+     "type": "pop",
      "offset": 0.45
+    },
+    {
+     "at": "start",
+     "type": "hit",
+     "offset": 1.02
     }
    ]
   },
@@ -111,7 +116,7 @@
   }
  ],
  "youtube": {
-  "title": "You're 7. Boston, 1919. And The Tank Is Leaking \ud83c\udf0d\ud83d\ude28 #shorts",
+  "title": "You're 7. Boston, 1919. And The Tank Is Leaking 🌍😨 #shorts",
   "description": "Spin the globe. Today you're born in Boston, 1919, on the street with the giant tank.\nSearch it: Great Molasses Flood\n\nYour family in this story is fictional. The disaster is real.\n\n#history #truestory #boston #shorts #scary",
   "tags": [
    "history",
@@ -123,6 +128,10 @@
    "disaster",
    "born somewhere else"
   ],
-  "first_comment": "Where should the globe land next? \ud83c\udf0d\ud83d\udc47"
- }
+  "first_comment": "Where should the globe land next? 🌍👇"
+ },
+ "bright_until": [
+  1,
+  1.02
+ ]
 }

@@ -24,33 +24,33 @@
   {
    "scene": "globe",
    "text": "Where will you be born this time?",
-   "gap": 1.7
+   "gap": 1.5
   },
   {
    "scene": "land",
    "text": "Boston. 1919.",
-   "gap": 0.45,
+   "gap": 0.9,
    "say": "Boston. Nineteen nineteen.",
    "sfx": [
     {
      "at": "start",
-     "type": "tick",
-     "offset": -1.5
+     "type": "pop",
+     "offset": -1.7
     },
     {
      "at": "start",
-     "type": "tick",
-     "offset": -1.0
+     "type": "pop",
+     "offset": -0.9
     },
     {
      "at": "start",
-     "type": "tick",
-     "offset": -0.5
+     "type": "pop",
+     "offset": 0.45
     },
     {
      "at": "start",
-     "type": "thud",
-     "offset": 0
+     "type": "hit",
+     "offset": 1.02
     }
    ]
   },
@@ -311,5 +311,9 @@
    "born somewhere else"
   ],
   "first_comment": "Where should the globe land next? 🌍👇"
- }
+ },
+ "bright_until": [
+  1,
+  1.02
+ ]
 }

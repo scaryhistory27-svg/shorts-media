@@ -39,8 +39,16 @@ Roles carry over to every story: YOU, family, someone who helps, someone who kne
 
 ## Production state (2027-01-01)
 - Engine: lib.js (figures, sets, light, captions), render.js (`node render.js <ep> <out> [--var A|B|C] [--stills t,..]`), ep001/scenes.js. TTS/timeline = pipeline/tts.py + pipeline/timeline.py.
-- demo/ = 16-s test in 3 animation variants: A smooth, B dynamic (fast cuts, punch-zoom), C stop-motion 10 fps. WAITING for the owner's pick, then finish ep001 in it.
+- demo/ = 16-s test in 3 animation variants: A smooth, B dynamic (fast cuts, punch-zoom), C stop-motion 10 fps. Owner did not pick by number; current tests use B (dynamic).
 - ep001 (Boston 1919): script + voice done, 90 s, 31 lines; scenes drawn so far: globe, land, you, leak, burst, run. The other scenes in episode.json still have to be drawn.
 - Facts checked by web search 2027-01-01 (boston.gov, history.com, NBC, Mass. Secretary of State): Jan 15 1919 about noon, >40F, 21 dead / 150 hurt, 25 ft, 35 mph, ~2.3M gal, ~50 ft tank,
   painted brown to hide leaks, children collected molasses, Engine 31 knocked off foundation, company blamed a bomb, ruling 1925. NOT confirmed, do not use: popping rivets, smell for decades.
   Re-check before the final render: night-time groaning, rescue "all night", a worker's warning (one source only).
+
+## Opening + sound (owner 2027-01-01)
+- EVERY video opens VERY COLOURFUL and cheerful (sunny sky, rays, clouds, balloon, plane, confetti, bright spinning globe); the globe stops on the story's pin, and only THEN the colours die:
+  a dark wave spreads out of the pin (on the year), the music tape-stops, and the gloomy look v4 begins. Scenes `globe` + `land`, episode.json `bright_until`.
+- "Don't use your standard sounds, change music and effects": use audio.py (recorded CC0 foley in sfx/ + own music on sampled instruments), run after tts.py + timeline.py. Do not use timeline.py's synth music/sfx here.
+  Vary instruments, tune and foley per episode. Needs: apt fluidsynth fluid-soundfont-gm, pip mido.
+- demo_cast/ = character animation reel in the real story scenes (scenes2.js: sister, dad, mom, office, paint, rescue, home). Still to draw for ep001: tank, inside, kids, hidden, noon, shake, train,
+  nottrain, wave, firehouse, stairs, thick, count, bomb, court, knew, search, again.
