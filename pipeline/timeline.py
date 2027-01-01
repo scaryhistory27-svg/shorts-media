@@ -166,7 +166,20 @@ def reveal(): # dramatic low piano chord + bass slide (replaces the horror sting
 def stamp():  # rubber stamp thump + paper slap
     n=int(0.5*SR);x=np.arange(n)/SR;out=0.9*np.sin(2*np.pi*(120-60*x)*x)*np.exp(-x*22)+0.5*_bp(rng.standard_normal(n),600,4000)*np.exp(-x*60)
     return out/(np.abs(out).max()+1e-9)*0.75
-FX={"sig_dark":(lambda:motif([74,77,73],0.38,True),0.6),"sig_light":(lambda:motif([72,76,79],0.18,False),0.5),"thud":(thud,0.5),"ding":(ding,0.5),"chime":(chime,0.7),"pop":(pop,0.5),"rise":(rise,0.5),"knock":(lambda:knock(),0.9),"knockglass":(lambda:knock(True),0.7),
+# ---- Born Somewhere Else (channels/globe) SFX ----
+def tick():
+    n=int(0.08*SR);x=np.arange(n)/SR;return (np.sin(2*np.pi*1100*x)+0.5*_bp(rng.standard_normal(n),1500,5000))*np.exp(-x*90)
+def drip():
+    n=int(0.3*SR);x=np.arange(n)/SR;return np.sin(2*np.pi*(420+900*np.clip(x/0.06,0,1))*x)*np.exp(-x*26)
+def groan():   # slow steel groan
+    n=int(2.4*SR);x=np.arange(n)/SR;f=70+9*np.sin(2*np.pi*0.7*x)+4*np.sin(2*np.pi*2.3*x);ph=np.cumsum(f)/SR
+    s=_bp((ph%1)-0.5+0.1*rng.standard_normal(n),90,900)*np.sin(np.pi*x/2.4)**1.2;return s/np.abs(s).max()
+def rumble(d=3.2):
+    n=int(d*SR);x=np.arange(n)/SR;s=_lp(rng.standard_normal(n),110)*np.clip(x/1.2,0,1)*np.clip((d-x)/0.8,0,1)*(0.7+0.3*np.sin(2*np.pi*7*x));return s/np.abs(s).max()
+def flood(d=5.0):   # heavy wave: low roar + debris crackle
+    n=int(d*SR);x=np.arange(n)/SR;s=_lp(rng.standard_normal(n),420)*3+0.35*_bp(rng.standard_normal(n),500,2500)*(0.5+0.5*np.sin(2*np.pi*3.1*x+np.sin(9*x)))
+    s*=np.clip(x/0.35,0,1)*np.clip((d-x)/2.0,0,1);return s/np.abs(s).max()
+FX={"tick":(tick,0.35),"drip":(drip,0.4),"groan":(groan,0.7),"rumble":(rumble,0.9),"flood":(flood,0.95),"sig_dark":(lambda:motif([74,77,73],0.38,True),0.6),"sig_light":(lambda:motif([72,76,79],0.18,False),0.5),"thud":(thud,0.5),"ding":(ding,0.5),"chime":(chime,0.7),"pop":(pop,0.5),"rise":(rise,0.5),"knock":(lambda:knock(),0.9),"knockglass":(lambda:knock(True),0.7),
     "buzz":(buzz,0.6),"sting":(lambda:sting(2.6),0.75),"hit":(lambda:boom(2.0),0.7),"heart":(heart,0.55),"whoosh":(whoosh,0.45),"creak":(creak,0.6),
     "typewriter":(typewriter,0.5),"shutter":(shutter,0.5),"paper":(paper,0.45),"steps":(steps,0.5),"clue":(clue,0.6),"reveal":(reveal,0.7),"stamp":(stamp,0.75)}
 if NOIR:   # noir mapping: horror impacts become detective sounds; CASE CLOSED stamp lands with the end-card stamp

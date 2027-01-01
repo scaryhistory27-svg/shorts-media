@@ -1,0 +1,128 @@
+{
+ "series": "Born Somewhere Else",
+ "episode": 1,
+ "style": "dark",
+ "voice": "am_michael",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.3,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "title": "BOSTON \u00b7 1919",
+ "stamp": "",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "BOSTON",
+   "1919"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "globe",
+   "text": "Where will you be born this time?",
+   "gap": 0.9
+  },
+  {
+   "scene": "land",
+   "text": "Boston. 1919.",
+   "gap": 0.5,
+   "say": "Boston. Nineteen nineteen.",
+   "sfx": [
+    {
+     "at": "start",
+     "type": "tick",
+     "offset": -1.6
+    },
+    {
+     "at": "start",
+     "type": "tick",
+     "offset": -0.9
+    },
+    {
+     "at": "start",
+     "type": "thud",
+     "offset": 0.45
+    }
+   ]
+  },
+  {
+   "scene": "you",
+   "text": "You're seven years old.",
+   "gap": 0.8
+  },
+  {
+   "scene": "leak",
+   "text": "The giant tank on your street is leaking.",
+   "gap": 0.6,
+   "hl": {
+    "leaking.": "r"
+   },
+   "sfx": [
+    {
+     "at": "start",
+     "type": "drip",
+     "offset": 0.5
+    },
+    {
+     "at": "start",
+     "type": "drip",
+     "offset": 1.3
+    },
+    {
+     "at": "start",
+     "type": "drip",
+     "offset": 2.1
+    }
+   ]
+  },
+  {
+   "scene": "burst",
+   "text": "Then, one day, it bursts.",
+   "gap": 0.5,
+   "hl": {
+    "bursts.": "r"
+   },
+   "sfx": [
+    {
+     "at": "start",
+     "type": "flood",
+     "offset": 0.6
+    }
+   ]
+  },
+  {
+   "scene": "run",
+   "text": "Run!",
+   "gap": 1.2,
+   "hl": {
+    "Run!": "r"
+   },
+   "sfx": [
+    {
+     "at": "start",
+     "type": "heart",
+     "offset": 0
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "You're 7. Boston, 1919. And The Tank Is Leaking \ud83c\udf0d\ud83d\ude28 #shorts",
+  "description": "Spin the globe. Today you're born in Boston, 1919, on the street with the giant tank.\nSearch it: Great Molasses Flood\n\nYour family in this story is fictional. The disaster is real.\n\n#history #truestory #boston #shorts #scary",
+  "tags": [
+   "history",
+   "true story",
+   "boston",
+   "great molasses flood",
+   "1919",
+   "scary history",
+   "disaster",
+   "born somewhere else"
+  ],
+  "first_comment": "Where should the globe land next? \ud83c\udf0d\ud83d\udc47"
+ }
+}

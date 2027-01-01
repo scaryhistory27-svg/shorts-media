@@ -31,3 +31,16 @@ YOU (red scarf) · SISTER (pigtails, pail for dripping molasses) · MOM (shawl, 
 COMPANY MAN (top hat, glasses, brown paint bucket). All are composite/fictional people, no real names or likenesses; the facts behind them (children collected
 leaking molasses, the leaks were hidden with brown paint, the Engine 31 firehouse was hit) must be source-checked when the script is written.
 Roles carry over to every story: YOU, family, someone who helps, someone who knew and kept silent. Only YOU ever wears red scarf.
+
+## RULE: NEW CHARACTERS IN EVERY VIDEO (owner 2027-01-01: "different characters for every video, but in this style")
+- Every story gets its own newly designed cast (faces, hair, age, clothes, props, era, country). Never reuse a character from an earlier video.
+- Constant: the drawing style and lighting only (approved look v4 + cast.html construction). "YOU" also changes each time (boy, girl, teen, adult);
+  the red item stays as the "you" marker but its form fits the era/place (scarf, ribbon, cap, belt...).
+
+## Production state (2027-01-01)
+- Engine: lib.js (figures, sets, light, captions), render.js (`node render.js <ep> <out> [--var A|B|C] [--stills t,..]`), ep001/scenes.js. TTS/timeline = pipeline/tts.py + pipeline/timeline.py.
+- demo/ = 16-s test in 3 animation variants: A smooth, B dynamic (fast cuts, punch-zoom), C stop-motion 10 fps. WAITING for the owner's pick, then finish ep001 in it.
+- ep001 (Boston 1919): script + voice done, 90 s, 31 lines; scenes drawn so far: globe, land, you, leak, burst, run. The other scenes in episode.json still have to be drawn.
+- Facts checked by web search 2027-01-01 (boston.gov, history.com, NBC, Mass. Secretary of State): Jan 15 1919 about noon, >40F, 21 dead / 150 hurt, 25 ft, 35 mph, ~2.3M gal, ~50 ft tank,
+  painted brown to hide leaks, children collected molasses, Engine 31 knocked off foundation, company blamed a bomb, ruling 1925. NOT confirmed, do not use: popping rivets, smell for decades.
+  Re-check before the final render: night-time groaning, rescue "all night", a worker's warning (one source only).
