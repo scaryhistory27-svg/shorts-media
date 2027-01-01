@@ -72,3 +72,11 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 ## Opening and ending standard (owner 2027-01-01)
 - Opening: "Where will you be born this time?" -> globe passes 3 other cities while the voice calls them ("Tokyo? Mumbai? Rome?", new cities every video, `CITIES` in scenes.js, one `city` line each) -> brakes and stops ONLY on the story's place. The pin is ALWAYS visible and hops city to city.
 - Ending: "So... where will you be born next? Subscribe to find out." + button that gets pressed + "DON'T LOSE THIS CHANNEL"; the spin loops into the first frame.
+
+## Episode 2: Strasbourg 1518, Dancing Plague (2027-01-01)
+- New cast and sets in `ep002/scenes.js` (parametric `person({...})`, half-timbered `house`, `cathedral`), pictures + shot list in `ep002/scenes2.js`, sound in `ep002/snd.py`.
+- Dance physics: `ST.dance()` = crouch on landing, push-off, parabolic flight, planted feet, trailing arms; beat BT=.46 s on GLOBAL time, so stomps and music in snd.py hit the landings.
+- Reusable from now on: `globe.js` (opening + subscribe ending; data in `<ep>/globe.json`), `audio.py` hooks (`snd.py`: EPFX, EPMUS, EPLV), `shots_check.py <ep>`.
+- Order: tts.py -> timeline.py -> audio.py -> render.js (+ --cover).
+- Facts confirmed by search (National Geographic, Public Domain Review, history.com, Wikipedia): Frau Troffea July 1518, husband begged her to stop, 30+ in a week, up to 400, "hot blood" diagnosis, stage + musicians,
+  music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.

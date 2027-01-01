@@ -1,0 +1,40 @@
+// shared opening + ending for every episode (ep002+). Data: <ep>/globe.json {place:{lon,lat},cities:[[lon,lat]x3]}. The episode must define SCENES.search.
+(()=>{const{x,INK,TAU,clamp,lerp,ease,rnd,seed,P,E,D,L,T,dot,soft,rect,glow,grade,DUSK,NOON,NIGHT,at,you,sister,kid,sky,bricks,win,tank,cobbles,lamp,lampGlow,rail,molasses,debris}=G;
+const S=window.SCENES={};const EPG=window.EPG;
+// ---- globe ----
+function pin(a,b,s,dropY=0){x.save();x.translate(a,b+dropY);x.scale(s,s);soft(0,4-dropY/s,22,7,'rgba(0,0,0,.4)');D([[0,0],[-30,-58],[-34,-86],[-18,-116],[0,-122],[18,-116],[34,-86],[30,-58]],'#c8352c');dot(0,-82,13,'#efe3c4');x.restore()}
+function space(){const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#141b29');g.addColorStop(1,'#2d3340');x.fillStyle=g;x.fillRect(-900,-900,2900,3700);const r=rnd(4);for(let i=0;i<150;i++)dot(r()*1400-160,r()*2100-90,1+r()*2.6,`rgba(255,240,210,${.2+r()*.6})`)}
+// bright, happy opening: sunny sky, rays, clouds, balloon, plane, confetti
+function cloud(a,b,s){x.save();x.translate(a,b);x.scale(s,s);x.beginPath();for(const[c,d,r]of[[-70,10,42],[-20,-18,56],[44,-6,48],[88,14,34]]){x.moveTo(c+r,d);x.arc(c,d,r,0,TAU)}x.rect(-72,8,162,42);x.lineWidth=12;x.strokeStyle=INK;x.stroke();x.fillStyle='#fff';x.fill();x.restore()}
+function sunny(t){const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1e9bff');g.addColorStop(.55,'#8fe3ff');g.addColorStop(1,'#ffe27a');x.fillStyle=g;x.fillRect(-900,-900,2900,3700);x.save();x.translate(540,880);x.rotate(t*.25);x.fillStyle='rgba(255,255,255,.22)';for(let i=0;i<14;i++){x.rotate(TAU/14);x.beginPath();x.moveTo(0,0);x.lineTo(-150,-1700);x.lineTo(150,-1700);x.fill()}x.restore();
+ for(const[a,b,s,v]of[[100,300,1.3,40],[820,200,1,60],[900,1560,1.5,-50],[120,1660,1.2,-35]])cloud(((a+t*v+400)%1700+1700)%1700-300,b,s)}
+function happy(t){const by=430+Math.sin(t*2)*18;x.save();x.translate(945,by-170);x.rotate(Math.sin(t*1.7)*.06);L([[-26,62],[-16,104]],4);L([[26,62],[16,104]],4);D(rect(-20,102,40,30),'#c9853d',{lw:5,sh:0,warm:0});D(E(0,0,72,76,30),'#ff4d5e',{lw:7,sh:0,warm:0});D(E(0,0,30,75,20),'#ffd23f',{lw:5,sh:0,warm:0});x.restore();
+ const a=t*1.5+2.6,px=540+Math.cos(a)*500,py=880+Math.sin(a)*470;x.save();x.translate(px,py);x.rotate(Math.atan2(Math.cos(a)*470,-Math.sin(a)*500));for(let i=1;i<7;i++)dot(-60-i*34,Math.sin(i+t*6)*3,13-i*1.5,`rgba(255,255,255,${.9-i*.12})`);D([[-54,-10],[-74,-42],[-50,-42],[-26,-16],[40,-16],[62,0],[40,15],[-46,15]],'#fff',{lw:6,sh:0,warm:0});D([[-8,2],[-34,46],[-8,46],[24,2]],'#ff4d5e',{lw:5,sh:0,warm:0});for(let i=0;i<4;i++)dot(-18+i*17,-5,4,'#1e9bff');x.restore();
+ const r=rnd(21);for(let i=0;i<34;i++){const c=['#ff4d5e','#ffd23f','#5fd35a','#b66bff','#fff','#ff9f43'][i%6],u=r()*1080,v=((r()*2000+t*(120+r()*160))%2000+2000)%2000-40;x.save();x.translate(u+Math.sin(t*3+i)*24,v);x.rotate(t*3+i);x.fillStyle=c;x.fillRect(-9,-5,18,10);x.restore()}}
+const tag=(s,y,k,c)=>{x.save();x.translate(540,y);x.scale(k,k);T(s,0,0,92,c);x.restore()};
+// ONE continuous spin that never stops before the story's place: passes under the ALWAYS visible pin over a few cities (owner 2027-01-01), then brakes on PLACE
+const PLACE=EPG.place,CITIES=EPG.cities,STOP=.62,W=170,PY=815,OFF=9.35; // PY = screen y of the pin tip, OFF = tilt that puts a place under it
+let KEYS=null;const keys=()=>{if(KEYS)return KEYS;const s=TLJ.segs,c=s.filter(q=>q.scene==='city').map((q,i)=>({t:q.s+.22,lo:CITIES[i][0],la:CITIES[i][1],v:-34})),l=s.find(q=>q.scene==='land');c.push({t:l.s+STOP,lo:PLACE.lon,la:PLACE.lat,v:0});const a=c[0];c.unshift({t:a.t-1,lo:a.lo+104,la:24,v:-W});return KEYS=c};
+const spin=t=>{const K=keys(),n=K.length-1;if(t<=K[0].t)return[K[0].lo-W*(t-K[0].t),K[0].la-OFF];if(t>=K[n].t)return[K[n].lo,K[n].la-OFF];let i=0;while(t>K[i+1].t)i++;const a=K[i],b=K[i+1],h=b.t-a.t,u=(t-a.t)/h,u2=u*u,u3=u2*u;return[(2*u3-3*u2+1)*a.lo+(u3-2*u2+u)*h*a.v+(3*u2-2*u3)*b.lo+(u3-u2)*h*b.v,lerp(a.la,b.la,u*u*(3-2*u))-OFF]};
+const earth=(tt,dark,t)=>{const[lo,la]=spin(tt);return EARTH3.draw(540,880,400,lo,la,{dark,cl:t*1.2})};
+// pin: hovers while the globe races, hops city to city, lands hard on the story's place
+function marker(t,sc=1.3){const K=keys(),n=K.length-1;let y=-46+Math.sin(t*7)*8;if(t>=K[n].t)y=0;else if(t>K[1].t){let i=1;while(t>K[i+1].t)i++;const u=(t-K[i].t)/(K[i+1].t-K[i].t);y=-(i===n-1?190:80)*4*u*(1-u)}else if(t>K[0].t+.55)y*=1-Math.pow((t-K[0].t-.55)/.45,2);
+ for(let i=1;i<n;i++){const k=(t-K[i].t)/.45;if(k>0&&k<1){x.strokeStyle=`rgba(255,255,255,${1-k})`;x.lineWidth=7;x.beginPath();x.ellipse(540,PY,14+k*85,6+k*32,0,0,TAU);x.stroke()}}pin(540,PY,sc,y)}
+function cityDots(pr){for(const[lo,la]of CITIES){const q=pr(lo,la);if(q[2]>.12){dot(q[0],q[1],11,INK);dot(q[0],q[1],7,'#ffd23f')}}}
+const world=t=>{sunny(t);cityDots(earth(t,0,t));happy(t);marker(t)};
+S.globe={vig:0,cam:[[0,[540,960,1],[540,960,1]]],still:1,draw({t}){world(t)}};S.city=S.globe;
+const DR=1.02; // seconds into "land" when the colour dies (on the word 1919)
+S.land={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]],[.3,[540,960,1],[540,812,2.5]]],draw({lt,t}){
+ const ring=(pr,c)=>{const q=pr(PLACE.lon,PLACE.lat);marker(t,lerp(1.3,.62,ease((lt-1)/1.5)));const k=clamp((lt-STOP)/.5);if(k>0&&k<1){x.strokeStyle=`rgba(${c},${1-k})`;x.lineWidth=9;x.beginPath();x.ellipse(q[0],q[1],20+k*150,8+k*54,0,0,TAU);x.stroke()}return q};
+ sunny(t);const e0=earth(t,0,t);happy(t);const q=ring(e0,'255,255,255');
+ if(lt>DR){const k=Math.pow(clamp((lt-DR)/.75),1.6),R=k*1500+8,n=46,p=[];for(let i=0;i<n;i++){const a=i/n*TAU;p.push([q[0]+Math.cos(a)*R*(1+.10*Math.sin(a*7+lt*9)+.05*Math.sin(a*13-lt*12)),q[1]+Math.sin(a)*R*(1+.10*Math.sin(a*5-lt*8)+.05*Math.sin(a*17))])}const path=P(p,true,10);x.save();x.clip(path);space();ring(earth(t,1,t),'255,90,70');x.restore();if(k<1){x.strokeStyle='#0d0d12';x.lineWidth=16;x.stroke(path)}}}};
+window.GLOBE={earth,world,sunny,happy,STOP};
+// colour comes back and the globe spins again: flows straight into frame 0
+S.again={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]]],draw({lt,rem,t}){const k=ease(lt/.7);S.search.draw({t,lt:9,d:3,u:1,shot:1});x.globalAlpha=1;x.save();if(k<1){const p=E(540,880,k*1350+4,k*1350+4,40).map(([a,b],i)=>[a+Math.sin(i*5)*30*k,b+Math.cos(i*7)*30*k]),q=P(p,true,8);x.clip(q)}GLOBE.world(t-TLJ.total);x.restore()}};
+// end: same spinning globe (loops into the first frame) + subscribe button that gets pressed
+S.sub={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]]],draw({lt,t}){GLOBE.world(t-TLJ.total);const TAP=1.05,pop=q=>{q=clamp(q);return q<=0?0:1+2.2*Math.pow(q-1,3)+1.2*Math.pow(q-1,2)},k=pop(lt/.5),on=lt>TAP,pr=Math.max(0,1-Math.abs(lt-TAP)/.1);
+ x.save();x.translate(540,1292);x.scale(k*(1-.09*pr),k*(1-.09*pr));const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r)};x.fillStyle='rgba(20,30,60,.28)';rr(-310,-58,620,144,72);x.fill();rr(-310,-72,620,144,72);x.fillStyle=on?'#3b4250':'#e8262f';x.fill();x.lineWidth=11;x.strokeStyle=INK;x.stroke();x.font=(on?'900 66px':'900 74px')+' Inter, Arial, sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.fillText(on?'SUBSCRIBED':'SUBSCRIBE',on?-32:0,4);if(on)L([[222,2],[240,24],[272,-20]],13,'#7dff8a');x.restore();
+ if(on){const q=clamp((lt-TAP)/.5);if(q<1)for(let i=0;i<14;i++){const a=i/14*TAU,r=lerp(.9,1.35,ease(q));L([[540+Math.cos(a)*330*r,1292+Math.sin(a)*100*r],[540+Math.cos(a)*(330*r+34*(1-q)),1292+Math.sin(a)*(100*r+34*(1-q))]],9,'#ffd23f')}}
+ const c=ease((lt-.45)/.55),o=ease((lt-TAP-.35)/.4),cx=lerp(930,720,c)+o*120,cy=lerp(1600,1326,c)+o*90;if(lt>.45){x.save();x.translate(cx,cy);x.scale(1.5-.12*pr,1.5-.12*pr);D([[0,0],[0,74],[18,58],[31,88],[46,81],[33,52],[56,50]],'#fff',{lw:7,sh:0,warm:0});x.restore()}
+ const k2=pop((lt-.25)/.5);if(k2>0){x.save();x.translate(470,300);x.rotate(-.035);x.scale(k2,k2);x.font='900 62px Inter, Arial, sans-serif';x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.lineWidth=18;x.strokeStyle=INK;for(const[s,y,c]of[["DON'T LOSE",-36,'#fff'],['THIS CHANNEL',36,'#ffd23f']]){x.strokeText(s,0,y);x.fillStyle=c;x.fillText(s,0,y)}x.restore()}}};
+})();

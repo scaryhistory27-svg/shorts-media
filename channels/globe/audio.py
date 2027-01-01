@@ -24,14 +24,17 @@ def put(n,t,g=.5,rate=1.,lp=None,dur=None,fo=.05,bus=None,fi=0):
     if fi:k=min(len(a),int(fi*SR));a[:k]*=np.linspace(0,1,k)
     i=int(max(0,t)*SR);j=min(N,i+len(a))
     if i<N:(fx if bus is None else bus)[i:j]+=g*a[:j-i]
+SND=E+'/snd.py';HAS=os.path.exists(SND)
 v=lambda n,k=4:f'{n}-0{rng.integers(1,k+1)}'
 def steps(n,t0,t1,iv,g=.35,k=4,rate=1.):
     t=t0
     while t<t1:put(v(n,k),t,g*rng.uniform(.8,1.1),rate*rng.uniform(.94,1.06));t+=iv
 def ambient(n,s,g,lp=None,rate=1.):put(n,s['s']-.15,g,rate,lp,s['e']-s['s']+.3,.25,amb,.2)
 MOOD=dict(you='calm',dad='calm',tank='calm',inside='calm',leak='uneasy',kids='calm',sister='calm',mom='uneasy',office='uneasy',paint='uneasy',hidden='uneasy',noon='calm',shake='tense',train='tense',nottrain='tense',burst='chaos',wave='chaos',firehouse='chaos',run='chaos',stairs='tense',thick='sad',rescue='sad',home='sad',count='sad',bomb='uneasy',court='uneasy',knew='uneasy',search='sad',again='calm',globe='bright',city='bright',sub='bright',land='bright')
+if HAS:exec(open(SND).read())   # per-episode sound script: EPFX(s,a,e,d,c,w)->True if handled, EPMUS()->(notes,programs), MOOD/LV updates
 for s in segs:
     a,e,d,c=s['s'],s['e'],s['e']-s['s'],s['scene'];w=s['words'][-1]['s']
+    if HAS and EPFX(s,a,e,d,c,w):continue
     if c=='globe':
         ambient('nature_park_birds',s,.35)
         put('nature_miguel_wind',0,.34,1.5,1400,dur=next(q['s'] for q in segs if q['scene']=='land')+.62,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
@@ -123,8 +126,11 @@ while t<min(TE,TOT)-.6:
     t+=bar;k+=1
 for s in segs:
     if s['scene'] in('burst',):n+= [(5,36,s['s']+(s['e']-s['s'])*.35,1.5,127),(8,33,s['s']+(s['e']-s['s'])*.35,2.,120)]
-dk=midi(n,{0:(0,96,58),1:(42,92,70),2:(41,84,54),3:(44,80,64),4:(45,96,48),5:(116,112,64),6:(10,74,84),7:(48,96,64),8:(58,92,64)},'dark',.6);f_=np.ones(N);z=int(TE*SR);f_[z:]=0;f_[max(0,z-SR//2):z]*=np.linspace(1,0,len(f_[max(0,z-SR//2):z]));dk*=f_
+DP={0:(0,96,58),1:(42,92,70),2:(41,84,54),3:(44,80,64),4:(45,96,48),5:(116,112,64),6:(10,74,84),7:(48,96,64),8:(58,92,64)}
+if HAS:n,DP=EPMUS()
+dk=midi(n,DP,'dark',.6);f_=np.ones(N);z=int(TE*SR);f_[z:]=0;f_[max(0,z-SR//2):z]*=np.linspace(1,0,len(f_[max(0,z-SR//2):z]));dk*=f_
 LV=dict(calm=.5,uneasy=.5,tense=.75,chaos=1.,sad=.55,bright=.4)
+if HAS:LV.update(EPLV)
 # level every mood to the same programme loudness, then apply LV
 pw=np.sqrt(fftconvolve(dk**2,np.ones(SR)/SR,'same').clip(1e-9));tg=np.array([LV[mood(i/10)] for i in range(int(N/SR*10)+1)]);env=np.interp(np.arange(N)/SR*10,np.arange(len(tg)),np.convolve(np.pad(tg,4,'edge'),np.ones(9)/9,'valid'))
 mus+=np.tanh(dk*env*.16/np.maximum(pw,.02))*.95
