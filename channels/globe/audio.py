@@ -60,14 +60,16 @@ for s in segs:
             put('nature_auvergne_torrent',b,1.,.6,1500,e-b,.1,amb,.15);put('foley_mud_land-01',b+.3,.8,.5);put('foley_mud_land-03',b+.6,.8,.5)
     elif c in('wave','run','firehouse'):
         ambient('nature_auvergne_torrent',s,1.,1600,.55);put('nature_lista_breakers',a,.7,.6,dur=d,bus=amb,lp=900)
-        if c=='run':steps('foley_tile_run',a,e-.3,.196,.5)
+        if c=='run':steps('foley_tile_run',a,e-.3,.2125,.5)
+        if c=='firehouse':
+            b=a+.62;put('boom-01',b,.95,.6);put('foley_break-01',b+.03,.9,.6);put('foley_splinter-01',b+.2,.7,.6);put('foley_mud_land-01',b,.9,.45);put('foley_rubble-01',b+.55,.7,.7)
         for k in range(int(d/.3)):n,q=[('foley_wood_drop',4),('foley_rubble',3),('foley_topple',3),('foley_splinter',3),('foley_tumble',4)][rng.integers(5)];put(v(n,q),a+k*.3+rng.uniform(0,.15),.35,rng.uniform(.6,.9))
     elif c=='rescue':ambient('nature_winter_wind',s,.3);[(put(v('foley_mud_pull'),a+.15+k*.6,.75,.7),put(v('foley_mud_walk'),a+.45+k*.6,.6,.75),put('foley_ooze-0%d'%(1+k%4),a+.3+k*.6,.35,.7)) for k in range(int(d/.6))];put('foley_hinge-01',a+1,.15,.8)
     elif c=='home':ambient('city_clockroom',s,.25);q=s['words'][3]['s'] if len(s['words'])>6 else a;put('creak-02',q,.9,.55);put('motion_door_latch-03',q-.1,.4);steps('foley_mud_walk',q+.3,a+d*.58,.63,.65,rate=.8);[put(v('foley_mud_drop'),a+d*.6+k*.45,.4) for k in range(int(d*.4/.45))]
     elif c=='noon':ambient('nature_park_birds',s,.3);[put('motion_clank-03',a+.1+k*.62,.22,.5,1400) for k in range(3)];put('fauna_old_dog-02',a+2.1,.1,.9,1500)
     elif c=='train':ambient('city_newark_rail',s,.95);[put('foley_steel_close-0%d'%(1+k%2),a+k*.21,.4,.6) for k in range(int(d/.21))]
     elif c=='stairs':
-        ambient('nature_mill_dam',s,.5,1000,.6);steps('foley_wood_run',a,a+d*.42,.2,.55);put('foley_ooze-01',a+d*.5,.8,.4);put('foley_mud_land-02',a+d*.55,.8,.45);put('foley_bubble-03',a+d*.75,.5,.5)
+        ambient('nature_mill_dam',s,.5,1000,.6);steps('foley_wood_run',a,a+d*.42,.2326,.55);put('foley_ooze-01',a+d*.5,.8,.4);put('foley_mud_land-02',a+d*.55,.8,.45);put('foley_bubble-03',a+d*.75,.5,.5)
     elif c=='thick':ambient('nature_winter_wind',s,.75);[(put('foley_sticky-0%d'%(1+k%4),a+.4+k*.95,.7,.6),put('foley_mud_pull-04',a+.75+k*.95,.7,.55)) for k in range(int(d/.95))]
     elif c=='count':ambient('nature_normandy_waves',s,.4,900);ambient('nature_winter_wind',s,.25)
     elif c=='bomb':ambient('city_clockroom',s,.25);put('motion_paper_slap-02',a+.28,.8);put('motion_page_turn-01',a,.5);put('motion_pencil_sketch-02',a+.9,.25)
