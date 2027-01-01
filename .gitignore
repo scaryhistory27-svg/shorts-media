@@ -10,3 +10,4 @@ channels/*/jobs.json.lock
 compilations/build/
 channels/globe/demo/out/
 channels/globe/demo_cast/out/
+channels/globe/ep*/out/

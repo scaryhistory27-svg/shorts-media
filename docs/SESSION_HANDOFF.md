@@ -1,3 +1,15 @@
+## 2027-01-01T20:40:24Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 71 jobs
+  done/scheduled: 2026-12-27T15:30-fearfiles-horse-ep1  stage=published  title=My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts  url=https://www.youtube.com/shorts/XQ69i1PyJjc
+  done/scheduled: 2026-12-28T07:00-fearfiles-tortoise-ep1  stage=published  title=I Found My Tortoise In A Photo From 1946 🐢😨 #shorts  url=https://www.youtube.com/shorts/1bsu0Q08P8I
+  done/scheduled: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  title=At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts  url=-
+  UNFINISHED: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  status=active  retries=0
+2026-12-31T15:30-fearfiles-clock13-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: 9c9838c Globe: cartoon Earth with real geography, one continuous spin
+```
+
 ## 2027-01-01T20:19:55Z — auto checkpoint before context compaction
 
 ```
