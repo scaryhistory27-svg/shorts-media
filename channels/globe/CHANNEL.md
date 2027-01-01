@@ -53,3 +53,11 @@ Roles carry over to every story: YOU, family, someone who helps, someone who kne
 - demo_cast/ = character animation reel in the real story scenes (scenes2.js: sister, dad, mom, office, paint, rescue, home). Still to draw for ep001: tank, inside, kids, hidden, noon, shake, train,
   nottrain, wave, firehouse, stairs, thick, count, bomb, court, knew, search, again.
 - PLANET (owner approved "Вот так бомба"): cartoon Earth with real coastlines (earth3.js + earth_tex.js); ONE continuous spin, brakes and stops only on the story's place (`PLACE` in scenes.js). Never stop anywhere else, no "EGYPT?" stops.
+
+## Motion standard (owner 2027-01-01: "the frame trembles" -> "make animation and frequency like the 2 videos I sent")
+Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1) / ~2.1 s (video 2); hard cuts; slow steady push-in; no camera shake, no whip zooms, no sliding transitions.
+- Shot list per episode in `epNNN/shots.js` (`SHOTS[scene] = [[word index, picture, [x,y,zoom]], ...]`): cut on words, 1-2 s per picture (min ~0.6), mix wide / face close-up / hands / objects.
+  `python3 shots_check.py` prints the shot lengths and the still times for a QA sheet.
+- Something in every picture must move all the time: breathing, blinking, glances, steps with knees and elbows, drips, hands doing things, smoke, birds.
+- Lines never tremble (outline wobble is fixed per point). Shake only as a short decay at the burst.
+- ep001 is complete (all 31 lines drawn in scenes.js, scenes2.js, scenes3.js, shots.js). Order: tts.py -> timeline.py -> audio.py -> render.js (+ --cover).

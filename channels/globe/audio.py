@@ -52,6 +52,9 @@ for s in segs:
     elif c in('paint','hidden'):ambient('city_factory',s,.12,1200);[put('foley_cloth_sweep-0%d'%(1+k%2),a+k*.33,.42,.9+.25*(k%2)) for k in range(int(d/.33))];[put(v('foley_mud_drop'),a+.5+k*.7,.3) for k in range(int(d/.7))]
     elif c in('burst','shake','nottrain'):
         put('nature_thunder',a,.6,.6,220,d,.2,amb,.2)
+        if c!='burst':
+            for k in range(int(d/.16)):put(v(['foley_rubble','foley_wood_rattle'][k%2],3),a+k*.16,.12+.25*k*.16/d,rng.uniform(.9,1.3))
+            if c=='nottrain':put('motion_metal_scrape-03',a+d*.45,.7,.35,900);put('foley_sheet_flex-01',a+d*.7,.8,.4)
         if c=='burst':
             b=a+d*.35;put('foley_splinter-01',a+.15,.6,.6);put('foley_sheet_flex-01',a+.35,.9,.5);put('foley_break-01',b-.05,1.,.6);put('motion_hammer_low-01',b,1.,.6);put('boom-01',b,1.1,.55);put('boom-03',b+.1,.8,.4);put('foley_sheet_hit-01',b+.25,.8,.5);put('motion_clank-02',b+.55,.6,.6);put('motion_clank-01',b+.9,.5,.7)
             put('nature_auvergne_torrent',b,1.,.6,1500,e-b,.1,amb,.15);put('foley_mud_land-01',b+.3,.8,.5);put('foley_mud_land-03',b+.6,.8,.5)
@@ -60,7 +63,19 @@ for s in segs:
         if c=='run':steps('foley_tile_run',a,e-.3,.196,.5)
         for k in range(int(d/.3)):n,q=[('foley_wood_drop',4),('foley_rubble',3),('foley_topple',3),('foley_splinter',3),('foley_tumble',4)][rng.integers(5)];put(v(n,q),a+k*.3+rng.uniform(0,.15),.35,rng.uniform(.6,.9))
     elif c=='rescue':ambient('nature_winter_wind',s,.3);[(put(v('foley_mud_pull'),a+.15+k*.6,.75,.7),put(v('foley_mud_walk'),a+.45+k*.6,.6,.75),put('foley_ooze-0%d'%(1+k%4),a+.3+k*.6,.35,.7)) for k in range(int(d/.6))];put('foley_hinge-01',a+1,.15,.8)
-    elif c=='home':ambient('city_clockroom',s,.25);put('creak-02',a,.9,.55);put('motion_door_latch-03',a-.1,.4);steps('foley_mud_walk',a+.5,a+d*.58,.63,.65,rate=.8);[put(v('foley_mud_drop'),a+d*.6+k*.45,.4) for k in range(int(d*.4/.45))]
+    elif c=='home':ambient('city_clockroom',s,.25);q=s['words'][3]['s'] if len(s['words'])>6 else a;put('creak-02',q,.9,.55);put('motion_door_latch-03',q-.1,.4);steps('foley_mud_walk',q+.3,a+d*.58,.63,.65,rate=.8);[put(v('foley_mud_drop'),a+d*.6+k*.45,.4) for k in range(int(d*.4/.45))]
+    elif c=='noon':ambient('nature_park_birds',s,.3);[put('motion_clank-03',a+.1+k*.62,.22,.5,1400) for k in range(3)];put('fauna_old_dog-02',a+2.1,.1,.9,1500)
+    elif c=='train':ambient('city_newark_rail',s,.95);[put('foley_steel_close-0%d'%(1+k%2),a+k*.21,.4,.6) for k in range(int(d/.21))]
+    elif c=='stairs':
+        ambient('nature_mill_dam',s,.5,1000,.6);steps('foley_wood_run',a,a+d*.42,.2,.55);put('foley_ooze-01',a+d*.5,.8,.4);put('foley_mud_land-02',a+d*.55,.8,.45);put('foley_bubble-03',a+d*.75,.5,.5)
+    elif c=='thick':ambient('nature_winter_wind',s,.75);[(put('foley_sticky-0%d'%(1+k%4),a+.4+k*.95,.7,.6),put('foley_mud_pull-04',a+.75+k*.95,.7,.55)) for k in range(int(d/.95))]
+    elif c=='count':ambient('nature_normandy_waves',s,.4,900);ambient('nature_winter_wind',s,.25)
+    elif c=='bomb':ambient('city_clockroom',s,.25);put('motion_paper_slap-02',a+.28,.8);put('motion_page_turn-01',a,.5);put('motion_pencil_sketch-02',a+.9,.25)
+    elif c=='court':
+        ambient('city_clockroom',s,.45);[put('foley_mallet-01',a+k/1.5,.75,.55) for k in range(int(d*1.5)+1)];[put(v('motion_paper_slap',4),a+k*d/8.5,.28,1.1) for k in range(1,7)]
+    elif c=='knew':ambient('city_clockroom',s,.3);put('motion_page_turn-02',a,.4);put('motion_pencil_sketch-01',a+.35,.55,1.4);put('foley_deep_hit-02',a+.65,.6,.8)
+    elif c=='search':[put(v('motion_typewriter',3),a+d*.42+k*(d*.4)/20,.38,rng.uniform(.95,1.05)) for k in range(20)]
+    elif c=='again':ambient('nature_park_birds',s,.35);put('foley_cloth_sweep-02',a,.4,.9);put('nature_miguel_wind',a,.3,1.5,1400,dur=d,bus=amb,fi=.3)
 # ---------- music: real sampled instruments ----------
 def midi(notes,progs,name,gain):
     m=mido.MidiFile(ticks_per_beat=1000);tr=mido.MidiTrack();m.tracks.append(tr);tr.append(mido.MetaMessage('set_tempo',tempo=1000000));ev=[]
@@ -72,20 +87,21 @@ def midi(notes,progs,name,gain):
     for t,_,q in ev:tr.append(q.copy(time=t-l));l=t
     m.save(f'{B}/{name}.mid');subprocess.run(['fluidsynth','-ni','-q','-g',str(gain),'-r',str(SR),'-R','1','-F',f'{B}/{name}.wav','/usr/share/sounds/sf2/FluidR3_GM.sf2',f'{B}/{name}.mid'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     a,_=sf.read(f'{B}/{name}.wav');a=a.mean(1);a=np.pad(a,(0,max(0,N-len(a))))[:N];return a/(np.abs(a).max()+1e-9)
-mus=np.zeros(N)
+mus=np.zeros(N);TE=segs[-1]['s'] if segs[-1]['scene']=='again' else TOT+9
 if BU: # sunny travel tune: plucked guitar strum, marimba, whistle, pizzicato bass, claps
-    n=[];bt=60/126;ch=[(60,64,67),(65,69,72),(67,71,74),(60,64,67)];mel=[79,76,79,84,81,79,77,81,83,79,74,79,84,83,79,76];t=.0;k=0
-    while t<TB-.05:
-        c=ch[(k//4)%4];n.append((3,c[0]-24+(7 if k%2 else 0),t,bt*.8,98))
-        for o,ve in((0,72),(.5,58),(.75,66)):
-            for i,q in enumerate(c):n.append((0,q,t+bt*o+i*.009,bt*.4,ve))
-        n.append((1,c[k%3]+12,t,bt*.5,92));n.append((1,c[(k+1)%3]+12,t+bt/2,bt*.4,74));n.append((2,mel[k%16],t,bt*.9,88))
-        n.append((9,36 if k%2==0 else 39,t,.1,88));n.append((9,70,t+bt/2,.1,70));t+=bt;k+=1
+    n=[];bt=60/126;ch=[(60,64,67),(65,69,72),(67,71,74),(60,64,67)];mel=[79,76,79,84,81,79,77,81,83,79,74,79,84,83,79,76];k=0
+    for t,Z in((.0,TB),(TE+.15,TOT)):
+     while t<Z-.05:
+         c=ch[(k//4)%4];n.append((3,c[0]-24+(7 if k%2 else 0),t,bt*.8,98))
+         for o,ve in((0,72),(.5,58),(.75,66)):
+             for i,q in enumerate(c):n.append((0,q,t+bt*o+i*.009,bt*.4,ve))
+         n.append((1,c[k%3]+12,t,bt*.5,92));n.append((1,c[(k+1)%3]+12,t+bt/2,bt*.4,74));n.append((2,mel[k%16],t,bt*.9,88))
+         n.append((9,36 if k%2==0 else 39,t,.1,88));n.append((9,70,t+bt/2,.1,70));t+=bt;k+=1
     h=midi(n,{0:(24,100,50),1:(12,104,78),2:(78,74,60),3:(32,112,64),9:(0,92,64)},'happy',.7);cut=int(TB*SR)
-    sl=int(.28*SR);src=h[cut-sl:cut+2].copy();pos=np.cumsum(np.linspace(1,.05,sl));h[cut-sl:cut]=np.interp(np.clip(pos,0,sl),np.arange(len(src)),src)*np.linspace(1,.3,sl);h[cut:]=0;mus+=h*.62   # tape-stop on the drop
+    sl=int(.28*SR);src=h[cut-sl:cut+2].copy();pos=np.cumsum(np.linspace(1,.05,sl));h[cut-sl:cut]=np.interp(np.clip(pos,0,sl),np.arange(len(src)),src)*np.linspace(1,.3,sl);h[cut:int(min(TE,TOT)*SR)]=0;mus+=h*.62   # tape-stop on the drop
 n=[];prog=[(45,52,57,60),(41,53,57,60),(38,50,53,57),(40,52,56,59)];t=TB+.35 if BU else 0;k=0;bar=2.4
 mood=lambda t:next((MOOD.get(s['scene'],'calm') for s in segs if t<s['e']),'sad')
-while t<TOT-.6:
+while t<min(TE,TOT)-.6:
     c=prog[k%4];m=mood(t+.3);n.append((1,c[0],t,bar*1.05,74 if m!='chaos' else 110))          # cello drone
     if m in('calm','sad'):
         for i,q in enumerate([c[1]+12,c[3]+12,c[2]+12,c[3]+12]):n.append((0,q,t+i*bar/4+rng.uniform(0,.02),bar*.7,58-6*(i%2)))
@@ -103,7 +119,7 @@ while t<TOT-.6:
     t+=bar;k+=1
 for s in segs:
     if s['scene'] in('burst',):n+= [(5,36,s['s']+(s['e']-s['s'])*.35,1.5,127),(8,33,s['s']+(s['e']-s['s'])*.35,2.,120)]
-dk=midi(n,{0:(0,96,58),1:(42,92,70),2:(41,84,54),3:(44,80,64),4:(45,96,48),5:(116,112,64),6:(10,74,84),7:(48,96,64),8:(58,92,64)},'dark',.6);loud=np.zeros(N)
+dk=midi(n,{0:(0,96,58),1:(42,92,70),2:(41,84,54),3:(44,80,64),4:(45,96,48),5:(116,112,64),6:(10,74,84),7:(48,96,64),8:(58,92,64)},'dark',.6);f_=np.ones(N);z=int(TE*SR);f_[z:]=0;f_[max(0,z-SR//2):z]*=np.linspace(1,0,len(f_[max(0,z-SR//2):z]));dk*=f_
 LV=dict(calm=.5,uneasy=.5,tense=.75,chaos=1.,sad=.55,bright=.4)
 # level every mood to the same programme loudness, then apply LV
 pw=np.sqrt(fftconvolve(dk**2,np.ones(SR)/SR,'same').clip(1e-9));tg=np.array([LV[mood(i/10)] for i in range(int(N/SR*10)+1)]);env=np.interp(np.arange(N)/SR*10,np.arange(len(tg)),np.convolve(np.pad(tg,4,'edge'),np.ones(9)/9,'valid'))
