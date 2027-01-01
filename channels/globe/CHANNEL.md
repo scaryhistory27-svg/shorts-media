@@ -69,15 +69,30 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - render.js replays ~1 s before any still / worker start so that the physics state is right. QA on moving frames, not only stills.
 - ep001 script: two unconfirmed claims replaced ("A worker warned", "search all night") with wording the sources support.
 
+## Realistic body standard (owner 2027-01-01: "make animation and physics more realistic and remember this") - MANDATORY for every episode
+- Characters are built with `person({...})` (ep002/scenes.js; copy it to the next episode with a NEW cast). Never draw a moving body as one rigid shape.
+- Spine: hips and shoulders move apart (`hx` hip shift, `lean`, `bd` bend). Weight goes over the standing foot; walking = counter-swing; standing = slow weight shift + breathing.
+- Arms have a FIXED length (`G.arm2`). Free hands and the head are masses on springs (`G.spr`): they lag, overshoot and settle. Use `loose:1` for free arms, exact targets only for hands that hold or use something.
+- Contact is real: whoever holds somebody uses the other person's actual hand (`G.LHL / G.LHR` -> `gL / gR`) and gets pulled by it. Nothing goes through the floor (`floor`).
+- Jumps: quick crouch on landing, heel lifts, push-off, parabola. Every beat and every person differs (`Nz` noise): no copies moving in sync.
+- Falls: knees buckle -> body topples with growing speed -> impact, small bounce, limbs flop (`collapse`). Getting up: head, hand pushes off the floor, knee, stand. Never rotate a stiff figure.
+- Close-ups of feet: shoe turns about the heel or toe, the shin stays on its own line (`step2`).
+- Sounds sit on the computed moment of contact. QA = strips of moving frames (8 per second) for every moving scene, not only stills.
+
+## Check every video and fix the errors (owner 2027-01-01: "check the video every time and fix mistakes") - MANDATORY before sending
+1. `bash channels/globe/qa.sh <ep>` on the FINAL mp4: 2 frames per second sheets + strips at every cut + loudness, peak, silence, length, frame count.
+2. Look at every sheet: extra / missing / stretched limbs, feet or cloth through the floor, hands off the thing they hold, faces under captions, things cut off, text typos, pops between frames, wrong order of layers.
+3. Fix everything found, re-render (`--range` for small parts), and run the check AGAIN on the new file. Send only a file that passed; tell the owner what was found and fixed.
+
 ## Opening and ending standard (owner 2027-01-01)
 - Opening: "Where will you be born this time?" -> globe passes 3 other cities while the voice calls them ("Tokyo? Mumbai? Rome?", new cities every video, `CITIES` in scenes.js, one `city` line each) -> brakes and stops ONLY on the story's place. The pin is ALWAYS visible and hops city to city.
 - Ending: "So... where will you be born next? Subscribe to find out." + button that gets pressed + "DON'T LOSE THIS CHANNEL"; the spin loops into the first frame.
 
 ## Episode 2: Strasbourg 1518, Dancing Plague (2027-01-01)
 - New cast and sets in `ep002/scenes.js` (parametric `person({...})`, half-timbered `house`, `cathedral`), pictures + shot list in `ep002/scenes2.js`, sound in `ep002/snd.py`.
-- Dance physics: `ST.dance()` = crouch on landing, push-off, parabolic flight, planted feet, trailing arms; beat BT=.46 s on GLOBAL time, so stomps and music in snd.py hit the landings.
+- Dance physics: `ST.dance()` (see Realistic body standard); beat BT=.46 s on GLOBAL time, so stomps and music in snd.py hit the landings.
 - Reusable from now on: `globe.js` (opening + subscribe ending; data in `<ep>/globe.json`), `audio.py` hooks (`snd.py`: EPFX, EPMUS, EPLV), `shots_check.py <ep>`.
 - Order: tts.py -> timeline.py -> audio.py -> render.js (+ --cover).
-- Partial fix without a full render: `render.js <ep> <out> --range a,b` (frames), then splice with ffmpeg trim+concat.
+- Partial fix: `render.js <ep> <out> --only 21-24,55-57` (seconds) re-renders just those parts (kept in build/parts) and joins the whole video again.
 - Facts confirmed by search (National Geographic, Public Domain Review, history.com, Wikipedia): Frau Troffea July 1518, husband begged her to stop, 30+ in a week, up to 400, "hot blood" diagnosis, stage + musicians,
   music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.

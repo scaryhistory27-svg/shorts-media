@@ -1,5 +1,6 @@
 # Strasbourg 1518: stomps locked to the dance beat (BT, global time, same as scenes.js) + lute / fiddle / pipe / drum
 BT=.46
+FALL_HIT=.88  # = ST.FALL.hit in scenes.js
 MOOD.update(you='calm',bake='calm',hungry='uneasy',step='thin',dance='mute',nomusic='mute',husband='ob1',drop='ob1',rise='ob1',feet='ob2',thirty='ob2',tap='mute',hold='ob1',doctor='uneasy',cure='uneasy',build='fest0',band='fest',crowd='wild',faces='wild',mytap='night',ban='stopped',wagon='sad',shrine='holy',stops='holy',home='calm',count='uneasy',why='uneasy',empty='sad',search='sad')
 EPLV=dict(thin=.25,mute=0.,ob1=.62,ob2=.8,fest0=.6,fest=.95,wild=1.,night=.4,stopped=0.,holy=.5)
 def beats(a,e,T=BT):
@@ -17,8 +18,8 @@ def EPFX(s,a,e,d,c,w):
     elif c=='step':ambient('nature_park_birds',s,.35);put('creak-02',a+.15,.5,.8);put('motion_door_latch-03',a+.1,.35);steps('foley_rock_walk',a+.75,e-.5,.42,.45)
     elif c in('dance','nomusic'):ambient('city_munich_night',s,.18);stomp(a,e,.85 if c=='dance' else .7)
     elif c=='husband':stomp(a,e,.5)
-    elif c=='drop':stomp(a,a+d*.66,.5);put('foley_heavy_drop-01',a+d*.68+.4,1.,.75);put('foley_cloth_sweep-01',a+d*.68+.1,.4)
-    elif c=='rise':put('foley_cloth_sweep-03',a+.1,.35);stomp(a+.95,e,.5);ambient('nature_park_birds',s,.2)
+    elif c=='drop':F=a+d*.56;stomp(a,F,.5);put('foley_cloth_sweep-01',F+.05,.35);put('foley_heavy_drop-02',F+.33,.5,1.);put('foley_heavy_drop-01',F+FALL_HIT,1.,.75)
+    elif c=='rise':put('foley_cloth_sweep-03',a+.1,.35);put('foley_cloth_sweep-02',a+.5,.3);stomp(a+1.05,e,.5);ambient('nature_park_birds',s,.2)
     elif c=='feet':stomp(a,e,.85,'foley_tile_run',.75);put('foley_splinter-02',a+.6,.3,1.3)
     elif c=='thirty':stomp(a,e,.5);crowdst(a,e,16)
     elif c=='tap':ambient('city_clockroom',s,.25);[put('foley_wood_walk-0%d'%(1+k%4),t,.95,.95) for k,t in beats(W[4],e)]
