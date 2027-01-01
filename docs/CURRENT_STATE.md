@@ -1,4 +1,6 @@
 # CURRENT STATE (keep short — loaded at every session start)
+
+- **⛔ PROJECT STOPPED (owner 2027-01-01): "forget these 3 accounts, I'm closing them, they don't work".** Daily autopilot task trig_019AGWEVNZ2pSkvrmwq8VS2V DISABLED (not deleted). Make NO videos and NO Metricool posts for FearFiles / Strange Minute / It's Happening To You unless the owner restarts it. Repo kept as archive.
 _Updated: 2026-12-31 15:35 LA_
 
 - **DEC 31 QUOTA FAIL:** Metricool YT 'Video Uploads per day' quota exceeded (Metricool's shared Google project) → SM #72 (497003794) ERROR, horror clock13 stuck PUBLISHING, ch4 deer PENDING. Owner (Jan 1): "accounts don't work, we'll change them tomorrow" → owner will switch the upload method/accounts. Jan 1 run: first reconcile these 3 (re-post failed ones early in the LA morning right after the quota reset at 00:00 PT, videos still in videos/ or static.metricool.com), keep making videos, and follow whatever the owner set up.
