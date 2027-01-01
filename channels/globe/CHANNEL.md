@@ -78,5 +78,6 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Dance physics: `ST.dance()` = crouch on landing, push-off, parabolic flight, planted feet, trailing arms; beat BT=.46 s on GLOBAL time, so stomps and music in snd.py hit the landings.
 - Reusable from now on: `globe.js` (opening + subscribe ending; data in `<ep>/globe.json`), `audio.py` hooks (`snd.py`: EPFX, EPMUS, EPLV), `shots_check.py <ep>`.
 - Order: tts.py -> timeline.py -> audio.py -> render.js (+ --cover).
+- Partial fix without a full render: `render.js <ep> <out> --range a,b` (frames), then splice with ffmpeg trim+concat.
 - Facts confirmed by search (National Geographic, Public Domain Review, history.com, Wikipedia): Frau Troffea July 1518, husband begged her to stop, 30+ in a week, up to 400, "hot blood" diagnosis, stage + musicians,
   music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.

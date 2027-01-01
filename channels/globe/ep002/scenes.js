@@ -26,7 +26,7 @@ function person(sp){const h=sp.h,w=sp.w,sy=-(h+sp.t),rx=sp.rx||w*.84,ry=sp.ry||r
    if(sp.fur){for(const k of[-1,1])D([[k*w*.3,sy-20],[k*w*.84,sy+4],[k*w*.5,sy+sp.t*.5],[k*w*.34,bt+4],[k*w*.1,bt+4],[k*w*.1,sy+sp.t*.4]],sp.fur,{lw:6})}
    if(sp.chain){const r=E(0,sy+sp.t*.05,w*.5,sp.t*.42,14,.2,Math.PI-.2);L(r,9,'#b9933f');dot(0,sy+sp.t*.47,15,'#d8b04c')}}
   if(o.under)o.under();
-  const aL=()=>arm(-1,-w+8,sy+sl*.5,la[0],la[1],sl,sp.sleeve||sp.top,skin),aR=()=>arm(1,w-8,sy+sl*.5,ra[0],ra[1],sl,sp.sleeve||sp.top,skin);if(!o.late){aL();aR()}
+  const aL=()=>arm(-1,-w+8,sy+sl*.5,la[0],la[1],sl,sp.sleeve||sp.top,skin),aR=()=>arm(1,w-8,sy+sl*.5,ra[0],ra[1],sl,sp.sleeve||sp.top,skin);if(!o.late){aL();if(!o.noR)aR()}
   D([[-rx*.3,hy+ry*.8],[rx*.3,hy+ry*.8],[rx*.34,sy+2],[-rx*.34,sy+2]],skin,{lw:5});
   x.save();if(o.nod){x.translate(0,hy+ry);x.rotate(o.nod);x.translate(0,-hy-ry)}
   if(sp.hat==='veil'||sp.hat==='hood')D(E(0,hy+ry*.1,rx*1.2,ry*1.16,26),sp.hatc||'#5b4a3a');
@@ -37,7 +37,7 @@ function person(sp){const h=sp.h,w=sp.w,sy=-(h+sp.t),rx=sp.rx||w*.84,ry=sp.ry||r
   if(!sp.bald)hairTop(hy,rx,ry,sp.hair,sp.rag);HAT[sp.hat||'none'](hy,rx,ry,sp.hatc);
   if(sp.bow){for(const k of[-1,1])D([[rx*.35,hy-ry*1.02],[rx*.35+k*48,hy-ry*1.02-34],[rx*.35+k*56,hy-ry*1.02+24]],'#c0322a',{lw:5});dot(rx*.35,hy-ry*1.02,11,'#8f211b')}
   if(o.sweat){const q=(TTn()*1.1+(sp.bs||0))%1;for(const[k0,b]of[[-1,0],[1,.45]]){const u=(q+b)%1,k=k0*1.28;D([[k*rx*.72,hy-ry*.3+u*ry],[k*rx*.72+8,hy-ry*.3+u*ry+18],[k*rx*.72,hy-ry*.3+u*ry+27],[k*rx*.72-8,hy-ry*.3+u*ry+18]],'#bcd3dc',{lw:3,sh:0,warm:0})}}
-  x.restore();if(o.late){aL();aR()}if(o.over)o.over(la,ra)};
+  x.restore();if(o.late){aL();if(!o.noR)aR()}if(o.over)o.over(la,ra)};
  f.h=h;f.sp=sp;f.sy=sy;f.hy=hy;f.w=w;f.A=A;f.rx=rx;f.ry=ry;return f}
 const TTn=()=>G.now();
 // ---------- dance with physics: crouch on landing -> push off -> free flight (parabola) -> land; arms trail the body ----------
