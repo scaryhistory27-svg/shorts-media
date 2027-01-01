@@ -129,7 +129,7 @@
   },
   {
    "scene": "office",
-   "text": "A worker warned the company.",
+   "text": "People warned the company.",
    "gap": 0.3
   },
   {
@@ -244,7 +244,7 @@
   },
   {
    "scene": "rescue",
-   "text": "Firefighters search all night. Every step sticks.",
+   "text": "Firefighters search the wreckage. Every step sticks.",
    "gap": 0.4
   },
   {

@@ -61,3 +61,10 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Something in every picture must move all the time: breathing, blinking, glances, steps with knees and elbows, drips, hands doing things, smoke, birds.
 - Lines never tremble (outline wobble is fixed per point). Shake only as a short decay at the burst.
 - ep001 is complete (all 31 lines drawn in scenes.js, scenes2.js, scenes3.js, shots.js). Order: tts.py -> timeline.py -> audio.py -> render.js (+ --cover).
+
+## Physics standard (owner 2027-01-01: "make physics and animation better, closer to realism")
+- Liquids are SIMULATED: `phys/fluid.cpp` (particle fluid) -> `phys/make.sh` -> `ep001/build/phys.js`; drawn by `G.fluid()` (smooth ink outline, gloss, flow lines along real particle paths). New episode = new sim mode.
+- Walking: phase comes from distance (`G.gait(dist, scale, character, run)`), so feet never slide; stairs use explicit foot targets (`feet`). Running scenes scroll the street at the running speed.
+- Scarf, braids, pails, coat hems hang on `G.chain()` (gravity + inertia). Debris flies by `G.ball()` (gravity, bounces). Drips use `G.drop()`.
+- render.js replays ~1 s before any still / worker start so that the physics state is right. QA on moving frames, not only stills.
+- ep001 script: two unconfirmed claims replaced ("A worker warned", "search all night") with wording the sources support.

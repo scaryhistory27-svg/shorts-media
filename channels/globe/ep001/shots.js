@@ -5,13 +5,13 @@ function hand(a,b,s,rot,{col=SK,sleeve='#4f5d6b',cuff='#3d4853',curl=0,flip=1,le
 const bigPail=(a,b,s,t)=>{x.save();x.translate(a,b);x.scale(s,s);D([[-150,0],[150,0],[112,300],[-112,300]],'#77807f',{lw:8});for(const y of[70,230])L([[-142+y*.12,y],[142-y*.12,y]],5);D(E(0,0,150,40,34),'#565f5e',{lw:8});x.save();x.clip(P(E(0,0,140,34,34)));soft(0,8,140,32,'#2e1a0c');for(let i=0;i<3;i++){const k=(t*.8+i/3)%1;x.strokeStyle=`rgba(226,160,80,${.7*(1-k)})`;x.lineWidth=5;x.beginPath();x.ellipse(0,6,130*k,30*k,0,0,TAU);x.stroke()}x.restore();x.restore()};
 const steel=(col='#6e7a77',leak)=>{x.fillStyle=col;x.fillRect(-900,-900,2900,3700);for(let r=-1;r<7;r++){const y=r*330+120;L([[-900,y],[2000,y]],7);for(let a=-880;a<2000;a+=92){dot(a,y+34,11,INK);dot(a-2,y+31,7.5,col);dot(a-4,y+28,3,'rgba(255,240,210,.5)')}for(let a=-700+(r%2)*330;a<2000;a+=660)L([[a,y],[a,y+330]],5)}};
 // POV: your hands hold the pail under the leak
-S.hands={draw({t}){steel();D([[505,-300],[565,-300],[560,700],[552,930],[528,930],[514,700]],'#2a1a0e',{lw:8,sh:0,warm:.25});L([[548,-280],[546,860]],9,'rgba(255,205,130,.4)');for(let i=0;i<3;i++){const q=(t*1.25+i/3)%1;D(E(541,930+q*q*230,13,22,14),'#2a1a0e',{lw:5,sh:0,warm:.3})}const b=Math.sin(t*2.6)*7;bigPail(540,1150+b,1.5,t);
+S.hands={draw({t}){steel();D([[505,-300],[565,-300],[560,700],[552,930],[528,930],[514,700]],'#2a1a0e',{lw:8,sh:0,warm:.25});L([[548,-280],[546,860]],9,'rgba(255,205,130,.4)');const b=Math.sin(t*2.1)*5+Math.sin(t*3.7)*2;bigPail(540,1150+b,1.5,t);{const yb=1146+b,q=[];for(let i=0;i<=26;i++){const k=i/26,c=Math.max(0,k-.62)/.38;q.push([541+Math.sin(t*9-k*7)*30*c*c,lerp(905,yb-16,k)+(c>0?Math.cos(t*9-k*7)*5*c:0)])}for(const[w0,c]of[[22,'#1b1714'],[13,'#3a2110']])for(let i=0;i<26;i++){x.lineCap='round';x.lineWidth=w0*(1-.45*i/26);x.strokeStyle=c;x.beginPath();x.moveTo(...q[i]);x.lineTo(...q[i+1]);x.stroke()}for(let k=3;k>=0;k--){const a=t*9-k*1.7;D(E(541+Math.sin(a)*13,yb-3-k*7,40-k*8,11-k*1.6,16),'#3a2110',{lw:5,sh:0,warm:.35})}}
  hand(255,1510+b,1.45,.42,{col:'#8a3a32',curl:.55,flip:-1});hand(825,1510+b,1.45,-.42,{col:'#8a3a32',curl:.55});grade(...DUSK);glow(1060,300,1200,'255,170,80',.8,'overlay')}};
 // finger dips, a thick string stretches
 S.finger={draw({t,lt}){x.fillStyle='#6b5d4c';x.fillRect(-900,-900,2900,3700);cobbles(-200,'#85775f','#5d5345');bigPail(480,980,2.1,t);const k=.5-.5*Math.cos(lt*2.6),y=960-k*330;if(k>.04){const w=30*(1-k*.75);L([[552,y+26],[546+Math.sin(t*3)*5,lerp(y,985,.5)],[540,985]],w+9);L([[552,y+26],[546+Math.sin(t*3)*5,lerp(y,985,.5)],[540,985]],w,'#3a2110');L([[556,y+30],[548,970]],5,'rgba(255,205,130,.5)')}
  x.save();x.translate(560,y);x.rotate(-.55);limb([0,0],[20,-70],[26,-150],46,'#c0b5a2');soft(0,4,26,26,'#3a2110');D([[-34,-130],[110,-150],[150,-330],[-10,-330]],'#c0b5a2',{lw:9});for(let i=0;i<3;i++)limb([62+i*34,-170],[78+i*34,-110],[52+i*30,-92],36,'#c0b5a2');D(rect(-20,-380,180,70),'#63383f',{lw:9});D([[-26,-370],[166,-370],[230,-1200],[-60,-1200]],'#7a4a52',{lw:9});x.restore();grade(...DUSK);glow(900,300,1200,'255,175,90',.85,'overlay')}};
 // steel at night: seams strain, drops squeeze out
-S.groan={draw({t,lt}){const b=Math.sin(lt*3.4);x.save();x.translate(540,960);x.scale(1+.012*b,1);x.translate(-540,-960);steel('#64716f');x.restore();const r=rnd(7);for(let i=0;i<6;i++){const a=110+i*172,y=780,l=(60+r()*260)*clamp(lt*.9+.25);D([[a-12,y],[a+12,y],[a+13,y+l],[a,y+l+34],[a-13,y+l]],'#2a1a0e',{lw:6,sh:0,warm:.25});L([[a+4,y+14],[a+4,y+l-8]],4,'rgba(255,205,130,.35)');const q=(t*.8+r())%1;if(q>.3)D(E(a,y+l+40+Math.pow(q-.3,2)*1400,9,15,12),'#2a1a0e',{lw:4,sh:0,warm:.3})}
+S.groan={draw({t,lt}){const b=Math.sin(lt*3.4);x.save();x.translate(540,960);x.scale(1+.012*b,1);x.translate(-540,-960);steel('#64716f');x.restore();const r=rnd(7);for(let i=0;i<6;i++){const a=110+i*172,y=780,l=(60+r()*260)*clamp(lt*.9+.25);D([[a-12,y],[a+12,y],[a+13,y+l],[a,y+l+34],[a-13,y+l]],'#2a1a0e',{lw:6,sh:0,warm:.25});L([[a+4,y+14],[a+4,y+l-8]],4,'rgba(255,205,130,.35)');G.drop(a,y+l+22,2400,t+r()*2,1.05+r()*.3,13,2400)}
  L([[40,780],[300,772+b*5],[540,784-b*6],[800,774+b*5],[1040,780]],15+4*b,'#120a06');for(let i=0;i<3;i++){const k=(lt*.9+i/3)%1;x.strokeStyle=`rgba(220,230,245,${.35*(1-k)})`;x.lineWidth=7;x.beginPath();x.ellipse(540,780,200+k*620,80+k*300,0,0,TAU);x.stroke()}grade(...NIGHT);glow(840,200,1000,'190,210,245',.55,'overlay')}};
 // wide brush covers the leak
 S.brush={draw({t,lt}){steel();for(const a of[250,540,830])D([[a-15,100],[a+15,100],[a+14,1180],[a,1230],[a-14,1180]],'#2a1a0e',{lw:6,sh:0,warm:.25});const k=lt*1.15,row=Math.floor(k),f=ease(k-row),y0=260+row*330,lx=row%2?lerp(1150,-60,f):lerp(-60,1150,f);x.save();const p=new Path2D();p.rect(-900,-900,2900,y0-160+900);if(row%2)p.rect(lx,y0-165,2000,330);else p.rect(-900,y0-165,lx+900,330);x.clip(p);steel('#5f3f28');for(let i=0;i<26;i++)L([[-200,i*64-60],[1300,i*64-50+(i%3)*9]],5,'rgba(25,14,6,.16)');x.restore();
@@ -37,18 +37,18 @@ leak:[[0,'leak',[570,760,1.75]],[3,'hands',W]],
 kids:[[0,'kids',W],[4,'finger',W],[7,'kids',[520,1330,1.7]]],
 sister:[[0,'sister',W],[3,'sister',[600,1170,1.75]]],
 mom:[[0,'mom',W],[3,'mom',[430,960,1.75]],[6,'groan',W]],
-office:[[0,'office',[330,1090,1.5]],[3,'office',[780,960,1.7]]],
+office:[[0,'office',[330,1090,1.5]],[2,'office',[780,960,1.7]]],
 paint:[[0,'office',[790,900,2]],[4,'brush',W],[7,'paint',W]],
 hidden:[[0,'hidden',W],[3,'hidden',[330,640,1.8]]],
 noon:[[0,'calendar',W],[2,'noon',[540,600,1.7]],[4,'noon',W]],
 shake:[[0,'shake',W],[3,'shake',[640,1330,1.8]]],
 train:[[0,'train',[560,1230,1.6]],[3,'train',[540,760,1.15]]],
 nottrain:[[0,'nottrain',[420,760,1.5]],[3,'nottrain',[400,1200,1.8]]],
-burst:[[0,'burst',[720,640,1.7]],[2,'burst',W]],
-wave:[[0,'wave',W],[3,'wave',[520,760,1.5]],[5,'wave',[820,1330,1.9]]],
-firehouse:[[0,'firehouse',W],[4,'firehouse',[740,860,1.5]]],
+burst:[[0,'burst',[800,650,1.5]],[2,'burst',[760,900,1.02]]],
+wave:[[0,'wave',W],[3,'wave',[430,930,1.35]],[5,'wave',[690,1270,1.5]]],
+firehouse:[[0,'firehouse',W],[4,'firehouse',[700,840,1.3]]],
 run:[[0,'clasp',W],[5,'run',W]],
-stairs:[[0,'stairs',W],[3,'stairs',[520,1120,1.7]],[4,'stairs',W,0,1]],
+stairs:[[0,'stairs',W],[3,'stairs',[650,900,1.45]],[4,'stairs',W,0,1]],
 thick:[[0,'thick',[330,800,1.6]],[4,'thick',[700,1260,1.55]]],
 rescue:[[0,'rescue',W],[4,'rescue',[440,1010,1.7]]],
 home:[[0,'midnight',W],[3,'home',W],[7,'home',[560,880,1.75]],[10,'home',[560,1470,1.7]]],
