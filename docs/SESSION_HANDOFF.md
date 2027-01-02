@@ -1,3 +1,6 @@
+## 2027-01-02 — globe: all animation + physics redone (ep001–ep004)
+Owner: ground moved together with the runner. Cause: ground functions were static while buildings scrolled. Fix: `G.move/pan/kick`, ground scrolls by row, gait = distance; falling stones/vase/roof/brush/tally physics fixed; eruption flash softened. Every shot reviewed as an 8-frame strip, then QA. Characters, voice and audio unchanged.
+
 ## 2027-01-02T11:37:24Z — auto checkpoint before context compaction
 
 ```

@@ -79,9 +79,18 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Close-ups of feet: shoe turns about the heel or toe, the shin stays on its own line (`step2`).
 - Sounds sit on the computed moment of contact. QA = strips of moving frames (8 per second) for every moving scene, not only stills.
 
+## Moving world standard (owner 2027-01-02: "the character runs and the floor runs with him" + "remember: animation AND physics more realistic in all videos") - PERMANENT, every episode
+- Whoever runs or walks with the camera stands on a floor that PASSES under the feet. `const M=G.move(distance,speed,{y0:wall line,yf:row of the feet,k:.5})`, then buildings with offset `M.o*M.k`, ground (`cobbles / road / pave / pumice`) with `M`, `G.pan(M)` (shutter blur of the background, drawn BEFORE the characters), `G.kick(M,...)` dust that stays behind, `stones({M})`. Never a scrolling street over a fixed floor.
+- Gait phase = distance travelled at that row (`running(f,M.at(y),s)`, dog: `dogPh(dist,s)`). `node physics_check.js` must print slip 0.
+- Believable speed: run ~ 3.5 x leg length(px) x scale per second, walk ~ 1.2 x. Faster = buzzing legs, slower = moon walk.
+- If the floor is fixed, the character really crosses the picture (ep003 `rain`) or comes closer (ep004 `five`). No walking on the spot; dancing = `dancer()` with planted feet and hops.
+- Easy on the eyes: no shaking above ~2.5 Hz, camera jolt short and small, floor pattern visible but soft.
+- Falling things: fall, a bounce, a smaller bounce, then they lie still and travel with the ground.
+
 ## Check every video and fix the errors (owner 2027-01-01: "check the video every time and fix mistakes") - MANDATORY before sending
 1. `bash channels/globe/qa.sh <ep>` on the FINAL mp4: 2 frames per second sheets + strips at every cut + loudness, peak, silence, length, frame count.
 2. Look at every sheet: extra / missing / stretched limbs, feet or cloth through the floor, hands off the thing they hold, faces under captions, things cut off, text typos, pops between frames, wrong order of layers.
+2b. SEVERAL passes (owner 2027-01-02: "check every video several times"): (1) `motion.py <ep>` = 8-frame strip of EVERY shot, (2) the 2-fps sheets, (3) both again after the fixes.
 3. Fix everything found, re-render (`--range` for small parts), and run the check AGAIN on the new file. Send only a file that passed; tell the owner what was found and fixed.
 
 ## Opening and ending standard (owner 2027-01-01)
