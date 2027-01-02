@@ -32,7 +32,7 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 ## 4. Make both videos
 New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL.md: script -> voice -> voice.py -> timeline.py -> audio.py -> scenes -> render.js -> cover (`--cover`).
 - **Time: one voice takes about 13 minutes, so start it first and draw the scenes meanwhile.**
-- **Voice = "voice 2", chosen by the owner 2027-01-02, same in every video** (CHANNEL.md, point 5). `bash setup_voice.sh` once per container; episode.json `"dyn":1`, every line has `emo` (and `who` for a character, `say` only for pronunciation). In the background: `bash voice_act.sh <ep>` -> `check_voice.py <ep>` -> bad lines again with `bash voice_act.sh <ep> "7,12"` -> `bash build_audio.sh <ep>`. `tempo` stays 1: voice_mix.py sets the pace.
+- **Voice = "voice 2", chosen by the owner 2027-01-02, same in every video** (CHANNEL.md, point 5). `bash setup_voice.sh` once per container; episode.json `"dyn":1`, every line has `emo` (and `who` for a character, `say` only for pronunciation). In the background: `bash voice_act.sh <ep>` -> `check_voice.py <ep>` -> bad lines again with `bash voice_act.sh <ep> "7,12"` -> `bash build_audio.sh <ep>` -> `python3 mixcheck.py <ep>` (words clear in the finished mix). `"mystic"` must be set in episode.json (CHANNEL.md point 6). `tempo` stays 1: voice_mix.py sets the pace.
   No vidIQ, no other paid or limited service anywhere in the run; WebSearch is fine.
 - QA: every rule of "Check every video", several passes, on the FINAL file. Last check: `python3 compare.py epNNN` against ep003/ep004 and both contact sheets side by side. A video that does not pass is not sent; better 1 good than 2 weak.
 

@@ -127,17 +127,30 @@ while t<min(TE,TOT)-.6:
 for s in segs:
     if s['scene'] in('burst',):n+= [(5,36,s['s']+(s['e']-s['s'])*.35,1.5,127),(8,33,s['s']+(s['e']-s['s'])*.35,2.,120)]
 DP={0:(0,96,58),1:(42,92,70),2:(41,84,54),3:(44,80,64),4:(45,96,48),5:(116,112,64),6:(10,74,84),7:(48,96,64),8:(58,92,64)}
-if HAS:n,DP=EPMUS()
+MY=ep.get('mystic')   # mystical story music + voice, see mystic.py
+if MY:
+    import mystic;TI=lambda t:next((MY['map'].get(q_['scene'],'wonder') for q_ in segs if t<q_['e']),'sorrow');n,DP=mystic.score(TB+.3 if BU else 0,min(TE,TOT)-.4,TI,MY,np.random.default_rng(zlib.crc32(ep['title'].encode())))
+elif HAS:n,DP=EPMUS()
 dk=midi(n,DP,'dark',.6);f_=np.ones(N);z=int(TE*SR);f_[z:]=0;f_[max(0,z-SR//2):z]*=np.linspace(1,0,len(f_[max(0,z-SR//2):z]));dk*=f_
 LV=dict(calm=.5,uneasy=.5,tense=.75,chaos=1.,sad=.55,bright=.4)
 if HAS:LV.update(EPLV)
+if MY:
+    LV=mystic.LV;mood=TI;r_=np.random.default_rng(5);h_=r_.normal(0,1,int(4.5*SR))*np.exp(-np.arange(int(4.5*SR))/SR/1.25);h_=flt(h_,'low',2600);h_/=np.sqrt((h_**2).sum());dk=dk+.55*fftconvolve(dk,h_)[:N];dk*=f_   # long dark hall around the music
 # level every mood to the same programme loudness, then apply LV
 pw=np.sqrt(fftconvolve(dk**2,np.ones(SR)/SR,'same').clip(1e-9));tg=np.array([LV[mood(i/10)] for i in range(int(N/SR*10)+1)]);env=np.interp(np.arange(N)/SR*10,np.arange(len(tg)),np.convolve(np.pad(tg,4,'edge'),np.ones(9)/9,'valid'))
-mus+=np.tanh(dk*env*.16/np.maximum(pw,.02))*.95
+mus+=np.tanh(dk*env*.16/np.maximum(pw,.02))*.95*(MY.get('level',1.7) if MY else 1)
 # ---------- mix ----------
 vt=np.zeros(N)
 for i,s in enumerate(segs):
     a,sr=sf.read(f'{B}/l{i:02d}.wav');a=resample_poly(a,147,80) if sr==24000 else a;j=int(s['s']*SR);vt[j:j+len(a)]+=a[:N-j]
+if MY:   # the narrator stands in a dark hall: clean voice in front, a soft low shadow and a long tail behind it (opening and ending stay dry)
+    wet=np.zeros(N);SK=('globe','city','land','again','sub','search')
+    for s_ in segs:
+        if s_['scene'] not in SK:a_,b_=int(s_['s']*SR),int(s_['e']*SR);wet[a_:b_]=vt[a_:b_]
+    lv_=np.sqrt((vt[np.abs(vt)>.01]**2).mean());rev=flt(flt(fftconvolve(wet,np.concatenate([np.zeros(int(.055*SR)),h_]))[:N],'high',220),'low',3200)
+    sh=np.zeros(N)
+    for d_,g_ in((.011,.6),(.19,.34),(.38,.2)):sh[int(d_*SR):]+=g_*flt(wet,'low',1500)[:N-int(d_*SR)]
+    mr=np.sqrt((rev[np.abs(wet)>.01]**2).mean());vt_dry=vt.copy();vt=vt+rev*(lv_*MY.get('hall',.26)/mr)+sh*MY.get('shadow',.22)
 ir=load('room_hall');fx=fx+.22*fftconvolve(fx,ir/np.sqrt((ir**2).sum()))[:N]
 vt/=np.abs(vt).max();ve=fftconvolve(np.abs(vt),np.ones(int(.2*SR))/(.2*SR),'same');ve=np.clip(ve/ve.max()*3,0,1)
 if ep.get('dyn'):   # acted voice: music and effects step back further under quiet lines, so a whisper is heard
@@ -145,7 +158,8 @@ if ep.get('dyn'):   # acted voice: music and effects step back further under qui
     for i,s_ in enumerate(segs):
         j,e_=int(s_['s']*SR),min(N,int(s_['s']*SR)+int(sf.info(f'{B}/l{i:02d}.wav').duration*SR));x_=vt[j:e_];x_=x_[np.abs(x_)>.004];q[j:e_]=np.clip((np.sqrt((x_**2).mean()) if len(x_) else .1)/.16,.3,1)
     w_=int(.25*SR);q=np.convolve(np.pad(q,w_,'edge')[::100],np.ones(2*w_//100)/(2*w_//100),'same');q=np.interp(np.arange(N),np.arange(len(q))*100-w_,q);ve=np.clip(ve*2.5,0,1);fx,amb,mus=[z_*(q if z_.ndim==1 else q[:,None]) for z_ in(fx,amb,mus)]
-mix=vt*.95+np.tanh(fx)*ep.get('fx_gain',.42)*(1-.78*ve)+np.tanh(amb)*ep.get('amb_gain',.30)*(1-.72*ve)+mus*ep.get('mus_gain',.40)*(1-.72*ve)
+MD=.58 if MY else .72
+mix=vt*.95+np.tanh(fx)*ep.get('fx_gain',.42)*(1-.78*ve)+np.tanh(amb)*ep.get('amb_gain',.30)*(1-.72*ve)+mus*ep.get('mus_gain',.40)*(1-MD*ve)
 mix=mix[:int(TOT*SR)];k=int(.5*SR);mix[-k:]*=np.linspace(1,0,k);mix/=np.abs(mix).max()/.95;sf.write(f'{B}/mix.wav',mix.astype(np.float32),SR)
 lu=lambda p:float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-nostats','-i',p,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
 g=-14-lu(f'{B}/mix.wav')
@@ -154,6 +168,6 @@ for _ in range(4):
     if abs(I+14)<.25:break
     g+=-14-I
 rms=lambda q,m:20*np.log10(np.sqrt((q[m]**2).mean())+1e-9);sp=ve[:len(mix)]>.35
-bg=(mix*0+ (np.tanh(fx)*.42*(1-.78*ve)+np.tanh(amb)*.30*(1-.72*ve)+mus*.40*(1-.72*ve))[:len(mix)]);print('LUFS',I,'| voice vs background while speaking: %.1f dB'%(rms(vt[:len(mix)]*.95,sp)-rms(bg,sp)))
+bg=(mix*0+ (np.tanh(fx)*.42*(1-.78*ve)+np.tanh(amb)*.30*(1-.72*ve)+mus*ep.get('mus_gain',.40)*(1-MD*ve))[:len(mix)]);print('LUFS',I,'| voice vs background while speaking: %.1f dB'%(rms(vt[:len(mix)]*.95,sp)-rms(bg,sp)))
 for s in segs:
-    a,b=int(s['s']*SR),int(s['e']*SR);q=lambda z:20*np.log10(np.sqrt((z[a:b]**2).mean())+1e-9);print(f"{s['scene']:8} voice {q(vt*.95):6.1f} music {q(mus*.40*(1-.72*ve)):6.1f} fx {q(np.tanh(fx)*.42*(1-.78*ve)):6.1f} amb {q(np.tanh(amb)*.30*(1-.72*ve)):6.1f}")
+    a,b=int(s['s']*SR),int(s['e']*SR);q=lambda z:20*np.log10(np.sqrt((z[a:b]**2).mean())+1e-9);print(f"{s['scene']:8} voice {q(vt*.95):6.1f} music {q(mus*ep.get('mus_gain',.40)*(1-MD*ve)):6.1f} fx {q(np.tanh(fx)*.42*(1-.78*ve)):6.1f} amb {q(np.tanh(amb)*.30*(1-.72*ve)):6.1f}")

@@ -16,7 +16,7 @@
  ],
  "tempo": 1,
  "dyn": 1,
- "mus_gain": 0.5,
+ "mus_gain": 0.6,
  "episode": 6,
  "title": "PORTLAND, MAINE · 1859",
  "voice": "own voice 2 (voice_act.sh)",
@@ -279,5 +279,32 @@
   "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event",
   "https://research.noaa.gov/?p=22740",
   "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph"
- ]
+ ],
+ "mystic": {
+  "root": 45,
+  "bpm": 70,
+  "scale": "harm",
+  "lead": 71,
+  "sparkle": 8,
+  "map": {
+   "you": "wonder",
+   "tom": "wonder",
+   "sky": "reveal",
+   "birds": "eerie",
+   "read": "eerie",
+   "wakes": "dread",
+   "spark": "rush",
+   "touch": "rush",
+   "unplug": "hush",
+   "click": "hush",
+   "ask": "eerie",
+   "better": "dread",
+   "runs": "reveal",
+   "sun": "eerie",
+   "storm": "reveal",
+   "today": "dread",
+   "willdo": "dread",
+   "search": "sorrow"
+  }
+ }
 }

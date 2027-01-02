@@ -16,7 +16,7 @@
  ],
  "tempo": 1,
  "dyn": 1,
- "mus_gain": 0.5,
+ "mus_gain": 0.6,
  "episode": 5,
  "title": "PENNSYLVANIA · 1981",
  "voice": "own voice 2 (voice_act.sh)",
@@ -278,5 +278,31 @@
   "https://www.nationalgeographic.com/history/article/130108-centralia-mine-fire",
   "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology",
   "https://www.prindleinstitute.org/?p=9203"
- ]
+ ],
+ "mystic": {
+  "root": 40,
+  "bpm": 64,
+  "scale": "phryg",
+  "lead": 77,
+  "sparkle": 10,
+  "map": {
+   "you": "wonder",
+   "snow": "wonder",
+   "veg": "wonder",
+   "lucky": "eerie",
+   "coal": "dread",
+   "gas": "eerie",
+   "val": "wonder",
+   "open": "hush",
+   "root": "rush",
+   "help": "rush",
+   "steam": "eerie",
+   "cousin": "rush",
+   "air": "dread",
+   "leave": "sorrow",
+   "five": "sorrow",
+   "still": "reveal",
+   "search": "sorrow"
+  }
+ }
 }
