@@ -147,6 +147,9 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 
 ## Episodes
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
+- ep005 Centralia 1981 (55 s), ep006 Carrington Event / Portland, Maine 1859 (52 s), made 2027-01-02: first two with voice 2 and the short format. Format to keep: 22-23 lines, ONE extra city, new sky colours of the globe per video (`globe.json` "sky"), story starts at 5.4-5.7 s, 34-36 shots of about 1.4 s, ending after the search about 5 s.
+- After `voice_act.sh` run `bash build_audio.sh <ep>` (voice.py + timeline + audio + loudness in one step). The "land" line (place + year) is always recorded alone, because a split inside one take once put the year into the next line; check_voice.py shows it ("heard" must contain the year).
+- A hand or a tool must be visible doing the work (the dipstick really goes into the tank, a vegetable really is in the hand): look at the enlarged still, not only the small sheet.
 
 ## Everything is made by ourselves (owner 2027-01-02) - PERMANENT, replaces the vidIQ voice below and above
 No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is "voice 2" (`voice_act.sh`, point 5 at the top), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.

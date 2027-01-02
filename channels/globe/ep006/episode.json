@@ -12,7 +12,7 @@
  "stamp": "",
  "bright_until": [
   2,
-  2.2
+  1.55
  ],
  "tempo": 1.06,
  "dyn": 1,
@@ -31,24 +31,27 @@
   {
    "scene": "globe",
    "text": "One more spin. Who are you this time?",
-   "gap": 0.1,
-   "emo": "curious"
+   "gap": 0.08,
+   "emo": "curious",
+   "maxp": 0.13
   },
   {
    "scene": "city",
    "text": "Someone in Seoul?",
-   "gap": 0.12,
+   "gap": 0.08,
    "emo": "happy",
    "hl": {
     "Seoul?": "y"
-   }
+   },
+   "maxp": 0.13
   },
   {
    "scene": "land",
    "text": "No. Portland, Maine. 1859.",
-   "gap": 0.25,
+   "gap": 0.08,
    "emo": "calm",
-   "say": "No. Portland, Maine. Eighteen fifty-nine."
+   "say": "No. Portland, Maine. Eighteen fifty-nine.",
+   "maxp": 0.13
   },
   {
    "scene": "you",

@@ -12,7 +12,7 @@
  "stamp": "",
  "bright_until": [
   2,
-  1.9
+  1.55
  ],
  "tempo": 1.06,
  "dyn": 1,
@@ -31,24 +31,27 @@
   {
    "scene": "globe",
    "text": "Spin the globe. Where do you wake up today?",
-   "gap": 0.1,
-   "emo": "curious"
+   "gap": 0.08,
+   "emo": "curious",
+   "maxp": 0.13
   },
   {
    "scene": "city",
    "text": "Maybe in Cairo?",
-   "gap": 0.12,
+   "gap": 0.08,
    "emo": "happy",
    "hl": {
     "Cairo?": "y"
-   }
+   },
+   "maxp": 0.13
   },
   {
    "scene": "land",
    "text": "No. Pennsylvania. 1981.",
-   "gap": 0.25,
+   "gap": 0.08,
    "emo": "calm",
-   "say": "No. Pennsylvania. Nineteen eighty-one."
+   "say": "No. Pennsylvania. Nineteen eighty-one.",
+   "maxp": 0.13
   },
   {
    "scene": "you",

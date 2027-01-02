@@ -12,7 +12,7 @@ def groups(L):
     G=[]
     for i,l in enumerate(L):
         k=(l.get('who','narrator'),EMO[l.get('emo','calm')])
-        if G and G[-1][0]==k and len(G[-1][1])<3 and sum(len(say(L[j]).split()) for j in G[-1][1])+len(say(l).split())<=24:G[-1][1].append(i)
+        if G and L[i-1]['scene']!='land' and G[-1][0]==k and len(G[-1][1])<3 and sum(len(say(L[j]).split()) for j in G[-1][1])+len(say(l).split())<=24:G[-1][1].append(i)
         else:G.append((k,[i]))
     return G
 def trim(x):

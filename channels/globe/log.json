@@ -36,6 +36,22 @@
    "slot_yerevan": "2027-01-05 04:00",
    "youtube": "igfL2ZoQc3Q",
    "state": "scheduled"
+  },
+  {
+   "ep": "ep005",
+   "story": "Centralia mine fire, Pennsylvania 1981",
+   "title": "PENNSYLVANIA · 1981",
+   "slot_yerevan": "2027-01-05 23:00",
+   "youtube": "",
+   "state": "made"
+  },
+  {
+   "ep": "ep006",
+   "story": "Carrington Event, Portland Maine 1859",
+   "title": "PORTLAND, MAINE · 1859",
+   "slot_yerevan": "2027-01-06 04:00",
+   "youtube": "",
+   "state": "made"
   }
  ],
  "stats": []

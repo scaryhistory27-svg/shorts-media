@@ -1,6 +1,6 @@
 import json,re,sys,os
 EP=sys.argv[1] if len(sys.argv)>1 else 'ep001'
-t=json.load(open(EP+'/build/timeline.json'))['segs'];js=open(EP+('/shots.js' if os.path.exists(EP+'/shots.js') else '/scenes2.js')).read();js=js[js.index('window.SHOTS'):];o=[];g=[]
+t=json.load(open(EP+'/build/timeline.json'))['segs'];js=open(next(EP+f for f in('/shots.js','/scenes3.js','/scenes2.js') if os.path.exists(EP+f) and 'window.SHOTS' in open(EP+f).read())).read();js=js[js.index('window.SHOTS'):];o=[];g=[]
 for s in t:
     m=re.search(r'^'+s['scene']+r':\[(.*)\],?\};?$|^'+s['scene']+r':\[(.*)\],$',js,re.M)
     c=[int(a) for a in re.findall(r"\[(\d+),'",m.group(0))] if m else [0]

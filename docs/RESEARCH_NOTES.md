@@ -198,3 +198,8 @@ Trends: GTA 6 week (UFO/Bigfoot/Chiliad finds — GamingBible, Nerdism); smart-s
 - Strange Minute: calendar-tied topics win (Christmas star 698, perihelion 272 + snowflake 269 in ~18 h, Santa 197). DECISION: keep date hooks (New Year, Quadrantids Jan 3–4, perihelion Jan 3).
 - Ch4: CO alarm 775, bear 281, choking 203 (vph 9.7); hotel smoke 20. Note: Dec 25 choking repeated an earlier topic ("You're Choking And You're Home Alone") — check the full title list before writing.
 - Posting 13:00–15:50 LA: 0 quota failures on Dec 25 (vs 6 failures at 16:00+ on Dec 23). Keep early-afternoon posting.
+
+## 2027-01-02 Born Somewhere Else, daily run
+- Own numbers: none yet (first video goes public Jan 3 23:00 Yerevan).
+- Chosen: Centralia 1981 and Carrington 1859 (known/easy to google, US, one strange picture, different era and mood). Test: 52-55 s instead of about 80 s; compare % viewed with ep001-ep004.
+- Facts checked in at least 2 sources where possible, see `sources` in episode.json. Birds/newspaper in 1859: history.com, sciencehistory.org, Wikipedia.
