@@ -10,10 +10,7 @@
  "music_level": 0.13,
  "sfx_level": 0.3,
  "stamp": "",
- "bright_until": [
-  3,
-  1.1
- ],
+ "bright_until": [3, 0.94],
  "tempo": 1,
  "dyn": 1,
  "mus_gain": 0.5,
@@ -37,12 +34,13 @@
   },
   {
    "scene": "city",
-   "text": "Cairo?",
+   "text": "Mexico City?",
    "gap": 0.14,
    "emo": "curious",
    "maxp": 0.2,
    "hl": {
-    "Cairo?": "y"
+    "Mexico": "y",
+    "City?": "y"
    }
   },
   {
