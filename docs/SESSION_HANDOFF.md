@@ -1,3 +1,6 @@
+## 2027-01-02 — ep001 Boston 1919 remade in the ep002 format
+New script, acted voices, new cast and scenes, own sound script, full QA passed, video + cover sent to the owner. Next: owner's feedback; ep003 only when asked.
+
 ## 2027-01-02T09:58:11Z — auto checkpoint before context compaction
 
 ```

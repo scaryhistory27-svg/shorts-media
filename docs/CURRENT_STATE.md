@@ -1,6 +1,6 @@
 # CURRENT STATE (keep short — loaded at every session start)
 
-- **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep001 Boston 1919 and ep002 Strasbourg 1518 are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).
+- **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep002 Strasbourg 1518 is approved ("bomb" = reference format), ep001 Boston 1919 was remade to the same format on 2027-01-02; both are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).
 - **PERMANENT RULE (owner 2027-01-01: "make animation and physics more realistic and REMEMBER it"):** every globe episode uses the realistic body model from CHANNEL.md → "Realistic body standard". Never go back to stiff bodies, stretching arms or rotated cut-outs.
 - **PERMANENT RULE (owner 2027-01-02):** acted emotional voice = vidIQ Brian + speaking characters, emotional faces, colour mood per chapter, NO teaser - start with the globe (CHANNEL.md → "Acted voice + emotion standard").
 - **PERMANENT RULE (owner 2027-01-01):** check every finished video (`channels/globe/qa.sh <ep>`), fix the errors, check again, only then send.

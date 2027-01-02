@@ -1,6 +1,6 @@
 """python3 channels/globe/voice.py <ep_dir>  -> build/lNN.wav + durs.json + align.json from ONE acted voice file (run instead of tts.py, before timeline.py)
 <ep>/voice/v.mp3 + <ep>/voice/turns.json (list of {startSeconds,durationSeconds}, one turn per line of episode.json) come from vidIQ vidiq_voiceover_generate(dialogue).
-Line field maxp = longest pause kept between phrases (default .24 s). Words are timed inside the real phrases (split at pauses), not guessed over the whole line."""
+Line field pitch = semitones up (child voices). Line field maxp = longest pause kept between phrases (default .24 s). Words are timed inside the real phrases (split at pauses), not guessed over the whole line."""
 import json,sys,re,subprocess,numpy as np,soundfile as sf
 E=sys.argv[1];V=E+'/voice';B=E+'/build';SR=24000
 subprocess.run(['ffmpeg','-v','error','-y','-i',V+'/v.mp3','-ac','1','-ar',str(SR),V+'/v.wav'],check=True)
@@ -32,6 +32,8 @@ for i,(t,l) in enumerate(zip(T,L)):
         for w,y in zip(g,ln):wt.append(round(float(cu),3));cu+=y/sum(ln)*((q-p)/SR-.05)
         out.append(c);n+=len(c)
     o=np.concatenate(out)
+    if l.get('pitch'):   # child voice: raise the pitch, keep the length
+        k=2**(l['pitch']/12);sf.write(V+'/_t.wav',o,SR);subprocess.run(['ffmpeg','-v','error','-y','-i',V+'/_t.wav','-af',f'asetrate={int(SR*k)},aresample={SR},atempo={1/k:.5f}',V+'/_u.wav'],check=True);o,_=sf.read(V+'/_u.wav')
     if TP!=1:
         sf.write(V+'/_t.wav',o,SR);subprocess.run(['ffmpeg','-v','error','-y','-i',V+'/_t.wav','-af','atempo=%g'%TP,'-ar',str(SR),V+'/_u.wav'],check=True);o,_=sf.read(V+'/_u.wav');wt=[w/TP for w in wt]
     # bring lines closer together in loudness but keep whispers quieter than shouts

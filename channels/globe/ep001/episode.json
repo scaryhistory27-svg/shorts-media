@@ -2,7 +2,7 @@
  "series": "Born Somewhere Else",
  "episode": 1,
  "style": "dark",
- "voice": "am_michael",
+ "voice": "vidIQ dialogue (voice.py): N Brian, S Jessica +3 st, M Sarah, C George, F Liam, D Callum",
  "voice_fx": "none",
  "speed": 0.95,
  "gap": 0.3,
@@ -24,283 +24,262 @@
   {
    "scene": "globe",
    "text": "Where will you be born this time?",
-   "gap": 0.25
+   "gap": 0.1,
+   "tempo": 1.2
   },
   {
    "scene": "city",
-   "text": "Tokyo?",
-   "gap": 0.3,
+   "text": "Cairo?",
+   "gap": 0.12,
    "hl": {
-    "Tokyo?": "y"
-   }
+    "Cairo?": "y"
+   },
+   "tempo": 1.15
   },
   {
    "scene": "city",
-   "text": "Mumbai?",
-   "gap": 0.3,
+   "text": "Sydney?",
+   "gap": 0.12,
    "hl": {
-    "Mumbai?": "y"
-   }
-  },
-  {
-   "scene": "city",
-   "text": "Rome?",
-   "gap": 0.3,
-   "hl": {
-    "Rome?": "y"
-   }
+    "Sydney?": "y"
+   },
+   "tempo": 1.15
   },
   {
    "scene": "land",
    "text": "Boston. 1919.",
-   "gap": 0.9,
-   "say": "Boston. Nineteen nineteen.",
-   "sfx": [
-    {
-     "at": "start",
-     "type": "pop",
-     "offset": -1.7
-    },
-    {
-     "at": "start",
-     "type": "pop",
-     "offset": -0.9
-    },
-    {
-     "at": "start",
-     "type": "pop",
-     "offset": 0.45
-    },
-    {
-     "at": "start",
-     "type": "hit",
-     "offset": 1.02
-    }
-   ]
+   "gap": 0.25,
+   "tempo": 1.2
   },
   {
    "scene": "you",
-   "text": "You're seven years old.",
-   "gap": 0.3
-  },
-  {
-   "scene": "dad",
-   "text": "Your dad loads ships at the harbor.",
-   "gap": 0.3
+   "text": "You’re seven years old. Your dad works at the harbor.",
+   "gap": 0.2
   },
   {
    "scene": "tank",
-   "text": "At the end of your street stands a steel tank, five stories tall.",
-   "gap": 0.3
+   "text": "And at the end of your street stands a steel tank. Five stories tall.",
+   "gap": 0.2,
+   "hl": {
+    "Five": "y",
+    "stories": "y",
+    "tall.": "y"
+   }
   },
   {
    "scene": "inside",
    "text": "Inside: two million gallons of molasses.",
-   "gap": 0.35,
+   "gap": 0.3,
    "hl": {
-    "molasses.": "y"
+    "two": "y",
+    "million": "y"
    }
   },
   {
    "scene": "leak",
-   "text": "And it leaks. Every day.",
-   "gap": 0.35,
+   "text": "And it leaks.",
+   "gap": 0.45,
    "hl": {
     "leaks.": "r"
    },
-   "sfx": [
-    {
-     "at": "start",
-     "type": "drip",
-     "offset": 0.3
-    },
-    {
-     "at": "start",
-     "type": "drip",
-     "offset": 1.1
-    },
-    {
-     "at": "start",
-     "type": "drip",
-     "offset": 1.8
-    }
-   ]
+   "tempo": 1.0
   },
   {
-   "scene": "kids",
-   "text": "Kids come with buckets and carry the sweetness home.",
-   "gap": 0.3
+   "scene": "candy",
+   "text": "“It tastes like candy!”",
+   "gap": 0.15,
+   "hl": {
+    "candy!”": "y"
+   },
+   "pitch": 3
   },
   {
    "scene": "sister",
-   "text": "Your sister never misses a day.",
-   "gap": 0.35
+   "text": "Every day, your sister fills her bucket.",
+   "gap": 0.25
   },
   {
    "scene": "mom",
-   "text": "But at night, your mom hears the tank groan.",
-   "gap": 0.5,
+   "text": "“Listen... the tank is groaning.”",
+   "gap": 0.7,
    "hl": {
-    "groan.": "r"
+    "groaning.”": "r"
    },
-   "sfx": [
-    {
-     "at": "end",
-     "type": "groan",
-     "offset": -0.6
-    }
-   ]
+   "maxp": 0.5,
+   "tempo": 1.05
   },
   {
-   "scene": "office",
+   "scene": "warn",
    "text": "People warned the company.",
-   "gap": 0.3
+   "gap": 0.12
   },
   {
    "scene": "paint",
-   "text": "They didn't fix it. They painted it brown.",
-   "gap": 0.4,
+   "text": "“It leaks? Then paint it brown!”",
+   "gap": 0.2,
    "hl": {
-    "brown.": "y"
-   }
+    "paint": "y",
+    "it": "y",
+    "brown!”": "y"
+   },
+   "maxp": 0.35,
+   "tempo": 1.05
   },
   {
    "scene": "hidden",
    "text": "So nobody would see the leaks.",
-   "gap": 0.6,
+   "gap": 0.5,
    "hl": {
     "nobody": "r"
    }
   },
   {
    "scene": "noon",
-   "text": "January fifteenth. Around noon. It's strangely warm.",
-   "gap": 0.4
+   "text": "January fifteenth. Noon. It’s strangely warm.",
+   "gap": 0.35,
+   "hl": {
+    "warm.": "y"
+   }
   },
   {
    "scene": "shake",
-   "text": "Then the ground starts to shake.",
-   "gap": 0.35,
+   "text": "Then... the ground starts to shake.",
+   "gap": 0.3,
    "hl": {
     "shake.": "r"
    },
-   "sfx": [
-    {
-     "at": "start",
-     "type": "rumble",
-     "offset": 0.2
-    }
-   ]
+   "maxp": 0.5
   },
   {
    "scene": "train",
-   "text": "You think it's the train.",
-   "gap": 0.6
+   "text": "“Is that the train?”",
+   "gap": 0.25,
+   "pitch": 3,
+   "tempo": 1.05
   },
   {
    "scene": "nottrain",
-   "text": "It isn't the train.",
-   "gap": 0.5,
+   "text": "It isn’t the train.",
+   "gap": 0.9,
    "hl": {
-    "isn't": "r"
+    "isn’t": "r"
    },
-   "sfx": [
-    {
-     "at": "end",
-     "type": "hit",
-     "offset": 0
-    }
-   ]
+   "tempo": 1.0
   },
   {
    "scene": "burst",
-   "text": "The tank bursts open.",
+   "text": "The tank bursts open!",
    "gap": 0.25,
    "hl": {
     "bursts": "r"
    },
-   "sfx": [
-    {
-     "at": "end",
-     "type": "flood",
-     "offset": -0.8
-    }
-   ]
+   "mus_gain": 0.5
   },
   {
    "scene": "wave",
-   "text": "A wave twenty-five feet high. Thirty-five miles an hour.",
-   "gap": 0.3,
+   "text": "A wave twenty-five feet high! Thirty-five miles an hour!",
+   "gap": 0.08,
    "hl": {
     "twenty-five": "y",
     "Thirty-five": "y"
-   }
-  },
-  {
-   "scene": "firehouse",
-   "text": "It tears a firehouse off its foundation.",
-   "gap": 0.3
+   },
+   "tempo": 1.15
   },
   {
    "scene": "run",
-   "text": "You grab your sister's hand. You run.",
-   "gap": 0.3,
+   "text": "“Run! Don’t let go of me!”",
+   "gap": 0.15,
    "hl": {
-    "run.": "r"
+    "Run!": "r"
    },
-   "sfx": [
-    {
-     "at": "start",
-     "type": "heart",
-     "offset": 0.2
-    }
-   ]
+   "pitch": 3,
+   "tempo": 1.08
   },
   {
-   "scene": "stairs",
-   "text": "Up the stairs. Higher. Below you, the street turns black.",
-   "gap": 0.45
-  },
-  {
-   "scene": "thick",
-   "text": "Then it gets cold. And the molasses gets thick.",
-   "gap": 0.35
-  },
-  {
-   "scene": "rescue",
-   "text": "Firefighters search the wreckage. Every step sticks.",
-   "gap": 0.4
-  },
-  {
-   "scene": "home",
-   "text": "Long after midnight, your dad comes home. Brown from head to toe.",
-   "gap": 0.45
-  },
-  {
-   "scene": "count",
-   "text": "You survived. Twenty-one people didn't.",
-   "gap": 0.7,
+   "scene": "firehouse",
+   "text": "It rips a firehouse off its foundation!",
+   "gap": 0.1,
    "hl": {
-    "Twenty-one": "r"
+    "rips": "r"
    }
   },
   {
+   "scene": "stairs",
+   "text": "Up the stairs! Higher! Higher!",
+   "gap": 0.3,
+   "hl": {
+    "Higher!": "y"
+   },
+   "maxp": 0.3
+  },
+  {
+   "scene": "black",
+   "text": "Below you... the whole street turns black.",
+   "gap": 0.6,
+   "hl": {
+    "black.": "r"
+   },
+   "maxp": 0.4
+  },
+  {
+   "scene": "thick",
+   "text": "Then the cold makes it thick as glue.",
+   "gap": 0.15
+  },
+  {
+   "scene": "hold",
+   "text": "“Hold on! I’ve got you!”",
+   "gap": 0.3,
+   "tempo": 1.05
+  },
+  {
+   "scene": "door",
+   "text": "Long after dark... the door opens.",
+   "gap": 0.35,
+   "maxp": 0.45
+  },
+  {
+   "scene": "alive",
+   "text": "“You’re alive... You’re both alive!”",
+   "gap": 0.5,
+   "hl": {
+    "alive!”": "y"
+   },
+   "maxp": 0.4,
+   "tempo": 1.05
+  },
+  {
+   "scene": "count",
+   "text": "You survived. Twenty-one people didn’t.",
+   "gap": 0.6,
+   "hl": {
+    "Twenty-one": "r",
+    "didn’t.": "r"
+   },
+   "maxp": 0.4,
+   "tempo": 1.05
+  },
+  {
    "scene": "bomb",
-   "text": "The company blamed a bomb.",
-   "gap": 0.35
+   "text": "“It wasn’t our tank! It was a bomb!”",
+   "gap": 0.2,
+   "hl": {
+    "bomb!”": "r"
+   }
   },
   {
    "scene": "court",
    "text": "It took six years to prove the truth.",
-   "gap": 0.35,
+   "gap": 0.15,
    "hl": {
-    "truth.": "y"
+    "six": "y",
+    "years": "y"
    }
   },
   {
    "scene": "knew",
-   "text": "The tank was weak. And they knew it leaked.",
-   "gap": 0.5,
+   "text": "The tank was too weak. And they knew it leaked.",
+   "gap": 0.4,
    "hl": {
     "knew": "r"
    }
@@ -308,25 +287,27 @@
   {
    "scene": "search",
    "text": "This really happened. Search: Great Molasses Flood.",
-   "gap": 0.5,
+   "gap": 0.2,
    "hl": {
     "Great": "y",
     "Molasses": "y",
     "Flood.": "y"
-   }
+   },
+   "tempo": 1.22
   },
   {
    "scene": "again",
    "text": "So... where will you be born next?",
-   "gap": 0.15
+   "gap": 0.12
   },
   {
    "scene": "sub",
-   "text": "Subscribe to find out.",
+   "text": "Subscribe to find out!",
    "gap": 0.1,
    "hl": {
     "Subscribe": "r"
-   }
+   },
+   "tempo": 1.05
   }
  ],
  "youtube": {
@@ -345,7 +326,9 @@
   "first_comment": "Where should the globe land next? 🌍👇"
  },
  "bright_until": [
-  4,
-  1.02
- ]
+  3,
+  0.86
+ ],
+ "tempo": 1.1,
+ "mus_gain": 0.5
 }

@@ -63,7 +63,7 @@ function fluid(name,f,{ox=0,oy=0,s=1,r=16,lines=70,planks=0,top=0,cx=1e9,ck=1}={
 // ---------- figure parts (feet at y=0) ----------
 function head(o){const {y,rx,ry,skin,iris,e=1}=o,bs=o.bs||0,bt=(TT+bs)%(2.9+(bs*7%1)*1.3),bl=bt<.07?1-.97*ease(bt/.07):bt<.1?.03:bt<.27?.03+.97*ease((bt-.1)/.17):1,si=Math.floor(TT/.83+bs),sq=ease((TT/.83+bs-si)/.09),sj=n=>{const v=Math.sin(n*127.1+bs*31.7)*43758.5;return(v-Math.floor(v)-.5)*.3},sx=lerp(sj(si-1),sj(si),sq),sy=lerp(sj(si+40),sj(si+41),sq)*.6,wk=HW;{const n=y+ry;x.translate(0,n);x.rotate(wk!=null?Math.cos(2*wk-1.4)*.022+Math.cos(wk-.5)*.018:Math.sin(TT*1.15+(o.bs||0)*3)*.03+Math.sin(TT*.63+rx)*.018);x.translate((o.look||0)*3,-n+(wk!=null?Math.cos(wk*2-2.2)*(CO.run?5:3):Math.sin(TT*1.9+(o.bs||0))*2))}
  D(E(-rx,y+8,rx*.17,ry*.22,12),skin,{lw:5});D(E(rx,y+8,rx*.17,ry*.22,12),skin,{lw:5});
- const p=D(E(0,y,rx,ry,40),skin,{lw:7,sh:.55});if(o.brim){x.save();x.clip(p);soft(0,y-ry*.62,rx*1.1,ry*.25,'rgba(15,12,12,.38)');x.restore()}
+ const p=D(o.jaw?E(0,y,rx,ry,40).map(([a,b])=>{const v=Math.max(0,(b-y)/ry);return[a*(1+o.jaw*Math.sin(v*Math.PI*.8)),b]}):E(0,y,rx,ry,40),skin,{lw:7,sh:.55});if(o.brim){x.save();x.clip(p);soft(0,y-ry*.62,rx*1.1,ry*.25,'rgba(15,12,12,.38)');x.restore()}
  const ex=rx*.42,ey=y+ry*.06,er=rx*.31*e;
  for(const k of[-1,1]){soft(k*ex,ey+7,er*1.28,er*1.25,'rgba(55,40,42,.25)');const lh=er*(o.lid||1.04)*bl;
   if(bl<.14)L([[k*ex-er,ey],[k*ex+er,ey]],6);else{const ep=D(E(k*ex,ey,er,lh,24),'#efe6d2',{lw:6,sh:.28,warm:.2,j:1.4});x.save();x.clip(ep);const dx=clamp((o.look||0)+sx,-1.05,1.05)*er*.36+3,dy=clamp((o.lookY||0)+sy,-1.05,1.05)*er*.36+2,ir=er*(o.iris2||.52);dot(k*ex+dx,ey+dy,ir,iris);dot(k*ex+dx,ey+dy,ir*.48,INK);dot(k*ex+dx+ir*.38,ey+dy-ir*.38,ir*.27,'#ffe7b0');x.restore()}

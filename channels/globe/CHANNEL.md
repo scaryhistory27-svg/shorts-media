@@ -104,3 +104,10 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Structure: NO teaser: the video starts at once with the globe and "Where will you be born this time?" (owner 2027-01-02 removed the teaser); only 2 cities; story starts before second 7; total about 80-85 s; uneven rhythm: fast chains, then 0.8-1 s of silence after the scary line.
 - Faces: different emotion in every close-up (`tears`, `bags`, `teeth`, `shout`, smile, disbelief), close-ups at zoom 1.8-2.3.
 - Colour: one mood per chapter (`C`/`M` maps in ep002/scenes3.js): hot blue-sky day, pink dawn, warm amber candle-lit sick room, red crowd, blue night, grey ban, purple dusk, candle red shrine. Skin must not turn green or yellow.
+
+## Format approved (owner 2027-01-02: ep002 = "bomb, now remake the first video exactly the same way")
+- ep002 v3 is the reference format. **ep001 (Boston 1919) was remade to it on 2027-01-02** (new script with acted lines, new cast, 81 s); the v1 scene files are only in git history.
+- Shared body model is now `body.js` (`person({...})`, loaded for episodes with globe.json; `HAT` is extendable). New spec fields: jaw, fo, browc, glove, cut, front, braids, scarf, face, hairf. ep002 keeps its own copy.
+- voice.py line field `pitch` = semitones up (child voice).
+- ep001 files: scenes.js = cast + sets, scenes2.js = before the flood, scenes3.js = flood, aftermath, colour chapters, shot list; snd.py = waltz that goes wrong + foley.
+- Check list learned here: no hand over a face, nobody cut by the edge after a zoom, sets painted to the bottom of the frame, hugging arms go behind the children's heads.
