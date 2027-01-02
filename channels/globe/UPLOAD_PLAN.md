@@ -6,7 +6,7 @@ Task for Claude running on the owner's own Windows computer (Claude desktop app,
 1. Create the folder `Downloads\born-somewhere-else` and download the 4 mp4 files and 4 covers listed below into it.
 2. Open https://studio.youtube.com in the owner's Chrome. The channel already exists and is set up: "Born Somewhere Else", https://www.youtube.com/@BornSomewhereElseTV . If another channel or account is open, switch to it. If Chrome is signed out, ask the owner to sign in himself. Do not create another channel. Never upload to FearFiles, Strange Minute or any other channel. Never type or ask for a password or code.
 2a. Glance at the channel: name, logo and banner should be there. Only if something is missing, fix it from channels/globe/branding/SETUP.md (logo.png, banner.png in the same folder).
-3. Check Content for videos or scheduled items with the same titles. Do not upload a duplicate.
+3. Check Content for videos or scheduled items with the same titles. Do not upload a duplicate. If one is already scheduled at another time, only change its schedule to the time below.
 4. For each video: Create -> Upload videos -> choose the file. If you cannot operate the file window, ask the owner to drag the 4 files into it, then continue.
 5. Fill in the title, description and tags exactly as below. Audience: "No, it's not made for kids". Altered content: "No" (it is an obvious cartoon). Category: Education. Language: English (United States).
 6. Set the cover as the thumbnail only if Studio offers it for Shorts. If not, skip it.
@@ -16,7 +16,7 @@ Task for Claude running on the owner's own Windows computer (Claude desktop app,
 10. The first comment can be added only after a video is public. List the 4 comments for the owner.
 
 ## Video 1
-- Publish: **Monday, January 4, 2027, 2:00 PM Eastern** = **Mon Jan 4, 23:00 Yerevan**
+- Publish: **Sunday, January 3, 2027, 2:00 PM Eastern** = **Sun Jan 3, 23:00 Yerevan**
 - File: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-pompeii.mp4
 - Cover: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-pompeii-cover.jpg
 - Title: `You're 10. Pompeii, 79 AD. And Your Dog Won't Stop Barking 🌋😨 #shorts`
@@ -33,7 +33,7 @@ Your family in this story is fictional. The disaster and the bread are real.
 ```
 
 ## Video 2
-- Publish: **Monday, January 4, 2027, 7:00 PM Eastern** = **Tue Jan 5, 04:00 Yerevan**
+- Publish: **Sunday, January 3, 2027, 7:00 PM Eastern** = **Mon Jan 4, 04:00 Yerevan**
 - File: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-radium.mp4
 - Cover: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-radium-cover.jpg
 - Title: `You're 16. New Jersey, 1917. And Your Teeth Glow ☢️😨 #shorts`
@@ -50,7 +50,7 @@ You and your friend are fictional. The Radium Girls are real.
 ```
 
 ## Video 3
-- Publish: **Tuesday, January 5, 2027, 2:00 PM Eastern** = **Tue Jan 5, 23:00 Yerevan**
+- Publish: **Monday, January 4, 2027, 2:00 PM Eastern** = **Mon Jan 4, 23:00 Yerevan**
 - File: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-strasbourg.mp4
 - Cover: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-strasbourg-cover.jpg
 - Title: `You're 9. Strasbourg, 1518. And Nobody Can Stop Dancing 🌍💃 #shorts`
@@ -67,7 +67,7 @@ Your family in this story is fictional. The event is real.
 ```
 
 ## Video 4
-- Publish: **Tuesday, January 5, 2027, 7:00 PM Eastern** = **Wed Jan 6, 04:00 Yerevan**
+- Publish: **Monday, January 4, 2027, 7:00 PM Eastern** = **Tue Jan 5, 04:00 Yerevan**
 - File: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-boston.mp4
 - Cover: https://raw.githubusercontent.com/scaryhistory27-svg/shorts-media/main/videos/globe-boston-cover.jpg
 - Title: `You're 7. Boston, 1919. And The Tank Is Leaking 🌍😨 #shorts`
