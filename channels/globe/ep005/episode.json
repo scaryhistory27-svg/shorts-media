@@ -10,7 +10,10 @@
  "music_level": 0.13,
  "sfx_level": 0.3,
  "stamp": "",
- "bright_until": [3, 0.94],
+ "bright_until": [
+  3,
+  0.94
+ ],
  "tempo": 1,
  "dyn": 1,
  "mus_gain": 0.5,
@@ -64,7 +67,7 @@
   {
    "scene": "you",
    "text": "You’re twelve. Grandma knits you a red hat.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "warm",
    "hl": {
     "red": "r",
@@ -74,7 +77,7 @@
   {
    "scene": "snow",
    "text": "Snow covers the whole town. But not her yard.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "curious",
    "hl": {
     "not": "y"
@@ -83,7 +86,7 @@
   {
    "scene": "veg",
    "text": "Her vegetables grow all winter.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "happy",
    "hl": {
     "winter.": "y"
@@ -92,14 +95,14 @@
   {
    "scene": "lucky",
    "text": "“Aren’t we lucky, dear?”",
-   "gap": 0.48,
+   "gap": 0.22,
    "emo": "warm",
    "who": "oldwoman"
   },
   {
    "scene": "coal",
    "text": "No. Under your street, coal is on fire.",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "tense",
    "hl": {
     "fire.": "r"
@@ -109,7 +112,7 @@
   {
    "scene": "gas",
    "text": "At the gas station, the fuel is 172 degrees.",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "tense",
    "say": "At the gas station, the fuel is a hundred and seventy-two degrees.",
    "hl": {
@@ -119,7 +122,7 @@
   {
    "scene": "val",
    "text": "Valentine’s Day. You see smoke in the grass.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "curious",
    "hl": {
     "smoke": "y"
@@ -128,7 +131,7 @@
   {
    "scene": "open",
    "text": "You step closer. And the ground opens.",
-   "gap": 0.9,
+   "gap": 0.41,
    "emo": "dread",
    "hl": {
     "opens.": "r"
@@ -138,7 +141,7 @@
   {
    "scene": "root",
    "text": "You grab a tree root. Below you... 150 feet.",
-   "gap": 0.3,
+   "gap": 0.14,
    "emo": "panic",
    "say": "You grab a tree root. Below you... a hundred and fifty feet.",
    "hl": {
@@ -150,7 +153,7 @@
   {
    "scene": "help",
    "text": "“Help! Somebody help me!”",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "shout",
    "who": "boy",
    "hl": {
@@ -160,7 +163,7 @@
   {
    "scene": "steam",
    "text": "Steam hides everything. Except your red hat.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "tense",
    "hl": {
     "red": "r",
@@ -171,7 +174,7 @@
   {
    "scene": "cousin",
    "text": "Your cousin sees it. And he pulls.",
-   "gap": 0.54,
+   "gap": 0.24,
    "emo": "excited",
    "hl": {
     "pulls.": "y"
@@ -180,7 +183,7 @@
   {
    "scene": "air",
    "text": "The gas in that hole was strong enough to kill.",
-   "gap": 0.6,
+   "gap": 0.27,
    "emo": "dread",
    "hl": {
     "kill.": "r"
@@ -189,7 +192,7 @@
   {
    "scene": "leave",
    "text": "So the town is bought. House by house, it disappears.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "sad",
    "hl": {
     "disappears.": "y"
@@ -198,7 +201,7 @@
   {
    "scene": "five",
    "text": "A thousand people lived here. By 2020, only five.",
-   "gap": 0.48,
+   "gap": 0.22,
    "emo": "sad",
    "say": "A thousand people lived here. By twenty twenty, only five.",
    "hl": {
@@ -209,7 +212,7 @@
   {
    "scene": "still",
    "text": "And under the empty road... it still burns.",
-   "gap": 0.6,
+   "gap": 0.27,
    "emo": "dread",
    "hl": {
     "still": "r",
@@ -220,7 +223,7 @@
   {
    "scene": "search",
    "text": "This really happened. Search: Centralia.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "calm",
    "hl": {
     "Centralia.": "y"
@@ -229,13 +232,13 @@
   {
    "scene": "again",
    "text": "So... where will you be born next?",
-   "gap": 0.1,
+   "gap": 0.08,
    "emo": "curious"
   },
   {
    "scene": "sub",
    "text": "Subscribe to find out!",
-   "gap": 0.1,
+   "gap": 0.08,
    "emo": "happy",
    "hl": {
     "Subscribe": "r"

@@ -66,7 +66,7 @@
   {
    "scene": "you",
    "text": "You’re twenty. You talk to people by wire.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "warm",
    "hl": {
     "wire.": "y"
@@ -75,7 +75,7 @@
   {
    "scene": "tom",
    "text": "Every night, Tom answers from Boston. You’ve never met.",
-   "gap": 0.36,
+   "gap": 0.16,
    "emo": "warm",
    "hl": {
     "never": "y"
@@ -84,7 +84,7 @@
   {
    "scene": "sky",
    "text": "Tonight, the sky turns blood red.",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "tense",
    "hl": {
     "blood": "r",
@@ -94,7 +94,7 @@
   {
    "scene": "birds",
    "text": "At midnight, the birds start singing.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "curious",
    "hl": {
     "singing.": "y"
@@ -103,7 +103,7 @@
   {
    "scene": "read",
    "text": "You can read a newspaper. Without a lamp.",
-   "gap": 0.36,
+   "gap": 0.16,
    "emo": "curious",
    "hl": {
     "Without": "y"
@@ -112,7 +112,7 @@
   {
    "scene": "wakes",
    "text": "Then your machine wakes up by itself.",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "dread",
    "hl": {
     "itself.": "r"
@@ -121,7 +121,7 @@
   {
    "scene": "spark",
    "text": "Sparks jump out. The paper catches fire.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "panic",
    "hl": {
     "Sparks": "y",
@@ -131,7 +131,7 @@
   {
    "scene": "touch",
    "text": "“Don’t touch that wire!”",
-   "gap": 0.36,
+   "gap": 0.16,
    "emo": "shout",
    "who": "boss",
    "hl": {
@@ -141,7 +141,7 @@
   {
    "scene": "unplug",
    "text": "So you unplug the battery. The line is dead.",
-   "gap": 0.84,
+   "gap": 0.38,
    "emo": "tense",
    "hl": {
     "dead.": "r"
@@ -151,7 +151,7 @@
   {
    "scene": "click",
    "text": "Click... click. Tom is still talking.",
-   "gap": 0.42,
+   "gap": 0.19,
    "emo": "dread",
    "hl": {
     "still": "r"
@@ -161,14 +161,14 @@
   {
    "scene": "ask",
    "text": "“How do you receive my writing?”",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "calm",
    "who": "man"
   },
   {
    "scene": "better",
    "text": "“Better than with our batteries on.”",
-   "gap": 0.54,
+   "gap": 0.24,
    "emo": "calm",
    "who": "woman",
    "hl": {
@@ -178,7 +178,7 @@
   {
    "scene": "runs",
    "text": "Your words are running... on the sky.",
-   "gap": 0.54,
+   "gap": 0.24,
    "emo": "dread",
    "hl": {
     "sky.": "r"
@@ -188,7 +188,7 @@
   {
    "scene": "sun",
    "text": "That morning, an astronomer saw the sun flash.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "curious",
    "hl": {
     "sun": "y",
@@ -198,7 +198,7 @@
   {
    "scene": "storm",
    "text": "It threw the strongest storm on record at us.",
-   "gap": 0.36,
+   "gap": 0.16,
    "emo": "excited",
    "hl": {
     "strongest": "r"
@@ -207,7 +207,7 @@
   {
    "scene": "today",
    "text": "Today, it could black out millions of homes.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "tense",
    "hl": {
     "millions": "r"
@@ -216,7 +216,7 @@
   {
    "scene": "willdo",
    "text": "And one day, the sun will do it again.",
-   "gap": 0.6,
+   "gap": 0.27,
    "emo": "dread",
    "hl": {
     "again.": "r"
@@ -225,7 +225,7 @@
   {
    "scene": "search",
    "text": "This really happened. Search: Carrington Event.",
-   "gap": 0.28,
+   "gap": 0.13,
    "emo": "calm",
    "hl": {
     "Carrington": "y",
@@ -235,13 +235,13 @@
   {
    "scene": "again",
    "text": "So... where will you be born next?",
-   "gap": 0.1,
+   "gap": 0.08,
    "emo": "curious"
   },
   {
    "scene": "sub",
    "text": "Subscribe to find out!",
-   "gap": 0.1,
+   "gap": 0.08,
    "emo": "happy",
    "hl": {
     "Subscribe": "r"
