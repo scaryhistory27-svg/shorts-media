@@ -14,7 +14,7 @@ Files: `logo.png` (800×800, profile picture), `banner.png` (2560×1440; text in
 > New story every day. Subscribe and find out where the globe lands next. 🌍📍
 
 ## Settings (YouTube Studio → Settings)
-- **Country of residence: United States** (Channel → Basic info).
+- **Country of residence:** leave the owner's real country. Do NOT set United States: it does not decide who sees the videos and would cause trouble with monetization and taxes. The US audience comes from English titles, language and posting times.
 - **Default video language: English**, title/description language English.
 - **Keywords:** history, true stories, where will you be born, spin the globe, history shorts, real events, disasters in history, what would you do, animated history, history facts, scary history, born in another time
 - **Audience: "No, it's not made for kids"** (channel + upload defaults): real tragedies.
@@ -26,4 +26,4 @@ Files: `logo.png` (800×800, profile picture), `banner.png` (2560×1440; text in
 - **Title:** hook + place/year + emoji + #shorts, e.g. "You're 7 In Boston, 1919. Then The Tank Bursts 🌍😨 #shorts" (≤ 60 chars, no numbering).
 - **Description:** 1 teaser line · "Search it: <exact search phrase>" · #history #truestory #shorts + 2 topic tags.
 - **First comment:** "Where should the globe land next? 🌍👇"
-- **Post time:** US evening, 16:00–21:30 Los Angeles time (= 7–12:30 PM New York time). Post manually or schedule in YouTube Studio (Schedule → pick the time zone "Pacific Time").
+- **Post time:** per UPLOAD_PLAN.md (2 PM and 7 PM New York time).
