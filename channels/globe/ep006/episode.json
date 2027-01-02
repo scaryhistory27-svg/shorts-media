@@ -1,0 +1,270 @@
+{
+ "series": "Born Somewhere Else",
+ "style": "dark",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.25,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "stamp": "",
+ "bright_until": [
+  2,
+  2.2
+ ],
+ "tempo": 1.06,
+ "dyn": 1,
+ "mus_gain": 0.5,
+ "episode": 6,
+ "title": "PORTLAND, MAINE · 1859",
+ "voice": "own voice 2 (voice_act.sh)",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "UNPLUGGED.",
+   "STILL TALKING."
+  ]
+ },
+ "lines": [
+  {
+   "scene": "globe",
+   "text": "One more spin. Who are you this time?",
+   "gap": 0.1,
+   "emo": "curious"
+  },
+  {
+   "scene": "city",
+   "text": "Someone in Seoul?",
+   "gap": 0.12,
+   "emo": "happy",
+   "hl": {
+    "Seoul?": "y"
+   }
+  },
+  {
+   "scene": "land",
+   "text": "No. Portland, Maine. 1859.",
+   "gap": 0.25,
+   "emo": "calm",
+   "say": "No. Portland, Maine. Eighteen fifty-nine."
+  },
+  {
+   "scene": "you",
+   "text": "You’re twenty. You talk to people by wire.",
+   "gap": 0.22,
+   "emo": "warm",
+   "hl": {
+    "wire.": "y"
+   }
+  },
+  {
+   "scene": "tom",
+   "text": "Every night, Tom answers from Boston. You’ve never met.",
+   "gap": 0.3,
+   "emo": "warm",
+   "hl": {
+    "never": "y"
+   }
+  },
+  {
+   "scene": "sky",
+   "text": "Tonight, the sky turns blood red.",
+   "gap": 0.35,
+   "emo": "tense",
+   "hl": {
+    "blood": "r",
+    "red.": "r"
+   }
+  },
+  {
+   "scene": "birds",
+   "text": "At midnight, the birds start singing.",
+   "gap": 0.22,
+   "emo": "curious",
+   "hl": {
+    "singing.": "y"
+   }
+  },
+  {
+   "scene": "read",
+   "text": "You can read a newspaper. Without a lamp.",
+   "gap": 0.3,
+   "emo": "curious",
+   "hl": {
+    "Without": "y"
+   }
+  },
+  {
+   "scene": "wakes",
+   "text": "Then your machine wakes up by itself.",
+   "gap": 0.35,
+   "emo": "dread",
+   "hl": {
+    "itself.": "r"
+   }
+  },
+  {
+   "scene": "spark",
+   "text": "Sparks jump out. The paper catches fire.",
+   "gap": 0.22,
+   "emo": "panic",
+   "hl": {
+    "Sparks": "y",
+    "fire.": "r"
+   }
+  },
+  {
+   "scene": "touch",
+   "text": "“Don’t touch that wire!”",
+   "gap": 0.3,
+   "emo": "shout",
+   "who": "boss",
+   "hl": {
+    "Don’t": "r"
+   }
+  },
+  {
+   "scene": "unplug",
+   "text": "So you unplug the battery. The line is dead.",
+   "gap": 0.7,
+   "emo": "tense",
+   "hl": {
+    "dead.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "click",
+   "text": "Click... click. Tom is still talking.",
+   "gap": 0.35,
+   "emo": "dread",
+   "hl": {
+    "still": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "ask",
+   "text": "“How do you receive my writing?”",
+   "gap": 0.2,
+   "emo": "calm",
+   "who": "man"
+  },
+  {
+   "scene": "better",
+   "text": "“Better than with our batteries on.”",
+   "gap": 0.45,
+   "emo": "calm",
+   "who": "woman",
+   "hl": {
+    "Better": "y"
+   }
+  },
+  {
+   "scene": "runs",
+   "text": "Your words are running... on the sky.",
+   "gap": 0.45,
+   "emo": "dread",
+   "hl": {
+    "sky.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "sun",
+   "text": "That morning, an astronomer saw the sun flash.",
+   "gap": 0.22,
+   "emo": "curious",
+   "hl": {
+    "sun": "y",
+    "flash.": "y"
+   }
+  },
+  {
+   "scene": "storm",
+   "text": "It threw the strongest storm on record at us.",
+   "gap": 0.3,
+   "emo": "excited",
+   "hl": {
+    "strongest": "r"
+   }
+  },
+  {
+   "scene": "today",
+   "text": "Today, it could black out millions of homes.",
+   "gap": 0.22,
+   "emo": "tense",
+   "hl": {
+    "millions": "r"
+   }
+  },
+  {
+   "scene": "willdo",
+   "text": "And one day, the sun will do it again.",
+   "gap": 0.5,
+   "emo": "dread",
+   "hl": {
+    "again.": "r"
+   }
+  },
+  {
+   "scene": "search",
+   "text": "This really happened. Search: Carrington Event.",
+   "gap": 0.15,
+   "emo": "calm",
+   "hl": {
+    "Carrington": "y",
+    "Event.": "y"
+   }
+  },
+  {
+   "scene": "again",
+   "text": "So... where will you be born next?",
+   "gap": 0.1,
+   "emo": "curious"
+  },
+  {
+   "scene": "sub",
+   "text": "Subscribe to find out!",
+   "gap": 0.1,
+   "emo": "happy",
+   "hl": {
+    "Subscribe": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Unplugged The Battery. He Kept Talking ⚡😳 #shorts",
+  "description": "One more spin. Today you are a telegraph operator in Portland, Maine, in 1859, and the sky just turned red.\nSearch it: Carrington Event\n\nYou and Tom are fictional. The storm is real, and so are the words the operators sent without batteries.\n\n#history #truestory #carringtonevent #shorts #space",
+  "tags": [
+   "history",
+   "true story",
+   "carrington event",
+   "solar storm",
+   "aurora",
+   "telegraph",
+   "1859",
+   "born somewhere else"
+  ],
+  "first_comment": "Who would YOU call if the whole world went dark? ⚡👇"
+ },
+ "event": {
+  "name": "Carrington Event",
+  "also": [
+   "Solar storm of 1859",
+   "Auroral telegraph"
+  ],
+  "place": "Portland, Maine",
+  "year": "1859",
+  "kind": "solar storm",
+  "key_object": "telegraph without a battery"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Carrington_Event",
+  "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event",
+  "https://research.noaa.gov/?p=22740",
+  "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph"
+ ]
+}

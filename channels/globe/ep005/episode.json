@@ -1,0 +1,268 @@
+{
+ "series": "Born Somewhere Else",
+ "style": "dark",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.25,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "stamp": "",
+ "bright_until": [
+  2,
+  1.9
+ ],
+ "tempo": 1.06,
+ "dyn": 1,
+ "mus_gain": 0.5,
+ "episode": 5,
+ "title": "PENNSYLVANIA · 1981",
+ "voice": "own voice 2 (voice_act.sh)",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "THE GROUND",
+   "OPENED"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "globe",
+   "text": "Spin the globe. Where do you wake up today?",
+   "gap": 0.1,
+   "emo": "curious"
+  },
+  {
+   "scene": "city",
+   "text": "Maybe in Cairo?",
+   "gap": 0.12,
+   "emo": "happy",
+   "hl": {
+    "Cairo?": "y"
+   }
+  },
+  {
+   "scene": "land",
+   "text": "No. Pennsylvania. 1981.",
+   "gap": 0.25,
+   "emo": "calm",
+   "say": "No. Pennsylvania. Nineteen eighty-one."
+  },
+  {
+   "scene": "you",
+   "text": "You’re twelve. Grandma knits you a red hat.",
+   "gap": 0.22,
+   "emo": "warm",
+   "hl": {
+    "red": "r",
+    "hat.": "r"
+   }
+  },
+  {
+   "scene": "snow",
+   "text": "Snow covers the whole town. But not her yard.",
+   "gap": 0.22,
+   "emo": "curious",
+   "hl": {
+    "not": "y"
+   }
+  },
+  {
+   "scene": "veg",
+   "text": "Her vegetables grow all winter.",
+   "gap": 0.22,
+   "emo": "happy",
+   "hl": {
+    "winter.": "y"
+   }
+  },
+  {
+   "scene": "lucky",
+   "text": "“Aren’t we lucky, dear?”",
+   "gap": 0.4,
+   "emo": "warm",
+   "who": "oldwoman"
+  },
+  {
+   "scene": "coal",
+   "text": "No. Under your street, coal is on fire.",
+   "gap": 0.35,
+   "emo": "tense",
+   "hl": {
+    "fire.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "gas",
+   "text": "At the gas station, the fuel is 172 degrees.",
+   "gap": 0.35,
+   "emo": "tense",
+   "say": "At the gas station, the fuel is a hundred and seventy-two degrees.",
+   "hl": {
+    "172": "r"
+   }
+  },
+  {
+   "scene": "val",
+   "text": "Valentine’s Day. You see smoke in the grass.",
+   "gap": 0.22,
+   "emo": "curious",
+   "hl": {
+    "smoke": "y"
+   }
+  },
+  {
+   "scene": "open",
+   "text": "You step closer. And the ground opens.",
+   "gap": 0.75,
+   "emo": "dread",
+   "hl": {
+    "opens.": "r"
+   },
+   "maxp": 0.4
+  },
+  {
+   "scene": "root",
+   "text": "You grab a tree root. Below you... 150 feet.",
+   "gap": 0.25,
+   "emo": "panic",
+   "say": "You grab a tree root. Below you... a hundred and fifty feet.",
+   "hl": {
+    "150": "r",
+    "feet.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "help",
+   "text": "“Help! Somebody help me!”",
+   "gap": 0.35,
+   "emo": "shout",
+   "who": "boy",
+   "hl": {
+    "Help!": "r"
+   }
+  },
+  {
+   "scene": "steam",
+   "text": "Steam hides everything. Except your red hat.",
+   "gap": 0.22,
+   "emo": "tense",
+   "hl": {
+    "red": "r",
+    "hat.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "cousin",
+   "text": "Your cousin sees it. And he pulls.",
+   "gap": 0.45,
+   "emo": "excited",
+   "hl": {
+    "pulls.": "y"
+   }
+  },
+  {
+   "scene": "air",
+   "text": "The gas in that hole was strong enough to kill.",
+   "gap": 0.5,
+   "emo": "dread",
+   "hl": {
+    "kill.": "r"
+   }
+  },
+  {
+   "scene": "leave",
+   "text": "So the town is bought. House by house, it disappears.",
+   "gap": 0.22,
+   "emo": "sad",
+   "hl": {
+    "disappears.": "y"
+   }
+  },
+  {
+   "scene": "five",
+   "text": "A thousand people lived here. In 2020... five.",
+   "gap": 0.4,
+   "emo": "sad",
+   "say": "A thousand people lived here. In twenty twenty... five.",
+   "hl": {
+    "five.": "r"
+   },
+   "maxp": 0.5
+  },
+  {
+   "scene": "still",
+   "text": "And under the empty road... it still burns.",
+   "gap": 0.5,
+   "emo": "dread",
+   "hl": {
+    "still": "r",
+    "burns.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "search",
+   "text": "This really happened. Search: Centralia.",
+   "gap": 0.15,
+   "emo": "calm",
+   "hl": {
+    "Centralia.": "y"
+   }
+  },
+  {
+   "scene": "again",
+   "text": "So... where will you be born next?",
+   "gap": 0.1,
+   "emo": "curious"
+  },
+  {
+   "scene": "sub",
+   "text": "Subscribe to find out!",
+   "gap": 0.1,
+   "emo": "happy",
+   "hl": {
+    "Subscribe": "r"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Ground Opened Under This Kid. The Town Is STILL Burning 🔥😨 #shorts",
+  "description": "Spin the globe. Today you wake up in a small Pennsylvania town in 1981, and the ground under Grandma's yard is warm.\nSearch it: Centralia\n\nYou, Grandma and your cousin are fictional. The fire, the hole in the yard and the empty town are real.\n\n#history #truestory #centralia #shorts #pennsylvania",
+  "tags": [
+   "history",
+   "true story",
+   "centralia",
+   "pennsylvania",
+   "mine fire",
+   "ghost town",
+   "1981",
+   "born somewhere else"
+  ],
+  "first_comment": "Five people stayed. Would you? 🔥👇"
+ },
+ "event": {
+  "name": "Centralia mine fire",
+  "also": [
+   "Centralia ghost town",
+   "Centralia sinkhole 1981"
+  ],
+  "place": "Centralia, Pennsylvania",
+  "year": "1981",
+  "kind": "underground fire",
+  "key_object": "burning coal seam"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+  "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+  "https://www.history.com/articles/mine-fire-burning-more-50-years-ghost-town",
+  "https://www.nationalgeographic.com/history/article/130108-centralia-mine-fire",
+  "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology",
+  "https://www.prindleinstitute.org/?p=9203"
+ ]
+}
