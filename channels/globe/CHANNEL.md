@@ -96,3 +96,9 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Partial fix: `render.js <ep> <out> --only 21-24,55-57` (seconds) re-renders just those parts (kept in build/parts) and joins the whole video again.
 - Facts confirmed by search (National Geographic, Public Domain Review, history.com, Wikipedia): Frau Troffea July 1518, husband begged her to stop, 30+ in a week, up to 400, "hot blood" diagnosis, stage + musicians,
   music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.
+
+## Emotional voice test (owner 2027-01-02: "the voice has no emotion, add a bit")
+- Voice must act the story: no more flat single-tone reading. Test = vidIQ voices with audio tags ([whispers], [scared], [desperate], [excited]): Brian, Callum, Chris, George in `demo/voice2/voices.mp4`. Owner's choice: PENDING.
+- Cost: `dialogue` mode (min. 2 speakers) = 1 credit / 100 characters, so a full episode is about 17 credits; the plan gives 150 a month (resets on the 17th). Files come from assets.vidiq.com (allowed in the environment).
+- Measured: old Kokoro voice pitch range 7.5 semitones, new ones 12-18.
+- Video weaknesses found in ep002 (proposed to the owner, not confirmed): story starts only at 8 s; nearly every line lasts 2-3 s with the same pause; 100 s long; same wide-eyed face in most shots; one brown palette after the globe; characters never speak.
