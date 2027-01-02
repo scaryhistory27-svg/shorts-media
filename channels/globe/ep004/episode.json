@@ -1,0 +1,291 @@
+{
+ "series": "Born Somewhere Else",
+ "style": "dark",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.3,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "stamp": "",
+ "bright_until": [
+  3,
+  1.02
+ ],
+ "tempo": 1.1,
+ "mus_gain": 0.5,
+ "episode": 4,
+ "title": "NEW JERSEY · 1917",
+ "voice": "vidIQ dialogue (voice.py)",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "NEW JERSEY",
+   "1917"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "globe",
+   "text": "Where will you be born this time?",
+   "gap": 0.1,
+   "tempo": 1.2
+  },
+  {
+   "scene": "city",
+   "text": "Paris?",
+   "gap": 0.12,
+   "hl": {
+    "Paris?": "y"
+   },
+   "tempo": 1.15
+  },
+  {
+   "scene": "city",
+   "text": "Rio?",
+   "gap": 0.12,
+   "hl": {
+    "Rio?": "y"
+   },
+   "tempo": 1.15
+  },
+  {
+   "scene": "land",
+   "text": "New Jersey. 1917.",
+   "gap": 0.25,
+   "tempo": 1.2
+  },
+  {
+   "scene": "you",
+   "text": "You’re sixteen. And you just got the best job in town.",
+   "gap": 0.2,
+   "hl": {
+    "best": "y"
+   }
+  },
+  {
+   "scene": "job",
+   "text": "You paint tiny numbers on watches. For soldiers.",
+   "gap": 0.2
+  },
+  {
+   "scene": "glow",
+   "text": "And the paint... glows in the dark.",
+   "gap": 0.35,
+   "hl": {
+    "glows": "y"
+   },
+   "maxp": 0.5
+  },
+  {
+   "scene": "shine",
+   "text": "“Look at us! We’re shining!”",
+   "gap": 0.25,
+   "hl": {
+    "shining!”": "y"
+   }
+  },
+  {
+   "scene": "lips",
+   "text": "“Make the brush sharp, girls. Use your lips.”",
+   "gap": 0.25,
+   "hl": {
+    "lips.”": "y"
+   }
+  },
+  {
+   "scene": "ldp",
+   "text": "Lip. Dip. Paint. Hundreds of times a day.",
+   "gap": 0.3,
+   "hl": {
+    "Lip.": "y",
+    "Dip.": "y",
+    "Paint.": "y"
+   },
+   "maxp": 0.3
+  },
+  {
+   "scene": "safe",
+   "text": "“Is it safe?”",
+   "gap": 0.3
+  },
+  {
+   "scene": "course",
+   "text": "“Of course! Radium is good for you!”",
+   "gap": 0.35,
+   "hl": {
+    "good": "y"
+   }
+  },
+  {
+   "scene": "lamp",
+   "text": "At home, you turn off the lamp.",
+   "gap": 0.45
+  },
+  {
+   "scene": "hair",
+   "text": "Your hair glows. Your dress glows.",
+   "gap": 0.2,
+   "hl": {
+    "hair": "y",
+    "dress": "y"
+   }
+  },
+  {
+   "scene": "teeth",
+   "text": "You smile... and your teeth glow too.",
+   "gap": 0.95,
+   "hl": {
+    "teeth": "r"
+   },
+   "maxp": 0.5
+  },
+  {
+   "scene": "years",
+   "text": "Five years later, your best friend has a toothache.",
+   "gap": 0.25
+  },
+  {
+   "scene": "pull",
+   "text": "The dentist pulls the tooth. Then another. Then another.",
+   "gap": 0.3,
+   "hl": {
+    "another.": "r"
+   }
+  },
+  {
+   "scene": "never",
+   "text": "“I’ve never seen anything like this...”",
+   "gap": 0.4
+  },
+  {
+   "scene": "chair",
+   "text": "One morning, her chair is empty.",
+   "gap": 0.8,
+   "hl": {
+    "empty.": "r"
+   }
+  },
+  {
+   "scene": "remember",
+   "text": "And then you remember.",
+   "gap": 0.25
+  },
+  {
+   "scene": "masks",
+   "text": "The chemists always wore masks.",
+   "gap": 0.75,
+   "hl": {
+    "masks.": "r"
+   }
+  },
+  {
+   "scene": "harvard",
+   "text": "A Harvard doctor warned the company.",
+   "gap": 0.12,
+   "hl": {
+    "Harvard": "y"
+   }
+  },
+  {
+   "scene": "perfect",
+   "text": "“Every girl is in perfect condition!”",
+   "gap": 0.25,
+   "hl": {
+    "perfect": "r"
+   }
+  },
+  {
+   "scene": "changed",
+   "text": "They changed his report.",
+   "gap": 0.4,
+   "hl": {
+    "changed": "r"
+   }
+  },
+  {
+   "scene": "court",
+   "text": "So five dying women take them to court.",
+   "gap": 0.2,
+   "hl": {
+    "five": "y"
+   }
+  },
+  {
+   "scene": "oath",
+   "text": "They’re too weak to raise a hand for the oath.",
+   "gap": 0.35,
+   "hl": {
+    "weak": "r"
+   }
+  },
+  {
+   "scene": "speak",
+   "text": "But they speak. And the company pays.",
+   "gap": 0.35,
+   "hl": {
+    "speak.": "y"
+   }
+  },
+  {
+   "scene": "bones",
+   "text": "Radium stays in the bones for over a thousand years.",
+   "gap": 0.3,
+   "hl": {
+    "thousand": "y",
+    "years.": "y"
+   }
+  },
+  {
+   "scene": "still",
+   "text": "Down there... they’re still shining.",
+   "gap": 0.7,
+   "hl": {
+    "still": "y",
+    "shining.": "y"
+   },
+   "maxp": 0.5
+  },
+  {
+   "scene": "search",
+   "text": "This really happened. Search: Radium Girls.",
+   "gap": 0.2,
+   "hl": {
+    "Radium": "y",
+    "Girls.": "y"
+   },
+   "tempo": 1.2
+  },
+  {
+   "scene": "again",
+   "text": "So... where will you be born next?",
+   "gap": 0.12
+  },
+  {
+   "scene": "sub",
+   "text": "Subscribe to find out!",
+   "gap": 0.1,
+   "hl": {
+    "Subscribe": "r"
+   },
+   "tempo": 1.05
+  }
+ ],
+ "youtube": {
+  "title": "You're 16. New Jersey, 1917. And Your Teeth Glow ☢️😨 #shorts",
+  "description": "Spin the globe. Today you're born in New Jersey, 1917, and you just got the best job in town.\nSearch it: Radium Girls\n\nYou and your friend are fictional. The Radium Girls are real.\n\n#history #truestory #radiumgirls #shorts #scary",
+  "tags": [
+   "history",
+   "true story",
+   "radium girls",
+   "new jersey",
+   "1917",
+   "scary history",
+   "radioactive",
+   "born somewhere else"
+  ],
+  "first_comment": "Would you have taken this job? ☢️👇"
+ }
+}

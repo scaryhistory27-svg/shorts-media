@@ -1,0 +1,286 @@
+{
+ "series": "Born Somewhere Else",
+ "style": "dark",
+ "voice_fx": "none",
+ "speed": 0.95,
+ "gap": 0.3,
+ "signature": false,
+ "sig_voice": false,
+ "mid_cta": false,
+ "music_level": 0.13,
+ "sfx_level": 0.3,
+ "stamp": "",
+ "bright_until": [
+  3,
+  0.9
+ ],
+ "tempo": 1.1,
+ "mus_gain": 0.5,
+ "episode": 3,
+ "title": "POMPEII · 79 AD",
+ "voice": "vidIQ dialogue (voice.py)",
+ "cover": {
+  "t": 0,
+  "lines": [
+   "POMPEII",
+   "79 AD"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "globe",
+   "text": "Where will you be born this time?",
+   "gap": 0.1,
+   "tempo": 1.2
+  },
+  {
+   "scene": "city",
+   "text": "Tokyo?",
+   "gap": 0.12,
+   "hl": {
+    "Tokyo?": "y"
+   },
+   "tempo": 1.15
+  },
+  {
+   "scene": "city",
+   "text": "Mumbai?",
+   "gap": 0.12,
+   "hl": {
+    "Mumbai?": "y"
+   },
+   "tempo": 1.15
+  },
+  {
+   "scene": "land",
+   "text": "Pompeii. 79 AD.",
+   "gap": 0.25,
+   "tempo": 1.2
+  },
+  {
+   "scene": "you",
+   "text": "You’re ten years old. Your dad bakes the best bread in town.",
+   "gap": 0.25
+  },
+  {
+   "scene": "dog",
+   "text": "But your dog won’t stop barking at the mountain.",
+   "gap": 0.35,
+   "hl": {
+    "mountain.": "y"
+   }
+  },
+  {
+   "scene": "shake",
+   "text": "For four days, the ground has been shaking.",
+   "gap": 0.15,
+   "hl": {
+    "shaking.": "r"
+   }
+  },
+  {
+   "scene": "always",
+   "text": "“It always shakes here! Eat your bread!”",
+   "gap": 0.25,
+   "tempo": 1.05
+  },
+  {
+   "scene": "nobody",
+   "text": "Almost nobody knows that mountain is a volcano.",
+   "gap": 0.5,
+   "hl": {
+    "volcano.": "r"
+   }
+  },
+  {
+   "scene": "oven",
+   "text": "One o’clock. Fresh bread goes into the oven.",
+   "gap": 0.3
+  },
+  {
+   "scene": "boom",
+   "text": "Then... the mountain explodes!",
+   "gap": 1.0,
+   "hl": {
+    "explodes!": "r"
+   },
+   "maxp": 0.6
+  },
+  {
+   "scene": "cloud",
+   "text": "The cloud rises twenty miles high. Day turns into night.",
+   "gap": 0.2,
+   "hl": {
+    "twenty": "y",
+    "miles": "y"
+   }
+  },
+  {
+   "scene": "stones",
+   "text": "And it starts raining stones.",
+   "gap": 0.4,
+   "hl": {
+    "stones.": "r"
+   }
+  },
+  {
+   "scene": "leave",
+   "text": "“Leave everything! We have to go!”",
+   "gap": 0.12,
+   "tempo": 1.08
+  },
+  {
+   "scene": "back",
+   "text": "“The bread... we’ll come back for it!”",
+   "gap": 0.25,
+   "maxp": 0.4,
+   "tempo": 1.05
+  },
+  {
+   "scene": "pillow",
+   "text": "Pillows on your heads. Stones up to your knees.",
+   "gap": 0.15
+  },
+  {
+   "scene": "roofs",
+   "text": "Behind you, the roofs are collapsing!",
+   "gap": 0.15,
+   "hl": {
+    "collapsing!": "r"
+   }
+  },
+  {
+   "scene": "where",
+   "text": "“Wait! Where’s the dog?!”",
+   "gap": 0.35,
+   "pitch": 3,
+   "tempo": 1.05
+  },
+  {
+   "scene": "inside",
+   "text": "“Come inside! It’s safer in here!”",
+   "gap": 0.3,
+   "hl": {
+    "safer": "y"
+   }
+  },
+  {
+   "scene": "choice",
+   "text": "Stay... or run?",
+   "gap": 0.9,
+   "hl": {
+    "Stay...": "y",
+    "run?": "r"
+   },
+   "maxp": 0.5
+  },
+  {
+   "scene": "run",
+   "text": "You run.",
+   "gap": 0.25
+  },
+  {
+   "scene": "dark",
+   "text": "All night, you walk through the dark.",
+   "gap": 0.25
+  },
+  {
+   "scene": "bark",
+   "text": "Then... a bark.",
+   "gap": 0.6,
+   "hl": {
+    "bark.": "y"
+   },
+   "maxp": 0.6
+  },
+  {
+   "scene": "dawn",
+   "text": "At dawn, you look back.",
+   "gap": 0.3
+  },
+  {
+   "scene": "surge",
+   "text": "A burning cloud rolls over the city!",
+   "gap": 0.1,
+   "hl": {
+    "burning": "r",
+    "cloud": "r"
+   }
+  },
+  {
+   "scene": "gone",
+   "text": "And Pompeii is gone.",
+   "gap": 0.75,
+   "hl": {
+    "gone.": "r"
+   }
+  },
+  {
+   "scene": "still",
+   "text": "The people who stayed... are still there.",
+   "gap": 0.7,
+   "hl": {
+    "still": "r",
+    "there.": "r"
+   },
+   "maxp": 0.45
+  },
+  {
+   "scene": "dig",
+   "text": "Eighteen hundred years later, someone opens a bakery oven.",
+   "gap": 0.25,
+   "hl": {
+    "Eighteen": "y",
+    "hundred": "y"
+   }
+  },
+  {
+   "scene": "bread",
+   "text": "The bread... is still inside.",
+   "gap": 0.7,
+   "hl": {
+    "bread...": "y"
+   },
+   "maxp": 0.6
+  },
+  {
+   "scene": "search",
+   "text": "This really happened. Search: Pompeii bread.",
+   "gap": 0.2,
+   "hl": {
+    "Pompeii": "y",
+    "bread.": "y"
+   },
+   "tempo": 1.2
+  },
+  {
+   "scene": "again",
+   "text": "So... where will you be born next?",
+   "gap": 0.12
+  },
+  {
+   "scene": "sub",
+   "text": "Subscribe to find out!",
+   "gap": 0.1,
+   "hl": {
+    "Subscribe": "r"
+   },
+   "tempo": 1.05
+  }
+ ],
+ "youtube": {
+  "title": "You're 10. Pompeii, 79 AD. And Your Dog Won't Stop Barking 🌋😨 #shorts",
+  "description": "Spin the globe. Today you're born in Pompeii, 79 AD, in a bakery under a quiet mountain.\nSearch it: Pompeii bread\n\nYour family in this story is fictional. The disaster and the bread are real.\n\n#history #truestory #pompeii #shorts #scary",
+  "tags": [
+   "history",
+   "true story",
+   "pompeii",
+   "vesuvius",
+   "volcano",
+   "ancient rome",
+   "scary history",
+   "born somewhere else"
+  ],
+  "first_comment": "Would you have stayed or run? 🌋👇"
+ }
+}

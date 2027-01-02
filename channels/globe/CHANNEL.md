@@ -111,3 +111,16 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - voice.py line field `pitch` = semitones up (child voice).
 - ep001 files: scenes.js = cast + sets, scenes2.js = before the flood, scenes3.js = flood, aftermath, colour chapters, shot list; snd.py = waltz that goes wrong + foley.
 - Check list learned here: no hand over a face, nobody cut by the edge after a zoom, sets painted to the bottom of the frame, hugging arms go behind the children's heads.
+
+## Gloomy picture standard (owner 2027-01-02: "make it gloomy - not too much, but gloomier than now"; PERMANENT for new episodes)
+- First line of the episode's `scenes.js`: `window.GLOOM=.6;`. lib.js `gloom()` then mutes colours, pulls bright pictures down to dusk, adds cold shadows and heavy corners; the globe is only slightly toned down; captions stay bright. 1.0 was tested: too dark, faces get lost.
+- Colours may be warm or green, but never clean and sunny. People who glow in the dark keep a light, natural-looking skin (pale green), never dark blue.
+
+## Close framing, emotions, one personal line (from ep003)
+- Close-ups with `cu(person, headX, headY, scale)` (body.js) - the character fills the frame; wide shots only to show the place. Scale is raised automatically so feet are never cut above the frame bottom (`small:1` = off, for groups).
+- Emotions = `EMO` presets (joy, laugh, worry, grief, resolve...), a different one in every shot. `mouth` > 0 = sad, < 0 = smile.
+- A character's own close-up hands = `armTo(person, side, x, y, scale, rot)` with `noL/noR` on the body: one continuous arm. Never a big `hand()` from below the frame plus the body's own arms (= four arms).
+- One personal thing runs through the whole story: ep003 your dog + dad's bread, ep004 best friend + her yellow scarf.
+
+## Episodes
+- ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
