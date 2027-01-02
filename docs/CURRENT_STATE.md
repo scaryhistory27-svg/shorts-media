@@ -1,6 +1,7 @@
 # CURRENT STATE (keep short — loaded at every session start)
 
 - **DAILY AUTOPILOT since 2027-01-02:** follow `channels/globe/AUTOPILOT.md` (scheduled task, about 8 pm Yerevan, runs in the main cloud chat, 2 videos + covers + texts + upload prompt for the owner). State: `channels/globe/log.json`. Next free slots: Jan 5 23:00 and Jan 6 04:00 Yerevan.
+- **NO outside paid/limited services (owner 2027-01-02): no vidIQ, no Metricool, no Windsor. Voice = own `channels/globe/voice_local.py`.**
 - **Channel link (created + set up 2027-01-01):** https://www.youtube.com/@BornSomewhereElseTV
 - **✅ 2027-01-02 UPLOADED + SCHEDULED in YouTube Studio (confirmed in Content by the local session; Yerevan time):** Pompeii Jan 3 23:00 youtube.com/shorts/uHzMD_7vYBI · Radium Jan 4 04:00 youtube.com/shorts/FyuWVUG9VaY · Strasbourg Jan 4 23:00 youtube.com/shorts/pCHs1mX_PoE · Boston Jan 5 04:00 youtube.com/shorts/igfL2ZoQc3Q. Custom cover was rejected for Pompeii, so all 4 use a video frame. First comments = 4 one-time tasks on the owner's PC (Jan 3 23:10, Jan 4 10:00, Jan 4 23:10, Jan 5 10:00). NEXT: two new videos needed by the evening of Jan 5; do not upload these 4 again.
 - **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep002 Strasbourg 1518 is approved ("bomb" = reference format), ep001 Boston 1919 was remade to the same format on 2027-01-02; both are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).

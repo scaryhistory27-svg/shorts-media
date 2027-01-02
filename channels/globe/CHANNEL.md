@@ -134,6 +134,9 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 ## Episodes
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
 
+## Everything is made by ourselves (owner 2027-01-02) - PERMANENT, replaces the vidIQ voice below and above
+No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is `voice_local.py` (free Kokoro + own acting: pitch, intonation, whisper, loudness), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.
+
 ## No repeated stories (owner 2027-01-02: "the most important thing to remember") - PERMANENT
 Every real event is used ONCE. `check_repeat.py <ep>` must print PASS before the voice and before sending (AUTOPILOT.md, step 3).
 
