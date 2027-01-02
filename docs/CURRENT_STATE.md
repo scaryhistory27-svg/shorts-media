@@ -1,5 +1,6 @@
 # CURRENT STATE (keep short — loaded at every session start)
 
+- **Channel link (created + set up 2027-01-01):** https://www.youtube.com/@BornSomewhereElseTV
 - **2027-01-02 UPLOAD REQUESTED (owner):** 4 globe Shorts, 2 on Mon Jan 4 + 2 on Tue Jan 5, 2 PM and 7 PM Eastern. Plan + texts: `channels/globe/UPLOAD_PLAN.md`; files in `videos/globe-*`. Owner PC not reachable from the cloud, so a session on his PC must do it. NOT uploaded yet; remove `videos/globe-*` after the upload is confirmed.
 - **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep002 Strasbourg 1518 is approved ("bomb" = reference format), ep001 Boston 1919 was remade to the same format on 2027-01-02; both are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).
 - **2027-01-02: ep003 Pompeii + ep004 Radium Girls made and sent** in the new GLOOMY look (owner: gloomier, but not too much -> `window.GLOOM=.6`, CHANNEL.md → "Gloomy picture standard") with closer framing, real emotions and one personal line. Waiting for the owner's opinion. vidIQ credits ≈ 32 left until Jan 17 (one voice ≈ 16).
