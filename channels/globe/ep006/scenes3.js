@@ -32,7 +32,7 @@ ask:[[0,'tomask',W]],
 better:[[0,'youans',W]],
 runs:[[0,'wires',W],[4,'skyline',W]],
 sun:[[0,'astro',W],[4,'flash',W]],
-storm:[[0,'cme',W]],
+storm:[[0,'cme',W],[5,'aurora',[540,820,1.18]]],
 today:[[0,'blackout',W]],
 willdo:[[0,'again2',W]],
 search:[[0,'search',[540,860,1.15]],[3,'search',W]]};
