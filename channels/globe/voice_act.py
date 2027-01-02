@@ -44,13 +44,13 @@ def main():
         for k in range(4):
             torch.manual_seed(40+1000*ids[0]+k+(77 if ONLY else 0));x=m.generate(' '.join(T),exaggeration=ex,cfg_weight=.25,temperature=.75)[0].numpy();P=split(x,T) if len(T)>1 else [trim(x)]
             if P is None:continue
-            a=min(q(p,t) for p,t in zip(P,T));f,_=pw.dio(x.astype(np.float64),SR,f0_floor=55,f0_ceil=400);f=f[f>0];md=float(np.median(f)) if len(f) else 83;mv=float(np.std(12*np.log2(f/md))) if len(f) else 0;rate=sum(map(len,P))/SR/sum(len(t.split()) for t in T)
-            sc=a*12+min(mv,8)*.6-(abs(12*np.log2(md/83))*.25 if who=='narrator' else 0)-max(0,rate-.6)*6-max(0,.3-rate)*30
+            a=min(q(p,t) for p,t in zip(P,T));f,_=pw.dio(x.astype(np.float64),SR,f0_floor=55,f0_ceil=400);f=f[f>0];md=float(np.median(f)) if len(f) else 88;mv=float(np.std(12*np.log2(f/md))) if len(f) else 0;rate=sum(map(len,P))/SR/sum(len(t.split()) for t in T)
+            sc=a*12+min(mv,8)*.6-(abs(12*np.log2(md/88))*.25 if who=='narrator' else 0)-max(0,rate-.6)*6-max(0,.3-rate)*30
             if best is None or sc>best[0]:best=(sc,P,a,md,mv)
             if k>=1 and best[2]>=.85 and best[4]>=3.8:break
         return best
     for (who,(ex,db)),ids in J:
-        key=hashlib.md5(json.dumps(['c',who,ex,[say(L[i]) for i in ids]]).encode()).hexdigest()[:10];kf=f'{C}/{ids[0]:02d}.key'
+        key=hashlib.md5(json.dumps(['d',who,ex,[say(L[i]) for i in ids]]).encode()).hexdigest()[:10];kf=f'{C}/{ids[0]:02d}.key'
         if not ONLY and os.path.exists(kf) and open(kf).read()==key and all(os.path.exists(f'{C}/{i:02d}.wav') for i in ids):continue
         if who not in V:m.prepare_conditionals(HERE+'/voices/narrator_low.wav' if who=='narrator' else f'/tmp/voice_refs/{who}.wav',exaggeration=.55);V[who]=m.conds
         m.conds=V[who];b=make(who,ids,ex,db)
