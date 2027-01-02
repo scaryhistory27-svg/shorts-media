@@ -28,7 +28,7 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 
 ## 4. Make both videos
 New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL.md: script -> voice -> voice.py -> timeline.py -> audio.py -> scenes -> render.js -> cover (`--cover`).
-- Voice: `vidiq_daily_credits_claim` (free), `vidiq_balance`. Brian dialogue = 1 credit per 100 characters; a 55-s script is about 10-12. Any single call of 20+ credits is not allowed without the owner.
+- Voice: `vidiq_daily_credits_claim` (free), `vidiq_balance`. The daily claim gave +20 on 2027-01-02. Brian dialogue = 1 credit per 100 characters, so keep each script (with tags) under 1000 characters = 10 credits, 20 for both videos. Any single call of 20+ credits is not allowed without the owner.
 - Not enough credits -> free local Kokoro (`pipeline/tts.py`, am_michael), speed and pauses varied line by line so it does not sound flat. Say in the report clearly which video has the free voice. The renewable credits come back on the 17th.
 - QA: every rule of "Check every video", several passes, on the FINAL file. A video that does not pass is not sent; better 1 good than 2 weak.
 
