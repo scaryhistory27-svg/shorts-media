@@ -2,7 +2,7 @@
 
 - **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep001 Boston 1919 and ep002 Strasbourg 1518 are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).
 - **PERMANENT RULE (owner 2027-01-01: "make animation and physics more realistic and REMEMBER it"):** every globe episode uses the realistic body model from CHANNEL.md → "Realistic body standard". Never go back to stiff bodies, stretching arms or rotated cut-outs.
-- **PERMANENT RULE (owner 2027-01-02):** acted emotional voice = vidIQ Brian + speaking characters, emotional faces, colour mood per chapter, teaser first (CHANNEL.md → "Acted voice + emotion standard").
+- **PERMANENT RULE (owner 2027-01-02):** acted emotional voice = vidIQ Brian + speaking characters, emotional faces, colour mood per chapter, NO teaser - start with the globe (CHANNEL.md → "Acted voice + emotion standard").
 - **PERMANENT RULE (owner 2027-01-01):** check every finished video (`channels/globe/qa.sh <ep>`), fix the errors, check again, only then send.
 - **⛔ PROJECT STOPPED (owner 2027-01-01): "forget these 3 accounts, I'm closing them, they don't work".** Daily autopilot task trig_019AGWEVNZ2pSkvrmwq8VS2V DISABLED (not deleted). Make NO videos and NO Metricool posts for FearFiles / Strange Minute / It's Happening To You unless the owner restarts it. Repo kept as archive.
 _Updated: 2026-12-31 15:35 LA_

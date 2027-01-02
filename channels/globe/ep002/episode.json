@@ -22,16 +22,6 @@
  },
  "lines": [
   {
-   "scene": "tease",
-   "text": "“I can’t stop!”",
-   "gap": 0.12,
-   "hl": {
-    "stop!”": "r"
-   },
-   "tempo": 1.1,
-   "mus_gain": 0.5
-  },
-  {
    "scene": "globe",
    "text": "Where will you be born this time?",
    "gap": 0.12,
@@ -305,7 +295,7 @@
   "first_comment": "Poisoned bread, a curse or fear: what do YOU think it was? 👇"
  },
  "bright_until": [
-  4,
+  3,
   1.068
  ],
  "tempo": 1.1,
