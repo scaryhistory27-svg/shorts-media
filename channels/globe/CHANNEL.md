@@ -133,3 +133,13 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 
 ## Episodes
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
+
+## Publishing rules (owner 2027-01-02: "remember everything you found, we continue at this pace")
+- Publish ONLY through YouTube Studio (Schedule), done by a local session on the owner's PC or by the owner. No Metricool: the owner does not trust it for this channel.
+- Pace: 1-2 Shorts a day, hours apart (default 2 PM and 7 PM New York = 23:00 and 04:00 Yerevan). If quality would drop, make 1. Adjust hours by the channel's own statistics later.
+- Every video must really differ: story, characters, first line, title, description. Our main repetition risk is the globe opening and the ending: vary them from video to video and keep them shorter.
+- Never delete and re-upload a video because of low views; judge after about a week.
+- No bought views/subs, no sub-for-sub, no identical comments under other people's videos. Honest titles, 3-5 hashtags. Only our own picture and properly licensed sound.
+- First comment: cannot be set in Studio while a video is scheduled. It is written and pinned after the release (owner's phone, or a scheduled task in the local session). Always give the text.
+- Each delivery of new videos = ONE prompt for the local session: upload + schedule + first-comment tasks.
+- Low views: look at "viewed vs swiped away" and retention first, then fix the first 2 seconds. YouTube confirms no "shadowban"; its real penalties are for spam, mass-produced near-identical videos and unoriginal content (support.google.com/youtube/answer/2801973).
