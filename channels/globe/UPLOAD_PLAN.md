@@ -1,3 +1,5 @@
+**DONE 2027-01-02: all 4 are uploaded and scheduled. Do not run this plan again (the files were removed from videos/).**
+
 # Upload plan: 4 Shorts to the YouTube channel "Born Somewhere Else"
 
 Task for Claude running on the owner's own Windows computer (Claude desktop app, with the owner's Chrome).
