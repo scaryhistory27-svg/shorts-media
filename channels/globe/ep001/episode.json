@@ -330,5 +330,15 @@
   0.86
  ],
  "tempo": 1.1,
- "mus_gain": 0.5
+ "mus_gain": 0.5,
+ "event": {
+  "name": "Great Molasses Flood",
+  "also": [
+   "Boston Molasses Disaster"
+  ],
+  "place": "Boston",
+  "year": "1919",
+  "kind": "industrial flood",
+  "key_object": "leaking molasses tank"
+ }
 }

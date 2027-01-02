@@ -287,5 +287,16 @@
    "born somewhere else"
   ],
   "first_comment": "Would you have taken this job? ☢️👇"
+ },
+ "event": {
+  "name": "Radium Girls",
+  "also": [
+   "Radium dial painters",
+   "Undark"
+  ],
+  "place": "New Jersey",
+  "year": "1917",
+  "kind": "poisoned workers",
+  "key_object": "glowing paint"
  }
 }

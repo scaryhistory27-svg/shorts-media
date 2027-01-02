@@ -282,5 +282,17 @@
    "born somewhere else"
   ],
   "first_comment": "Would you have stayed or run? 🌋👇"
+ },
+ "event": {
+  "name": "Eruption of Mount Vesuvius",
+  "also": [
+   "Pompeii",
+   "Pompeii bread",
+   "Herculaneum"
+  ],
+  "place": "Pompeii",
+  "year": "79 AD",
+  "kind": "volcano",
+  "key_object": "bread and the dog"
  }
 }

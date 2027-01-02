@@ -2,7 +2,7 @@
 
 ## ACTIVE PROJECT: "Born Somewhere Else" (owner 2027-01-01)
 - The 3 old channels below are STOPPED. Current work = `channels/globe`; its rules are in `channels/globe/CHANNEL.md` and win over everything below.
-- Daily autopilot (2 videos every evening, a new chat each time): `channels/globe/AUTOPILOT.md`; finished videos and slots: `channels/globe/log.json`.
+- Daily autopilot (2 videos every evening; stories must NEVER repeat: `check_repeat.py`): `channels/globe/AUTOPILOT.md`; finished videos and slots: `channels/globe/log.json`.
 - Permanent owner rule: realistic animation and physics in every episode (CHANNEL.md → "Realistic body standard").
 - Permanent owner rule: check EVERY finished video and fix the errors before sending it (CHANNEL.md → "Check every video").
 

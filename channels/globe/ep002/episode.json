@@ -299,5 +299,16 @@
   1.068
  ],
  "tempo": 1.1,
- "mus_gain": 0.5
+ "mus_gain": 0.5,
+ "event": {
+  "name": "Dancing Plague of 1518",
+  "also": [
+   "Dance Epidemic",
+   "Frau Troffea"
+  ],
+  "place": "Strasbourg",
+  "year": "1518",
+  "kind": "mass hysteria",
+  "key_object": "red shoes"
+ }
 }

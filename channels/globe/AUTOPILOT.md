@@ -1,4 +1,5 @@
 # Daily autopilot: "Born Somewhere Else" (owner 2027-01-02)
+Runs as a scheduled task about 19:43 Yerevan in the owner's main cloud chat (it has vidIQ; a fresh chat would start without connectors and repository).
 Owner: "Every day generate 2 videos, about 8 pm. Remember everything I told you. Analyse the whole channel: what, where, when, why. Decide which video to make so it takes off and when to post it. Send me both videos, the covers, the descriptions, and at the very end a prompt I can send to a new chat so it uploads them."
 Work alone, ask nothing. Speak Russian to the owner, simply. CHANNEL.md holds ALL creative rules: read it completely first. The old channels' autopilot in CLAUDE.md is inactive.
 
@@ -16,6 +17,8 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 
 ## 3. Decide
 - Topic: WebSearch for anniversaries and news of the coming week + what is popular in history Shorts. Score 5 candidates 1-10: danger that hits an ordinary person, one strange visual nobody has seen, known or easy to google, US interest, twist, drawable. Never repeat an event from log.json. The two videos of a day must differ in era, country, kind of event and mood.
+- **NO REPEATS (owner 2027-01-02: "the most important thing: remember what you created, so that stories never repeat"):** before writing, read the list of made stories (log.json + every epNNN/episode.json `event`). Same event, same place, same main object, same first comment or same script lines = forbidden forever, also under another name or from another person's view. The same kind of event (volcano, flood, mass hysteria, poisoning...) not within 3 videos. Also new: characters, opening cities, twist, title pattern. The old channels' stories are not to be retold either (series/log.json, channels/strange-minute/log.json, channels/detective/log.json).
+  Fill `event` {name, also[], place, year, kind, key_object} in episode.json, then `python3 channels/globe/check_repeat.py epNNN` must print PASS twice: BEFORE the voice is bought and before sending. For the day's second video the first one counts too. Commit episode.json of every video at once: it is the memory.
 - Facts: at least 2 good sources for every claim; list them in episode.json `sources`. Real victims with respect, no gore, no real child's name.
 - Hours: default 23:00 and 04:00 Yerevan (2 PM and 7 PM New York). Use the next free slots after the last one in log.json, always at least 20 h from now so the owner has time to upload. Change hours only when about 10 videos show a clear difference; test one new hour at a time (the old channels did well at 04:00-09:30 Yerevan).
 
@@ -34,7 +37,7 @@ New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL
 
 ## 5. Host and save
 - `bash channels/globe/publish_media.sh channels/globe/epNNN/out/final.mp4:globe-epNNN.mp4 channels/globe/epNNN/out/cover.jpg:globe-epNNN-cover.jpg ...`; check every URL answers 200 with the right size. Never commit videos to main.
-- log.json (state `made`, slot), CHANNEL.md "Episodes", CURRENT_STATE.md, RESEARCH_NOTES.md (dated analysis). Commit as in CLAUDE.md, push to main, remote == HEAD. The next run is a NEW chat and knows only the repository. No personal data: the repository is public.
+- log.json (state `made`, slot), CHANNEL.md "Episodes", CURRENT_STATE.md, RESEARCH_NOTES.md (dated analysis). Commit as in CLAUDE.md, push to main, remote == HEAD. Treat the repository as the only memory: the chat gets compacted. No personal data: the repository is public.
 
 ## 6. Message to the owner (Russian, in this order)
 1. Short analysis: numbers, what took off and why, what was decided for today. Honest when there is no data.

@@ -134,6 +134,9 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 ## Episodes
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
 
+## No repeated stories (owner 2027-01-02: "the most important thing to remember") - PERMANENT
+Every real event is used ONCE. `check_repeat.py <ep>` must print PASS before the voice and before sending (AUTOPILOT.md, step 3).
+
 ## Publishing rules (owner 2027-01-02: "remember everything you found, we continue at this pace")
 - Publish ONLY through YouTube Studio (Schedule), done by a local session on the owner's PC or by the owner. No Metricool: the owner does not trust it for this channel.
 - Pace: 1-2 Shorts a day, hours apart (default 2 PM and 7 PM New York = 23:00 and 04:00 Yerevan). If quality would drop, make 1. Adjust hours by the channel's own statistics later.
