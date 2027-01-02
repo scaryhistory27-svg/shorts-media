@@ -1,4 +1,5 @@
-"""python3 channels/globe/voice.py <ep_dir>  -> build/lNN.wav + durs.json + align.json from ONE acted voice file (run instead of tts.py, before timeline.py)
+"""episode.json "dyn":1 keeps the loudness of the acting (voice_act.py).
+python3 channels/globe/voice.py <ep_dir>  -> build/lNN.wav + durs.json + align.json from ONE acted voice file (run instead of tts.py, before timeline.py)
 <ep>/voice/v.mp3 + <ep>/voice/turns.json (list of {startSeconds,durationSeconds}, one turn per line of episode.json) come from vidIQ vidiq_voiceover_generate(dialogue).
 Line field pitch = semitones up (child voices). Line field maxp = longest pause kept between phrases (default .24 s). Words are timed inside the real phrases (split at pauses), not guessed over the whole line."""
 import json,sys,re,subprocess,numpy as np,soundfile as sf
@@ -37,7 +38,7 @@ for i,(t,l) in enumerate(zip(T,L)):
     if TP!=1:
         sf.write(V+'/_t.wav',o,SR);subprocess.run(['ffmpeg','-v','error','-y','-i',V+'/_t.wav','-af','atempo=%g'%TP,'-ar',str(SR),V+'/_u.wav'],check=True);o,_=sf.read(V+'/_u.wav');wt=[w/TP for w in wt]
     # bring lines closer together in loudness but keep whispers quieter than shouts
-    r=20*np.log10(np.sqrt((o[np.abs(o)>.01]**2).mean()) if (np.abs(o)>.01).any() else 1e-3);o=o*10**(((-20-r)*.6)/20);o=np.tanh(o*1.0)
+    r=20*np.log10(np.sqrt((o[np.abs(o)>.01]**2).mean()) if (np.abs(o)>.01).any() else 1e-3);o=o*(1 if EP.get('dyn') else 10**(((-20-r)*.6)/20));o=np.tanh(o*1.0)
     sf.write(f'{B}/l{i:02d}.wav',o,SR);durs.append(len(o)/SR);AL.append(wt);print(i,round(len(o)/SR,2),l['scene'],l['text'],wt)
 json.dump([[round(float(min(1,np.sqrt((sf.read(f'{B}/l{i:02d}.wav')[0][int(k*SR/30):int((k+1.6)*SR/30)]**2).mean())*6)),2) for k in range(int(d*30))] for i,d in enumerate(durs)],open(B+'/mouth.json','w'))   # loudness per video frame = mouth opening
 json.dump(durs,open(B+'/durs.json','w'));json.dump(AL,open(B+'/align.json','w'));print('sum',sum(durs))

@@ -140,6 +140,11 @@ for i,s in enumerate(segs):
     a,sr=sf.read(f'{B}/l{i:02d}.wav');a=resample_poly(a,147,80) if sr==24000 else a;j=int(s['s']*SR);vt[j:j+len(a)]+=a[:N-j]
 ir=load('room_hall');fx=fx+.22*fftconvolve(fx,ir/np.sqrt((ir**2).sum()))[:N]
 vt/=np.abs(vt).max();ve=fftconvolve(np.abs(vt),np.ones(int(.2*SR))/(.2*SR),'same');ve=np.clip(ve/ve.max()*3,0,1)
+if ep.get('dyn'):   # acted voice: music and effects step back further under quiet lines, so a whisper is heard
+    q=np.ones(N)
+    for i,s_ in enumerate(segs):
+        j,e_=int(s_['s']*SR),min(N,int(s_['s']*SR)+int(sf.info(f'{B}/l{i:02d}.wav').duration*SR));x_=vt[j:e_];x_=x_[np.abs(x_)>.004];q[j:e_]=np.clip((np.sqrt((x_**2).mean()) if len(x_) else .1)/.16,.3,1)
+    w_=int(.25*SR);q=np.convolve(np.pad(q,w_,'edge')[::100],np.ones(2*w_//100)/(2*w_//100),'same');q=np.interp(np.arange(N),np.arange(len(q))*100-w_,q);ve=np.clip(ve*2.5,0,1);fx,amb,mus=[z_*(q if z_.ndim==1 else q[:,None]) for z_ in(fx,amb,mus)]
 mix=vt*.95+np.tanh(fx)*ep.get('fx_gain',.42)*(1-.78*ve)+np.tanh(amb)*ep.get('amb_gain',.30)*(1-.72*ve)+mus*ep.get('mus_gain',.40)*(1-.72*ve)
 mix=mix[:int(TOT*SR)];k=int(.5*SR);mix[-k:]*=np.linspace(1,0,k);mix/=np.abs(mix).max()/.95;sf.write(f'{B}/mix.wav',mix.astype(np.float32),SR)
 lu=lambda p:float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-nostats','-i',p,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])

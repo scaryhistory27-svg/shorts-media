@@ -4,7 +4,7 @@ Owner: "Every day generate 2 videos, about 8 pm. Remember everything I told you.
 Work alone, ask nothing. Speak Russian to the owner, simply. CHANNEL.md holds ALL creative rules: read it completely first. The old channels' autopilot in CLAUDE.md is inactive.
 
 ## 1. Start
-`git pull --ff-only`; read CHANNEL.md, log.json, docs/CURRENT_STATE.md, the last entries of docs/RESEARCH_NOTES.md. Install what is missing: `bash setup.sh`, apt `fluidsynth fluid-soundfont-gm`, pip `mido pyworld sherpa-onnx`; speech-recognition model: see the head of check_voice.py (unpack into /tmp/asr).
+`git pull --ff-only`; read CHANNEL.md, log.json, docs/CURRENT_STATE.md, the last entries of docs/RESEARCH_NOTES.md. Install what is missing: `bash setup.sh`, apt `fluidsynth fluid-soundfont-gm`, `bash channels/globe/setup_voice.sh`.
 Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 **Backlog brake:** if 4 or more videos in log.json are in state `made` and still not confirmed as uploaded, make nothing new: remind the owner and repeat the upload prompt with fresh slots.
 
@@ -31,7 +31,9 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 
 ## 4. Make both videos
 New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL.md: script -> voice -> voice.py -> timeline.py -> audio.py -> scenes -> render.js -> cover (`--cover`).
-- **Voice = our own, free (owner 2027-01-02: "don't spend other apps and limits, make the voice yourself, I don't want to pay for other plugins").** Give every line `who` and `emo` (or `emos` per phrase) in episode.json, then `voice_local.py <ep>` -> `check_voice.py <ep>` (speech recognition; rewrite, respell with `say` or change `emo` where words are unclear; one-word lines and numbers may be false alarms) -> voice.py. Strong contrast between neighbouring lines (excited -> hush -> dread), 3-5 lines spoken by characters, real silence after the scary line. No vidIQ, no other paid or limited service anywhere in the run; WebSearch is fine.
+- **Voice = our own, free and EMOTIONAL (owner 2027-01-02: "don't spend other apps and limits"; then "too cold: sometimes it should go quiet, sometimes loud").** Chatterbox (MIT, runs here): `bash setup_voice.sh` once per container. episode.json `"dyn":1`; each line gets `who`, `emo` and, where it helps, `say` = the same words written with feeling ("No... no! Mom!"). Then, in the background, `bash voice_act.sh <ep>` (12-16 minutes, several takes per line, best one wins) -> `check_voice.py <ep>` -> bad lines again: `bash voice_act.sh <ep> "7,12"` -> voice.py.
+  Dramatic curve: whisper/hush right next to shout/panic/excited, never 3 lines in a row with the same emotion, 3-5 lines spoken by characters, real silence after the scary line. The music and effects step back under whispers. Fallback only if Chatterbox cannot be installed: `voice_local.py` (colder), and say so.
+  No vidIQ, no other paid or limited service anywhere in the run; WebSearch is fine.
 - QA: every rule of "Check every video", several passes, on the FINAL file. A video that does not pass is not sent; better 1 good than 2 weak.
 
 ## 5. Host and save

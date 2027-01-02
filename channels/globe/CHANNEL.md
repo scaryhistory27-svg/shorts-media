@@ -2,6 +2,20 @@
 
 Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange Minute, It's Happening To You) are closed.
 
+## HOW WE MAKE EVERY VIDEO (owner 2027-01-02: "remember everything we do, so the next videos are made exactly the same way") - PERMANENT
+This list is the current standard. Where older sections below differ, this list wins.
+1. Real event, never used before (`check_repeat.py` PASS), facts from 2+ sources, second person, one personal thing through the story.
+2. Opening: colourful globe with voice and pin, short, different every time; then the picture goes gloomy (`GLOOM=.6`). No teaser.
+3. New cast, new sets, new sounds every time; same drawing style, red item for "you".
+4. Body, physics, moving world: "Realistic body standard" + "Moving world standard" (the floor passes under the feet, nobody slides, things fall and bounce).
+5. Voice: own free EMOTIONAL voice (`voice_act.sh`, `"dyn":1`). The owner rejected a flat, cold voice: whisper, fear, crying, anger, shouting must be heard; loud and quiet lines alternate; slow on sad and scary lines. Every spoken line has at least 3 words ("Maybe in Paris?", not "Paris?": single words come out broken). Characters have their own voices.
+6. Music and effects from audio.py, new per episode; they step back under whispers (automatic with `"dyn":1`).
+7. Ending: "This really happened. Search: ..." + subscribe; short.
+8. Check the final file several times (qa.sh, motion.py, check_voice.py), fix, check again, only then send.
+9. Everything made by ourselves: no paid or limited services. Upload only through YouTube Studio on the owner's computer with one ready prompt.
+10. To the owner: Russian, simple words; video + cover + title + description + tags + first comment + time; the upload prompt last.
+Any new wish of the owner goes into this list the same day.
+
 ## Confirmed by the owner
 - Language: English. **Market: USA** (owner 2027-01-01) — country United States, US English, US evening posting, US-relevant hooks. Branding + setup: branding/SETUP.md.
 - Opening: "Where will you be born this time?" — a spinning globe, a marker jumps across countries, then stops on PLACE · YEAR.
@@ -135,7 +149,7 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
 
 ## Everything is made by ourselves (owner 2027-01-02) - PERMANENT, replaces the vidIQ voice below and above
-No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is `voice_local.py` (free Kokoro + own acting: pitch, intonation, whisper, loudness), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.
+No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is `voice_act.sh` (free Chatterbox model on our own machine, several takes per line; whisper quiet, scream loud; owner found the Kokoro voice too cold), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.
 
 ## No repeated stories (owner 2027-01-02: "the most important thing to remember") - PERMANENT
 Every real event is used ONCE. `check_repeat.py <ep>` must print PASS before the voice and before sending (AUTOPILOT.md, step 3).
