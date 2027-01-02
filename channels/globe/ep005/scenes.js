@@ -1,4 +1,4 @@
-window.GLOOM=.6;
+window.GLOOM=.5;
 // ep005 Centralia 1981, the town on fire underground - cast and sets. Body model + kit: ../body.js
 (()=>{const{x,INK,TAU,clamp,lerp,ease,rnd,P,E,D,L,T,dot,soft,rect,glow,grade,at,limb,bricks,win}=G,{HAT,person,fill,puffs,SKY,air}=ST;
 const RED='#cc3a2c';
@@ -33,5 +33,5 @@ const grass=(y,M,c1='#7f8f4e',c2='#4a5634')=>{const g=x.createLinearGradient(0,y
 // cut through the ground: burning seam
 const ember=(t,pts,w,k=1)=>{for(const[W,C]of[[w+26,'#1a1214'],[w,'#4a1a10'],[w*.62,'#d8481c'],[w*.26,'#ffc04a']]){x.strokeStyle=C;x.lineWidth=W;x.lineCap=x.lineJoin='round';x.beginPath();x.moveTo(...pts[0]);for(let i=1;i<pts.length-1;i++)x.quadraticCurveTo(...pts[i],(pts[i][0]+pts[i+1][0])/2,(pts[i][1]+pts[i+1][1])/2);x.lineTo(...pts[pts.length-1]);x.stroke()}for(let i=0;i<pts.length-1;i++)for(let j=0;j<4;j++){const u=(j+.5)/4,q=G.hash(i*5+j,4);D(E(lerp(pts[i][0],pts[i+1][0],u),lerp(pts[i][1],pts[i+1][1],u)+(q-.5)*w*.8,w*(.1+.1*q),w*(.08+.07*q),7),q>.5?'#2a1614':'#e8642a',{lw:4,j:5})}pts.forEach(([a,b],i)=>{glow(a,b,w*3.1,'255,110,30',k*(.34+.12*Math.sin(t*3+i*1.7)));for(let j=0;j<3;j++){const u=(t*.7+j/3+i*.21)%1;dot(a+(G.hash(i,j)-.5)*w*2+Math.sin(t*2+j)*10,b-u*w*1.8,4.5*(1-u)+1,`rgba(255,${180-80*u},60,${1-u})`)}})};
 const earthW=(y,c='#4a382e')=>{D(rect(-900,y,2900,2600),c,{lw:10});const r=rnd(7);for(let i=0;i<60;i++)D(E(r()*1300-110,y+60+r()*1500,10+r()*28,8+r()*16),['#5f4a3c','#382a24','#6a5546'][i%3],{lw:4})};
-const cold=(a=.3)=>{grade('#bcc6d8','#dfe0e2','#a8aab8');glow(260,240,1300,'210,225,255',a,'overlay')},warm=(a=.5)=>{grade('#dedede','#f6ecdc','#d2c6b8');glow(880,300,1300,'255,205,130',a,'overlay')},hot=(a=.7)=>{grade('#9a94a8','#d8ccc4','#ffffff');glow(540,1750,1300,'255,110,40',a,'overlay')};
+const cold=(a=.3)=>{grade('#d8d2cc','#f0e8dc','#c0b6b2');glow(260,240,1300,'255,226,180',a,'overlay')},warm=(a=.5)=>{grade('#dedede','#f6ecdc','#d2c6b8');glow(880,300,1300,'255,205,130',a,'overlay')},hot=(a=.7)=>{grade('#9a94a8','#d8ccc4','#ffffff');glow(540,1750,1300,'255,110,40',a,'overlay')};
 Object.assign(ST,{you,youD,gran,cuz,gas,insp,folk,steam,puff,flakes,house,row,snowG,grass,ember,earthW,cold,warm,hot,HC,RED,sY})})();

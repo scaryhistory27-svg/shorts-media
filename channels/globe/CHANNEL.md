@@ -5,13 +5,14 @@ Status: CONCEPT — no channel, no uploads yet. Old channels (FearFiles, Strange
 ## HOW WE MAKE EVERY VIDEO (owner 2027-01-02: "remember everything we do, so the next videos are made exactly the same way") - PERMANENT
 This list is the current standard. Where older sections below differ, this list wins.
 1. Real event, never used before (`check_repeat.py` PASS), facts from 2+ sources, second person, one personal thing through the story.
-2. Opening: colourful globe with voice and pin, short, different every time; then the picture goes gloomy (`GLOOM=.6`). No teaser.
+2. **Opening: ALWAYS exactly like videos 1-4 (owner 2027-01-02: he rejected the first ep005/ep006 with "the start is not right, the voice is not right, everything is not right, make it like the first ones").** Blue sunny sky, cartoon globe, the line "Where will you be born this time?", then TWO cities as questions ("Cairo?" "London?"), then "Place. Year." as its own line (`land`), then the gloom. Only the cities change. No other first line, no pink or teal sky, no single city.
+   Then GLOOM .5-.6 with WARM skies and light (sunset orange, lamp light), not grey-blue. Never name an episode scene `globe, city, land, again, sub`: it replaces the globe's own scene (ep006 showed a dark city at 2 s because of this).
 3. New cast, new sets, new sounds every time; same drawing style, red item for "you".
 4. Body, physics, moving world: "Realistic body standard" + "Moving world standard" (the floor passes under the feet, nobody slides, things fall and bounce).
-5. Voice: **the owner CHOSE "voice 2" (2027-01-02): deep calm storyteller. Use it in every video, do not change it.** It is free and local: `bash voice_act.sh <ep>` (fixed reference `voices/narrator.wav`, synthetic). He rejected the cold Kokoro voice and the over-acted one (whisper effect, shouting, stretched words), so feelings stay natural: slightly softer on sad and scary lines, slightly livelier on happy and dramatic ones. 2-3 lines are read in one go. Every spoken line has at least 3 words. Character lines are allowed, few. Never clone the voice of videos 1-4.
+5. Voice: **the owner CHOSE "voice 2" (2027-01-02): deep calm storyteller. Use it in every video, do not change it.** It is free and local: `bash voice_act.sh <ep>` (fixed reference `voices/narrator.wav`, synthetic). He rejected the cold Kokoro voice and the over-acted one (whisper effect, shouting, stretched words), so feelings stay natural: slightly softer on sad and scary lines, slightly livelier on happy and dramatic ones. Delivery target = videos 1-4: 3.1-3.6 words per second of speech, wide intonation, clear highs (2-8 kHz about -12 dB); voice_mix.py does this automatically (calm pace, wider intonation, highs). 2-3 lines are read in one go. Every spoken line has at least 3 words. Character lines are allowed, few. Never clone the voice of videos 1-4.
 6. Music and effects from audio.py, new per episode; they step back under the quiet lines (automatic with `"dyn":1`).
 7. Ending: "This really happened. Search: ..." + subscribe; short.
-8. Check the final file several times (qa.sh, motion.py, check_voice.py), fix, check again, only then send.
+8. Check the final file several times (qa.sh, motion.py, check_voice.py), fix, check again. **Then compare it side by side with ep003/ep004: first 6 seconds, voice pace and clarity (`compare.py`), brightness, warmth, emotions. Send only when it matches.**
 9. Everything made by ourselves: no paid or limited services. Upload only through YouTube Studio on the owner's computer with one ready prompt.
 10. To the owner: Russian, simple words; video + cover + title + description + tags + first comment + time; the upload prompt last.
 Any new wish of the owner goes into this list the same day.
@@ -147,7 +148,7 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 
 ## Episodes
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
-- ep005 Centralia 1981 (55 s), ep006 Carrington Event / Portland, Maine 1859 (52 s), made 2027-01-02: first two with voice 2 and the short format. Format to keep: 22-23 lines, ONE extra city, new sky colours of the globe per video (`globe.json` "sky"), story starts at 5.4-5.7 s, 34-36 shots of about 1.4 s, ending after the search about 5 s.
+- ep005 Centralia 1981 (55 s), ep006 Carrington Event / Portland, Maine 1859 (52 s), made 2027-01-02 with voice 2. The first versions (hurried muffled voice, other opening, 1 city, cold grey light) were REJECTED by the owner and remade to the standard of videos 1-4. About 1.4-2 s per shot.
 - After `voice_act.sh` run `bash build_audio.sh <ep>` (voice.py + timeline + audio + loudness in one step). The "land" line (place + year) is always recorded alone, because a split inside one take once put the year into the next line; check_voice.py shows it ("heard" must contain the year).
 - A hand or a tool must be visible doing the work (the dipstick really goes into the tank, a vegetable really is in the hand): look at the enlarged still, not only the small sheet.
 

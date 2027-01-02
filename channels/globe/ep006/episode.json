@@ -11,10 +11,10 @@
  "sfx_level": 0.3,
  "stamp": "",
  "bright_until": [
-  2,
-  1.55
+  3,
+  1.1
  ],
- "tempo": 1.06,
+ "tempo": 1,
  "dyn": 1,
  "mus_gain": 0.5,
  "episode": 6,
@@ -30,33 +30,43 @@
  "lines": [
   {
    "scene": "globe",
-   "text": "One more spin. Who are you this time?",
-   "gap": 0.08,
+   "text": "Where will you be born this time?",
+   "gap": 0.1,
    "emo": "curious",
-   "maxp": 0.13
+   "maxp": 0.2
   },
   {
    "scene": "city",
-   "text": "Someone in Seoul?",
-   "gap": 0.08,
-   "emo": "happy",
+   "text": "Beijing?",
+   "gap": 0.14,
+   "emo": "curious",
+   "maxp": 0.2,
    "hl": {
-    "Seoul?": "y"
-   },
-   "maxp": 0.13
+    "Beijing?": "y"
+   }
+  },
+  {
+   "scene": "city",
+   "text": "Istanbul?",
+   "gap": 0.14,
+   "emo": "curious",
+   "maxp": 0.2,
+   "hl": {
+    "Istanbul?": "y"
+   }
   },
   {
    "scene": "land",
-   "text": "No. Portland, Maine. 1859.",
-   "gap": 0.08,
+   "text": "Portland, Maine. 1859.",
+   "gap": 0.25,
    "emo": "calm",
-   "say": "No. Portland, Maine. Eighteen fifty-nine.",
-   "maxp": 0.13
+   "say": "Portland, Maine. Eighteen fifty-nine.",
+   "maxp": 0.24
   },
   {
    "scene": "you",
    "text": "You’re twenty. You talk to people by wire.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "warm",
    "hl": {
     "wire.": "y"
@@ -65,7 +75,7 @@
   {
    "scene": "tom",
    "text": "Every night, Tom answers from Boston. You’ve never met.",
-   "gap": 0.3,
+   "gap": 0.36,
    "emo": "warm",
    "hl": {
     "never": "y"
@@ -74,7 +84,7 @@
   {
    "scene": "sky",
    "text": "Tonight, the sky turns blood red.",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "tense",
    "hl": {
     "blood": "r",
@@ -84,7 +94,7 @@
   {
    "scene": "birds",
    "text": "At midnight, the birds start singing.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "curious",
    "hl": {
     "singing.": "y"
@@ -93,7 +103,7 @@
   {
    "scene": "read",
    "text": "You can read a newspaper. Without a lamp.",
-   "gap": 0.3,
+   "gap": 0.36,
    "emo": "curious",
    "hl": {
     "Without": "y"
@@ -102,7 +112,7 @@
   {
    "scene": "wakes",
    "text": "Then your machine wakes up by itself.",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "dread",
    "hl": {
     "itself.": "r"
@@ -111,7 +121,7 @@
   {
    "scene": "spark",
    "text": "Sparks jump out. The paper catches fire.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "panic",
    "hl": {
     "Sparks": "y",
@@ -121,7 +131,7 @@
   {
    "scene": "touch",
    "text": "“Don’t touch that wire!”",
-   "gap": 0.3,
+   "gap": 0.36,
    "emo": "shout",
    "who": "boss",
    "hl": {
@@ -131,7 +141,7 @@
   {
    "scene": "unplug",
    "text": "So you unplug the battery. The line is dead.",
-   "gap": 0.7,
+   "gap": 0.84,
    "emo": "tense",
    "hl": {
     "dead.": "r"
@@ -141,7 +151,7 @@
   {
    "scene": "click",
    "text": "Click... click. Tom is still talking.",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "dread",
    "hl": {
     "still": "r"
@@ -151,14 +161,14 @@
   {
    "scene": "ask",
    "text": "“How do you receive my writing?”",
-   "gap": 0.2,
+   "gap": 0.28,
    "emo": "calm",
    "who": "man"
   },
   {
    "scene": "better",
    "text": "“Better than with our batteries on.”",
-   "gap": 0.45,
+   "gap": 0.54,
    "emo": "calm",
    "who": "woman",
    "hl": {
@@ -168,7 +178,7 @@
   {
    "scene": "runs",
    "text": "Your words are running... on the sky.",
-   "gap": 0.45,
+   "gap": 0.54,
    "emo": "dread",
    "hl": {
     "sky.": "r"
@@ -178,7 +188,7 @@
   {
    "scene": "sun",
    "text": "That morning, an astronomer saw the sun flash.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "curious",
    "hl": {
     "sun": "y",
@@ -188,7 +198,7 @@
   {
    "scene": "storm",
    "text": "It threw the strongest storm on record at us.",
-   "gap": 0.3,
+   "gap": 0.36,
    "emo": "excited",
    "hl": {
     "strongest": "r"
@@ -197,7 +207,7 @@
   {
    "scene": "today",
    "text": "Today, it could black out millions of homes.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "tense",
    "hl": {
     "millions": "r"
@@ -206,7 +216,7 @@
   {
    "scene": "willdo",
    "text": "And one day, the sun will do it again.",
-   "gap": 0.5,
+   "gap": 0.6,
    "emo": "dread",
    "hl": {
     "again.": "r"
@@ -215,7 +225,7 @@
   {
    "scene": "search",
    "text": "This really happened. Search: Carrington Event.",
-   "gap": 0.15,
+   "gap": 0.28,
    "emo": "calm",
    "hl": {
     "Carrington": "y",

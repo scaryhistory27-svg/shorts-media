@@ -1,4 +1,4 @@
-window.GLOOM=.6;
+window.GLOOM=.5;
 // ep006 Carrington Event 1859, telegraph without a battery - cast, devices, sky. Body model + kit: ../body.js
 (()=>{const{x,INK,TAU,clamp,lerp,ease,rnd,P,E,D,L,T,dot,soft,rect,glow,grade,at,bricks,win}=G,{HAT,person,fill,SKY,air}=ST;
 const RED='#c8323c';
@@ -35,5 +35,5 @@ const oil=(a,b,t,on=1)=>{D([[a-60,b],[a+60,b],[a+40,b-40],[a-40,b-40]],'#c8a04a'
 const town=(y,c='#2a1a2c')=>{for(let i=0;i<9;i++){const w=120+(i*37)%60,h=150+(i*53)%130,a=-60+i*130;D([[a,y],[a,y-h],[a+w/2,y-h-62],[a+w,y-h],[a+w,y]],['#4a3a4c','#5a4450','#3f3a52'][i%3],{lw:8});win(a+w*.2,y-h*.75,w*.24,h*.26,i%3!==0);win(a+w*.58,y-h*.75,w*.24,h*.26,i%2)}D([[300,y],[318,y-420],[382,y-420],[400,y]],'#d8cfc8',{lw:8});D(rect(312,y-470,76,52),'#ffd98a',{lw:7});D([[300,y-470],[350,y-530],[400,y-470]],'#8a3a34',{lw:7})};
 const pole=(a,y,h,s=1)=>{D([[a-11*s,y],[a+11*s,y],[a+8*s,y-h],[a-8*s,y-h]],'#4a342a',{lw:7*s});for(const q of[.05,.16]){D(rect(a-90*s,y-h*(1-q),180*s,15*s),'#4a342a',{lw:6*s});for(const k of[-78,-30,30,78])D(E(a+k*s,y-h*(1-q)-9*s,10*s,12*s,12),'#8fc4c8',{lw:4*s})}};
 const paper=(a,b,w,h,r,f)=>{x.save();x.translate(a,b);x.rotate(r);D(rect(-w/2,-h/2,w,h),'#efe6cf',{lw:10});f&&f();x.restore()};
-const cold=(a=.3)=>{grade('#bcc6d8','#dfe0e2','#a8aab8');glow(260,240,1300,'200,215,255',a,'overlay')},warm=(a=.5)=>{grade('#dedede','#f6ecdc','#d2c6b8');glow(260,1000,1300,'255,195,110',a,'overlay')},hot=(a=.5)=>{grade('#f0c8c8','#e8d2d0','#a89aa8');glow(560,200,1400,'255,60,50',a,'overlay')};
+const cold=(a=.3)=>{grade('#d8d2cc','#f0e8dc','#c0b6b2');glow(260,240,1300,'255,226,180',a,'overlay')},warm=(a=.5)=>{grade('#dedede','#f6ecdc','#d2c6b8');glow(260,1000,1300,'255,195,110',a,'overlay')},hot=(a=.5)=>{grade('#f0c8c8','#e8d2d0','#a89aa8');glow(560,200,1400,'255,60,50',a,'overlay')};
 Object.assign(ST,{you,tom,boss,astro,folk,aurora,redSky,spark,key,jar,tape,morse,office,desk,oil,town,pole,paper,cold,warm,hot,RED,setT})})();

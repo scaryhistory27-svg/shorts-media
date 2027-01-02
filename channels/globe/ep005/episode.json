@@ -11,10 +11,10 @@
  "sfx_level": 0.3,
  "stamp": "",
  "bright_until": [
-  2,
-  1.55
+  3,
+  1.1
  ],
- "tempo": 1.06,
+ "tempo": 1,
  "dyn": 1,
  "mus_gain": 0.5,
  "episode": 5,
@@ -30,33 +30,43 @@
  "lines": [
   {
    "scene": "globe",
-   "text": "Spin the globe. Where do you wake up today?",
-   "gap": 0.08,
+   "text": "Where will you be born this time?",
+   "gap": 0.1,
    "emo": "curious",
-   "maxp": 0.13
+   "maxp": 0.2
   },
   {
    "scene": "city",
-   "text": "Maybe in Cairo?",
-   "gap": 0.08,
-   "emo": "happy",
+   "text": "Cairo?",
+   "gap": 0.14,
+   "emo": "curious",
+   "maxp": 0.2,
    "hl": {
     "Cairo?": "y"
-   },
-   "maxp": 0.13
+   }
+  },
+  {
+   "scene": "city",
+   "text": "London?",
+   "gap": 0.14,
+   "emo": "curious",
+   "maxp": 0.2,
+   "hl": {
+    "London?": "y"
+   }
   },
   {
    "scene": "land",
-   "text": "No. Pennsylvania. 1981.",
-   "gap": 0.08,
+   "text": "Pennsylvania. 1981.",
+   "gap": 0.25,
    "emo": "calm",
-   "say": "No. Pennsylvania. Nineteen eighty-one.",
-   "maxp": 0.13
+   "say": "Pennsylvania. Nineteen eighty-one.",
+   "maxp": 0.24
   },
   {
    "scene": "you",
    "text": "You’re twelve. Grandma knits you a red hat.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "warm",
    "hl": {
     "red": "r",
@@ -66,7 +76,7 @@
   {
    "scene": "snow",
    "text": "Snow covers the whole town. But not her yard.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "curious",
    "hl": {
     "not": "y"
@@ -75,7 +85,7 @@
   {
    "scene": "veg",
    "text": "Her vegetables grow all winter.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "happy",
    "hl": {
     "winter.": "y"
@@ -84,14 +94,14 @@
   {
    "scene": "lucky",
    "text": "“Aren’t we lucky, dear?”",
-   "gap": 0.4,
+   "gap": 0.48,
    "emo": "warm",
    "who": "oldwoman"
   },
   {
    "scene": "coal",
    "text": "No. Under your street, coal is on fire.",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "tense",
    "hl": {
     "fire.": "r"
@@ -101,7 +111,7 @@
   {
    "scene": "gas",
    "text": "At the gas station, the fuel is 172 degrees.",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "tense",
    "say": "At the gas station, the fuel is a hundred and seventy-two degrees.",
    "hl": {
@@ -111,7 +121,7 @@
   {
    "scene": "val",
    "text": "Valentine’s Day. You see smoke in the grass.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "curious",
    "hl": {
     "smoke": "y"
@@ -120,7 +130,7 @@
   {
    "scene": "open",
    "text": "You step closer. And the ground opens.",
-   "gap": 0.75,
+   "gap": 0.9,
    "emo": "dread",
    "hl": {
     "opens.": "r"
@@ -130,7 +140,7 @@
   {
    "scene": "root",
    "text": "You grab a tree root. Below you... 150 feet.",
-   "gap": 0.25,
+   "gap": 0.3,
    "emo": "panic",
    "say": "You grab a tree root. Below you... a hundred and fifty feet.",
    "hl": {
@@ -142,7 +152,7 @@
   {
    "scene": "help",
    "text": "“Help! Somebody help me!”",
-   "gap": 0.35,
+   "gap": 0.42,
    "emo": "shout",
    "who": "boy",
    "hl": {
@@ -152,7 +162,7 @@
   {
    "scene": "steam",
    "text": "Steam hides everything. Except your red hat.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "tense",
    "hl": {
     "red": "r",
@@ -163,7 +173,7 @@
   {
    "scene": "cousin",
    "text": "Your cousin sees it. And he pulls.",
-   "gap": 0.45,
+   "gap": 0.54,
    "emo": "excited",
    "hl": {
     "pulls.": "y"
@@ -172,7 +182,7 @@
   {
    "scene": "air",
    "text": "The gas in that hole was strong enough to kill.",
-   "gap": 0.5,
+   "gap": 0.6,
    "emo": "dread",
    "hl": {
     "kill.": "r"
@@ -181,7 +191,7 @@
   {
    "scene": "leave",
    "text": "So the town is bought. House by house, it disappears.",
-   "gap": 0.22,
+   "gap": 0.28,
    "emo": "sad",
    "hl": {
     "disappears.": "y"
@@ -189,10 +199,10 @@
   },
   {
    "scene": "five",
-   "text": "A thousand people lived here. In 2020... five.",
-   "gap": 0.4,
+   "text": "A thousand people lived here. By 2020, only five.",
+   "gap": 0.48,
    "emo": "sad",
-   "say": "A thousand people lived here. In twenty twenty... five.",
+   "say": "A thousand people lived here. By twenty twenty, only five.",
    "hl": {
     "five.": "r"
    },
@@ -201,7 +211,7 @@
   {
    "scene": "still",
    "text": "And under the empty road... it still burns.",
-   "gap": 0.5,
+   "gap": 0.6,
    "emo": "dread",
    "hl": {
     "still": "r",
@@ -212,7 +222,7 @@
   {
    "scene": "search",
    "text": "This really happened. Search: Centralia.",
-   "gap": 0.15,
+   "gap": 0.28,
    "emo": "calm",
    "hl": {
     "Centralia.": "y"

@@ -25,16 +25,16 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 ### What we know now (2027-01-02, before the first own numbers)
 - New channel: 0 public videos. Evidence comes from the owner's old channels and web search.
 - Old winners: ordinary life suddenly becomes dangerous (gas you can't smell 1149 views, choking home alone 1011), your pet senses it (dog 995, cat 943), one huge strange picture (glass rain 1097, two moons 1128, 11 days without sleep 1418), date-tied topics. Flops: dry facts and news, numbered titles, "forum" stories, holiday gimmicks.
-- Length: sources disagree, but shorter than our 80 s is safer. TEST from ep005: 50-60 s total, story begins before second 5, only 1 extra city, ending (search + subscribe) under 6 s. Compare % viewed with ep001-ep004.
-- Opening must vary: different cities, pin play, camera and first picture of the globe each time; the first spoken line may change too ("This time you wake up in...", "Spin it again.") while the globe idea stays.
+- Length: 60-80 s, story begins about second 5-6, ending (search + subscribe) short. Never hurry the voice to make a video shorter: the owner rejected that (2027-01-02).
+- Opening: fixed, CHANNEL.md point 2 ("Where will you be born this time?" + 2 new cities + "Place. Year."). Only the cities change.
 - Topic bank (check the facts first): Centralia 1981 (the town on fire underground) · Carrington Event 1859 (telegraphs run without batteries) · Great Smog of London 1952 · Year Without a Summer 1816 · Tunguska 1908 · Mad Gasser of Mattoon 1944 · Kentucky meat shower 1876 · Halifax Explosion 1917 · Krakatoa 1883 · Tanganyika laughter epidemic 1962 · Lake Nyos 1986 · Dust Bowl Black Sunday 1935 · New York blackout 1977 · Children's Blizzard 1888.
 
 ## 4. Make both videos
 New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL.md: script -> voice -> voice.py -> timeline.py -> audio.py -> scenes -> render.js -> cover (`--cover`).
 - **Time: one voice takes about 13 minutes, so start it first and draw the scenes meanwhile.**
-- **Voice = "voice 2", chosen by the owner 2027-01-02, same in every video** (CHANNEL.md, point 5). `bash setup_voice.sh` once per container; episode.json `"dyn":1`, every line has `emo` (and `who` for a character, `say` only for pronunciation). In the background: `bash voice_act.sh <ep>` -> `check_voice.py <ep>` -> bad lines again with `bash voice_act.sh <ep> "7,12"` -> voice.py.
+- **Voice = "voice 2", chosen by the owner 2027-01-02, same in every video** (CHANNEL.md, point 5). `bash setup_voice.sh` once per container; episode.json `"dyn":1`, every line has `emo` (and `who` for a character, `say` only for pronunciation). In the background: `bash voice_act.sh <ep>` -> `check_voice.py <ep>` -> bad lines again with `bash voice_act.sh <ep> "7,12"` -> `bash build_audio.sh <ep>`. `tempo` stays 1: voice_mix.py sets the pace.
   No vidIQ, no other paid or limited service anywhere in the run; WebSearch is fine.
-- QA: every rule of "Check every video", several passes, on the FINAL file. A video that does not pass is not sent; better 1 good than 2 weak.
+- QA: every rule of "Check every video", several passes, on the FINAL file. Last check: `python3 compare.py epNNN` against ep003/ep004 and both contact sheets side by side. A video that does not pass is not sent; better 1 good than 2 weak.
 
 ## 5. Host and save
 - `bash channels/globe/publish_media.sh channels/globe/epNNN/out/final.mp4:globe-epNNN.mp4 channels/globe/epNNN/out/cover.jpg:globe-epNNN-cover.jpg ...`; check every URL answers 200 with the right size. Never commit videos to main.

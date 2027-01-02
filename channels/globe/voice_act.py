@@ -5,7 +5,7 @@ lines = "3,7" makes the groups with these lines again (cache in build/act)."""
 import sys,os,json,re,difflib,hashlib,warnings,logging;warnings.filterwarnings('ignore');logging.disable(50)
 import numpy as np,soundfile as sf,pyworld as pw,torch
 HERE=os.path.dirname(os.path.abspath(__file__));E=sys.argv[1];W,NW=int(sys.argv[2]),int(sys.argv[3]);ONLY=[int(x) for x in sys.argv[4].split(',')] if len(sys.argv)>4 and sys.argv[4] else None;C=E+'/build/act';os.makedirs(C,exist_ok=True);SR=24000
-SOFT=(.55,-1.5);MID=(.6,0);LIVE=(.75,1.5)      # exaggeration, loudness dB
+SOFT=(.65,-1.5);MID=(.72,0);LIVE=(.88,2)      # exaggeration, loudness dB
 EMO={k:SOFT for k in('dread','hush','whisper','sad','tense','cold')}|{k:MID for k in('calm','warm','curious','cry','quick')}|{k:LIVE for k in('happy','excited','proud','panic','shout','angry')}
 say=lambda l:re.sub('[“”"]','',l.get('say',l['text'])).replace('’',"'").strip();n=lambda s:re.sub(r"[^a-z0-9 ]",'',s.lower().replace('’','')).split()
 def groups(L):
@@ -42,15 +42,15 @@ def main():
     def make(who,ids,ex,db):
         T=[say(L[i]) for i in ids];best=None
         for k in range(4):
-            torch.manual_seed(40+1000*ids[0]+k+(77 if ONLY else 0));x=m.generate(' '.join(T),exaggeration=ex,cfg_weight=.4,temperature=.7)[0].numpy();P=split(x,T) if len(T)>1 else [trim(x)]
+            torch.manual_seed(40+1000*ids[0]+k+(77 if ONLY else 0));x=m.generate(' '.join(T),exaggeration=ex,cfg_weight=.2,temperature=.8)[0].numpy();P=split(x,T) if len(T)>1 else [trim(x)]
             if P is None:continue
             a=min(q(p,t) for p,t in zip(P,T));f,_=pw.dio(x.astype(np.float64),SR,f0_floor=55,f0_ceil=400);f=f[f>0];md=float(np.median(f)) if len(f) else 92;mv=float(np.std(12*np.log2(f/md))) if len(f) else 0;rate=sum(map(len,P))/SR/sum(len(t.split()) for t in T)
-            sc=a*12+min(mv,7)*.5-(abs(12*np.log2(md/92))*.25 if who=='narrator' else 0)-max(0,rate-.6)*6-max(0,.24-rate)*20
+            sc=a*12+min(mv,8)*.6-(abs(12*np.log2(md/92))*.25 if who=='narrator' else 0)-max(0,rate-.6)*6-max(0,.24-rate)*20
             if best is None or sc>best[0]:best=(sc,P,a,md,mv)
-            if k>=1 and best[2]>=.85:break
+            if k>=1 and best[2]>=.85 and best[4]>=5.5:break
         return best
     for (who,(ex,db)),ids in J:
-        key=hashlib.md5(json.dumps([who,ex,[say(L[i]) for i in ids]]).encode()).hexdigest()[:10];kf=f'{C}/{ids[0]:02d}.key'
+        key=hashlib.md5(json.dumps(['b',who,ex,[say(L[i]) for i in ids]]).encode()).hexdigest()[:10];kf=f'{C}/{ids[0]:02d}.key'
         if not ONLY and os.path.exists(kf) and open(kf).read()==key and all(os.path.exists(f'{C}/{i:02d}.wav') for i in ids):continue
         if who not in V:m.prepare_conditionals(HERE+'/voices/narrator.wav' if who=='narrator' else f'/tmp/voice_refs/{who}.wav',exaggeration=.6);V[who]=m.conds
         m.conds=V[who];b=make(who,ids,ex,db)
