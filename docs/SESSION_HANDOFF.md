@@ -1,3 +1,15 @@
+## 2027-01-02T17:14:07Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 71 jobs
+  done/scheduled: 2026-12-27T15:30-fearfiles-horse-ep1  stage=published  title=My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts  url=https://www.youtube.com/shorts/XQ69i1PyJjc
+  done/scheduled: 2026-12-28T07:00-fearfiles-tortoise-ep1  stage=published  title=I Found My Tortoise In A Photo From 1946 🐢😨 #shorts  url=https://www.youtube.com/shorts/1bsu0Q08P8I
+  done/scheduled: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  title=At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts  url=-
+  UNFINISHED: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  status=active  retries=0
+2026-12-31T15:30-fearfiles-clock13-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: 498a824 Globe: ep005 Centralia and ep006 Carrington made, memory updated
+```
+
 ## 2027-01-02T16:04:27Z — auto checkpoint before context compaction
 
 ```
