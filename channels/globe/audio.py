@@ -138,19 +138,11 @@ if MY:
     LV=mystic.LV;mood=TI;r_=np.random.default_rng(5);h_=r_.normal(0,1,int(4.5*SR))*np.exp(-np.arange(int(4.5*SR))/SR/1.25);h_=flt(h_,'low',2600);h_/=np.sqrt((h_**2).sum());dk=dk+.55*fftconvolve(dk,h_)[:N];dk*=f_   # long dark hall around the music
 # level every mood to the same programme loudness, then apply LV
 pw=np.sqrt(fftconvolve(dk**2,np.ones(SR)/SR,'same').clip(1e-9));tg=np.array([LV[mood(i/10)] for i in range(int(N/SR*10)+1)]);env=np.interp(np.arange(N)/SR*10,np.arange(len(tg)),np.convolve(np.pad(tg,4,'edge'),np.ones(9)/9,'valid'))
-mus+=np.tanh(dk*env*.16/np.maximum(pw,.02))*.95*(MY.get('level',1.7) if MY else 1)
+mus+=np.tanh(dk*env*.16/np.maximum(pw,.02))*.95*(MY.get('level',1.35) if MY else 1)
 # ---------- mix ----------
 vt=np.zeros(N)
 for i,s in enumerate(segs):
     a,sr=sf.read(f'{B}/l{i:02d}.wav');a=resample_poly(a,147,80) if sr==24000 else a;j=int(s['s']*SR);vt[j:j+len(a)]+=a[:N-j]
-if MY:   # the narrator stands in a dark hall: clean voice in front, a soft low shadow and a long tail behind it (opening and ending stay dry)
-    wet=np.zeros(N);SK=('globe','city','land','again','sub','search')
-    for s_ in segs:
-        if s_['scene'] not in SK:a_,b_=int(s_['s']*SR),int(s_['e']*SR);wet[a_:b_]=vt[a_:b_]
-    lv_=np.sqrt((vt[np.abs(vt)>.01]**2).mean());rev=flt(flt(fftconvolve(wet,np.concatenate([np.zeros(int(.055*SR)),h_]))[:N],'high',220),'low',3200)
-    sh=np.zeros(N)
-    for d_,g_ in((.011,.6),(.19,.34),(.38,.2)):sh[int(d_*SR):]+=g_*flt(wet,'low',1500)[:N-int(d_*SR)]
-    mr=np.sqrt((rev[np.abs(wet)>.01]**2).mean());vt_dry=vt.copy();vt=vt+rev*(lv_*MY.get('hall',.26)/mr)+sh*MY.get('shadow',.22)
 ir=load('room_hall');fx=fx+.22*fftconvolve(fx,ir/np.sqrt((ir**2).sum()))[:N]
 vt/=np.abs(vt).max();ve=fftconvolve(np.abs(vt),np.ones(int(.2*SR))/(.2*SR),'same');ve=np.clip(ve/ve.max()*3,0,1)
 if ep.get('dyn'):   # acted voice: music and effects step back further under quiet lines, so a whisper is heard

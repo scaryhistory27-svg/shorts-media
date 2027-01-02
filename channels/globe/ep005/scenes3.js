@@ -33,7 +33,7 @@ S.cover={draw(){yard(1,{y:640,st:0});pit(540,1420,470,190,1);steam(1,540,1420,{n
 const C={win:{sky:['#4f94c8','#ffe2b4'],f:[['overlay','255,196,120',.15]]},home:{f:[['overlay','255,170,90',.14]]},gold:{sky:['#58a0cc','#ffdc9c'],f:[['overlay','255,190,90',.16]]},fire:{f:[['overlay','255,110,40',.14]]},pink:{sky:['#5a9ac8','#ffc8b4'],f:[['overlay','255,130,120',.15]]},dread:{sky:['#5c8698','#f4b878'],f:[['overlay','255,150,70',.14]]},chase:{sky:['#55688c','#ff9c64'],f:[['overlay','255,120,60',.16]]},pit:{f:[['overlay','255,90,40',.14]]},white:{f:[['overlay','255,220,180',.12]]},grey:{sky:['#76859c','#f0b88c'],f:[['overlay','255,160,100',.14]]},dusk:{sky:['#39386c','#e07a6c'],f:[['overlay','200,90,160',.16]]},night:{sky:['#1c2452','#6a4a78'],f:[['overlay','110,90,255',.14]]}};
 chapters(C,{you:'win',knit:'home',town:'win',yard:'win',veg:'gold',lucky:'gold',feet:'fire',seam:'fire',pump:'grey',thermo:'fire',heart:'pink',smoke:'dread',step:'dread',crack:'dread',grab:'pit',below:'pit',help:'pit',steam:'white',hat:'white',cousin:'chase',pull:'chase',safe:'chase',meter:'fire',sold:'grey',vanish:'grey',crowd:'gold',five:'dusk',road:'dusk',under:'night'});
 const W=[540,960,1];window.SHOTS={
-you:[[0,'you',W],[2,'knit',W]],
+you:[[0,'you',W],[4,'knit',W]],
 snow:[[0,'town',W],[5,'yard',W]],
 veg:[[0,'veg',W]],
 lucky:[[0,'lucky',W]],

@@ -4,7 +4,7 @@ EPLV=dict(porch=.55,porch2=.6,warmoff=.45,drone=.6,creep=.55,lullaby=.5,hang=.35
 def EPFX(s,a,e,d,c,w):
     W=[q['s'] for q in s['words']]
     burn=lambda t0,t1,g=.5:(put('nature_closed_hearth',t0,g,.8,None,t1-t0,.2,amb,.15),put('nature_thunder',t0,g*.6,.5,160,t1-t0,.3,amb,.2))
-    if c=='you':ambient('nature_winter_wind',s,.22);[put(v('foley_mud_walk'),a+k*.36,.5,1.25) for k in range(int((W[2]-a)/.36)+1)];put('foley_cloth_sweep-02',W[2]+.15,.5);put('foley_cloth_sweep-03',W[2]+.55,.4,1.2)
+    if c=='you':ambient('nature_winter_wind',s,.22);[put(v('foley_mud_walk'),a+k*.36,.5,1.25) for k in range(int((W[4]-a)/.36)+1)];put('foley_cloth_sweep-02',W[4]+.15,.5);put('foley_cloth_sweep-03',W[4]+.55,.4,1.2)
     elif c=='snow':ambient('nature_winter_wind',s,.5);put('fauna_old_dog-02',a+.8,.12,.9,1500);put('foley_swish_light-01',W[5],.4)
     elif c=='veg':ambient('nature_park_birds',s,.2);put('foley_mud_pull-01',a+.15,.8);put('foley_mud_drop-02',a+.55,.5);put('foley_cloth_sweep-01',a+.3,.3)
     elif c=='lucky':ambient('nature_winter_wind',s,.3);put('nature_closed_hearth',a,.2,.6,500,d,.2,amb)

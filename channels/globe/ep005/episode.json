@@ -66,13 +66,14 @@
   },
   {
    "scene": "you",
-   "text": "You’re twelve. Grandma knits you a red hat.",
+   "text": "You’re twelve years old. Your grandma knits you a red hat.",
    "gap": 0.13,
    "emo": "warm",
    "hl": {
     "red": "r",
     "hat.": "r"
-   }
+   },
+   "say": "You are twelve years old. Your grandma knits you a red hat."
   },
   {
    "scene": "snow",
