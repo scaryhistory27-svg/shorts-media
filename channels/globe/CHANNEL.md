@@ -97,8 +97,10 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - Facts confirmed by search (National Geographic, Public Domain Review, history.com, Wikipedia): Frau Troffea July 1518, husband begged her to stop, 30+ in a week, up to 400, "hot blood" diagnosis, stage + musicians,
   music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.
 
-## Emotional voice test (owner 2027-01-02: "the voice has no emotion, add a bit")
-- Voice must act the story: no more flat single-tone reading. Test = vidIQ voices with audio tags ([whispers], [scared], [desperate], [excited]): Brian, Callum, Chris, George in `demo/voice2/voices.mp4`. Owner's choice: PENDING.
-- Cost: `dialogue` mode (min. 2 speakers) = 1 credit / 100 characters, so a full episode is about 17 credits; the plan gives 150 a month (resets on the 17th). Files come from assets.vidiq.com (allowed in the environment).
-- Measured: old Kokoro voice pitch range 7.5 semitones, new ones 12-18.
-- Video weaknesses found in ep002 (proposed to the owner, not confirmed): story starts only at 8 s; nearly every line lasts 2-3 s with the same pause; 100 s long; same wide-eyed face in most shots; one brown palette after the globe; characters never speak.
+## Acted voice + emotion standard (owner 2027-01-02: "no emotion in the voice", chose BRIAN) - every episode
+- Narrator = vidIQ voice Brian (`nPczCjzI2devNBz1zQrb`), made with `vidiq_voiceover_generate` `dialogue` and audio tags ([excited], [whispers], [desperate], [crying], [dread]...), one turn per line of episode.json. Dialogue costs 1 credit / 100 characters (about 16 per episode, 150 a month, reset on the 17th); plain `script` mode costs more.
+- Characters SPEAK 3-5 short lines in their own voices (husband Callum `N2lVS1w4EtoT3dr4eOWO`, woman Sarah `EXAVITQu4vr4xnSDxMaL`, young man Liam `TX3LPaxmHKxFdv7VOQHJ`, official George `JBFqnCBsd6RMkjVDRZzb`); captions of speech in quotes. Mouth follows the real sound: `shout:ST.mouth(t)`.
+- Files: `<ep>/voice/v.mp3` (from assets.vidiq.com, allowed) + `turns.json` -> `voice.py <ep>` (instead of tts.py) -> timeline.py -> audio.py -> render.js. Line fields: `maxp` longest inner pause, `tempo` speed.
+- Structure: a 1-second teaser (scene `tease`, the most desperate moment) BEFORE the globe; only 2 cities; story starts before second 7; total about 80-85 s; uneven rhythm: fast chains, then 0.8-1 s of silence after the scary line.
+- Faces: different emotion in every close-up (`tears`, `bags`, `teeth`, `shout`, smile, disbelief), close-ups at zoom 1.8-2.3.
+- Colour: one mood per chapter (`C`/`M` maps in ep002/scenes3.js): hot blue-sky day, pink dawn, green sick room, red crowd, blue night, grey ban, purple dusk, candle red shrine. Skin must not turn green or yellow.

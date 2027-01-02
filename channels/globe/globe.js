@@ -23,7 +23,7 @@ function marker(t,sc=1.3){const K=keys(),n=K.length-1;let y=-46+Math.sin(t*7)*8;
 function cityDots(pr){for(const[lo,la]of CITIES){const q=pr(lo,la);if(q[2]>.12){dot(q[0],q[1],11,INK);dot(q[0],q[1],7,'#ffd23f')}}}
 const world=t=>{sunny(t);cityDots(earth(t,0,t));happy(t);marker(t)};
 S.globe={vig:0,cam:[[0,[540,960,1],[540,960,1]]],still:1,draw({t}){world(t)}};S.city=S.globe;
-const DR=1.02; // seconds into "land" when the colour dies (on the word 1919)
+const DR=EPG.dr||1.02; // seconds into "land" when the colour dies (on the word 1919)
 S.land={vig:0,still:1,cam:[[0,[540,960,1],[540,960,1]],[.3,[540,960,1],[540,812,2.5]]],draw({lt,t}){
  const ring=(pr,c)=>{const q=pr(PLACE.lon,PLACE.lat);marker(t,lerp(1.3,.62,ease((lt-1)/1.5)));const k=clamp((lt-STOP)/.5);if(k>0&&k<1){x.strokeStyle=`rgba(${c},${1-k})`;x.lineWidth=9;x.beginPath();x.ellipse(q[0],q[1],20+k*150,8+k*54,0,0,TAU);x.stroke()}return q};
  sunny(t);const e0=earth(t,0,t);happy(t);const q=ring(e0,'255,255,255');

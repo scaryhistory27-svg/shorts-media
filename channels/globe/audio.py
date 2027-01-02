@@ -4,7 +4,7 @@ import json,sys,os,subprocess,re,zlib,numpy as np,soundfile as sf,mido
 from scipy.signal import butter,sosfilt,resample_poly,fftconvolve
 E=sys.argv[1];B=E+'/build';H=os.path.dirname(os.path.abspath(__file__));SR=44100
 ep=json.load(open(E+'/episode.json'));tl=json.load(open(B+'/timeline.json'));segs=tl['segs'];TOT=tl['total'];N=int(TOT*SR)+SR
-rng=np.random.default_rng(zlib.crc32(ep['title'].encode()));BU=ep.get('bright_until');TB=segs[BU[0]]['s']+BU[1] if BU else 0
+rng=np.random.default_rng(zlib.crc32(ep['title'].encode()));BU=ep.get('bright_until');TB=segs[BU[0]]['s']+BU[1] if BU else 0;TS=next((q['s'] for q in segs if q['scene']=='globe'),0) if segs[0]['scene']=='tease' else 0   # a teaser before the globe has no happy tune
 flt=lambda x,t,f:sosfilt(butter(2,f,btype=t,fs=SR,output='sos'),x)
 C={}
 def load(n):
@@ -37,7 +37,7 @@ for s in segs:
     if HAS and EPFX(s,a,e,d,c,w):continue
     if c=='globe':
         ambient('nature_park_birds',s,.35)
-        put('nature_miguel_wind',0,.34,1.5,1400,dur=next(q['s'] for q in segs if q['scene']=='land')+.62,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
+        put('nature_miguel_wind',a,.34,1.5,1400,dur=next(q['s'] for q in segs if q['scene']=='land')+.62-a,bus=amb,fi=.2,fo=1.6)   # one continuous spin that slows down into the landing
     elif c=='city':ambient('nature_park_birds',s,.35);put(v('foley_wood_drop'),a+.22,.3,1.7);put('foley_cloth_sweep-02',a+.3,.16,1.8)   # pin hops city to city
     elif c=='sub':ambient('nature_park_birds',s,.35);put('nature_miguel_wind',a,.3,1.5,1400,dur=d,bus=amb);put('foley_cloth_sweep-01',a,.3,1.7);put('foley_mallet-02',a+1.05,.55,1.3);put('foley_spring-01',a+1.07,.35,1.4)
     elif c=='land':
@@ -97,7 +97,7 @@ def midi(notes,progs,name,gain):
 mus=np.zeros(N);TE=next((q['s'] for q in segs if q['scene']=='again'),TOT+9)
 if BU: # sunny travel tune: plucked guitar strum, marimba, whistle, pizzicato bass, claps
     n=[];bt=60/126;ch=[(60,64,67),(65,69,72),(67,71,74),(60,64,67)];mel=[79,76,79,84,81,79,77,81,83,79,74,79,84,83,79,76];k=0
-    for t,Z in((.0,TB),(TE+.15,TOT)):
+    for t,Z in((TS,TB),(TE+.15,TOT)):
      while t<Z-.05:
          c=ch[(k//4)%4];n.append((3,c[0]-24+(7 if k%2 else 0),t,bt*.8,98))
          for o,ve in((0,72),(.5,58),(.75,66)):

@@ -2,7 +2,7 @@
  "series": "Born Somewhere Else",
  "episode": 2,
  "style": "dark",
- "voice": "am_michael",
+ "voice": "vidIQ dialogue (voice.py): N Brian, H Callum, F Sarah, K Liam, C George",
  "voice_fx": "none",
  "speed": 0.95,
  "gap": 0.3,
@@ -22,68 +22,74 @@
  },
  "lines": [
   {
+   "scene": "tease",
+   "text": "“I can’t stop!”",
+   "gap": 0.12,
+   "hl": {
+    "stop!”": "r"
+   },
+   "tempo": 1.1,
+   "mus_gain": 0.5
+  },
+  {
    "scene": "globe",
    "text": "Where will you be born this time?",
-   "gap": 0.25
+   "gap": 0.12,
+   "tempo": 1.14
   },
   {
    "scene": "city",
    "text": "New York?",
-   "gap": 0.3,
+   "gap": 0.16,
    "hl": {
     "New": "y",
     "York?": "y"
-   }
-  },
-  {
-   "scene": "city",
-   "text": "Beijing?",
-   "gap": 0.3,
-   "hl": {
-    "Beijing?": "y"
-   }
+   },
+   "tempo": 1.12
   },
   {
    "scene": "city",
    "text": "Dubai?",
-   "gap": 0.3,
+   "gap": 0.16,
    "hl": {
     "Dubai?": "y"
-   }
+   },
+   "tempo": 1.12
   },
   {
    "scene": "land",
    "text": "Strasbourg. 1518.",
-   "gap": 0.9,
-   "say": "Strasbourg. Fifteen eighteen."
+   "gap": 0.3,
+   "tempo": 1.14
   },
   {
    "scene": "you",
    "text": "You're nine years old.",
-   "gap": 0.3
+   "gap": 0.18
   },
   {
    "scene": "bake",
-   "text": "Your dad bakes bread. But grain is running out. Again.",
-   "gap": 0.3,
+   "text": "Your dad bakes bread. But the grain is gone.",
+   "gap": 0.15,
    "hl": {
-    "out.": "r"
+    "gone.": "r"
    }
   },
   {
    "scene": "hungry",
-   "text": "People are hungry. People are sick. People are scared.",
+   "text": "People are hungry. Sick. Scared.",
    "gap": 0.3
   },
   {
    "scene": "step",
-   "text": "One hot July morning, a woman walks into the street.",
-   "gap": 0.3
+   "text": "Then, one hot morning, a woman walks into the street.",
+   "gap": 0.15
   },
   {
    "scene": "dance",
-   "text": "And she starts to dance.",
-   "gap": 0.45,
+   "text": "And she starts... to dance.",
+   "gap": 0.25,
+   "maxp": 0.5,
    "hl": {
     "dance.": "y"
    }
@@ -91,87 +97,100 @@
   {
    "scene": "nomusic",
    "text": "There is no music.",
-   "gap": 0.7,
+   "gap": 0.8,
    "hl": {
     "no": "r"
-   }
+   },
+   "tempo": 1.0
   },
   {
    "scene": "husband",
-   "text": "Her husband begs her to stop. She can't.",
-   "gap": 0.4,
+   "text": "“Stop! Please, stop!”",
+   "gap": 0.1,
    "hl": {
-    "can't.": "r"
-   }
+    "stop!”": "r"
+   },
+   "tempo": 1.08
+  },
+  {
+   "scene": "cant",
+   "text": "“I can’t!”",
+   "gap": 0.35,
+   "hl": {
+    "can’t!”": "r"
+   },
+   "tempo": 1.1,
+   "mus_gain": 0.5
   },
   {
    "scene": "drop",
-   "text": "She dances all day. Until she drops.",
-   "gap": 0.3
+   "text": "She dances until she drops.",
+   "gap": 1.05
   },
   {
    "scene": "rise",
-   "text": "The next morning, she starts again.",
-   "gap": 0.4
+   "text": "By morning, she's dancing again.",
+   "gap": 0.2
   },
   {
    "scene": "feet",
    "text": "Her shoes fall apart. She keeps going.",
-   "gap": 0.3
+   "gap": 0.15
   },
   {
    "scene": "thirty",
-   "text": "One week later, there are more than thirty.",
-   "gap": 0.4,
+   "text": "One week later? Thirty people.",
+   "gap": 0.25,
    "hl": {
-    "thirty.": "y"
+    "Thirty": "y",
+    "people.": "y"
    }
   },
   {
    "scene": "tap",
-   "text": "Then your brother's foot starts to tap.",
-   "gap": 0.5,
+   "text": "Then your brother's foot... starts to tap.",
+   "gap": 0.4,
+   "maxp": 0.5,
    "hl": {
     "tap.": "r"
    }
   },
   {
    "scene": "hold",
-   "text": "You hold on to him. His legs keep moving.",
-   "gap": 0.3
+   "text": "“Help me! It won’t stop!”",
+   "gap": 0.2,
+   "hl": {
+    "stop!”": "r"
+   },
+   "tempo": 1.05
   },
   {
    "scene": "doctor",
-   "text": "The doctors have an answer. Hot blood.",
-   "gap": 0.3,
+   "text": "The doctors blame hot blood.",
+   "gap": 0.12,
    "hl": {
-    "Hot": "r",
+    "hot": "r",
     "blood.": "r"
    }
   },
   {
    "scene": "cure",
-   "text": "And the cure? More dancing.",
-   "gap": 0.45,
+   "text": "“The cure? More dancing!”",
+   "gap": 0.3,
    "hl": {
     "More": "y",
-    "dancing.": "y"
+    "dancing!”": "y"
    }
   },
   {
-   "scene": "build",
-   "text": "So the city builds a stage.",
-   "gap": 0.3
-  },
-  {
    "scene": "band",
-   "text": "They hire drummers. Pipers. Strong men to hold the dancers up.",
-   "gap": 0.3
+   "text": "So the city builds a stage. Hires drummers. Pipers.",
+   "gap": 0.12
   },
   {
    "scene": "crowd",
-   "text": "It gets worse. Up to four hundred people.",
-   "gap": 0.4,
+   "text": "And it gets worse. Up to four hundred people.",
+   "gap": 0.3,
    "hl": {
     "four": "r",
     "hundred": "r"
@@ -180,12 +199,14 @@
   {
    "scene": "faces",
    "text": "Look at their faces. Nobody is smiling.",
-   "gap": 0.45
+   "gap": 0.45,
+   "maxp": 0.45
   },
   {
    "scene": "mytap",
-   "text": "That night, your own foot starts to tap.",
-   "gap": 0.7,
+   "text": "That night... your own foot starts to tap.",
+   "gap": 0.8,
+   "maxp": 0.55,
    "hl": {
     "own": "r",
     "tap.": "r"
@@ -194,17 +215,27 @@
   {
    "scene": "ban",
    "text": "Now the city bans the music.",
-   "gap": 0.3
+   "gap": 0.25
   },
   {
    "scene": "wagon",
-   "text": "The dancers are loaded onto wagons. Your brother too.",
-   "gap": 0.3
+   "text": "The dancers are taken away. Your brother too.",
+   "gap": 0.15
+  },
+  {
+   "scene": "take",
+   "text": "“Don’t let them take me!”",
+   "gap": 0.35,
+   "hl": {
+    "take": "r",
+    "me!”": "r"
+   },
+   "tempo": 1.05
   },
   {
    "scene": "shrine",
-   "text": "At a mountain shrine, they are given red shoes.",
-   "gap": 0.4,
+   "text": "At a mountain shrine, they get red shoes.",
+   "gap": 0.25,
    "hl": {
     "red": "r",
     "shoes.": "r"
@@ -213,33 +244,29 @@
   {
    "scene": "stops",
    "text": "And slowly... it stops.",
-   "gap": 0.6
+   "gap": 0.5,
+   "maxp": 0.5,
+   "tempo": 1.03
   },
   {
    "scene": "home",
-   "text": "Your brother comes home. He never dances again.",
-   "gap": 0.4
-  },
-  {
-   "scene": "count",
-   "text": "Did people die? The old books disagree.",
+   "text": "He comes home. He never dances again.",
    "gap": 0.3
   },
   {
    "scene": "why",
    "text": "Poisoned bread? A curse? Or pure fear?",
-   "gap": 0.3
+   "gap": 0.22
   },
   {
    "scene": "empty",
-   "text": "Five hundred years later, nobody knows for sure.",
-   "gap": 0.5
+   "text": "Five hundred years later, nobody knows.",
+   "gap": 0.35
   },
   {
    "scene": "search",
    "text": "This really happened. Search: Dancing Plague of 1518.",
-   "gap": 0.5,
-   "say": "This really happened. Search: Dancing Plague of Fifteen Eighteen.",
+   "gap": 0.35,
    "hl": {
     "Dancing": "y",
     "Plague": "y",
@@ -250,15 +277,16 @@
   {
    "scene": "again",
    "text": "So... where will you be born next?",
-   "gap": 0.15
+   "gap": 0.12
   },
   {
    "scene": "sub",
-   "text": "Subscribe to find out.",
+   "text": "Subscribe to find out!",
    "gap": 0.1,
    "hl": {
     "Subscribe": "r"
-   }
+   },
+   "tempo": 1.05
   }
  ],
  "youtube": {
@@ -278,6 +306,8 @@
  },
  "bright_until": [
   4,
-  1.02
- ]
+  1.068
+ ],
+ "tempo": 1.1,
+ "mus_gain": 0.5
 }

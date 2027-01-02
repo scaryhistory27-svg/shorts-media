@@ -12,6 +12,8 @@ cap(y,rx,ry,c='#7a4a32'){D([[-rx*1.02,y-ry*.46],[-rx*.9,y-ry*.98],[-rx*.1,y-ry*1
 baker(y,rx,ry,c='#e6dec9'){D([[-rx*.98,y-ry*.56],[-rx*1.18,y-ry*1.1],[-rx*.5,y-ry*1.42],[rx*.4,y-ry*1.4],[rx*1.2,y-ry*1.06],[rx*.98,y-ry*.56],[0,y-ry*.76]],c);L([[-rx*.98,y-ry*.62],[0,y-ry*.82],[rx*.98,y-ry*.62]],5)},
 feather(y,rx,ry,c){HAT.beret(y,rx,ry,c);const q=chain('fe',rx*.9,y-ry*1.15,rx*.9,3,{g:300,wind:500});ribbon(q,22,6,'#d8cba8',4)}};
 const hairTop=(y,rx,ry,c,rag)=>{D([...E(0,y-ry*.1,rx*1.07,ry*1.04,22,Math.PI*.98,TAU+.06),[rx*.78,y-ry*.5],[rx*.3,y-ry*.72],[-rx*.2,y-ry*.62],[-rx*.78,y-ry*.42]],c);if(rag)for(let i=0;i<7;i++)D([[-rx*.86+i*rx*.27,y-ry*.72],[-rx*.94+i*rx*.27,y-ry*.3-(i%3)*6],[-rx*.68+i*rx*.27,y-ry*.66]],c,{lw:3})};
+// a real drop: round below, pointed on top
+const tearD=(a,b,s,c='rgba(176,222,244,.95)')=>{x.beginPath();x.moveTo(a,b-s*1.7);x.bezierCurveTo(a+s*.25,b-s*.8,a+s,b-s*.35,a+s,b+s*.25);x.arc(a,b+s*.25,s,0,Math.PI);x.bezierCurveTo(a-s,b-s*.35,a-s*.25,b-s*.8,a,b-s*1.7);x.fillStyle=c;x.fill();x.lineWidth=2.5;x.strokeStyle='rgba(40,70,95,.75)';x.stroke();dot(a-s*.3,b+s*.1,s*.28,'rgba(255,255,255,.95)')};
 // ---------- parametric medieval person: real joints, hanging cloth ----------
 function person(sp){const h=sp.h,w=sp.w,sy=-(h+sp.t),rx=sp.rx||w*.84,ry=sp.ry||rx*1.14,hy=sy-ry*.96,A=sp.t*.98,sl=sp.slw||w*.5,skin=sp.skin;
  const LEN=A*1.03;
@@ -40,13 +42,18 @@ function person(sp){const h=sp.h,w=sp.w,sy=-(h+sp.t),rx=sp.rx||w*.84,ry=sp.ry||r
   D([[-rx*.3,hy+ry*.8],[rx*.3,hy+ry*.8],[rx*.34,sy+2],[-rx*.34,sy+2]],skin,{lw:5});
   x.save();HT();
   if(sp.hat==='hood')D(E(0,hy+ry*.1,rx*1.2,ry*1.16,26),sp.hatc||'#5b4a3a');
-  head({y:hy,rx,ry,skin,iris:sp.iris,brow:-3,mouth:2,age:sp.age,bs:sp.bs||1,cheek:1,browCol:sp.hair,bw:sp.bw||7,...o,noMouth:sp.beard||sp.stache&&!o.open?1:0,open:sp.beard?0:o.open});
-  if(sp.beard){D([[-rx*.86,hy+ry*.28],[-rx*.7,hy+ry*.98],[-rx*.1,hy+ry*(sp.beard)],[rx*.7,hy+ry*.98],[rx*.86,hy+ry*.28],[rx*.42,hy+ry*.5],[rx*.2,hy+ry*.5],[-rx*.2,hy+ry*.5],[-rx*.42,hy+ry*.5]],sp.hair,{lw:6});if(o.open)D(E(0,hy+ry*.72,rx*.17,ry*.1,14),'#2a1513',{lw:4,sh:0});else L([[-rx*.18,hy+ry*.7],[rx*.18,hy+ry*.7]],6)}
+  head({y:hy,rx,ry,skin,iris:sp.iris,brow:-3,mouth:2,age:sp.age,bs:sp.bs||1,cheek:1,browCol:sp.hair,bw:sp.bw||7,...o,noMouth:o.noMouth||o.teeth||o.shout!=null||sp.beard||sp.stache&&!o.open?1:0,open:sp.beard||o.teeth||o.shout!=null?0:o.open});
+  if(o.bags)for(const k of[-1,1]){soft(k*rx*.42,hy+ry*.36,rx*.3,ry*.12,'rgba(60,30,50,.5)');L([[k*rx*.42-rx*.24,hy+ry*.37],[k*rx*.42,hy+ry*.45],[k*rx*.42+rx*.24,hy+ry*.37]],4,'rgba(50,30,40,.6)')}
+  const mx=(o.look||0)*6;
+  if(o.shout!=null){const v=.3+.7*o.shout,a=rx*(.27+.05*v),b=ry*.25*v,yy=hy+ry*.68;const q=D(E(mx,yy,a,b,22),'#2a1214',{lw:6,sh:0,warm:0});if(v>.45){x.save();x.clip(q);D(rect(mx-a*.72,yy-b*1.1,a*1.44,b*.48),'#efe6d2',{lw:3,sh:0,warm:0});D(E(mx,yy+b*.9,a*.6,b*.45,14),'#a8463e',{lw:3,sh:0,warm:0});x.restore()}}
+  if(o.teeth){const a=rx*.27,b=ry*.085,yy=hy+ry*.69+Math.sin(TTn()*27)*1.2,q=[];for(let i=0;i<=10;i++){const u=i/5-1;q.push([mx+a*u,yy-b*(1-u*u)+b*1.1*u*u])}for(let i=10;i>=0;i--){const u=i/5-1;q.push([mx+a*u*.94,yy+b*(1-u*u)*.75+b*1.35*u*u])}D(q,'#e3d8c0',{lw:5,sh:.1,warm:0});L([[mx-a*.6,yy+b*.2],[mx,yy-b*.1],[mx+a*.6,yy+b*.2]],2,'rgba(40,20,20,.7)');for(let i=-1;i<2;i++)L([[mx+i*a*.36,yy-b*.7],[mx+i*a*.36,yy+b*.7]],1.6,'rgba(40,20,20,.45)')}
+  if(o.tears)for(const k of[-1,1]){const c=k*rx*.46;L([[c,hy+ry*.36],[c+k*rx*.05,hy+ry*.6],[c+k*rx*.01,hy+ry*.84]],9,'rgba(190,225,240,.5)');for(let i=0;i<2;i++){const u=(TTn()*1.25+i*.5+(k>0?.27:0))%1,yy=hy+ry*(.36+u*.62);tearD(c+k*rx*.04,yy,8)}}
+  if(sp.beard){D([[-rx*.86,hy+ry*.28],[-rx*.7,hy+ry*.98],[-rx*.1,hy+ry*(sp.beard)],[rx*.7,hy+ry*.98],[rx*.86,hy+ry*.28],[rx*.42,hy+ry*.5],[rx*.2,hy+ry*.5],[-rx*.2,hy+ry*.5],[-rx*.42,hy+ry*.5]],sp.hair,{lw:6});if(o.shout!=null)D(E(0,hy+ry*.74,rx*(.2+.06*o.shout),ry*(.05+.17*o.shout),18),'#2a1513',{lw:5,sh:0});else if(o.open)D(E(0,hy+ry*.72,rx*.17,ry*.1,14),'#2a1513',{lw:4,sh:0});else L([[-rx*.18,hy+ry*.7],[rx*.18,hy+ry*.7]],6)}
   if(sp.stache)D([[-rx*.56,hy+ry*.62],[0,hy+ry*.44],[rx*.56,hy+ry*.62],[rx*.1,hy+ry*.62],[-rx*.1,hy+ry*.62]],sp.hair,{lw:5});
   if(sp.glass){x.lineWidth=6;x.strokeStyle='#8a6a30';for(const k of[-1,1]){x.beginPath();x.arc(k*rx*.42,hy+ry*.07,rx*.38,0,TAU);x.stroke()}}
   if(!sp.bald)hairTop(hy,rx,ry,sp.hair,sp.rag);HAT[sp.hat||'none'](hy,rx,ry,sp.hatc);
   if(sp.bow){for(const k of[-1,1])D([[rx*.35,hy-ry*1.02],[rx*.35+k*48,hy-ry*1.02-34],[rx*.35+k*56,hy-ry*1.02+24]],'#c0322a',{lw:5});dot(rx*.35,hy-ry*1.02,11,'#8f211b')}
-  if(o.sweat){const q=(TTn()*1.1+(sp.bs||0))%1;for(const[k0,b]of[[-1,0],[1,.45]]){const u=(q+b)%1,k=k0*1.28;D([[k*rx*.72,hy-ry*.3+u*ry],[k*rx*.72+8,hy-ry*.3+u*ry+18],[k*rx*.72,hy-ry*.3+u*ry+27],[k*rx*.72-8,hy-ry*.3+u*ry+18]],'#bcd3dc',{lw:3,sh:0,warm:0})}}
+  if(o.sweat){const q=(TTn()*1.1+(sp.bs||0))%1;for(const[k0,b]of[[-1,0],[1,.45]]){const u=(q+b)%1,k=k0*1.28;tearD(k*rx*.72,hy-ry*.3+u*ry+14,6.5,'rgba(205,226,234,.9)')}}
   x.restore();body();if(o.late){aL();if(!o.noR)aR()}free();if(tip[-1])G.LHL=toScene(...tip[-1]);if(tip[1])G.LHR=toScene(...tip[1]);if(o.over)o.over(hard?la:tip[-1]||la,hard?ra:tip[1]||ra)};
  f.h=h;f.sp=sp;f.sy=sy;f.hy=hy;f.w=w;f.A=A;f.rx=rx;f.ry=ry;return f}
 const TTn=()=>G.now();
@@ -60,7 +67,7 @@ function dance(f,t,{T=BT,ph=0,amp=1,tired=0,flat=0,sd}={}){sd=sd??(f.h*7+ph*970+
  return{J,i,u,o:{knees:f.sp.skirt?.16:.75,loose:1,feet:ft,bob:-(.13+.05*tired)*h*sq*amp-.03*h*tired,hx:w*.17*wt*amp,lean:(-.055*wt+slump*.16)*amp,bd:(.12*sl+slump*.34)*amp,rot:.03*Math.sin(Math.PI*b-.3)*amp,nod:(.03+.1*tired)*Math.sin(Math.PI*b-1.1)+slump*.3,armL:ar(-1),armR:ar(1)}}}
 // collapse: knees buckle -> topple as a falling pendulum -> impact, small bounce, limbs flop. tau = seconds since the legs gave way
 const FALL=(()=>{const q=[];let a=.05,w=1.0,hit=0;for(let i=0;i<400;i++){const t=i/200;if(t>.26){w+=13*Math.sin(a)/200;a+=w/200;if(a>1.45){a=1.45;if(!hit)hit=t;w=w>.5?-w*.16:0}}q.push(t>.26?a:0.05*t/.26)}q.hit=hit;return q})();
-function collapse(f,tau){const k=clamp(tau/.34),a=FALL[Math.min(399,Math.max(0,Math.floor(tau*200)))],dn=k*k,po=ease(a/1.3),aft=clamp((tau-FALL.hit)*5);return{a,o:{knees:1.1,loose:1,hf:lerp(2.5,1.7,dn),hz:.3,bob:-.5*f.h*dn,rot:a,hx:f.w*.15*dn*(1-po),lean:-.1*dn*(1-po)+.06*po,bd:.42*dn*(1-po)-.1*po+.14*aft*Math.exp(-aft*2),nod:.3*dn*(1-po)+.1*po,feet:[[-f.w*.34,0,.25*dn],[f.w*.3,0,-.1*dn]],armL:[lerp(-f.w*1.2,-f.w*.3,po),f.sy+f.A*lerp(.8,.62,po)],armR:[f.w*lerp(1.5,1.35,po),f.sy+f.A*lerp(.7,-.25,po)]}}}
+function collapse(f,tau){const k=clamp(tau/.34),a=FALL[Math.min(399,Math.max(0,Math.floor(tau*200)))],dn=k*k,po=ease(a/1.3),aft=clamp((tau-FALL.hit)*5);return{a,o:{knees:f.sp.skirt?.25:1.1,loose:1,hf:lerp(2.5,1.7,dn),hz:.3,bob:-.5*f.h*dn,rot:a,hx:f.w*.15*dn*(1-po),lean:-.1*dn*(1-po)+.06*po,bd:.42*dn*(1-po)-.1*po+.14*aft*Math.exp(-aft*2),nod:.3*dn*(1-po)+.1*po,feet:[[-f.w*.34,0,.25*dn],[f.w*.3,0,-.1*dn]],armL:[lerp(-f.w*1.2,-f.w*.3,po),f.sy+f.A*lerp(.8,.62,po)],armR:[f.w*lerp(1.5,1.35,po),f.sy+f.A*lerp(.7,-.25,po)]}}}
 const fallAt=(a0,b0,s,f,q,o)=>at(a0,b0-.5*f.h*s*(q.o.bob/(-.5*f.h))*(1-Math.cos(q.a))-.86*f.w*s*Math.sin(q.a),s,f,{...q.o,noShadow:1,floor:b0-8,...o});
 function dancer(f,a,b,s,t,d={},o={}){const q=dance(f,t,d);soft(a,b+6,f.w*1.1*s*(1-q.J/f.h*.7),16*s,'rgba(8,8,14,.4)');at(a,b-q.J*s,s,f,{...q.o,noShadow:1,sweat:1,...o})}
 // ---------- cast (Strasbourg 1518, this episode only) ----------
@@ -88,10 +95,10 @@ function house(a,gy,w,fl,col,sd=1,lit=.3){const r=rnd(sd*71+3),fh=215,W0=w;let y
 // Strasbourg cathedral: one single spire
 function cathedral(a,gy,s,col='#6d6a68'){x.save();x.translate(a,gy);x.scale(s,s);D(rect(-190,-520,380,520),col,{lw:6});D(rect(-190,-620,170,110),col,{lw:6});D([[20,-520],[30,-800],[150,-800],[190,-520]],col,{lw:6});D([[40,-800],[90,-1120],[140,-800]],col,{lw:6});L([[90,-1120],[90,-1180]],5);L([[76,-1155],[104,-1155]],5);x.strokeStyle=INK;x.lineWidth=5;x.fillStyle='#3b3c44';x.beginPath();x.arc(0,-330,66,0,TAU);x.fill();x.stroke();for(let i=0;i<8;i++){const q=i*TAU/8;L([[0,-330],[Math.cos(q)*64,-330+Math.sin(q)*64]],3)}for(const k of[-110,0,110])D([[k-38,0],[k-38,-130],[k,-190],[k+38,-130],[k+38,0]],'#33333b',{lw:5});for(let i=0;i<5;i++)L([[-180+i*40,-500],[-180+i*40,-420]],4);for(let i=0;i<6;i++)L([[48+i*3,-790-i*46],[134-i*3,-790-i*46]],3);x.restore()}
 const ground=(y0,c1='#8b7b60',c2='#4c443a')=>G.cobbles(y0,c1,c2);
-function street(o={}){const gy=o.gy||1010;sky(...(o.sky||['#8fa0a0','#e0cda4']));cathedral(560,gy-10,.62,o.cath||'#85827c');house(210,gy-4,230,2,'#bfae8a',5,o.lit);house(700,gy-4,240,2,'#b3a07c',8,o.lit);house(-330,gy+14,470,3,'#cdbd98',2,o.lit);house(930,gy+14,480,3,'#c4a982',3,o.lit);ground(gy,o.c1,o.c2)}
+const SKY={};function street(o={}){const gy=o.gy||1010;o.sky=SKY.v||o.sky;sky(...(o.sky||['#8fa0a0','#e0cda4']));cathedral(560,gy-10,.62,o.cath||'#85827c');house(210,gy-4,230,2,'#bfae8a',5,o.lit);house(700,gy-4,240,2,'#b3a07c',8,o.lit);house(-330,gy+14,470,3,'#cdbd98',2,o.lit);house(930,gy+14,480,3,'#c4a982',3,o.lit);ground(gy,o.c1,o.c2)}
 const SUN=(a=.7)=>{grade('#ccd0ce','#efe7d6','#cfc6b8');glow(1020,80,1400,'255,205,130',a,'overlay')};
 const EVE=()=>{grade('#a8a0b0','#dccdc2','#b8aeb2');glow(150,700,1200,'255,150,80',.8,'overlay')};
 const NIT=(a,b,r=900)=>{grade('#8496b8','#c0c5d2','#a2a7bb');if(a!=null){const f=1+.04*Math.sin(TTn()*9)+.03*Math.sin(TTn()*13.7);glow(a,b,r,'255,170,80',.95*f,'overlay');glow(a,b,r*.45,'255,165,75',.28*f)}};
 const puffs=(a,b,t,T=BT,s=1)=>{const u=(t%T)/T,i=Math.floor(t/T);for(let k=0;k<5;k++)soft(a+(i%2?1:-1)*26*s+(k-2)*(26+70*u)*s,b-u*26*s-(k%2)*9,(12+34*u)*s,(7+15*u)*s,`rgba(222,205,170,${.34*(1-u)})`)};
 const candle=(a,b,h=70)=>{const t=TTn(),f=Math.sin(t*8+a)*3+Math.sin(t*13.3+a)*2;D(rect(a-11,b-h,22,h),'#e6dcc0',{lw:5});D([[a-9,b-h-4],[a+f,b-h-44],[a+9,b-h-4],[a,b-h+2]],'#ffcf6a',{lw:3,sh:0,warm:0});glow(a,b-h-20,150,'255,190,100',.6)};
-window.ST={collapse,fallAt,FALL,Nz,BT,person,dance,dancer,you,bro,dad,fra,hus,doc,cou,dru,pip,str,pri,V,tiredF,sky,lead,house,cathedral,ground,street,SUN,EVE,NIT,puffs,candle}})();
+window.ST={SKY,collapse,fallAt,FALL,Nz,BT,person,dance,dancer,you,bro,dad,fra,hus,doc,cou,dru,pip,str,pri,V,tiredF,sky,lead,house,cathedral,ground,street,SUN,EVE,NIT,puffs,candle}})();
