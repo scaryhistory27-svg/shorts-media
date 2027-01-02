@@ -1,0 +1,42 @@
+{
+ "_": "One entry per finished video. state: made (sent to the owner, upload not confirmed) | scheduled (confirmed in Studio) | published. slot_yerevan = publish time, Asia/Yerevan.",
+ "default_slots_yerevan": [
+  "23:00",
+  "04:00 next day"
+ ],
+ "episodes": [
+  {
+   "ep": "ep003",
+   "story": "Pompeii 79 AD",
+   "title": "You're 10. Pompeii, 79 AD. And Your Dog Won't Stop Barking",
+   "slot_yerevan": "2027-01-03 23:00",
+   "youtube": "uHzMD_7vYBI",
+   "state": "scheduled"
+  },
+  {
+   "ep": "ep004",
+   "story": "Radium Girls, New Jersey 1917",
+   "title": "You're 16. New Jersey, 1917. And Your Teeth Glow",
+   "slot_yerevan": "2027-01-04 04:00",
+   "youtube": "FyuWVUG9VaY",
+   "state": "scheduled"
+  },
+  {
+   "ep": "ep002",
+   "story": "Dancing Plague, Strasbourg 1518",
+   "title": "You're 9. Strasbourg, 1518. And Nobody Can Stop Dancing",
+   "slot_yerevan": "2027-01-04 23:00",
+   "youtube": "pCHs1mX_PoE",
+   "state": "scheduled"
+  },
+  {
+   "ep": "ep001",
+   "story": "Great Molasses Flood, Boston 1919",
+   "title": "You're 7. Boston, 1919. And The Tank Is Leaking",
+   "slot_yerevan": "2027-01-05 04:00",
+   "youtube": "igfL2ZoQc3Q",
+   "state": "scheduled"
+  }
+ ],
+ "stats": []
+}
