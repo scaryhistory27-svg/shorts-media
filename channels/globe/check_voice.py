@@ -6,7 +6,10 @@ R=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=g('*encoder.int8.onnx'),dec
 x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',E+'/voice/v.mp3','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32)
 n=lambda s:re.sub(r"[^a-z0-9 ]",'',s.lower().replace('’','')).split();bad=0
 for i,(t,l) in enumerate(zip(json.load(open(E+'/voice/turns.json')),json.load(open(E+'/episode.json'))['lines'])):
-    s=R.create_stream();a=x[int(t['startSeconds']*16000):int((t['startSeconds']+t['durationSeconds'])*16000)];s.accept_waveform(16000,np.concatenate([np.zeros(4000,np.float32),a,np.zeros(4000,np.float32)]));R.decode_stream(s)
-    q=difflib.SequenceMatcher(None,n(l['text']),n(s.result.text)).ratio()
-    if q<.95:bad+=1;print(f'{i:2d} {q:.2f} {l.get("emo","")}: "{l["text"]}" -> heard "{s.result.text.strip()}"')
+    a=x[int(t['startSeconds']*16000):int((t['startSeconds']+t['durationSeconds'])*16000)];q=-1
+    for pad in(4000,9000,1600,16000,0):     # the recogniser sometimes loops ("the the the") on very short clips: listen again with other silence around it
+        s=R.create_stream();z=np.zeros(pad,np.float32);s.accept_waveform(16000,np.concatenate([z,a,z]));R.decode_stream(s);h=s.result.text.strip();v=difflib.SequenceMatcher(None,n(l['text']),n(h)).ratio()
+        if v>q:q,heard=v,h
+        if q>=.95:break
+    if q<.95:bad+=1;print(f'{i:2d} {q:.2f} {l.get("emo","")}: "{l["text"]}" -> heard "{heard}"')
 print('lines to look at:',bad)

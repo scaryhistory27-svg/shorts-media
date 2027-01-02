@@ -8,8 +8,8 @@ This list is the current standard. Where older sections below differ, this list 
 2. Opening: colourful globe with voice and pin, short, different every time; then the picture goes gloomy (`GLOOM=.6`). No teaser.
 3. New cast, new sets, new sounds every time; same drawing style, red item for "you".
 4. Body, physics, moving world: "Realistic body standard" + "Moving world standard" (the floor passes under the feet, nobody slides, things fall and bounce).
-5. Voice: free, made by us, and it must sound LIKE THE FINISHED VIDEOS 1-4 (owner 2027-01-02: rejected the cold Kokoro voice AND the over-acted `voice_act.sh` sample; "make it like the ready videos"). Target measured there: one deep calm storyteller, median pitch 90-99 Hz, movement about 7 semitones, 2.2-2.4 words/s, pauses 21-28 %. Whole sentences are read in one go, no WORLD whisper effect, no time stretching, no extreme shouting. Never clone the real voice from those videos. 4 samples were sent for the owner to choose (generator: `voices/narrator_samples.py`): 1 deep lively (exaggeration about 1.0, cfg .3, temp .8), 2 deep calm (about .6, .4, .7), 3 built-in Chatterbox voice, 4 warm. CHOICE: waiting; until then use number 1. Every spoken line has at least 3 words.
-6. Music and effects from audio.py, new per episode; they step back under whispers (automatic with `"dyn":1`).
+5. Voice: **the owner CHOSE "voice 2" (2027-01-02): deep calm storyteller. Use it in every video, do not change it.** It is free and local: `bash voice_act.sh <ep>` (fixed reference `voices/narrator.wav`, synthetic). He rejected the cold Kokoro voice and the over-acted one (whisper effect, shouting, stretched words), so feelings stay natural: slightly softer on sad and scary lines, slightly livelier on happy and dramatic ones. 2-3 lines are read in one go. Every spoken line has at least 3 words. Character lines are allowed, few. Never clone the voice of videos 1-4.
+6. Music and effects from audio.py, new per episode; they step back under the quiet lines (automatic with `"dyn":1`).
 7. Ending: "This really happened. Search: ..." + subscribe; short.
 8. Check the final file several times (qa.sh, motion.py, check_voice.py), fix, check again, only then send.
 9. Everything made by ourselves: no paid or limited services. Upload only through YouTube Studio on the owner's computer with one ready prompt.
@@ -121,7 +121,7 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
   music and dance ban, wagons to the St Vitus shrine near Saverne, red shoes, ended September, deaths disputed. Weakest: strong men holding dancers up. The family (you, dad, brother) is fictional.
 
 ## Acted voice + emotion standard (owner 2027-01-02: "no emotion in the voice", chose BRIAN) - every episode
-- Narrator = vidIQ voice Brian (`nPczCjzI2devNBz1zQrb`), made with `vidiq_voiceover_generate` `dialogue` and audio tags ([excited], [whispers], [desperate], [crying], [dread]...), one turn per line of episode.json. Dialogue costs 1 credit / 100 characters (about 16 per episode, 150 a month, reset on the 17th); plain `script` mode costs more.
+- OUTDATED (videos 1-4 only; the voice now is "voice 2", see point 5 at the top): Narrator = vidIQ voice Brian (`nPczCjzI2devNBz1zQrb`), made with `vidiq_voiceover_generate` `dialogue` and audio tags ([excited], [whispers], [desperate], [crying], [dread]...), one turn per line of episode.json. Dialogue costs 1 credit / 100 characters (about 16 per episode, 150 a month, reset on the 17th); plain `script` mode costs more.
 - Characters SPEAK 3-5 short lines in their own voices (husband Callum `N2lVS1w4EtoT3dr4eOWO`, woman Sarah `EXAVITQu4vr4xnSDxMaL`, young man Liam `TX3LPaxmHKxFdv7VOQHJ`, official George `JBFqnCBsd6RMkjVDRZzb`); captions of speech in quotes. Mouth follows the real sound: `shout:ST.mouth(t)`.
 - Files: `<ep>/voice/v.mp3` (from assets.vidiq.com, allowed) + `turns.json` -> `voice.py <ep>` (instead of tts.py) -> timeline.py -> audio.py -> render.js. Line fields: `maxp` longest inner pause, `tempo` speed.
 - Structure: NO teaser: the video starts at once with the globe and "Where will you be born this time?" (owner 2027-01-02 removed the teaser); only 2 cities; story starts before second 7; total about 80-85 s; uneven rhythm: fast chains, then 0.8-1 s of silence after the scary line.
@@ -149,7 +149,7 @@ Measured on the 2 reference videos: 30 fps; a NEW picture every ~1.4 s (video 1)
 - ep001 Boston 1919, ep002 Strasbourg 1518 (approved), ep003 Pompeii 79 AD, ep004 Radium Girls (New Jersey 1917) - ep003/004 made 2027-01-02 in the gloomy look. Cities already called: see each `globe.json`.
 
 ## Everything is made by ourselves (owner 2027-01-02) - PERMANENT, replaces the vidIQ voice below and above
-No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is `voice_act.sh` (free Chatterbox model on our own machine, several takes per line; whisper quiet, scream loud; owner found the Kokoro voice too cold), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.
+No paid or limited outside services (vidIQ, Metricool, Windsor...). The voice is "voice 2" (`voice_act.sh`, point 5 at the top), checked with `check_voice.py`. The acting rules of "Acted voice + emotion standard" still apply.
 
 ## No repeated stories (owner 2027-01-02: "the most important thing to remember") - PERMANENT
 Every real event is used ONCE. `check_repeat.py <ep>` must print PASS before the voice and before sending (AUTOPILOT.md, step 3).
