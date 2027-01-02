@@ -31,6 +31,7 @@ Get_session -> if the weekly limit warns, make 1 video instead of 2 and say so.
 
 ## 4. Make both videos
 New folder epNNN each (next number), new cast, new sets, new sounds, per CHANNEL.md: script -> voice -> voice.py -> timeline.py -> audio.py -> scenes -> render.js -> cover (`--cover`).
+- **VOICE UPDATE 2027-01-02: the owner rejected the acted style below. Follow point 5 of "HOW WE MAKE EVERY VIDEO" in CHANNEL.md (sound like finished videos 1-4); adapt voice_act.py to it before the next voice.**
 - **Voice = our own, free and EMOTIONAL (owner 2027-01-02: "don't spend other apps and limits"; then "too cold: sometimes it should go quiet, sometimes loud").** Chatterbox (MIT, runs here): `bash setup_voice.sh` once per container. episode.json `"dyn":1`; each line gets `who`, `emo` and, where it helps, `say` = the same words written with feeling ("No... no! Mom!"). Then, in the background, `bash voice_act.sh <ep>` (12-16 minutes, several takes per line, best one wins) -> `check_voice.py <ep>` -> bad lines again: `bash voice_act.sh <ep> "7,12"` -> voice.py.
   Dramatic curve: whisper/hush right next to shout/panic/excited, never 3 lines in a row with the same emotion, 3-5 lines spoken by characters, real silence after the scary line. The music and effects step back under whispers. Fallback only if Chatterbox cannot be installed: `voice_local.py` (colder), and say so.
   No vidIQ, no other paid or limited service anywhere in the run; WebSearch is fine.
