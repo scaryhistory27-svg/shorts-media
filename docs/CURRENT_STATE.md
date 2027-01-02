@@ -1,6 +1,7 @@
 # CURRENT STATE (keep short — loaded at every session start)
 
 - **✅ ACTIVE PROJECT (2027-01-01): new channel "Born Somewhere Else"** — work in `channels/globe`, ALL rules in `channels/globe/CHANNEL.md` (read it before any work). Ep002 Strasbourg 1518 is approved ("bomb" = reference format), ep001 Boston 1919 was remade to the same format on 2027-01-02; both are made and sent to the owner; nothing is uploaded (the owner creates the channel himself; no Metricool).
+- **2027-01-02: ep003 Pompeii + ep004 Radium Girls made and sent** in the new GLOOMY look (owner: gloomier, but not too much -> `window.GLOOM=.6`, CHANNEL.md → "Gloomy picture standard") with closer framing, real emotions and one personal line. Waiting for the owner's opinion. vidIQ credits ≈ 32 left until Jan 17 (one voice ≈ 16).
 - **PERMANENT RULE (owner 2027-01-01: "make animation and physics more realistic and REMEMBER it"):** every globe episode uses the realistic body model from CHANNEL.md → "Realistic body standard". Never go back to stiff bodies, stretching arms or rotated cut-outs.
 - **PERMANENT RULE (owner 2027-01-02):** acted emotional voice = vidIQ Brian + speaking characters, emotional faces, colour mood per chapter, NO teaser - start with the globe (CHANNEL.md → "Acted voice + emotion standard").
 - **PERMANENT RULE (owner 2027-01-01):** check every finished video (`channels/globe/qa.sh <ep>`), fix the errors, check again, only then send.

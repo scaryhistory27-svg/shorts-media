@@ -1,3 +1,15 @@
+## 2027-01-02T11:07:26Z — auto checkpoint before context compaction
+
+```
+jobs file: series/jobs.json — 71 jobs
+  done/scheduled: 2026-12-27T15:30-fearfiles-horse-ep1  stage=published  title=My Horse Refuses To Walk Past The Old Well 🐴😨 #shorts  url=https://www.youtube.com/shorts/XQ69i1PyJjc
+  done/scheduled: 2026-12-28T07:00-fearfiles-tortoise-ep1  stage=published  title=I Found My Tortoise In A Photo From 1946 🐢😨 #shorts  url=https://www.youtube.com/shorts/1bsu0Q08P8I
+  done/scheduled: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  title=At Midnight, Our Old Clock Struck Thirteen 🕰️😨 #shorts  url=-
+  UNFINISHED: 2026-12-31T15:30-fearfiles-clock13-ep1  stage=scheduled  status=active  retries=0
+2026-12-31T15:30-fearfiles-clock13-ep1: last verified stage 'scheduled', next stage 'published'
+HEAD: f131f50 auto-checkpoint (precompact): 1 file(s)
+```
+
 ## 2027-01-02T10:51:41Z — auto checkpoint before context compaction
 
 ```
@@ -9,6 +21,12 @@ jobs file: series/jobs.json — 71 jobs
 2026-12-31T15:30-fearfiles-clock13-ep1: last verified stage 'scheduled', next stage 'published'
 HEAD: c21dd38 auto-checkpoint (precompact): 1 file(s)
 ```
+
+
+## 2027-01-02 — globe ep003 + ep004, gloomy look
+- Owner asked for 2 more videos, then (mid-work) for a gloomier picture, "not too strongly". Done: lib.js `gloom()`, both episodes use .6; ep001/ep002 untouched.
+- New shared kit in body.js: cu, EMO, hand, armTo, chapters, card. Checks: `channels/globe/qa.sh <ep>`.
+- Next: owner's feedback; channel link when the owner creates the channel; no Metricool, nothing uploaded.
 
 ## 2027-01-02T10:42:53Z — auto checkpoint before context compaction
 
