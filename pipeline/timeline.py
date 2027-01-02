@@ -5,6 +5,7 @@ import json,os,re,sys,numpy as np,soundfile as sf
 E=sys.argv[1]; B=f"{E}/build"
 ep=json.load(open(f"{E}/episode.json")); lines=ep["lines"]; durs=json.load(open(f"{B}/durs.json"))
 SR=24000; FPS=30
+AL=json.load(open(f"{B}/align.json")) if os.path.exists(f"{B}/align.json") else None   # real word times (channels/globe/voice.py)
 t=0.25; segs=[]; ev=[]
 for i,(l,d) in enumerate(zip(lines,durs)):
     words=l["text"].split()
@@ -13,6 +14,8 @@ for i,(l,d) in enumerate(zip(lines,durs)):
     cur=t+0.05; wt=[]
     for x,ww in zip(words,w):
         wt.append({"w":x,"s":round(cur,3),"c":l.get("hl",{}).get(x,"")}); cur+=ww/tot*(d-0.15)
+    if AL:
+        for q,o in zip(wt,AL[i]): q["s"]=round(t+o,3)
     seg={"scene":l["scene"],"s":round(t,3),"d":d,"words":wt}
     if "stamp" in l: seg["stamp"]=l["stamp"]
     segs.append(seg)
